@@ -22726,6 +22726,260 @@
      }
     }
    ]
+  },
+  "ms-08": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "clip_max": 6.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "006208 分割：一張 21 萬變 3 萬多，你的錢有變多嗎？",
+   "caption": "資料：臺灣證券交易所 006208 受益人會議公告、富邦投信說明",
+   "note": "資訊整理，非法律建議｜資料來源見說明欄｜非投資建議",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_19",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19"
+   ],
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "富邦台 50（006208）提出分割案：如果通過，以淨值 210 元、一拆七來算，一張從 21 萬變 3 萬，你的錢有變多嗎？",
+     "say": "富邦台灣五十，零、零、六、二、零、八，提出分割案：如果通過，以淨值二百一十元、一拆七來算，一張從二十一萬變成三萬，你的錢有變多嗎？",
+     "facts": [
+      "SP01",
+      "SPFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "沒有。單就分割本身，只是一張切成好幾張，按淨值算的總值不變。",
+     "say": "沒有。單就分割本身，只是把一張，切成好幾張，按淨值算的總值不變。",
+     "facts": [
+      "SP03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "分割不影響總資產價值",
+      "big": "總值不變",
+      "note": "按淨值計算｜單位數變多、每單位淨值變低｜不產生畸零單位"
+     },
+     "dim": true,
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "因為 1,000 份變成 7,000 份，每一份 30 元，加起來還是 21 萬。",
+     "say": "因為一千份，變成七千份，每一份三十元，加起來還是二十一萬。",
+     "facts": [
+      "SPFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算（按淨值、一拆七）",
+      "big": "21 萬 ＝ 21 萬",
+      "note": "一張＝1,000 單位｜1,000 × 210 元 → 7,000 × 30 元"
+     },
+     "dim": true,
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果 12 月 18 日通過，就用當天分割前的淨值算：讓分割後，每一份的淨值不低於 30 元，取最大的整數倍。",
+     "say": "如果十二月十八日通過，就用當天分割前的淨值算：讓分割後，每一份的淨值，不低於三十元，取最大的整數倍。",
+     "facts": [
+      "SP02",
+      "SP01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "分割倍數規則",
+      "big": "不低於 30 元",
+      "note": "倍數＝分割前淨值 ÷ 30，取整數｜依 12/18 會議通過當日淨值"
+     },
+     "dim": true,
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "淨值 210 元以上、未滿 240 元，一張分成 7 張；240 元以上、未滿 270 元，分成 8 張；分完以後每張按淨值算，都在 3 萬元以上、不到 3 萬 5。",
+     "say": "淨值二百一十元以上、未滿二百四十元，一張分成七張；二百四十元以上、未滿二百七十元，分成八張；分完以後，每一張按淨值算，都在三萬元以上，不到三萬五。",
+     "facts": [
+      "SP02",
+      "SPFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "淨值區間 → 分割倍數",
+      "big": "一拆七｜一拆八",
+      "note": "210.00～239.99 元：7 倍｜240.00～269.99 元：8 倍｜270.00～299.99 元：9 倍"
+     },
+     "dim": true,
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "而且要投票：出席要代表一半以上的份數，贊成票要占出席表決權一半以上；沒通過，就維持原狀。",
+     "say": "而且要投票：出席的人，要代表一半以上的份數；贊成的票數，要占出席表決權的一半以上；沒通過，就維持原狀。",
+     "facts": [
+      "SP04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "通過門檻",
+      "big": "各須達半數",
+      "note": "出席：代表已發行單位總數 1/2 以上｜贊成：出席表決權 1/2 以上｜未通過：維持現狀"
+     },
+     "dim": true,
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "要分清楚：分割當下，按淨值算的總值不變；之後的成交價由市場決定，漲跌不是分割變出來的。",
+     "say": "要分清楚：分割當下，按淨值算的總值不變；之後的成交價，由市場決定，漲跌不是分割變出來的。",
+     "facts": [
+      "SP03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "分割當下 vs 之後",
+      "big": "總值不變",
+      "note": "按淨值計算｜之後成交價由市場決定，可能與淨值不同"
+     },
+     "dim": true,
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "電子投票到 12 月 15 日，12 月 18 日開票；實際分割幾倍、什麼時候生效，以公開資訊觀測站的公告為準。",
+     "say": "電子投票到十二月十五日，十二月十八日開票；實際分割幾倍、什麼時候生效，以公開，資訊觀測站的公告為準。",
+     "facts": [
+      "SP01",
+      "SP05"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "時程",
+      "big": "12/18 開票",
+      "note": "電子投票 2026/11/27～12/15｜11/19～12/18 停止過戶，須於 11/18（含）前完成過戶"
+     },
+     "dim": true,
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
