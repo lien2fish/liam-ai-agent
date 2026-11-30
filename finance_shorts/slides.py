@@ -91,7 +91,10 @@ def card_lines(text):
     for k in range(1, min(3, len(segs)) + 1):
         for cuts in itertools.combinations(range(1, len(segs)), k - 1):
             edges = (0, *cuts, len(segs))
-            parts = ["".join(segs[a:b]).strip().rstrip("｜").strip() for a, b in zip(edges, edges[1:])]
+            parts = [
+                "".join(segs[a:b]).strip().rstrip("｜").strip()
+                for a, b in zip(edges, edges[1:])
+            ]
             longest = max(w(p) for p in parts)
             cost = longest + sum(4 for p in parts if w(p) < 4)
             if best is None or cost < best[2]:
@@ -185,13 +188,20 @@ def slide(ln, n, total_pages, lang):
         js.append(enter(f"#{sid}-h", t0))
         # 超過 5 列就縮小間距，最後一列停在 y=800（底端 864），兩行字幕上緣約 873 也不會壓到
         gap = 140 if len(sc["bars"]) <= 5 else (800 - 300) // (len(sc["bars"]) - 1)
+        # 11-30 Lien：pf-01 04:03「各戶消費比例」被長條蓋掉——長條起點跟著最長標籤往右推（最多到 760），再不夠才縮標籤字
+        lw = max(
+            sum(0.55 if c.isascii() else 1 for c in x["label"]) for x in sc["bars"]
+        )
+        tl_x = min(760, max(480, 220 + int(lw * 46) + 40))
+        lfs = min(46, int((tl_x - 40 - 220) / max(lw, 1)))
+        tw = 1480 - tl_x
         for j, x in enumerate(sc["bars"]):
             y = 300 + j * gap
             pct = float(x["v"]) / vmax * 100
             b += [
-                f'<div class="bl" id="{sid}-l{j}" style="top: {y + 4}px">{esc(x["label"])}</div>',
-                f'<div class="btrack" id="{sid}-t{j}" style="top: {y}px"><div class="bfill" id="{sid}-f{j}" style="right: {100 - pct:.2f}%; background: {colors[j % 4]}"></div></div>',
-                f'<div class="bv" id="{sid}-v{j}" style="top: {y + 6}px; left: {480 + 1000 * pct / 100 + 24:.0f}px">{esc(x["show"])}</div>',
+                f'<div class="bl" id="{sid}-l{j}" style="top: {y + 4 + (46 - lfs) // 2}px; font-size: {lfs}px">{esc(x["label"])}</div>',
+                f'<div class="btrack" id="{sid}-t{j}" style="top: {y}px; left: {tl_x}px; width: {tw}px"><div class="bfill" id="{sid}-f{j}" style="right: {100 - pct:.2f}%; background: {colors[j % 4]}"></div></div>',
+                f'<div class="bv" id="{sid}-v{j}" style="top: {y + 6}px; left: {tl_x + tw * pct / 100 + 24:.0f}px">{esc(x["show"])}</div>',
             ]
             at = t0 + 0.4 + j * step
             js += [
@@ -218,7 +228,7 @@ def slide(ln, n, total_pages, lang):
         for j, x in enumerate(sc["items"]):
             left = x0 + j * (w + 80)
             if wrap:
-                what = f'left: {left + 20}px; right: auto; width: {w - 40}px; top: 500px; font-size: {fs}px; font-weight: 600; line-height: 1.25; white-space: nowrap'
+                what = f"left: {left + 20}px; right: auto; width: {w - 40}px; top: 500px; font-size: {fs}px; font-weight: 600; line-height: 1.25; white-space: nowrap"
             else:
                 what = f'left: {left}px; right: auto; width: {w}px; top: 540px; font-size: {fit(x["what"], w - 40, 50)}px; font-weight: 600'
             b += [
@@ -228,7 +238,9 @@ def slide(ln, n, total_pages, lang):
             ]
             at = t0 + ln["card_at"][j] if ln.get("card_at") else t0 + 0.5 + j * 1.2
             if at + 0.85 > ln["s1"] - 0.3:
-                sys.exit(f"❌ 第{i}句 calendar 第{j + 1}張卡來不及播完：旁白要把每張卡唸出來，再設 card_at 與 hold")
+                sys.exit(
+                    f"❌ 第{i}句 calendar 第{j + 1}張卡來不及播完：旁白要把每張卡唸出來，再設 card_at 與 hold"
+                )
             js += [
                 enter(f"#{sid}-c{j}", at, 0, 60, 0.5, "back.out(1.4)"),
                 enter(f"#{sid}-cd{j}", at + 0.2),
@@ -313,7 +325,11 @@ def slide(ln, n, total_pages, lang):
         ]
         js += fade_out(f"#{sid}-bgw", s1 - 0.3, s1)
     if ln.get("clips") or ln.get("pool"):
-        bg = '<div class="shade"></div>' if ln.get("dim") else '<div class="vshade"></div>'
+        bg = (
+            '<div class="shade"></div>'
+            if ln.get("dim")
+            else '<div class="vshade"></div>'
+        )
     html_ = (
         f'<section id="{sid}" class="clip" data-start="{s0:.3f}" data-duration="{s1 - s0:.3f}" data-track-index="{n + 1}">'
         + bg
