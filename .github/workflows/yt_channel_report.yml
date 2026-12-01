@@ -34,13 +34,17 @@ jobs:
           GMAIL_APP_PASSWORD:  ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python youtube_auto/daily_report.py
 
-      - name: Run channel report — 連老闆-產地到餐桌
+      # 2026-12-01 Lien 同意改週報：只在台灣週一跑，「較上次」即為週增量。
+      # 留言由 yt_comment_reply 每小時處理，這裡的留言區塊晚幾天看沒關係。
+      - name: Run channel report — 連老闆-產地到餐桌（每週一）
         env:
           YT_API_KEY:            ${{ secrets.YT_API_KEY }}
           YT_REPORT_CHANNEL_ID:  ${{ secrets.YT_CHANNEL_ID }}
           YT_REPORT_PROFILE:     'lien'
           GMAIL_APP_PASSWORD:    ${{ secrets.GMAIL_APP_PASSWORD }}
-        run: python youtube_auto/daily_report.py
+        run: |
+          if [ "$(TZ=Asia/Taipei date +%u)" != "1" ]; then echo "連老闆改週報，非週一跳過"; exit 0; fi
+          python youtube_auto/daily_report.py
 
       - name: Run channel report — 泥馬的真心話（甜點）
         env:
