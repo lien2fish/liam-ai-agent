@@ -20,7 +20,10 @@ import urllib.request
 from build import ROOT
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "liam-finance-shorts/1 (lien2fish@gmail.com)"}
+# 12-01 Lien：不送個人 email；維基 API 要求 UA 帶網址，用通用網址即可（不帶網址會回 429）
+UA = {
+    "User-Agent": "footage-tool/1.0 (https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)"
+}
 BG = ROOT / "shared" / "bg"
 CAND = BG / "_candidates"
 OK = re.compile(
@@ -88,10 +91,18 @@ def search(name, q, n=12):
         fetch(c["thumb"], raw)
         # 統一成 480×270 再拼，尺寸不一 ffmpeg 會中途停；兩位數編號才不會 10 排在 2 前面
         subprocess.run(
-            ["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-vf",
-             f"scale=480:270:force_original_aspect_ratio=increase,crop=480:270,"
-             f"drawtext=text='{i}':x=12:y=10:fontsize=44:fontcolor=yellow:box=1:boxcolor=black",
-             str(CAND / f"{name}_{i:02d}.jpg")],
+            [
+                "ffmpeg",
+                "-v",
+                "error",
+                "-y",
+                "-i",
+                str(raw),
+                "-vf",
+                f"scale=480:270:force_original_aspect_ratio=increase,crop=480:270,"
+                f"drawtext=text='{i}':x=12:y=10:fontsize=44:fontcolor=yellow:box=1:boxcolor=black",
+                str(CAND / f"{name}_{i:02d}.jpg"),
+            ],
             check=True,
         )
         raw.unlink()
@@ -102,7 +113,10 @@ def search(name, q, n=12):
 
         sheet = Image.new("RGB", (480 * 4, 270 * 3))
         for i in range(len(keep)):
-            sheet.paste(Image.open(CAND / f"{name}_{i:02d}.jpg"), (480 * (i % 4), 270 * (i // 4)))
+            sheet.paste(
+                Image.open(CAND / f"{name}_{i:02d}.jpg"),
+                (480 * (i % 4), 270 * (i // 4)),
+            )
         sheet.save(CAND / f"{name}_sheet.png")
     for i, c in enumerate(keep):
         print(f"  {i}. {c['license']:<14} {c['w']}×{c['h']}  {c['title'][5:70]}")
