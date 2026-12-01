@@ -22980,6 +22980,1426 @@
      }
     }
    ]
+  },
+  "us-02": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "黃仁勳辭職 11 天又回來，輝達市值一天多了近 1 兆美元？",
+   "caption": "資料：輝達公告與美國證管會申報、美國眾議院、那斯達克、臺灣證券交易所、臺灣銀行",
+   "note": "資訊整理，非投資建議｜市值換算為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_02",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "mm_server": [
+     "broll/us_srv_00",
+     "broll/us_srv_01",
+     "broll/us_srv_02",
+     "broll/us_srv_03",
+     "broll/us_srv_04",
+     "broll/us_srv_05",
+     "broll/us_srv_06",
+     "broll/us_srv_07",
+     "broll/us_srv_08"
+    ],
+    "mm_chip": [
+     "broll/mm_ram_00",
+     "broll/mm_ram_01",
+     "broll/mm_ram_02",
+     "broll/mm_ram_03",
+     "broll/mm_ram_04",
+     "broll/mm_ram_05",
+     "broll/bk_server_00",
+     "broll/bk_server_01",
+     "broll/bk_server_02",
+     "broll/bk_server_03",
+     "broll/bk_server_04"
+    ],
+    "mm_laptop": [
+     "broll/bk_phone_00",
+     "broll/bk_phone_01",
+     "broll/bk_phone_02",
+     "broll/bk_phone_03",
+     "broll/bk_phone_04",
+     "broll/bk_phone_05",
+     "broll/bk_phone_06",
+     "broll/bk_phone_10",
+     "broll/bk_phone_11",
+     "broll/bk_phone_12",
+     "broll/bk_phone_13",
+     "broll/bk_phone_14",
+     "broll/bk_phone_15",
+     "broll/bk_phone_16"
+    ],
+    "tw_tm": [
+     "broll/tw_mrt_00",
+     "broll/tw_mrt_01",
+     "broll/tw_mrt_02",
+     "broll/tw_mrt_03",
+     "broll/tw_mrt_04",
+     "broll/tw_mrt_05",
+     "broll/tw_mrt_06",
+     "broll/tw_mrt_07",
+     "broll/tw_mrt_08",
+     "broll/tw_mrt_09",
+     "broll/tw_mrt_10",
+     "broll/tw_mrt_11"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 23 日，輝達公布黃仁勳回任，當天股價收漲 31.5%。",
+     "say": "十一月二十三號，輝達公布黃仁熏回任，當天股價，收漲百分之三十一點五。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達股價｜2026-11-23 收盤",
+      "big": "+31.5%",
+      "note": "125.53 → 165.05 美元｜2003 年 5 月以來最大單日漲幅"
+     },
+     "dim": true,
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "照我們的試算，市值一天多了約 9,500 億美元，大約新台幣 31.4 兆元。",
+     "say": "照我們的試算，市值一天多了大約九千五百億美元，大約新台幣三十一點四兆元。",
+     "facts": [
+      "NVFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：11/23 一天增加的市值",
+      "big": "約 9,500 億美元",
+      "note": "≈ 新台幣 31.4 兆元｜股數 241 億（8/21）｜臺銀 12/1 中間價 32.955"
+     },
+     "dim": true,
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "隔天 11 月 24 日，台積電一開盤就漲停，整天停在 2,230 元。",
+     "say": "隔天十一月二十四號，台積電一開盤就漲停，整天都停在兩千兩百三十元。",
+     "facts": [
+      "NV10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一天的大消息，不是財報，也不是新產品，是一個人回來上班。",
+     "say": "這一天的大消息，不是財報，也不是新產品，是一個人，回來上班。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "輝達共同創辦人黃仁勳，11 月 12 日公布辭職，11 天後，又被請了回來。",
+     "say": "輝達共同創辦人黃仁熏，十一月十二號公布辭職，十一天後，又被請了回來。",
+     "facts": [
+      "NV03",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "這 11 天，輝達發生了什麼？回任的決定，又是怎麼做出來的？",
+     "say": "這十一天，輝達發生了什麼？回任的決定，又是怎麼做出來的？",
+     "facts": [
+      "NV03",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：這 11 天發生了什麼、錢怎麼動、回任怎麼決定。",
+     "say": "這一集看三件事：這十一天發生了什麼，錢怎麼動，回任怎麼決定。",
+     "facts": [
+      "NV03",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "①",
+        "what": "這 11 天發生了什麼"
+       },
+       {
+        "date": "②",
+        "what": "錢怎麼動"
+       },
+       {
+        "date": "③",
+        "what": "回任怎麼決定"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "mm_server",
+     "card_at": [
+      1.2,
+      2.6,
+      3.6
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先說清楚：這一集以公司公告、政府文件和交易所數據為主，政治人物的發言，出處列在說明欄；不講買賣，也不猜股價。",
+     "say": "先說清楚：這一集，以公司公告，政府文件，和交易所的數據為主，政治人物的發言，出處列在說明欄；不講買賣，也不猜股價。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看這 11 天。",
+     "say": "先看這十一天。",
+     "facts": [
+      "NV03",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "事情從 10 月底開始：有報導指出，黃仁勳成了外國情蒐行動的目標。",
+     "say": "事情從十月底開始：有報導指出，黃仁熏，成了外國情蒐行動的目標。",
+     "facts": [
+      "NV01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 4 日，美國眾議院三個委員會的主席去信，要他出席閉門說明。",
+     "say": "十一月四號，美國眾議院，三個委員會的主席去信，要他出席閉門說明。",
+     "facts": [
+      "NV01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國眾議院｜2026-11-04",
+      "big": "三個委員會去信",
+      "note": "中國特別委員會、外交委員會、情報委員會｜要求閉門簡報"
+     },
+     "dim": true,
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 8 日，輝達說，董事會在這些報導之後，由獨立董事組成委員會調查；黃仁勳也在給員工的信裡，承認了婚外情。",
+     "say": "十一月八號，輝達說，董事會在這些報導之後，由獨立董事組成委員會調查；黃仁熏，也在給員工的信裡，承認了婚外情。",
+     "facts": [
+      "NV02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "董事會當時表示，沒有理由相信國家安全受到危害，或輝達的機密遭到外流。",
+     "say": "董事會當時表示，沒有理由相信，國家安全受到危害，或是輝達的機密，遭到外流。",
+     "facts": [
+      "NV02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "隔天 11 月 9 日，輝達股價收跌約 4.3%。",
+     "say": "隔天十一月九號，輝達股價，收跌大約百分之四點三。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 11 日，董事會接受他的辭職：總裁、執行長和董事，立即卸任。",
+     "say": "十一月十一號，董事會接受他的辭職：總裁，執行長，和董事，立即卸任。",
+     "facts": [
+      "NV03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達向美國證管會申報",
+      "big": "辭職，立即生效",
+      "note": "11/11 生效｜11/12 申報及公告｜總裁、執行長、董事"
+     },
+     "dim": true,
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "從 2013 年就擔任財務長的克瑞斯，兼任臨時執行長；1993 年就在董事會的一位董事，成了輝達史上第一位董事長。",
+     "say": "從二零一三年就擔任財務長的克瑞斯，兼任臨時執行長；一九九三年就在董事會的一位董事，成了輝達史上第一位董事長。",
+     "facts": [
+      "NV03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "董事會還說，要開始找正式的接班人，公司內外都會考慮。",
+     "say": "董事會還說，要開始找正式的接班人，公司內外都會考慮。",
+     "facts": [
+      "NV03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "新任董事長當時說，預期公司的營運、對客戶的承諾、產品路線，都不會中斷。",
+     "say": "新任董事長當時說，預期公司的營運，對客戶的承諾，產品路線，都不會中斷。",
+     "facts": [
+      "NV03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "公布辭職那天，輝達收在 166.19 美元，又跌了約 4.3%。",
+     "say": "公布辭職那天，輝達收在一百六十六點一九美元，又跌了大約百分之四點三。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 17 日，黃仁勳不在的這段期間，輝達照常公布財報。",
+     "say": "十一月十七號，黃仁熏不在的這段期間，輝達照常公布財報。",
+     "facts": [
+      "NV04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "營收 1,158 億美元，比去年同期多了 103%。",
+     "say": "營收一千一百五十八億美元，比去年同期，多了百分之一百零三。",
+     "facts": [
+      "NV04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達 2027 會計年度第三季｜11-17 公布",
+      "big": "營收 1,158 億美元",
+      "note": "比去年同期 +103%｜由臨時執行長發布"
+     },
+     "dim": true,
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "其中資料中心營收 1,076 億美元，約占總營收 93%，是輝達最大的一塊。",
+     "say": "其中數據中心營收，一千零七十六億美元，大約占總營收的百分之九十三，是輝達最大的一塊。",
+     "facts": [
+      "NV04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "臨時執行長克瑞斯在財報裡說：「我們的動能是真的。」",
+     "say": "臨時執行長克瑞斯在財報裡說：我們的動能，是真的。",
+     "facts": [
+      "NV04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一天，董事會新設了一個委員會，專門監督國家安全和出口管制，全部由獨立董事組成。",
+     "say": "同一天，董事會新設了一個委員會，專門監督國家安全，和出口管制，全部由獨立董事組成。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一天，眾議院也宣布，黃仁勳和輝達法務長，同意出席國會的閉門訪談。",
+     "say": "同一天，眾議院也宣布，黃仁熏，和輝達的法務長，同意出席國會的閉門訪談。",
+     "facts": [
+      "NV08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "三位委員會主席說，訪談是要釐清他們關切的國安問題。",
+     "say": "三位委員會主席說，訪談，是要釐清他們關切的國安問題。",
+     "facts": [
+      "NV08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "然後是 11 月 22 日，董事會一致決議，讓黃仁勳回任總裁、執行長和董事。",
+     "say": "然後是十一月二十二號，董事會一致決議，讓黃仁熏回任總裁，執行長，和董事。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達向美國證管會申報",
+      "big": "一致決議回任",
+      "note": "11/22 生效｜11/23 申報及公告｜總裁、執行長、董事"
+     },
+     "dim": true,
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "克瑞斯結束臨時執行長的職務，回任財務長；董事長留任。",
+     "say": "克瑞斯結束臨時執行長的職務，回任財務長；董事長，留任。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "從公布辭職，到公布回任，剛好 11 天。",
+     "say": "從公布辭職，到公布回任，剛好十一天。",
+     "facts": [
+      "NV01",
+      "NV03",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "事件時間線",
+      "items": [
+       {
+        "date": "11/4",
+        "what": "國會三委員會去信"
+       },
+       {
+        "date": "11/12",
+        "what": "公布辭職"
+       },
+       {
+        "date": "11/23",
+        "what": "公布回任"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "mm_server",
+     "card_at": [
+      0.3,
+      0.9,
+      1.6
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看，錢怎麼動。",
+     "say": "接著看，錢怎麼動。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "市值，就是股價乘上流通股數；這一集固定用輝達季報揭露、8 月 21 日的 241 億股來算。",
+     "say": "市值，就是股價，乘上流通股數；這一集，固定用輝達季報揭露，八月二十一號的兩百四十一億股來算。",
+     "facts": [
+      "NVFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "比較基準，用報導出來前一天，10 月 28 日的收盤：215.38 美元。",
+     "say": "比較基準，用報導出來前一天，十月二十八號的收盤：兩百一十五點三八美元。",
+     "facts": [
+      "NV01",
+      "NV09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 11 月 20 日，回任前最後一個交易日，收在 125.53 美元，跌了 41.7%。",
+     "say": "到十一月二十號，回任前最後一個交易日，收在一百二十五點五三美元，跌了百分之四十一點七。",
+     "facts": [
+      "NV09",
+      "NVFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "照我們的試算，市值少了約 2.17 兆美元，大約新台幣 71.4 兆元。",
+     "say": "照我們的試算，市值少了大約二點一七兆美元，大約新台幣七十一點四兆元。",
+     "facts": [
+      "NVFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：市值 10/28 → 11/20",
+      "big": "約 -2.17 兆美元",
+      "note": "≈ 新台幣 71.4 兆元｜收盤 215.38 → 125.53 美元（-41.7%）｜同期市場因素無法拆分"
+     },
+     "dim": true,
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "不過要說清楚：同一段時間，市場也在擔心 AI 支出太多、回收太慢；現有數據，分不出各個因素各占多少。",
+     "say": "不過要說清楚：同一段時間，市場也在擔心，人工智慧支出太多，回收太慢；現有的數據，分不出各個因素，各占多少。",
+     "facts": [
+      "NVFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "還有一個細節：11 月 17 日財報那天，股價收 155.46 美元；財報公布後三個交易日，降到 125.53 美元。",
+     "say": "還有一個細節：十一月十七號財報那天，股價收一百五十五點四六美元；財報公布後三個交易日，降到一百二十五點五三美元。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "然後，公布回任那天，收漲 31.5%。",
+     "say": "然後，公布回任那天，收漲百分之三十一點五。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "那一天，是輝達 2003 年 5 月以來，最大的單日漲幅。",
+     "say": "那一天，是輝達二零零三年五月以來，最大的單日漲幅。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "把這幾個時間點的收盤價，放在一起看。",
+     "say": "把這幾個時間點的收盤價，放在一起看。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "輝達選定交易日收盤價（美元）",
+      "bars": [
+       {
+        "label": "10/28",
+        "v": 215.38,
+        "show": "215.38"
+       },
+       {
+        "label": "11/20",
+        "v": 125.53,
+        "show": "125.53"
+       },
+       {
+        "label": "11/23",
+        "v": 165.05,
+        "show": "165.05"
+       },
+       {
+        "label": "11/30",
+        "v": 152.55,
+        "show": "152.55"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 11 月 30 日，收在 152.55 美元，還是比 10 月 28 日低了約 29%。",
+     "say": "到十一月三十號，收在一百五十二點五五美元，還是比十月二十八號，低了大約百分之二十九。",
+     "facts": [
+      "NV09",
+      "NVFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "也就是說，回任之後，股價並沒有回到報導前的水準。",
+     "say": "也就是說，回任之後，股價，並沒有回到報導前的水準。",
+     "facts": [
+      "NV09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "為什麼台灣也要關心？輝達自己的年報寫，它的晶圓，由台積電、三星這些晶圓代工廠生產。",
+     "say": "為什麼台灣也要關心？輝達自己的年報寫，它的晶圓，由台積電，三星，這些晶圓代工廠生產。",
+     "facts": [
+      "NV12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 17 日，輝達也宣布，跟台積電等夥伴，增加產能。",
+     "say": "十一月十七號，輝達也宣布，跟台積電，這些夥伴，增加產能。",
+     "facts": [
+      "NV12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "台股，同一段時間也很不平靜。",
+     "say": "台股，同一段時間，也很不平靜。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "加權指數從 11 月 11 日的 44,257 點，跌到 11 月 20 日的 36,033 點，跌了約 18.6%。",
+     "say": "加權指數，從十一月十一號的四萬四千兩百五十七點，跌到十一月二十號的三萬六千零三十三點，跌了大約百分之十八點六。",
+     "facts": [
+      "NV10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "回任消息後第一個交易日，11 月 24 日，加權指數漲了 3,310 點，大約 9%。",
+     "say": "回任消息後第一個交易日，十一月二十四號，加權指數，漲了三千三百一十點，大約百分之九。",
+     "facts": [
+      "NV10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "台股加權指數｜2026-11-24",
+      "big": "+3,310 點",
+      "note": "較 11/23 收盤｜收 40,122 點（約 +9.0%）"
+     },
+     "dim": true,
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "台積電那天一開盤就漲停，開盤、最高、最低、收盤，都是 2,230 元。",
+     "say": "台積電那天一開盤就漲停，開盤，最高，最低，收盤，都是兩千兩百三十元。",
+     "facts": [
+      "NV10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "那天成交只有 1,321 萬股；11 月 20 日，是 8,818 萬股。",
+     "say": "那天成交只有一千三百二十一萬股；十一月二十號，是八千八百一十八萬股。",
+     "facts": [
+      "NV10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "同樣要說清楚：這些漲跌，涵蓋那段時間所有的市場消息，手上的數據，拆不出單一事件的影響。",
+     "say": "同樣要說清楚：這些漲跌，涵蓋那段時間所有的市場消息，手上的數據，拆不出單一事件的影響。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "一家公司，怎麼看待自己對某個人的依賴？",
+     "say": "一家公司，怎麼看待，自己對某個人的依賴？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "輝達自己的年報，就把留不住、找不到或無法激勵高階主管和關鍵員工，列為公司的風險。",
+     "say": "輝達自己的年報，就把，留不住，找不到，或無法激勵高階主管和關鍵員工，列為公司的風險。",
+     "facts": [
+      "NV11"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達年報｜風險因素",
+      "big": "關鍵主管",
+      "note": "留不住、找不到或無法激勵高階主管與關鍵員工，業務可能受損"
+     },
+     "dim": true,
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "黃仁勳在 1993 年共同創辦輝達，從創立起就是執行長，做了 33 年。",
+     "say": "黃仁熏在一九九三年，共同創辦輝達，從創立起就是執行長，做了三十三年。",
+     "facts": [
+      "NV11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "一家公司的價值，有很大一塊押在一個人身上，這有個說法，叫「關鍵人物風險」。",
+     "say": "一家公司的價值，有很大一塊，押在一個人身上，這有個說法，叫做關鍵人物風險。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三件事：回任怎麼決定？先看公開文件寫了什麼。",
+     "say": "第三件事：回任怎麼決定？先看公開文件，寫了什麼。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "輝達的新聞稿說，董事會跟黃仁勳多次討論後，對他的坦誠和領導能力感到滿意。",
+     "say": "輝達的新聞稿說，董事會跟黃仁熏多次討論後，對他的坦誠，和領導能力，感到滿意。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "董事長說，董事會相信，黃仁勳是帶領輝達的合適人選。",
+     "say": "董事長說，董事會相信，黃仁熏，是帶領輝達的合適人選。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "重點在下一句：董事會在做決定的過程中，聽取了美國政府高層的意見。",
+     "say": "重點在下一句：董事會在做決定的過程中，聽取了美國政府高層的意見。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "根據這些意見，董事會相信，他回任沒有國安風險。",
+     "say": "根據這些意見，董事會相信，他回任，沒有國安風險。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達新聞稿｜2026-11-23｜董事會決策時",
+      "big": "聽取政府高層意見",
+      "note": "美國政府高層｜董事會據此相信：回任沒有國安風險"
+     },
+     "dim": true,
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "美國總統川普在貼文裡說，司法部長告訴他，美國政府沒有證據顯示黃仁勳做了不合法的事；他也說，政府沒有理由認為回任有國安風險。",
+     "say": "美國總統川普在貼文裡說，司法部長告訴他，美國政府，沒有證據顯示，黃仁熏做了不合法的事；他也說，政府沒有理由認為，回任有國安風險。",
+     "facts": [
+      "NV07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "另一邊，參議院民主黨領袖舒默批評，政府急著讓他回任，正好說明國會需要行動。",
+     "say": "另一邊，參議院民主黨領袖舒默批評，政府急著讓他回任，正好說明，國會需要行動。",
+     "facts": [
+      "NV07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "公告寫到的，是董事會聽取了政府高層的意見；提供意見的是誰、怎麼提供、董事會怎麼逐項討論，公告沒有交代。",
+     "say": "公告寫到的，是董事會，聽取了政府高層的意見；提供意見的是誰，怎麼提供，董事會怎麼逐項討論，公告沒有交代。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們能確定的只有這些；沒有證據的說法，這裡不帶入。",
+     "say": "我們能確定的，只有這些；沒有證據的說法，這裡不帶入。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "黃仁勳回任時說，他會以最大的謙卑，承擔這份責任。",
+     "say": "黃仁熏回任時說，他會以最大的謙卑，承擔這份責任。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "再看，還不知道的。",
+     "say": "再看，還不知道的。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一，輝達 11 月 23 日說，董事會的獨立調查會進行到底；結論還沒公布。",
+     "say": "第一，輝達十一月二十三號說，董事會的獨立調查，會進行到底；結論，還沒公布。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二，國會那邊：按眾議院公告，黃仁勳預定 12 月 1 日接受閉門訪談，輝達法務長預定 12 月 2 日。",
+     "say": "第二，國會那邊：按眾議院公告，黃仁熏，預定十二月一號接受閉門訪談，輝達的法務長，預定十二月二號。",
+     "facts": [
+      "NV08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國眾議院｜閉門、留紀錄的訪談（預定）",
+      "big": "12/1 黃仁勳",
+      "note": "12/2 輝達法務長｜依眾議院公告"
+     },
+     "dim": true,
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "留紀錄的意思是，訪談會做成逐字紀錄，但不對外公開進行。",
+     "say": "留紀錄的意思是，訪談會做成逐字紀錄，但不對外公開進行。",
+     "facts": [
+      "NV08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "訪談是閉門的；內容會不會公開，要看國會。輝達說，會持續配合政府的調查和詢問。",
+     "say": "訪談是閉門的；內容會不會公開，要看國會。輝達說，會持續配合政府的調查，和詢問。",
+     "facts": [
+      "NV08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三，公司本身也在改：11 月 30 日，輝達宣布加強國安和出口管制的合規計畫，新設法遵長。",
+     "say": "第三，公司本身也在改：十一月三十號，輝達宣布，加強國安和出口管制的合規計畫，新設法遵長。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "黃仁勳在公告裡說，保護美國國家安全、推進美國科技領先，是輝達的核心優先事項。",
+     "say": "黃仁熏在公告裡說，保護美國國家安全，推進美國科技領先，是輝達的核心優先事項。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "輝達也說，會要求非美國的新型雲端業者，用一套工具核對晶片的身分和位置，目前涵蓋超過 10 萬顆已部署的資料中心晶片。",
+     "say": "輝達也說，會要求非美國的新型雲端業者，用一套工具，核對晶片的身分和位置，目前涵蓋超過十萬顆，已經部署的數據中心晶片。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "財報也寫到，第四季營收展望是 1,300 億美元、上下 3%，沒有算進來自中國的資料中心運算營收。",
+     "say": "財報也寫到，第四季營收展望，是一千三百億美元，上下百分之三，沒有算進來自中國的數據中心運算營收。",
+     "facts": [
+      "NV04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "還不知道的三件事，整理一下。",
+     "say": "還不知道的三件事，整理一下。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "還不知道的三件事",
+      "items": [
+       {
+        "date": "①",
+        "what": "董事會獨立調查的結論"
+       },
+       {
+        "date": "②",
+        "what": "國會閉門訪談\n談了什麼"
+       },
+       {
+        "date": "③",
+        "what": "出口管制合規措施\n怎麼落實"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "bk_cyber",
+     "card_at": [
+      0.3,
+      0.8,
+      1.3
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "回到開頭的問題：一個人回來，市值一天多了約 9,500 億美元。",
+     "say": "回到開頭的問題：一個人回來，市值一天多了大約九千五百億美元。",
+     "facts": [
+      "NVFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法是：這 11 天最值得看的，不只是股價，而是公司治理。",
+     "say": "我們的看法是：這十一天最值得看的，不只是股價，而是公司治理。",
+     "facts": [
+      "NV03",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "辭職當天，董事會馬上指定臨時執行長、設了董事長；但正式接班人，公告說要開始找。",
+     "say": "辭職當天，董事會馬上指定了臨時執行長，也設了董事長；但正式的接班人，公告說，要開始找。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "而這次回任，公告寫明董事會聽取了政府高層的意見；輝達跟美國政府之間的關係，會是之後要持續看的地方。",
+     "say": "而這次回任，公告寫明，董事會聽取了政府高層的意見；輝達跟美國政府之間的關係，會是之後要持續看的地方。",
+     "facts": [
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "總結一下：第一，公布辭職到公布回任，前後 11 天。第二，照我們的試算，市值先少了約 2.17 兆美元，回任當天多了約 9,500 億美元，這些變動涵蓋所有市場消息。第三，董事會說決定前聽取了美國政府高層意見；調查結論和訪談內容，都還沒公開。",
+     "say": "總結一下：第一，公布辭職到公布回任，前後十一天。第二，照我們的試算，市值先少了大約二點一七兆美元，回任當天多了大約九千五百億美元，這些變動，涵蓋所有的市場消息。第三，董事會說，決定前，聽取了美國政府高層意見；調查結論，和訪談內容，都還沒公開。",
+     "facts": [
+      "NV03",
+      "NV06",
+      "NVFX",
+      "NV08"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "①",
+        "what": "11/12 公布辭職 → 11/23 公布回任\n前後 11 天"
+       },
+       {
+        "date": "②",
+        "what": "市值：少約 2.17 兆美元\n回任當天多約 9,500 億美元"
+       },
+       {
+        "date": "③",
+        "what": "董事會聽取美國政府高層意見\n調查結論與訪談內容未公開"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "mm_server",
+     "card_at": [
+      1.0,
+      4.5,
+      11.0
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "往後可以觀察的是：董事會調查的結論，還有輝達的出口管制合規措施，怎麼落實。",
+     "say": "往後可以觀察的是：董事會調查的結論，還有輝達的出口管制合規措施，怎麼落實。",
+     "facts": [
+      "NV05",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "關鍵主管突然離開，董事會該怎麼安排接班？歡迎在留言區，跟我們分享你的看法。",
+     "say": "關鍵主管突然離開，董事會該怎麼安排接班？歡迎在留言區，跟我們分享你的看法。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
