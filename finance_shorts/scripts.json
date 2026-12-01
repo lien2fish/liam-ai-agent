@@ -25694,6 +25694,276 @@
      }
     }
    ]
+  },
+  "ms-09": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "clip_max": 6.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "日本生第三個孩子給 1,000 萬日圓？自民黨提案寫了什麼",
+   "caption": "資料：自由民主黨記者會、首相官邸、日本兒童家庭廳、児童手当法",
+   "note": "資訊整理，非法律建議｜資料來源見說明欄｜畫面為資料畫面",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_19",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19"
+   ],
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "日本生第三個孩子，就給 1,000 萬日圓？",
+     "say": "日本生第三個孩子，就給一千萬日圓？",
+     "facts": [
+      "JB02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "還不是。這是自民黨人口戰略本部的提案，12 月 1 日送到首相手上。",
+     "say": "還不是。這是自民黨人口戰略本部的提案，十二月一日，送到首相手上。",
+     "facts": [
+      "JB01",
+      "JB03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "目前階段",
+      "big": "黨的提案",
+      "note": "11/27 草案交由本部長處理｜12/1 交給高市首相"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "提案寫的是：減稅、增加第三個孩子起的兒童津貼，以及含約 1,000 萬日圓給付的服務，所有選項都不排除，應該評估。",
+     "say": "提案寫的是：減稅、增加第三個孩子起的兒童津貼，以及包含大約一千萬日圓給付的服務，所有選項都不排除，應該評估。",
+     "facts": [
+      "JB01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "提案內容（自民黨記者會轉述）",
+      "big": "建議納入評估",
+      "note": "減稅｜擴充第 3 子起的現行兒童津貼｜含 1,000 萬日圓規模給付的服務提供"
+     },
+     "dim": true,
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "草案曾經寫「應該實施」，交出去的版本改成「應該評估」。",
+     "say": "草案曾經寫，應該實施；交出去的版本，改成應該評估。",
+     "facts": [
+      "JB02",
+      "JB01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "草案措辭",
+      "big": "應實施 → 應評估",
+      "note": "「所有選項都不排除」後面接的動詞"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "黨方說明：這些是請政府評估的選項，目前沒有決定；不是「第三個孩子一出生，就另外發 1,000 萬」。",
+     "say": "黨方說明：這些是請政府評估的選項，目前沒有決定；不是第三個孩子一出生，就另外發一千萬。",
+     "facts": [
+      "JB01",
+      "JB03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "自民黨 11/30 記者會",
+      "big": "不是出生就發",
+      "note": "萩生田、田村（鈴木轉述）｜請政府評估的內容之一，目前沒有決定"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "那現在呢？日本現行兒童津貼，按制度算是第三個或之後的孩子，每人每月 3 萬日圓，領到 18 歲後的第一個 3 月底。",
+     "say": "那現在呢？日本現行兒童津貼，按制度算是第三個或之後的孩子，每人每月三萬日圓，領到十八歲後的第一個三月底。",
+     "facts": [
+      "JC01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本現行兒童津貼：第 3 子起（每人）",
+      "big": "每月 3 萬日圓",
+      "note": "第 1、2 子：3 歲未滿 15,000、3 歲以上 10,000 日圓｜需申請"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "順序從老大往下算；哥哥姊姊仍由家長照顧、負擔很大一部分生活費，就能列入，算到 22 歲後的第一個 3 月底。",
+     "say": "順序從老大往下算；哥哥姊姊仍由家長照顧、負擔很大一部分生活費，就能列入，算到二十二歲後的第一個三月底。",
+     "facts": [
+      "JC02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "「第 3 子」怎麼數",
+      "big": "從老大往下算",
+      "note": "兄姊算到 22 歲後第一個 3/31｜須由父母等負擔相當部分生活費"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "單算現行津貼：假設每個月都符合 3 萬日圓的資格，用 216 個月試算，就是 648 萬日圓。",
+     "say": "單算現行津貼：假設每個月都符合三萬日圓的資格，用二百一十六個月試算，就是六百四十八萬日圓。",
+     "facts": [
+      "JCFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算（現行制度）",
+      "big": "試算 648 萬日圓",
+      "note": "假設連續 216 個月（18 年）都符合資格｜實際依出生月份、申請時間等而不同"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "想看最新進度，看自民黨官網；現行津貼，看日本兒童家庭廳。",
+     "say": "想看最新進度，看自民黨官網；現行津貼，看日本兒童家庭廳。",
+     "facts": [
+      "JB01",
+      "JC01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "去哪裡確認",
+      "big": "看官方原文",
+      "note": "提案進度：自民黨記者會、首相官邸｜兒童津貼：日本兒童家庭廳"
+     },
+     "dim": true,
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
