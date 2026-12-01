@@ -193,6 +193,8 @@ def peek(src, code):
             "-v",
             "error",
             "-y",
+            "-user_agent",
+            UA["User-Agent"],
             "-i",
             m["url"],
             "-vf",
