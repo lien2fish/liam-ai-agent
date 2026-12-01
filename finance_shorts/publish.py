@@ -135,6 +135,26 @@ def check(title, desc, tags):
     return n_tags
 
 
+CREDIT_LINE = re.compile(r"^・(.+?)〈.*?〉／(.+?)／(\S+)$")
+
+
+def compact_credits(lines):
+    """12-01 Lien：說明欄的素材出處太長——同作者同授權併一行，拿掉影片標題，只留作者、授權、連結（授權條件要求署名，不能整段拿掉）。"""
+    groups, order, rest = {}, [], []
+    for ln in lines:
+        m = CREDIT_LINE.match(ln)
+        if not m:
+            rest.append(ln)
+            continue
+        key = (m[1].strip(), m[2].strip())
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        if m[3] not in groups[key]:
+            groups[key].append(m[3])
+    return [f"・{c}（{lic}）{'、'.join(groups[(c, lic)])}" for c, lic in order] + rest
+
+
 def credit_block(ep_dir, only=None):
     photos, videos = credits(ep_dir, only)
     out = []
@@ -149,7 +169,12 @@ def credit_block(ep_dir, only=None):
                 if all("https://youtu.be/" in v for v in videos)
                 else f"🎬 畫面影片（授權依各行標示；CC BY 3.0＝{YT_CC} ；已裁切、剪輯、加上文字）\n"
             )
-            + "\n".join(videos)
+            + "\n".join(
+                ln.replace("（CC BY 3.0）", "：")
+                if all("https://youtu.be/" in v for v in videos)
+                else ln
+                for ln in compact_credits(videos)
+            )
         )
     return out
 
