@@ -24400,6 +24400,1300 @@
      }
     }
    ]
+  },
+  "tw-05": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "勞退基金今年賺 1.5 兆，為什麼還不算你的錢？",
+   "caption": "資料：勞動基金運用局、勞動部勞工保險局、勞工退休金條例與盈虧分配辦法",
+   "note": "資訊整理，非投資建議｜差額為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_02",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "tw_tm": [
+     "broll/tw_res_09",
+     "broll/tw_res_10",
+     "broll/tw_res_11",
+     "broll/tw_res_12",
+     "broll/tw_res_13",
+     "broll/tw_res_14",
+     "broll/tw_res_15",
+     "broll/tw_res_16",
+     "broll/tw_res_17",
+     "broll/tw_res_18",
+     "broll/tw_res_19",
+     "broll/tw_res_20",
+     "broll/tw_res_21",
+     "broll/tw_res_22",
+     "broll/tw_res_23",
+     "broll/tw101_01",
+     "broll/tw101_02"
+    ],
+    "tw_market": [
+     "broll/mm_store_00",
+     "broll/mm_store_01",
+     "broll/mm_store_02",
+     "broll/mm_store_03",
+     "broll/mm_store_04",
+     "broll/mm_store_05",
+     "broll/mm_store_06",
+     "broll/mm_store_07",
+     "broll/mm_store_08",
+     "broll/mm_store_09",
+     "broll/mm_store_10",
+     "broll/mm_store_20",
+     "broll/mm_store_21",
+     "broll/mm_store_22",
+     "broll/mm_store_23",
+     "broll/mm_store_24"
+    ],
+    "bk_atm": [
+     "broll/bk_law_00",
+     "broll/bk_law_01",
+     "broll/bk_law_02",
+     "broll/bk_law_03",
+     "broll/bk_law_04"
+    ],
+    "tw_stock": [
+     "broll/us_stock_00",
+     "broll/us_stock_01",
+     "broll/us_stock_02",
+     "broll/us_stock_03",
+     "broll/us_stock_04",
+     "broll/us_stock_05",
+     "broll/us_stock_06",
+     "broll/us_stock_07",
+     "broll/us_stock_08",
+     "broll/us_stock_09",
+     "broll/us_stock_10",
+     "broll/us_stock_11",
+     "broll/us_stock_12",
+     "broll/us_stock_13",
+     "broll/us_stock_14",
+     "broll/us_stock_15",
+     "broll/us_stock_16",
+     "broll/us_stock_17",
+     "broll/us_stock_18",
+     "broll/us_stock_19"
+    ],
+    "tw_mrt": [
+     "broll/tw_city_08",
+     "broll/tw_city_09",
+     "broll/tw_city_10",
+     "broll/tw_city_11",
+     "broll/tw_city_12",
+     "broll/tw_city_13"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月初，新聞說：勞退基金前 9 個月帳面賺了 1.7 兆，媒體估算，平均每個勞工多 13 萬。",
+     "say": "十一月初，新聞說：勞退基金前九個月，帳面賺了一點七兆，媒體估算，平均每個勞工，多十三萬。",
+     "facts": [
+      "LT01",
+      "LT03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是截至 10 月底的官方月報，帳面收益剩下約 1.5 兆。",
+     "say": "可是截至十月底的官方月報，帳面收益，剩下大約一點五兆。",
+     "facts": [
+      "LT02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "照我們的試算，截至 10 月底的累計收益，比 9 月底少了大約 1,578 億元。",
+     "say": "照我們的試算，截至十月底的累計收益，比九月底，少了大約一千五百七十八億元。",
+     "facts": [
+      "LTFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：新制勞退年內累計收益",
+      "big": "約 -1,578 億",
+      "note": "截至 9 月底 1 兆 7,044 億 → 截至 10 月底 1 兆 5,466 億｜勞動基金運用局月報"
+     },
+     "dim": true,
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "這些帳面收益，什麼時候會分到你的專戶？什麼時候能領？",
+     "say": "這些帳面收益，什麼時候會分到你的專戶？什麼時候能領？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：錢從哪來、怎麼分到個人專戶、什麼時候能領。",
+     "say": "這一集看三件事：錢從哪來，怎麼分到個人專戶，什麼時候能領。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "①",
+        "what": "錢從哪來"
+       },
+       {
+        "date": "②",
+        "what": "怎麼分到個人專戶"
+       },
+       {
+        "date": "③",
+        "what": "什麼時候能領"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "tw_mrt",
+     "card_at": [
+      1.0,
+      2.2,
+      3.6
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先說清楚：這一集只講制度和官方數字，不講該不該自提，也不猜年底會賺多少。",
+     "say": "先說清楚：這一集只講制度，和官方數字，不講該不該自提，也不猜年底會賺多少。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看錢從哪來。",
+     "say": "先看錢從哪來。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "先講背景：勞退分成新制和舊制。",
+     "say": "先講背景：勞退，分成新制和舊制。",
+     "facts": [
+      "LT10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞工退休金條例第 14 條",
+      "big": "雇主至少 6%",
+      "note": "勞工可再自提 6% 以內｜自提部分不計入當年薪資所得"
+     },
+     "dim": true,
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "新制從民國 94 年 7 月 1 日施行；適用新制的勞工，雇主每月至少按提繳工資的 6%，提繳到個人專戶。",
+     "say": "新制從民國九十四年七月一號施行；新制的勞工，公司每月，至少按提繳工資的百分之六，提繳到個人專戶。",
+     "facts": [
+      "LT12",
+      "LT10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "舊制是雇主依勞工每月薪資總額，提撥 2% 到 15%，存進專款專用的退休準備金專戶，所有權屬於雇主。",
+     "say": "舊制，是雇主依勞工每月薪資總額，提撥百分之二到百分之十五，存進專款專用的退休準備金專戶，所有權屬於雇主。",
+     "facts": [
+      "LT13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "新制最大的不同，是錢存在你自己的專戶，所有權是你的；換工作、公司關廠，錢都帶著走。",
+     "say": "新制最大的不同，是錢存在你自己的專戶，所有權是你的；換工作，公司關廠，錢都帶著走。",
+     "facts": [
+      "LT12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集講的 1.5 兆、13 萬，都是新制。",
+     "say": "這一集講的一點五兆，十三萬，都是新制。",
+     "facts": [
+      "LT02",
+      "LT03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "符合資格的勞工也可以自提，上限 6%，自提的金額不計入當年的薪資所得課稅。",
+     "say": "符合資格的勞工，也可以自提，上限百分之六，自提的金額，不算進當年的薪資所得。",
+     "facts": [
+      "LT10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "純算術舉例：假設提繳工資 3 萬元，雇主提 6%，每月 1,800 元，12 個月就是 21,600 元本金。",
+     "say": "簡單算一下：假設提繳工資三萬元，公司提百分之六，每月一千八百元，十二個月，就是兩萬一千六百元本金。",
+     "facts": [
+      "LTFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "這些錢集合起來，交給勞動基金運用局投資，10 月底規模是 6 兆 2,160 億元。",
+     "say": "這些錢集合起來，交給勞動基金運用局投資，十月底的規模，是六兆兩千一百六十億元。",
+     "facts": [
+      "LT02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "一部分由基金自己操作，一部分委託外部業者代操。",
+     "say": "一部分由基金自己操作，一部分，委託外部業者代操。",
+     "facts": [
+      "LT14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 10 月底，自己操作賺了約 4,414 億元，委託代操賺了約 1 兆 1,051 億元。",
+     "say": "到十月底，自己操作，賺了大約四千四百一十四億元，委託代操，賺了大約一兆一千零五十一億元。",
+     "facts": [
+      "LT14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "跟 9 月底的約 4,920 億元、約 1 兆 2,123 億元比，兩邊都少了。",
+     "say": "跟九月底的大約四千九百二十億元，大約一兆兩千一百二十三億元比，兩邊都少了。",
+     "facts": [
+      "LT14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "今年到 9 月底，收益率是 30.43%；到 10 月底，降到 27.36%。",
+     "say": "今年到九月底，收益率是百分之三十點四三；到十月底，降到百分之二十七點三六。",
+     "facts": [
+      "LT01",
+      "LT02",
+      "LT11"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "新制勞退基金收益率",
+      "bars": [
+       {
+        "label": "115 年截至 9 月",
+        "v": 30.43,
+        "show": "30.43%"
+       },
+       {
+        "label": "115 年截至 10 月",
+        "v": 27.36,
+        "show": "27.36%"
+       },
+       {
+        "label": "114 年全年",
+        "v": 15.6,
+        "show": "15.60%"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "官方的收益率，是評價後的收益，除以統計期間的基金日平均餘額。",
+     "say": "官方的收益率，是評價後的收益，除以統計期間的基金日平均餘額。",
+     "facts": [
+      "LT15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "評價後的意思是：手上的股票、債券照當時市價算，尚未賣出也算進去，這就是「帳面」。",
+     "say": "評價後的意思是：手上的股票，債券，照當時市價算，尚未賣出也算進去，這就是帳面。",
+     "facts": [
+      "LT15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一段時間，官方拿來比較的台股加權指數，報酬從 65.52% 降到 56.10%。",
+     "say": "同一段時間，官方拿來比較的台股加權指數，報酬從百分之六十五點五二，降到百分之五十六點一。",
+     "facts": [
+      "LT11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "把今年到 10 月底的幾個數字放在一起：台股 56.10%、全球股票 11.18%、全球債券負 1.30%，新制勞退基金是 27.36%。",
+     "say": "把今年到十月底的幾個數字放在一起：台股百分之五十六點一，全球股票百分之十一點一八，全球債券負百分之一點三，新制勞退基金，是百分之二十七點三六。",
+     "facts": [
+      "LT15"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "115 年截至 10 月底報酬率（全球債券 -1.30%）",
+      "bars": [
+       {
+        "label": "台股加權指數",
+        "v": 56.1,
+        "show": "56.10%"
+       },
+       {
+        "label": "新制勞退基金",
+        "v": 27.36,
+        "show": "27.36%"
+       },
+       {
+        "label": "MSCI 全球股票",
+        "v": 11.18,
+        "show": "11.18%"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "舊制基金今年到 10 月底的收益率更高，是 38.86%；但舊制的收益，不會分配到新制的個人專戶。",
+     "say": "舊制基金，今年到十月底的收益率更高，是百分之三十八點八六；但舊制的收益，不會分配到新制的個人專戶。",
+     "facts": [
+      "LT15",
+      "LT13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "也就是說，基金帳面賺多少，會跟著市場每天變。",
+     "say": "也就是說，基金帳面賺多少，會跟著市場每天變。",
+     "facts": [
+      "LT11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "拉長來看，去年全年的收益率是 15.60%，近五年平均是 10.28%。",
+     "say": "拉長來看，去年全年的收益率，是百分之十五點六，近五年平均，是百分之十點二八。",
+     "facts": [
+      "LT11"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "新制勞退基金近五年（110～114 年）",
+      "big": "平均 10.28%",
+      "note": "110～114 年｜114 年全年 15.60%"
+     },
+     "dim": true,
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看第二件事：錢怎麼分到你的帳戶。",
+     "say": "接著看第二件事：錢怎麼分到你的帳戶。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "媒體說的「平均 13 萬」，是借用去年約 1,310 萬個參與分配的專戶數，去除今年的帳面收益。",
+     "say": "媒體說的平均十三萬，是借用去年，大約一千三百一十萬個參與分配的專戶數，去除今年的帳面收益。",
+     "facts": [
+      "LT03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "媒體估算口徑：總收益（不是實際分配）",
+      "big": "÷ 1,310 萬戶",
+      "note": "9 月底約 13 萬｜實際依專戶每日餘額累計比例分配"
+     },
+     "dim": true,
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "但勞保局說得很清楚：收益不是這樣平均分的。",
+     "say": "但勞保局說得很清楚：收益，不是這樣平均分的。",
+     "facts": [
+      "LT04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "也不是拿你帳戶裡的錢，直接乘以收益率。",
+     "say": "也不是拿你帳戶裡的錢，直接乘以收益率。",
+     "facts": [
+      "LT04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "實際的算法是：當年度基金損益，乘以你的專戶全年每日餘額累計數，再除以所有專戶全年每日餘額累計數。",
+     "say": "實際的算法是：當年度基金損益，乘以你的專戶，全年每日餘額累計數，再除以所有專戶，全年每日餘額累計數。",
+     "facts": [
+      "LT04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "盈虧分配辦法第 8 條｜每日餘額累計",
+      "big": "依比例分配",
+      "note": "個人專戶每日結餘累計數 ÷ 整體專戶每日結餘累計數"
+     },
+     "dim": true,
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "舉例：同一年，如果你專戶全年每日餘額的累計數，是別人的 10 倍，分到的收益大約也是 10 倍。",
+     "say": "舉例：同一年，如果你專戶全年每日餘額的累計數，是別人的十倍，分到的收益，大約也是十倍。",
+     "facts": [
+      "LTFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以同一年，每個人分到的金額，差距可以很大。",
+     "say": "所以同一年，每個人分到的金額，差距可以很大。",
+     "facts": [
+      "LT04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一年度，每日餘額累計越大的專戶，分攤當年盈虧的比例越高。",
+     "say": "同一年度，每日餘額累計越大的專戶，分到當年盈虧的比例，越高。",
+     "facts": [
+      "LT04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "看去年就知道：114 年度收益約 7,468 億元，今年 3 月 3 日分進大約 1,310 萬個參與分配的專戶。",
+     "say": "看去年就知道：一百一十四年度收益，大約七千四百六十八億元，今年三月三號，分進大約一千三百一十萬個參與分配的專戶。",
+     "facts": [
+      "LT06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "分到超過 2 萬元的，大約 772 萬戶，占 59%；超過 5 萬元的，大約 493 萬戶，占 37.7%。",
+     "say": "分到超過兩萬元的，大約七百七十二萬戶，占百分之五十九；超過五萬元的，大約四百九十三萬戶，占百分之三十七點七。",
+     "facts": [
+      "LT06"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "114 年度新制勞退收益分配",
+      "bars": [
+       {
+        "label": "超過 2 萬元",
+        "v": 59,
+        "show": "約 772 萬戶（59%）"
+       },
+       {
+        "label": "超過 5 萬元",
+        "v": 37.7,
+        "show": "約 493 萬戶（37.7%）"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "反過來說，大約四成的專戶，分到 2 萬元以下。",
+     "say": "反過來說，大約四成的專戶，分到兩萬元以下。",
+     "facts": [
+      "LT06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "平均數會被帳戶大的人拉高，所以「每人 13 萬」，不代表你會拿到 13 萬。",
+     "say": "平均數，會被帳戶大的人拉高，所以每人十三萬，不代表你會拿到十三萬。",
+     "facts": [
+      "LT03",
+      "LT06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "照我們的試算，去年平均每戶大約 5.7 萬元；但約 62.3% 的專戶，分到 5 萬元以下，比平均還少。",
+     "say": "照我們的試算，去年平均每戶，大約五點七萬元；但大約百分之六十二點三的專戶，分到五萬元以下，比平均還少。",
+     "facts": [
+      "LTFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "沿用同樣的粗估方式，截至 10 月底約 11.8 萬元；這只是媒體算法的示意，不是你的專戶被扣錢。",
+     "say": "沿用同樣的粗估方式，截至十月底，大約十一點八萬元；這只是媒體算法的示意，不是你的專戶被扣錢。",
+     "facts": [
+      "LTFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三件事：帳面收益什麼時候分到專戶？什麼時候能領？",
+     "say": "第三件事：帳面收益，什麼時候分到專戶？什麼時候能領？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "以每年 12 月 31 日為盈虧分配基準日，勞保局在隔年 3 月底前，分配並揭示到參與分配的專戶。",
+     "say": "以每年十二月三十一號為盈虧分配基準日，勞保局在隔年三月底前，分配並揭示到參與分配的專戶。",
+     "facts": [
+      "LT05",
+      "LT07"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "一年怎麼算",
+      "items": [
+       {
+        "date": "12/31",
+        "what": "全年結算"
+       },
+       {
+        "date": "3 月底前",
+        "what": "分配到個人專戶"
+       },
+       {
+        "date": "60 歲起",
+        "what": "可以請領"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "tw_tm",
+     "card_at": [
+      0.3,
+      2.0,
+      3.6
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "看的是全年累積的結果，不是哪一個月賺或賠。",
+     "say": "看的是全年累積的結果，不是哪一個月賺或賠。",
+     "facts": [
+      "LT05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以截至 10 月底的月報數字，都還只是帳面；年度分配，看的是全年損益。",
+     "say": "所以截至十月底的月報數字，都還只是帳面；年度分配，看的是全年損益。",
+     "facts": [
+      "LT05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "那如果年底是虧的呢？",
+     "say": "那如果年底是虧的呢？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "這發生過。100 年，新制勞退基金收益是負 264 億元，當年度參與分配的專戶，記列的是負收益。",
+     "say": "這發生過。民國一百年，新制勞退基金收益是負兩百六十四億元，當年度參與分配的專戶，記列的是負收益。",
+     "facts": [
+      "LT09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞保局說明｜100 年度新制勞退收益",
+      "big": "-264 億",
+      "note": "分配入個人專戶的收益為負數｜111 年度也是負數"
+     },
+     "dim": true,
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "111 年也是負的，收益率大約負 6.67%。",
+     "say": "一百一十一年，也是負的，收益率大約負百分之六點六七。",
+     "facts": [
+      "LT09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "那虧了之後呢？依官方當時的初估，100 年的虧損，到隔年 2 月中已經彌平。",
+     "say": "那虧了之後呢？依官方當時的初估，民國一百年的虧損，到隔年二月中，帳面已經回升。",
+     "facts": [
+      "LT09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "111 年虧損之後，112 年 1 月，新制勞退基金的帳面也回升了 953 億元。",
+     "say": "一百一十一年虧損之後，一百一十二年一月，新制勞退基金的帳面，也回升了九百五十三億元。",
+     "facts": [
+      "LT09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "這兩個例子是不同年度的帳面變動，不代表之後一定會回升。",
+     "say": "這兩個例子，是不同年度的帳面變動，不代表之後一定會回升。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "不過勞動部說明，帳戶裡你和雇主提繳的本金，不會因為基金虧損而減少。",
+     "say": "不過勞動部說明，帳戶裡，你和雇主提繳的本金，不會因為基金虧損而減少。",
+     "facts": [
+      "LT09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_atm"
+    },
+    {
+     "speaker": "narr",
+     "text": "而且法律有一道保證，是在請領的時候計算。",
+     "say": "而且法律有一道保證，是在請領的時候計算。",
+     "facts": [
+      "LT08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "把累計收益，連同還沒分配期間的結算，跟同一段期間、逐年用銀行二年期定存利率算的收益比；比較少的話，差額由國庫補足。",
+     "say": "把累計收益，加上還沒分配期間的結果，跟同一段期間，逐年用銀行兩年期定存利率算的收益比；比較少的話，差額，由國庫補足。",
+     "facts": [
+      "LT08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞工退休金條例第 23 條",
+      "big": "不足由國庫補足",
+      "note": "累計收益不低於二年定存利率計算的收益｜115 年 12 月最低保證收益率 1.7108%"
+     },
+     "dim": true,
+     "pool": "bk_atm"
+    },
+    {
+     "speaker": "narr",
+     "text": "民國 115 年 12 月公告的最低保證收益率，是年利率 1.7108%。",
+     "say": "民國一百一十五年十二月公告的最低保證收益率，是年利率百分之一點七一零八。",
+     "facts": [
+      "LT08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "但要注意，保證是在請領時比較，不是每年保證你不虧。",
+     "say": "但要注意，保證是在請領的時候比較，不是每年保證你不會虧損。",
+     "facts": [
+      "LT08",
+      "LT09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "什麼時候能領？一般是年滿 60 歲。新制實際提繳年資滿 15 年，可以選月領或一次領；未滿 15 年就一次領。符合法定喪失工作能力條件的，可以提前請領。",
+     "say": "什麼時候能領？一般是年滿六十歲。新制實際提繳年資滿十五年，可以選月領，或一次領；未滿十五年，就一次領。符合法定喪失工作能力條件的，可以提前請領。",
+     "facts": [
+      "LT07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "選月領的話，勞保局會依年金生命表、平均餘命和利率，換算定期發給的金額。",
+     "say": "選月領的話，勞保局會依年金生命表，平均餘命，和利率，換算定期發給的金額。",
+     "facts": [
+      "LT16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果年中才申請月退，當年還沒分配的收益，會用最近公告的收益率結算，結果可能是正的，也可能是負的。",
+     "say": "如果年中才申請月退，當年還沒分配的收益，會用最近公告的收益率結算，結果可能是正的，也可能是負的。",
+     "facts": [
+      "LT16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_atm"
+    },
+    {
+     "speaker": "narr",
+     "text": "開始月領之後，專戶裡還沒領完的錢，還會繼續參加每年的收益分配。",
+     "say": "開始月領之後，專戶裡還沒領完的錢，還會持續參加每年的收益分配。",
+     "facts": [
+      "LT16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "在那之前，每年分進去的收益，都只能留在專戶裡，不能先拿出來。",
+     "say": "在那之前，每年分進去的收益，都只能留在專戶裡，不能先拿出來。",
+     "facts": [
+      "LT07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到開頭的問題：帳面賺了 1.5 兆，算不算你的？",
+     "say": "回到開頭的問題：帳面賺了一點五兆，算不算你的？",
+     "facts": [
+      "LT02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_market"
+    },
+    {
+     "speaker": "narr",
+     "text": "要等年底結算、隔年 3 月底前分配，照每日餘額累計的比例分，符合請領條件才領得到。",
+     "say": "要等年底結算，隔年三月底前分配，照每日餘額累計的比例分，符合請領條件，才領得到。",
+     "facts": [
+      "LT05",
+      "LT07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法是：比起新聞上的平均數，更值得看的，是你自己專戶的實際分配。",
+     "say": "我們的看法是：比起新聞上的平均數，更值得看的，是你自己專戶的實際分配。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "至於自提：依法自願提繳的金額，不計入提繳年度的薪資所得課稅，也一樣要符合請領條件才能領。",
+     "say": "至於自提：依法自願提繳的金額，不算進提繳年度的薪資所得，也一樣要符合請領條件，才能領。",
+     "facts": [
+      "LT10",
+      "LT07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "歷年分配紀錄，可以登入勞保局的網路服務查詢；持勞動保障卡，也可以到發卡銀行的提款機查。",
+     "say": "歷年分配紀錄，可以登入勞保局的網路服務查詢；持勞動保障卡，也可以到發卡銀行的提款機查。",
+     "facts": [
+      "LT06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_atm"
+    },
+    {
+     "speaker": "narr",
+     "text": "也可以用自然人憑證上網查，或帶身分證件到勞保局臨櫃查詢。",
+     "say": "也可以用自然人憑證上網查，或是帶身分證件，到勞保局臨櫃查。",
+     "facts": [
+      "LT06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_phone"
+    },
+    {
+     "speaker": "narr",
+     "text": "總結一下這一集：第一，適用新制的勞工，雇主每月至少提 6%，交給勞動基金運用局投資，帳面收益會跟著市場變。第二，收益照專戶全年每日餘額累計的比例分，去年大約四成專戶分到 2 萬元以下。第三，每年 3 月底前分配，符合請領條件才能領，請領時有二年期定存的保證。",
+     "say": "總結一下這一集：第一，新制的勞工，公司每月至少提百分之六，交給勞動基金運用局投資，帳面收益，會跟著市場變。第二，收益照專戶全年每日餘額累計的比例分，去年大約四成專戶，分到兩萬元以下。第三，每年三月底前分配，符合請領條件才能領，請領時，有兩年期定存的保證。",
+     "facts": [
+      "LT10",
+      "LT06",
+      "LT05",
+      "LT07",
+      "LT08"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "①",
+        "what": "雇主至少提 6%\n帳面收益跟著市場變"
+       },
+       {
+        "date": "②",
+        "what": "照每日餘額累計比例分\n去年約四成 2 萬元以下"
+       },
+       {
+        "date": "③",
+        "what": "3 月底前分配、符合條件才能領\n請領時有二年期定存保證"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "tw_tm",
+     "card_at": [
+      1.0,
+      7.0,
+      14.0
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "你查過自己的勞退專戶嗎？去年分到多少？歡迎在留言區，跟我們分享。",
+     "say": "你查過自己的勞退專戶嗎？去年分到多少？歡迎在留言區，跟我們分享。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_alley"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
