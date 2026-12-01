@@ -10116,5 +10116,29 @@
   "license": "Creative Commons Attribution license (reuse allowed)",
   "start": 9.0,
   "dur": 8.0
+ },
+ "cm_sat_00": {
+  "source": "commons",
+  "id": "Tracking Data Relay Satellite (TDRS) Orbital Fleet Communicating with User Spacecraft.ogv",
+  "title": "Tracking Data Relay Satellite (TDRS) Orbital Fleet Communicating with User Spacecraft",
+  "channel": "NASA's Scientific Visualization Studio",
+  "url": "https://commons.wikimedia.org/wiki/File:Tracking_Data_Relay_Satellite_(TDRS)_Orbital_Fleet_Communicating_with_User_Spacecraft.ogv",
+  "license": "Public domain",
+  "license_short": "Public domain",
+  "license_url": "",
+  "start": 10.0,
+  "dur": 8.0
+ },
+ "nasa_sci_00": {
+  "source": "nasa",
+  "id": "GSFC_20200709_M13657_OREx_SOC",
+  "title": "OSIRIS-REx: Science Operations Center",
+  "channel": "NASA／GSFC",
+  "url": "https://images.nasa.gov/details/GSFC_20200709_M13657_OREx_SOC",
+  "license": "NASA 公有領域",
+  "license_short": "NASA 公有領域",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "start": 5.0,
+  "dur": 8.0
  }
 }

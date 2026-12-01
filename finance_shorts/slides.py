@@ -340,6 +340,35 @@ def slide(ln, n, total_pages, lang):
     return html_, js
 
 
+MAX_REUSE = 1.0  # 一支片裡，前面影片用過的素材最多占幾成。12-01 先只排序＋印比例；新來源接好後改 0.5 才開始擋（現況長片 54%、Shorts 75%，Shorts 自動開工規定不下載素材，太早擋會整輪失敗）
+
+
+def blocked_clips():
+    """全頻道停用的素材（片頭字卡、浮水印…），寫在 shared/broll/blocked.json。"""
+    f = ROOT / "shared" / "broll" / "blocked.json"
+    return set(json.loads(f.read_text())["clips"]) if f.exists() else set()
+
+
+def published(ep_dir):
+    """有上傳紀錄（youtube.json 或 shorts.json 寫了 video_id）才算用過；草稿、渲染失敗的不算。"""
+    yt = ep_dir / "youtube.json"
+    if yt.exists() and json.loads(yt.read_text()).get("video_id"):
+        return True
+    sh = ep_dir / "shorts.json"
+    return sh.exists() and any(
+        x.get("video_id") for x in json.loads(sh.read_text()).get("shorts", [])
+    )
+
+
+def clips_used_elsewhere(eid):
+    """其他已上傳集數的 index.html 裡用過的 broll 片段。"""
+    seen = set()
+    for html in ROOT.glob("*/index.html"):
+        if html.parent.name != eid and published(html.parent):
+            seen |= set(re.findall(r'src="shared/(broll/[^"]+)\.mp4"', html.read_text()))
+    return seen
+
+
 def build(eid):
     ep = SCRIPTS["episodes"][eid]
     lang = ep.get(
@@ -357,7 +386,8 @@ def build(eid):
         f'tl.fromTo(".prog", {{ scaleX: 0 }}, {{ scaleX: 1, duration: {total}, ease: "none" }}, 0);'
     )
     # 素材池：句子只寫 pool（如 jp_res）時，依句長自動配片段——約 4 秒一刀（1.2 倍速後）、整支不重複
-    reject = set(ep.get("reject", []))
+    reject = set(ep.get("reject", [])) | blocked_clips()
+    seen = clips_used_elsewhere(eid)
     pools = {}
     for ln in lines:
         name = ln.get("pool")
@@ -366,10 +396,14 @@ def build(eid):
                 f"broll/{f.stem}"
                 for f in (ROOT / "shared" / "broll").glob(f"{name}_*.mp4")
             )
-            pools[name] = [
+            pool = [
                 c
                 for c in ep.get("pool_extra", {}).get(name, []) + files
                 if c not in reject
+            ]
+            # 12-01 Lien：別一直用前面影片用過的素材——沒用過的排前面，用過的墊後
+            pools[name] = [c for c in pool if c not in seen] + [
+                c for c in pool if c in seen
             ]
     cursor = {k: 0 for k in pools}
     for ln in lines:
@@ -382,6 +416,8 @@ def build(eid):
                 n, math.ceil((b_ - a) / ep.get("clip_max", 7.9))
             )  # 每段素材最長能用幾秒（es-01 切成 4 秒半段）
             pool = pools[ln["pool"]]
+            if not pool:
+                sys.exit(f"❌ 素材池 {ln['pool']} 是空的（全被 reject／停用清單排除），第 {ln['i']} 句沒有素材可用")
             if cursor[ln["pool"]] + n > len(pool):
                 print(f"  ⚠️ 素材池 {ln['pool']} 不夠用（{len(pool)} 段），開始重複")
             ln["clips"] = [pool[(cursor[ln["pool"]] + j) % len(pool)] for j in range(n)]
@@ -391,6 +427,25 @@ def build(eid):
     for ln in lines:
         for c in ln.get("clips") or []:
             used[c] = used.get(c, 0) + 1
+    bad = sorted(c for c in used if c in blocked_clips())
+    if bad:
+        sys.exit(f"❌ 用到全頻道停用的素材（shared/broll/blocked.json）：{'、'.join(bad)}")
+    reused = sorted(c for c in used if c in seen)
+    if used:
+        shots = sum(k for c, k in used.items() if c.startswith("broll/"))  # 只算影片鏡頭，照片不算
+        ratio = sum(used[c] for c in reused) / max(shots, 1)  # 依鏡頭次數算（Codex 12-01）
+        print(
+            f"  素材：{len(used)} 段、{shots} 個鏡頭，其中 {len(reused)} 段是前面影片用過的（占鏡頭 {ratio:.0%}）"
+        )
+        if ratio > ep.get("max_reuse", MAX_REUSE):
+            sys.exit(
+                "❌ 跟前面影片重複的素材太多（%.0f%%，上限 %.0f%%），先用 broll.py 補新素材：%s"
+                % (
+                    ratio * 100,
+                    ep.get("max_reuse", MAX_REUSE) * 100,
+                    "、".join(reused[:20]),
+                )
+            )
     over = {c: k for c, k in used.items() if k > ep.get("max_repeat", 2)}
     if over:
         sys.exit(

@@ -96,7 +96,17 @@ def credits(ep_dir, only=None):
             if len(title) > 20:
                 title = title[:20] + "…"
             url = c["url"].replace("https://www.youtube.com/watch?v=", "https://youtu.be/")
-            line = f"・{c['channel']}〈{title}〉／CC BY 3.0／{url}"
+            if c.get("source"):
+                # 12-01 起 footage.py 的維基／NASA 素材：授權與授權連結照各段紀錄列，缺欄就擋
+                if not c.get("license_short") or not c.get("channel") or not c.get("url"):
+                    missing.append(f"{kind}/{f}")
+                    continue
+                lic = c["license_short"] + (
+                    f"（{c['license_url']}）" if c.get("license_url") else ""
+                )
+                line = f"・{c['channel']}〈{title}〉／{lic}／{c['url']}"
+            else:
+                line = f"・{c['channel']}〈{title}〉／CC BY 3.0／{url}"
             bucket = videos
         if line not in bucket:
             bucket.append(line)
@@ -134,7 +144,11 @@ def credit_block(ep_dir, only=None):
         )
     if videos:
         out.append(
-            f"🎬 畫面影片（創用 CC 姓名標示 3.0 {YT_CC} ；已裁切、剪輯、加上文字）\n"
+            (
+                f"🎬 畫面影片（創用 CC 姓名標示 3.0 {YT_CC} ；已裁切、剪輯、加上文字）\n"
+                if all("https://youtu.be/" in v for v in videos)
+                else f"🎬 畫面影片（授權依各行標示；CC BY 3.0＝{YT_CC} ；已裁切、剪輯、加上文字）\n"
+            )
             + "\n".join(videos)
         )
     return out
