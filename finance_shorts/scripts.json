@@ -27464,6 +27464,275 @@
      }
     }
    ]
+  },
+  "ms-10": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "clip_max": 6.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "沒工作就不用繳國民年金？",
+   "caption": "資料：國民年金法、勞動部勞工保險局、衛生福利部",
+   "note": "資訊整理，非法律建議｜資料來源見說明欄｜畫面為資料畫面",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_19",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19"
+   ],
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "沒有工作，就不用繳國民年金？",
+     "say": "沒有工作，就不用繳國民年金？",
+     "facts": [
+      "NP01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "不一定。年滿 25 歲、未滿 65 歲，國內有戶籍，沒有勞保、公保、軍保或農保，符合資格就會收到繳款單。",
+     "say": "不一定。年滿二十五歲，未滿六十五歲，國內有戶籍，沒有勞保、公保、軍保，或農保，符合資格，就會收到繳款單。",
+     "facts": [
+      "NP01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "國民年金法第 7 條",
+      "big": "25～未滿 65 歲",
+      "note": "依法應參加其他社會保險者除外｜已領老年給付者另有規定"
+     },
+     "dim": true,
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "符合資格，換工作的空檔也可能算。勞保局的例子：中斷 2 天，要繳 89 元。",
+     "say": "符合資格，換工作的空檔，也可能算。勞保局的例子：中斷兩天，要繳八十九元。",
+     "facts": [
+      "NP02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞保局案例：1 月 9、10 日納保",
+      "big": "2 天共 89 元",
+      "note": "2026 年一般被保險人｜21,103 × 10.5% × 60% × 2/30"
+     },
+     "dim": true,
+     "pool": "tw_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "整個月都加保，2026 年一般身分自付 1,329 元；低收入戶等身分，另有補助。",
+     "say": "整個月都加保，二零二六年，一般身分自付一千三百二十九元；低收入戶等身分，另有補助。",
+     "facts": [
+      "NP03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2026 年一般身分（整月）",
+      "big": "自付 1,329 元",
+      "note": "全額 2,216 元，政府出 887 元｜低收、身障等另有補助"
+     },
+     "dim": true,
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果沒繳，會怎樣？欠費的期間先不算年資，超過期限的利息按日算。",
+     "say": "如果沒繳，會怎樣？欠費的期間，先不算年資；超過期限的利息，按日算。",
+     "facts": [
+      "NP04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "國民年金法第 14、17 條",
+      "big": "先不算年資",
+      "note": "可補繳的，繳清後計入｜利息在一定金額以下免徵"
+     },
+     "dim": true,
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "已經符合給付資格，但還有能補的欠費，給付可能暫緩。",
+     "say": "已經符合給付資格，但還有能補的欠費，給付可能暫緩。",
+     "facts": [
+      "NP05"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "還有可補繳的欠費",
+      "big": "給付可能暫緩",
+      "note": "一般要繳清，或分期繳到規定的金額、期數"
+     },
+     "dim": true,
+     "pool": "tw_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "欠費超過 10 年，原則上不能再補繳，那段期間也不算年資。",
+     "say": "欠費超過十年，原則上不能再補繳，那段期間，也不算年資。",
+     "facts": [
+      "NP06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "國民年金法第 17 條",
+      "big": "超過 10 年不能補",
+      "note": "例外：未繳的原因不可歸責於本人，仍可補繳並計入年資"
+     },
+     "dim": true,
+     "pool": "tw_tm"
+    },
+    {
+     "speaker": "narr",
+     "text": "老年年金通常有兩種算法，取高的。有超過 10 年、不能補的欠費，就只能用第二種。",
+     "say": "老年年金，通常有兩種算法，取高的。有超過十年、不能補的欠費，就只能用第二種。",
+     "facts": [
+      "NP07",
+      "NP06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "欠費逾 10 年、不計年資（第 30 條）",
+      "big": "只能用第二種",
+      "note": "月投保金額 × 年資 × 1.3%｜其他限制見說明欄"
+     },
+     "dim": true,
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "有沒有欠費，可以向勞保局查詢；還能補繳的可以補單，分期有申請條件。",
+     "say": "有沒有欠費，可以向勞保局查詢；還能補繳的，可以補單，分期有申請條件。",
+     "facts": [
+      "NP08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "去哪裡查",
+      "big": "勞保局",
+      "note": "國民年金諮詢 02-23961266 轉 6066"
+     },
+     "dim": true,
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
