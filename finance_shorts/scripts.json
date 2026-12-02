@@ -25964,6 +25964,1506 @@
      }
     }
    ]
+  },
+  "us-03": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "黃仁勳作證 11 小時，輝達晶片怎麼流進中國？",
+   "caption": "資料：美國眾議院外交委員會、輝達年報與財報（美國證管會申報）、臺灣銀行",
+   "note": "資訊整理，非投資建議｜新台幣換算為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_02",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "mm_server": [
+     "broll/us_srv_00",
+     "broll/us_srv_01",
+     "broll/us_srv_02",
+     "broll/us_srv_03",
+     "broll/us_srv_04",
+     "broll/us_srv_05",
+     "broll/us_srv_06",
+     "broll/us_srv_07",
+     "broll/us_srv_08"
+    ],
+    "mm_chip": [
+     "broll/mm_ram_00",
+     "broll/mm_ram_01",
+     "broll/mm_ram_02",
+     "broll/mm_ram_03",
+     "broll/mm_ram_04",
+     "broll/mm_ram_05",
+     "broll/bk_server_00",
+     "broll/bk_server_01",
+     "broll/bk_server_02",
+     "broll/bk_server_03",
+     "broll/bk_server_04"
+    ],
+    "mm_laptop": [
+     "broll/bk_phone_00",
+     "broll/bk_phone_01",
+     "broll/bk_phone_02",
+     "broll/bk_phone_03",
+     "broll/bk_phone_04",
+     "broll/bk_phone_05",
+     "broll/bk_phone_06",
+     "broll/bk_phone_10",
+     "broll/bk_phone_11",
+     "broll/bk_phone_12",
+     "broll/bk_phone_13",
+     "broll/bk_phone_14",
+     "broll/bk_phone_15",
+     "broll/bk_phone_16"
+    ],
+    "tw_khh": [
+     "broll/tw_mrt_00",
+     "broll/tw_mrt_01",
+     "broll/tw_mrt_02",
+     "broll/tw_mrt_03",
+     "broll/tw_mrt_04",
+     "broll/tw_mrt_05",
+     "broll/tw_mrt_06",
+     "broll/tw_mrt_07",
+     "broll/tw_mrt_08",
+     "broll/tw_mrt_09",
+     "broll/tw_mrt_10",
+     "broll/tw_mrt_11",
+     "broll/tw_mrt_12",
+     "broll/tw_mrt_13"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "12 月 1 日，黃仁勳在美國國會，關起門來被問了超過 11 個小時。",
+     "say": "十二月一號，黃仁熏在美國國會，關起門來，被問了超過十一個小時。",
+     "facts": [
+      "NC01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "會後，民主黨首席議員米克斯發聲明說：黃仁勳在宣誓下，同意有部分輝達晶片被轉運到中國。",
+     "say": "會後，民主黨首席議員米克斯發聲明說：黃仁熏在宣誓下，同意有部分輝達晶片，被轉運到中國。",
+     "facts": [
+      "NC02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國眾議院民主黨米克斯聲明（12 月 1 日）",
+      "big": "議員稱同意轉運",
+      "note": "原文：some NVIDIA chips had been diverted to China"
+     },
+     "dim": true,
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "米克斯也說，黃仁勳先前曾公開否認轉運。",
+     "say": "米克斯也說，黃仁熏先前，曾經公開否認轉運。",
+     "facts": [
+      "NC02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "他也說，對輝達遵守出口管制的程序，他仍有許多疑問。",
+     "say": "他也說，對輝達遵守出口管制的程序，他仍有許多疑問。",
+     "facts": [
+      "NC02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是同一天，外交委員會多數黨的說明，寫得比較保守：他看過走私的報導，不否認。",
+     "say": "可是同一天，外交委員會多數黨的說明，寫得比較保守：他看過走私的報導，不否認。",
+     "facts": [
+      "NC03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國眾議院外交委員會多數黨說明（12 月 1 日）",
+      "big": "看過報導、不否認",
+      "note": "原文：had seen reports that chip smuggling had occurred, and that he did not deny it"
+     },
+     "dim": true,
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "一個說同意，一個說不否認。這一集不替任何人下結論，只看文件。",
+     "say": "一個說同意，一個說不否認。這一集，不替任何人下結論，只看文件。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "先丟一個數字：按客戶總部所在地算，輝達 2026 會計年度，中國含香港的客戶營收是 197 億美元。",
+     "say": "先丟一個數字：按客戶總部所在地算，輝達二零二六會計年度，中國含香港的客戶營收，是一百九十七億美元。",
+     "facts": [
+      "NC11",
+      "NCFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達中國（含香港）客戶營收｜按客戶總部所在地｜2026 會計年度",
+      "big": "197 億美元",
+      "note": "約新台幣 6,485 億元（本頻道試算）｜輝達年報"
+     },
+     "dim": true,
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "用臺灣銀行匯率試算，大約新台幣 6,485 億元。",
+     "say": "用臺灣銀行匯率試算，大約新台幣，六千四百八十五億元。",
+     "facts": [
+      "NCFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是，依美國許可賣到中國的 H200，要先經過美國，加收 25% 關稅。",
+     "say": "可是，依美國許可，賣到中國的H兩百，要先經過美國，加收百分之二十五的關稅。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_plane"
+    },
+    {
+     "speaker": "narr",
+     "text": "那這些晶片，到底是怎麼流到中國的？錢又流去了哪裡？",
+     "say": "那這些晶片，到底是怎麼流到中國的？錢，又流到哪裡去了？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：合法的路、灰色的路，還有國會想知道的事。",
+     "say": "這一集看三件事：合法的路，灰色的路，還有，美國國會想知道的事。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "①",
+        "what": "合法的路：許可與關稅"
+       },
+       {
+        "date": "②",
+        "what": "灰色的路：轉手與轉運"
+       },
+       {
+        "date": "③",
+        "what": "國會想知道的事"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "mm_chip",
+     "card_at": [
+      1.0,
+      2.2,
+      3.2
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先說清楚：這一集整理國會文件、輝達財報和當事人的說法，不講股票買賣，也不猜調查結果。",
+     "say": "先說清楚：這一集，整理國會文件，輝達財報，和當事人的說法，不講股票買賣，也不猜調查結果。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "先補一下背景。黃仁勳 11 月中辭去輝達執行長，11 月 22 日，董事會又讓他回任。",
+     "say": "先補一下背景。黃仁熏十一月中，辭去輝達執行長，十一月二十二號，董事會又讓他回任。",
+     "facts": [
+      "NV03",
+      "NV06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "回任沒多久，他就被請到國會，議題之一，就是輝達的晶片有沒有流進中國。",
+     "say": "回任沒多久，他就被請到國會，議題之一，就是輝達的晶片，有沒有流進中國。",
+     "facts": [
+      "NV08",
+      "NC01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "為什麼這件事重要？因為像 H20、H200 這類晶片要賣到中國，得先拿到美國政府的許可。",
+     "say": "為什麼這件事重要？因為像H二十，H兩百這類晶片，要賣到中國，得先拿到美國政府的許可。",
+     "facts": [
+      "NC08",
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "輝達有多大？最新一季，營收 1,158 億美元，約新台幣 3.8 兆元。",
+     "say": "輝達有多大？最新一季，營收一千一百五十八億美元，約新台幣三點八兆元。",
+     "facts": [
+      "NC12",
+      "NCFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達 2027 會計年度第三季",
+      "big": "1,158 億美元",
+      "note": "約新台幣 3.8 兆元（本頻道試算）｜截至 2026 年 10 月 25 日｜輝達財報"
+     },
+     "dim": true,
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "其中 1,076 億美元，來自資料中心業務。",
+     "say": "其中一千零七十六億美元，來自數據中心業務。",
+     "facts": [
+      "NC12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一塊約占營收的 93%。",
+     "say": "這一塊，約占營收的百分之九十三。",
+     "facts": [
+      "NV04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "而輝達的財測寫得很清楚：不假設任何來自中國的資料中心運算營收。",
+     "say": "而輝達的財務預測，寫得很清楚：不假設任何，來自中國的數據中心運算營收。",
+     "facts": [
+      "NC12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "第四季預估營收 1,300 億美元，同樣沒有算進中國的資料中心運算營收。",
+     "say": "第四季，預估營收一千三百億美元，同樣沒有算進，中國的數據中心運算營收。",
+     "facts": [
+      "NV04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看第一條路：合法的路。",
+     "say": "先看第一條路：合法的路。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年 4 月，美國政府通知輝達：H20 晶片出口到中國，要先申請許可。",
+     "say": "二零二五年四月，美國政府通知輝達：H二十晶片出口到中國，要先申請許可。",
+     "facts": [
+      "NC08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "受到許可要求影響，輝達一季就認列了 45 億美元的庫存與採購承諾費用。",
+     "say": "受到許可要求影響，輝達公司，一季，就認列了四十五億美元的，庫存與採購承諾費用。",
+     "facts": [
+      "NC08",
+      "NCFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "H20 庫存與採購承諾費用｜2026 會計年度第一季",
+      "big": "45 億美元",
+      "note": "約新台幣 1,483 億元（本頻道試算）｜輝達年報"
+     },
+     "dim": true,
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "換成新台幣，大約 1,483 億元。",
+     "say": "換成新台幣，大約一千四百八十三億元。",
+     "facts": [
+      "NCFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "到了 2025 年 8 月，美國發許可，讓輝達賣部分 H20 給特定的中國客戶。",
+     "say": "到了二零二五年八月，美國發許可，讓輝達賣部分H二十，給特定的中國客戶。",
+     "facts": [
+      "NC09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_plane"
+    },
+    {
+     "speaker": "narr",
+     "text": "輝達年報寫，美國官員表示，預期政府拿到這類持照銷售營收的 15% 以上。",
+     "say": "輝達的年報也寫，美國官員表示，預期政府，拿到這類持照銷售營收的，百分之十五以上。",
+     "facts": [
+      "NC09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國官員的預期（2025 年 8 月）",
+      "big": "營收的 15% 以上",
+      "note": "截至輝達年報申報，沒有寫成正式法規｜輝達年報"
+     },
+     "dim": true,
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "不過，截至輝達年報申報，這個比例沒有寫成正式法規。",
+     "say": "不過，截至輝達年報申報，這個比例，沒有寫成正式法規。",
+     "facts": [
+      "NC09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "結果，這批許可帶來的 H20 營收，大約 6,000 萬美元，試算約新台幣 19.8 億元。",
+     "say": "結果，這批許可帶來的H二十營收，大約六千萬美元，試算，約新台幣十九點八億元。",
+     "facts": [
+      "NC09",
+      "NCFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看 H200。",
+     "say": "接著看H兩百。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年 1 月 14 日，川普宣布，對 H200 這類先進晶片加收 25% 關稅。",
+     "say": "二零二六年一月十四號，川普宣布，對H兩百這類先進晶片，加收百分之二十五的關稅。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_plane"
+    },
+    {
+     "speaker": "narr",
+     "text": "2 月，美國發許可，讓輝達少量賣 H200 給特定的中國客戶。",
+     "say": "二月，美國發許可，讓輝達少量賣H兩百，給特定的中國客戶。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "但路線很特別：輝達的晶圓，由台積電這類代工廠生產；依這項許可，H200 要先送到美國接受檢查。",
+     "say": "但路線很特別：輝達的晶圓，由台積電這類代工廠生產；依這項許可，H兩百，要先送到美國，接受檢查。",
+     "facts": [
+      "NV12",
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_khh"
+    },
+    {
+     "speaker": "narr",
+     "text": "對台灣來說，這件事也很近：11 月 17 日輝達宣布，台積電等夥伴要跟它一起增加產能。",
+     "say": "對台灣來說，這件事也很近：十一月十七號，輝達宣布，台積電這些夥伴，要跟它一起增加產能。",
+     "facts": [
+      "NV12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "tw_khh"
+    },
+    {
+     "speaker": "narr",
+     "text": "進口美國的時候加收 25% 關稅，通過檢查以後，才能出貨給獲准的中國客戶。",
+     "say": "進口美國的時候，加收百分之二十五的關稅，通過檢查以後，才能出貨，給獲准的中國客戶。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "特定 H200 出口許可的路線",
+      "big": "先繞美國課 25%",
+      "note": "晶圓代工 → 美國檢查＋進口關稅 25% → 獲准的中國客戶｜輝達年報"
+     },
+     "dim": true,
+     "pool": "us_plane"
+    },
+    {
+     "speaker": "narr",
+     "text": "也就是說，美國政府不是直接抽成，而是在晶片經過美國的時候，用關稅收錢。",
+     "say": "也就是說，美國政府不是直接抽成，而是在晶片經過美國的時候，用關稅收錢。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "而且輝達說，到最新一季的季報為止，這筆關稅還沒能轉嫁給客戶。",
+     "say": "而且輝達公司說，到最新一季的季報為止，這筆關稅，還沒能轉嫁給客戶。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "那賣得好嗎？輝達季報說，這類銷售受到中國政府限制。",
+     "say": "那賣得好嗎？輝達季報說，這類銷售，受到中國政府限制。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "hk_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "輝達 2027 會計年度上半年，認列了 4 億美元的 H200 相關費用，試算約新台幣 132 億元。",
+     "say": "輝達二零二七會計年度上半年，認列了四億美元的，H兩百相關費用，試算，約新台幣一百三十二億元。",
+     "facts": [
+      "NC10",
+      "NCFX"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "依第二季季報，這批 H200 的出貨，占該季資料中心營收不到 1%。",
+     "say": "依第二季季報，這批H兩百的出貨，占該季數據中心營收，不到百分之一。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "H200 賣到中國的出貨｜2027 會計年度第二季",
+      "big": "不到 1%",
+      "note": "占該季資料中心營收｜輝達季報"
+     },
+     "dim": true,
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以合法這條路兩頭卡：美國收關稅，中國限制購買。",
+     "say": "所以，合法這條路兩頭卡：美國收關稅，中國限制購買。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "那麼，總部在中國的客戶，貢獻多少營收？",
+     "say": "那麼，總部在中國的客戶，貢獻多少營收？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "hk_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "照輝達按客戶總部所在地的算法，中國含香港的營收，2025 會計年度是 250 億美元。",
+     "say": "照輝達，按客戶總部所在地的算法，中國含香港的營收，二零二五會計年度，是兩百五十億美元。",
+     "facts": [
+      "NC11"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "中國（含香港）客戶營收",
+      "bars": [
+       {
+        "label": "2025 會計年度",
+        "v": 250,
+        "show": "250 億美元"
+       },
+       {
+        "label": "2026 會計年度",
+        "v": 197,
+        "show": "197 億美元"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 會計年度掉到 197 億美元，大約占輝達全年營收的 9%。",
+     "say": "二零二六會計年度，掉到一百九十七億美元，大約占輝達全年營收的百分之九。",
+     "facts": [
+      "NC11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "要注意，輝達自己也說，最後的客戶和出貨地點，都可能跟客戶總部所在地不同。",
+     "say": "要注意，輝達自己也說，最後的客戶和出貨地點，都可能跟客戶總部所在地不同。",
+     "facts": [
+      "NC11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "hk_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "另外，國會懷疑，還有第二條路。",
+     "say": "另外，國會懷疑，還有第二條路。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看第二條路：疑似轉運。",
+     "say": "接著看第二條路：疑似轉運。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sg_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "國會這次點名的，是一家叫 Megaspeed 的公司。",
+     "say": "美國國會這次點名的，是一家叫，梅格斯比德的公司。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "民主黨議員的新聞稿說，它是總部在新加坡的資料中心公司。",
+     "say": "民主黨議員的新聞稿說，它是總部在新加坡的數據中心公司。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sg_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "被懷疑協助把輝達的先進 AI 晶片轉運到中國，可能觸犯美國出口管制。",
+     "say": "被懷疑，協助把輝達的先進AI晶片，轉運到中國，可能觸犯美國出口管制。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國眾議院外交委員會民主黨（11 月 20 日）",
+      "big": "新加坡公司被懷疑",
+      "note": "原文：suspected of helping divert advanced Nvidia AI chips to China"
+     },
+     "dim": true,
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "美國議員想知道：受管制的晶片，是不是經由第三方流到了中國。",
+     "say": "美國議員，想知道：受管制的晶片，是不是經由第三方，流到了中國。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 17 日，外交委員會主席馬斯特去信商務部，",
+     "say": "十一月十七號，外交委員會主席馬斯特，去信商務部，",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "要求說明涉及 Megaspeed 的疑似晶片走私，和出口許可。",
+     "say": "要求說明，涉及梅格斯比德的疑似晶片走私，和出口許可。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "馬斯特在新聞稿說，越來越多報導指出，Megaspeed 和它的企業網路，可能有非常大量的晶片走私。",
+     "say": "馬斯特在新聞稿說，越來越多報導指出，梅格斯比德，和它的企業網路，可能有非常大量的晶片走私。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "他說，要查清楚中國到底拿到多少先進 AI 晶片。",
+     "say": "他說，要查清楚，中國到底拿到多少先進AI晶片。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 20 日，民主黨議員也去信，要求商務部回答。",
+     "say": "十一月二十號，民主黨議員也去信，要求商務部回答。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "不過，兩份聲明都沒有公布金額，也沒有公布晶片數量，調查還在進行。",
+     "say": "不過，兩份聲明，都沒有公布金額，也沒有公布晶片數量，調查還在進行。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以涉及多少金額，目前無從證實，這裡不帶入。",
+     "say": "所以，涉及多少金額，目前無從證實，這裡不帶入。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "12 月 1 日的訪談，焦點之一就是輝達知不知道。",
+     "say": "十二月一號的訪談，焦點之一，就是輝達知不知道。",
+     "facts": [
+      "NC01",
+      "NC03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "黃仁勳的書面聲明說：公司遵守所有應該遵守的出口管制和國安法律。",
+     "say": "黃仁熏的書面聲明說：公司遵守所有應該遵守的出口管制，和國安法律。",
+     "facts": [
+      "NC04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "也沒有把受管制晶片，賣給它認為正在或將會轉運到中國的客戶。",
+     "say": "也沒有把受管制晶片，賣給它認為，正在或將會轉運到中國的客戶。",
+     "facts": [
+      "NC04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "但委員會多數黨的說明列出，他記不得或不知道，公司賣了多少 AI 晶片給 Megaspeed。",
+     "say": "但委員會多數黨的說明列出，他記不得，或不知道，公司賣了多少AI晶片，給梅格斯比德。",
+     "facts": [
+      "NC03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_cyber"
+    },
+    {
+     "speaker": "narr",
+     "text": "那輝達自己做了什麼？",
+     "say": "那輝達自己，做了什麼？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 17 日，輝達董事會新設國家安全與出口管制監督委員會。",
+     "say": "十一月十七號，輝達董事會，新設國家安全與出口管制監督委員會。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "成員全部是獨立董事，至少每一季開一次會。",
+     "say": "成員全部是獨立董事，至少每一季，開一次會。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 30 日，輝達再宣布加強國安與出口管制的合規計畫，新設法遵長等職位。",
+     "say": "十一月三十號，輝達再宣布，加強國安與出口管制的合規計畫，新設法遵長等職位。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "它也要求非美國的新型雲端業者，用一套工具查核晶片的身分和位置。",
+     "say": "它也要求，非美國的新型雲端業者，用一套工具，查核晶片的身分和位置。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_server"
+    },
+    {
+     "speaker": "narr",
+     "text": "目前涵蓋超過 10 萬顆資料中心 GPU。",
+     "say": "目前涵蓋超過十萬顆，數據中心GPU。",
+     "facts": [
+      "NV05"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "輝達加強合規計畫（11 月 30 日）",
+      "big": "超過 10 萬顆",
+      "note": "非美國新型雲端業者須確認晶片身分與位置｜輝達新聞稿"
+     },
+     "dim": true,
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "這些動作，都發生在 12 月 1 日國會訪談之前。",
+     "say": "這些動作，都發生在，十二月一號國會訪談之前。",
+     "facts": [
+      "NV05",
+      "NC01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三件事：國會還想知道什麼。",
+     "say": "第三件事：美國國會，還想知道什麼。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "米克斯的聲明，還提到一筆捐款。",
+     "say": "米克斯的聲明，還提到一筆捐款。",
+     "facts": [
+      "NC06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "他說，政府曾經向輝達募款，蓋白宮的宴會廳，輝達捐了。",
+     "say": "他說，政府曾經向輝達募款，蓋白宮的宴會廳，輝達捐了。",
+     "facts": [
+      "NC06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_tower"
+    },
+    {
+     "speaker": "narr",
+     "text": "據他所述，捐款的時間，就在政府允許 H200 賣到中國之前不久。",
+     "say": "據他所述，捐款的時間，就在政府允許H兩百賣到中國，之前不久。",
+     "facts": [
+      "NC06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國眾議院民主黨米克斯聲明",
+      "big": "捐款與放行的先後",
+      "note": "原文：which NVIDIA made shortly before allowing the sale of H200 chips to China"
+     },
+     "dim": true,
+     "pool": "bk_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "捐款金額多少？聲明沒有公開。兩件事有沒有關聯，聲明也沒有下結論，只要求進一步查明。",
+     "say": "捐款金額多少？聲明沒有公開。兩件事有沒有關聯，聲明也沒有下結論，只要求進一步查明。",
+     "facts": [
+      "NC06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "另一件事，是簡訊。",
+     "say": "另一件事，是簡訊。",
+     "facts": [
+      "NC07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "聲明說，黃仁勳習慣定期把簡訊刪掉，可能包括跟總統的簡訊。",
+     "say": "聲明說，黃仁熏習慣定期把簡訊刪掉，可能包括，跟總統的簡訊。",
+     "facts": [
+      "NC07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "他也承諾，之後會保留跟總統和政府高層的訊息。",
+     "say": "他也承諾，之後會保留，跟總統和政府高層的訊息。",
+     "facts": [
+      "NC07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "依眾議院公告，隔天 12 月 2 日，輝達的法務長也要出席訪談。",
+     "say": "依眾議院公告，隔天十二月二號，輝達公司的法務長，也要出席訪談。",
+     "facts": [
+      "NV08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到開頭：同意和不否認，差在哪？",
+     "say": "回到開頭：同意，和不否認，差在哪？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "米克斯的版本是：他同意有部分輝達晶片被轉運到中國。",
+     "say": "米克斯的版本是：他同意，有部分輝達晶片，被轉運到中國。",
+     "facts": [
+      "NC02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "委員會多數黨的版本是：他看過走私的報導，不否認。",
+     "say": "委員會多數黨的版本是：他看過走私的報導，不否認。",
+     "facts": [
+      "NC03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "bk_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "他自己的書面聲明則說：公司沒有賣給它認為會轉運到中國的客戶。",
+     "say": "他自己的書面聲明則說：公司沒有賣給，它認為會轉運到中國的客戶。",
+     "facts": [
+      "NC04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法是：這幾種說法不一定衝突，關鍵在知不知道。",
+     "say": "我們的看法是：這幾種說法，不一定衝突，關鍵在，知不知道。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以接下來要看的，不只是有沒有流進中國，而是誰知道、什麼時候知道。",
+     "say": "所以接下來要看的，不只是有沒有流進中國，而是誰知道，什麼時候知道。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "從錢的角度看，這件事可以分成幾筆帳。",
+     "say": "從錢的角度看，這件事，可以分成幾筆帳。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一筆是關稅：依這項許可出貨的 H200，進口美國時要加收 25%。",
+     "say": "第一筆是關稅：依這項許可出貨的H兩百，進口美國時，要加收百分之二十五。",
+     "facts": [
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_air"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二筆是輝達：中國含香港的客戶，2026 會計年度貢獻 197 億美元；但財測沒有算進來自中國的資料中心運算營收。",
+     "say": "第二筆是輝達公司：中國，包含香港的客戶，二零二六會計年度，貢獻一百九十七億美元；但財務預測，沒有算進來自中國的數據中心運算營收。",
+     "facts": [
+      "NC11",
+      "NC12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_stock"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三筆是國會追問的疑似轉運：沒有公開金額。",
+     "say": "第三筆，是國會追問的疑似轉運：沒有公開金額。",
+     "facts": [
+      "NC05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_chip"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集的總結：H200 依許可要先經過美國加收 25% 關稅；中國含香港的客戶，一年營收 197 億美元；國會就一家新加坡公司追問疑似轉運。",
+     "say": "這一集的總結：H兩百，依許可要先經過美國，加收百分之二十五的關稅；中國含香港的客戶，一年營收一百九十七億美元；國會就一家新加坡公司，追問疑似轉運。",
+     "facts": [
+      "NC10",
+      "NC11",
+      "NC05"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "關稅",
+        "what": "H200 先繞美國課 25%"
+       },
+       {
+        "date": "中國",
+        "what": "客戶營收 197 億美元"
+       },
+       {
+        "date": "轉運",
+        "what": "國會追問新加坡公司"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "mm_chip",
+     "card_at": [
+      1.0,
+      4.5,
+      9.0
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來要看：逐字稿會不會公開、商務部怎麼回應國會，還有 H200 的許可會不會改。",
+     "say": "接下來要看：逐字稿會不會公開，商務部怎麼回應國會，還有，H兩百的許可，會不會改。",
+     "facts": [
+      "NC05",
+      "NC10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_dc"
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 2 日。",
+     "say": "內容整理到，二零二六年十二月二號。",
+     "facts": [
+      "NC01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "mm_laptop"
+    },
+    {
+     "speaker": "narr",
+     "text": "你覺得，晶片出口管制真的有用嗎？留言告訴我們。",
+     "say": "你覺得，晶片出口管制，真的有用嗎？留言告訴我們。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "us_sv"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
