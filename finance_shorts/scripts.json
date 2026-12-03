@@ -27733,6 +27733,1743 @@
      }
     }
    ]
+  },
+  "us-04": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "巴菲特走了，1,566 億美元遺產流去哪？",
+   "caption": "資料：波克夏新聞稿與巴菲特致股東信、美國國稅局、蓋茲基金會",
+   "note": "資訊整理，非投資建議｜市值與新台幣為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_02",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "wb_oma": [
+     "broll/us_oma_00",
+     "broll/us_oma_01",
+     "broll/us_oma_02",
+     "broll/us_oma_03",
+     "broll/us_oma_04",
+     "broll/us_oma_05",
+     "broll/us_oma_06",
+     "broll/us_oma_07",
+     "broll/us_oma_08",
+     "broll/us_oma_09",
+     "broll/us_oma_10",
+     "broll/us_oma_11",
+     "broll/us_oma_12",
+     "broll/us_oma_13",
+     "broll/us_oma_14",
+     "broll/us_oma_15",
+     "broll/us_oma_16",
+     "broll/us_oma_17",
+     "broll/us_oma_18",
+     "broll/us_oma_19",
+     "broll/us_oma_20",
+     "broll/us_oma_21",
+     "broll/us_oma_22",
+     "broll/us_oma_23",
+     "broll/us_oma_24",
+     "broll/us_oma_25",
+     "broll/us_oma_26",
+     "broll/us_oma_27",
+     "broll/us_oma_28",
+     "broll/us_oma_29",
+     "broll/us_oma_30",
+     "broll/us_oma_31",
+     "broll/us_oma_32",
+     "broll/us_oma_33",
+     "broll/us_oma_34",
+     "broll/us_oma_35",
+     "broll/us_oma_36",
+     "broll/us_oma_37",
+     "broll/us_oma_38",
+     "broll/us_oma_39",
+     "broll/us_oma_40",
+     "broll/us_oma_41",
+     "broll/us_oma_42",
+     "broll/us_oma_43",
+     "broll/us_oma_44",
+     "broll/us_oma_45",
+     "broll/us_oma_46",
+     "broll/us_oma_47",
+     "broll/us_oma_48",
+     "broll/us_oma_49",
+     "broll/us_oma_50"
+    ],
+    "wb_fin": [
+     "broll/us_stock_00",
+     "broll/us_stock_04",
+     "broll/us_stock_06",
+     "broll/us_stock_07",
+     "broll/us_stock_08",
+     "broll/us_stock_09",
+     "broll/us_stock_11",
+     "broll/us_stock_12",
+     "broll/us_stock_13",
+     "broll/us_stock_14",
+     "broll/us_stock_15",
+     "broll/us_stock_16",
+     "broll/us_stock_17",
+     "broll/us_stock_18",
+     "broll/us_stock_19"
+    ],
+    "wb_doc": [
+     "broll/bk_law_00",
+     "broll/bk_law_01",
+     "broll/bk_law_02",
+     "broll/bk_law_03",
+     "broll/bk_law_04",
+     "broll/fr_fin_03",
+     "broll/fr_fin_04",
+     "broll/bk_atm_10",
+     "broll/bk_bank_00",
+     "broll/bk_bank_01",
+     "broll/bk_phone_00",
+     "broll/bk_phone_04"
+    ],
+    "wb_city": [
+     "broll/us_dc_06",
+     "broll/us_dc_07",
+     "broll/us_dc_08",
+     "broll/us_dc_09",
+     "broll/us_dc_10",
+     "broll/us_dc_12",
+     "broll/us_dc_13",
+     "broll/us_dc_14",
+     "broll/us_dc_15",
+     "broll/us_dc_16",
+     "broll/us_dc_18"
+    ],
+    "wb_ph": [
+     "broll/bk_phone_10",
+     "broll/bk_phone_11",
+     "broll/bk_phone_12",
+     "broll/bk_phone_13",
+     "broll/mm_phone_00",
+     "broll/mm_phone_01",
+     "broll/mm_phone_02",
+     "broll/mm_phone_03"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "12 月 1 日，波克夏宣布：巴菲特過世，享壽 96 歲。",
+     "say": "十二月一號，波克夏宣布：巴菲特過世，享壽九十六歲。",
+     "facts": [
+      "WB01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "去年底，他已經把執行長交給阿貝爾；今年 9 月，再把董事長交給兒子霍華德。",
+     "say": "去年底，他已經把執行長，交給阿貝爾；今年九月，再把董事長，交給兒子霍華德。",
+     "facts": [
+      "WB02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "照 11 月公告的持股，他手上的波克夏 A 股，用過世當天的收盤價試算，大約 1,566 億美元。",
+     "say": "照十一月公告的持股，他手上的波克夏A股，用過世當天的收盤價試算，大約一千五百六十六億美元。",
+     "facts": [
+      "WB08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：巴菲特持有的波克夏股票",
+      "big": "約 1,566 億美元",
+      "note": "182,140 股 A 股 × 12/1 收盤 859,800 美元｜波克夏新聞稿、Yahoo Finance"
+     },
+     "dim": true,
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "換成新台幣，大約 5.2 兆元。",
+     "say": "換成新台幣，大約五點二兆元。",
+     "facts": [
+      "WB08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是這筆錢，他早就安排好去處。",
+     "say": "可是這筆錢，他早就安排好去處。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年他說：照當時的遺囑，大約 99.5% 的遺產，要用在慈善。",
+     "say": "二零二五年他說，照當時的遺主，大約百分之九十九點五的遺產，要用在慈善。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "巴菲特 2025 年 6 月說明",
+      "big": "99.5%",
+      "note": "遺產用於慈善的比例｜波克夏新聞稿"
+     },
+     "dim": true,
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "那麼大一筆錢，到底交給誰？誰說了算？",
+     "say": "那麼大一筆錢，到底交給誰？誰說了算？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：錢有多少、錢流去哪、為什麼這樣安排。",
+     "say": "這一集看三件事：錢有多少、錢流去哪、為什麼這樣安排。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "一",
+        "what": "錢有多少"
+       },
+       {
+        "date": "二",
+        "what": "錢流去哪"
+       },
+       {
+        "date": "三",
+        "what": "為什麼這樣安排"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "wb_oma",
+     "card_at": [
+      1.0,
+      2.2,
+      3.4
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先說清楚：這一集用波克夏公告和巴菲特自己寫的信，加上公開股價試算，不講股票買賣。",
+     "say": "先說清楚：這一集，用波克夏公告，和巴菲特自己寫的信，加上公開股價試算，不講股票買賣。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "在講遺產之前，先看這筆錢是怎麼來的。",
+     "say": "在講遺產之前，先看這筆錢，是怎麼來的。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "巴菲特在今年 9 月的信裡寫：他從 1965 年開始服務波克夏，34 歲接手。",
+     "say": "巴菲特在今年九月的信裡寫：他從一九六五年開始服務波克夏，三十四歲接手。",
+     "facts": [
+      "WB13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "做了 60 多年，他說這還是世上最好的工作。",
+     "say": "做了六十多年，他說，這還是世上最好的工作。",
+     "facts": [
+      "WB13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "他也常說自己很幸運：生在美國，一出生就抽到好運。",
+     "say": "他也常說自己很幸運：生在美國，一出生，就抽到好運。",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年 6 月他說，手上剩下的波克夏股票，占他身家超過 99%。",
+     "say": "二零二五年六月他說，手上剩下的波克夏股票，占他身家超過百分之九十九。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看第一件事：錢有多少。",
+     "say": "先看第一件事：錢有多少。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "故事要從 2006 年 6 月 26 日說起。",
+     "say": "故事要從二零零六年，六月二十六號說起。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "那天，巴菲特承諾，每年把波克夏股票分批捐給五個基金會。",
+     "say": "那天，巴菲特承諾，每年把波克夏股票，分批捐給五個基金會。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "當時他手上有 474,998 股 A 股，大約值 430 億美元。",
+     "say": "當時他手上，有四十七萬四千九百九十八股A股，大約值四百三十億美元。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2006 年巴菲特持股",
+      "big": "474,998 股",
+      "note": "約 430 億美元，超過身家 98%｜波克夏新聞稿"
+     },
+     "dim": true,
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "這些股票，占他身家超過 98%。",
+     "say": "這些股票，占他身家超過百分之九十八。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來 19 年，他說自己沒有買、也沒有賣任何一股波克夏。",
+     "say": "接下來十九年，他說，自己沒有買、也沒有賣，任何一股波克夏。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "只是每年把一部分 A 股換成 B 股，捐出去。",
+     "say": "只是每年，把一部分A股，換成B股，捐出去。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "從公告看，換的比例是一股 A 股換 1,500 股 B 股。",
+     "say": "從公告看，換的比例，是一股A股，換一千五百股B股。",
+     "facts": [
+      "WBCALC",
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "像今年 7 月那次，他把 8,000 股 A 股，換成 1,200 萬股 B 股再捐出去。",
+     "say": "像今年七月那次，他把八千股A股，換成一千兩百萬股B股，再捐出去。",
+     "facts": [
+      "WB07",
+      "WBCALC"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "再照公告的股數，分給不同的基金會。",
+     "say": "再照公告的股數，分給不同的基金會。",
+     "facts": [
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 2025 年 6 月，五個基金會收到的股票，收到時的價值加起來大約 600 億美元。",
+     "say": "到二零二五年六月，五個基金會收到的股票，收到時的價值，加起來大約六百億美元。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2006～2025 年捐給五個基金會",
+      "big": "約 600 億美元",
+      "note": "以收到當時的價值計｜波克夏新聞稿"
+     },
+     "dim": true,
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "這比他 2006 年的全部身家還多。",
+     "say": "這比他二零零六年的全部身家，還多。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "而他手上剩下的股票，當時還值大約 1,450 億美元。",
+     "say": "而他手上剩下的股票，當時還值大約，一千四百五十億美元。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "他寫：沒有發生什麼特別的事，就是時間很長、決策簡單，加上美國的順風，還有複利。",
+     "say": "他寫：沒有發生什麼特別的事，就是時間很長、決策簡單，加上美國的順風，還有複利。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "今年他又捐了兩次：7 月 14 日捐出 1,200 萬股 B 股。",
+     "say": "今年他又捐了兩次：七月十四號，捐出一千兩百萬股B股。",
+     "facts": [
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 16 日，再捐 922.5 萬股 B 股。",
+     "say": "十一月十六號，再捐九百二十二點五萬股B股。",
+     "facts": [
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "捐完以後，他還有 182,140 股 A 股。",
+     "say": "捐完以後，他還有，十八萬，兩千，一百四十股，A股。",
+     "facts": [
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "跟 2006 年比，他的 A 股股數少了大約 62%。",
+     "say": "跟二零零六年比，他的A股股數，少了大約百分之六十二。",
+     "facts": [
+      "WBCALC",
+      "WB09"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "巴菲特持有的波克夏 A 股",
+      "bars": [
+       {
+        "label": "2006 年",
+        "v": 474998,
+        "show": "474,998 股"
+       },
+       {
+        "label": "2024 年",
+        "v": 206363,
+        "show": "206,363 股"
+       },
+       {
+        "label": "2026 年 11 月",
+        "v": 182140,
+        "show": "182,140 股"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "但照 12 月 1 日的收盤價 859,800 美元一股算，剩下的還值大約 1,566 億美元。",
+     "say": "但照十二月一號的收盤價，一股八十五萬九千八百美元算，剩下的，還值大約一千五百六十六億美元。",
+     "facts": [
+      "WB08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "也就是說，A 股股數少了六成多，但照收盤價試算，剩下的市值，還比他 2006 年全部的身家高。",
+     "say": "也就是說，A股股數少了六成多，但照收盤價試算，剩下的市值，還比他二零零六年全部的身家，高。",
+     "facts": [
+      "WB03",
+      "WB08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看第二件事：錢流去哪。",
+     "say": "接著看第二件事：這些錢，流去哪。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "2006 年的承諾裡，五個基金會分成兩種。",
+     "say": "二零零六年的承諾裡，五個基金會，分成兩種。",
+     "facts": [
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "一個是比爾・蓋茲夫婦的基金會；另外四個，是巴菲特家族的基金會。",
+     "say": "一個是比爾蓋茲夫婦的基金會；另外四個，是巴菲特家族的基金會。",
+     "facts": [
+      "WB05",
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "四個家族基金會，一個以他第一任太太蘇珊命名，另外三個由他的三個孩子各自管理。",
+     "say": "四個家族基金會，一個以他第一任太太蘇珊命名，另外三個，由他的三個孩子各自管理。",
+     "facts": [
+      "WB07",
+      "WB06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "其中，他的兒子霍華德的基金會從 1999 年開始，由他擔任董事長兼執行長。",
+     "say": "其中，他的兒子霍華德，他的基金會，從一九九九年開始，由他擔任董事長兼執行長。",
+     "facts": [
+      "WB14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "重點放在全球糧食安全，還有減少衝突。",
+     "say": "重點放在全球糧食安全，還有減少衝突。",
+     "facts": [
+      "WB14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "霍華德也是波克夏現在的董事長，當董事已經 33 年。",
+     "say": "霍華德，也是波克夏現在的董事長，當董事已經三十三年。",
+     "facts": [
+      "WB13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "巴菲特在 9 月的信裡這樣分工：阿貝爾管公司，霍華德守住公司的文化。",
+     "say": "巴菲特在九月的信裡，這樣分工：阿貝爾管公司，霍華德，守住公司的文化。",
+     "facts": [
+      "WB13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "過去捐得最多的，是蓋茲基金會。",
+     "say": "過去捐得最多的，是蓋茲基金會。",
+     "facts": [
+      "WB05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "光是 2025 年 6 月那次，捐出的 1,235 萬多股裡，有 943 萬多股給了蓋茲基金會。",
+     "say": "光是二零二五年六月那次，捐出的一千兩百三十五萬多股裡，有九百四十三萬多股，給了蓋茲基金會。",
+     "facts": [
+      "WB05b"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是巴菲特寫得很清楚：這些分年捐贈的承諾，最遲在他過世時結束。",
+     "say": "可是巴菲特寫得很清楚：這些分年捐贈的承諾，最遲在他過世時，結束。",
+     "facts": [
+      "WB05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "而他生前公布的剩餘股票捐贈計畫，只列了四個家族基金會。",
+     "say": "而他生前公布的剩餘股票捐贈計畫，只列了四個家族基金會。",
+     "facts": [
+      "WB05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "今年兩次捐贈，也已經沒有蓋茲基金會，只捐給四個家族基金會。",
+     "say": "今年兩次捐贈，也已經沒有蓋茲基金會，只捐給四個家族基金會。",
+     "facts": [
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "這個關門時間，是蓋茲在 2025 年 5 月宣布的。",
+     "say": "這個關門時間，是蓋茲在二零二五年五月宣布的。",
+     "facts": [
+      "WB11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "蓋茲基金會本身也有時間表：2045 年 12 月 31 日關門。",
+     "say": "蓋茲基金會本身，也有時間表：二零四五年，十二月三十一號關門。",
+     "facts": [
+      "WB11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "關門前 20 年，預計花掉超過 2,000 億美元。",
+     "say": "關門前二十年，預計花掉，超過兩千億美元。",
+     "facts": [
+      "WB11"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "蓋茲基金會 2025 年 5 月宣布",
+      "big": "2045 年關閉",
+      "note": "之前 20 年預計花超過 2,000 億美元｜蓋茲基金會"
+     },
+     "dim": true,
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "那巴菲特剩下的錢呢？",
+     "say": "那巴菲特剩下的錢呢？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "2023 年他寫：他的遺產，交給三個孩子去執行。",
+     "say": "二零二三年他寫：他的遺產，交給三個孩子，去執行。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "也是一個慈善信託的受託人，這個信託會收到他 99% 以上的財富。",
+     "say": "也是一個慈善信託的受託人，這個信託，會收到他百分之九十九以上的財富。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "簡單說：在這個安排裡，三個孩子的角色，是幫他把錢捐出去。",
+     "say": "簡單說：在這個安排裡，三個孩子的角色，是幫他把錢捐出去。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "照我們的試算，如果拿 1,566 億美元乘上 99.5%，大約是 1,558 億美元。",
+     "say": "照我們的試算，如果拿一千五百六十六億美元，乘上百分之九十九點五，大約是一千五百五十八億美元。",
+     "facts": [
+      "WBCALC",
+      "WB08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：用於慈善的部分",
+      "big": "約 1,558 億美元",
+      "note": "1,566 億美元 × 99.5%｜依波克夏新聞稿與收盤價試算"
+     },
+     "dim": true,
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "照他生前的安排，怎麼捐，由三個孩子一起決定。",
+     "say": "照他生前的安排，怎麼捐，由三個孩子，一起決定。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "而且他希望，這些股票在 2034 年 12 月 31 日以前全部捐出去。",
+     "say": "而且他希望，這些股票，在二零三四年十二月三十一號以前，全部捐出去。",
+     "facts": [
+      "WB06"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "錢流去哪",
+      "items": [
+       {
+        "date": "2006 年",
+        "what": "承諾分年捐給五個基金會"
+       },
+       {
+        "date": "過世時",
+        "what": "分年捐贈承諾結束"
+       },
+       {
+        "date": "2034 年底前",
+        "what": "股票全部捐給四個家族基金會"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "wb_oma",
+     "card_at": [
+      0.5,
+      2.0,
+      3.5
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "他的目標，是每年捐給孩子三個基金會的金額，一年比一年多。",
+     "say": "他的目標，是每年，捐給孩子那三個基金會的金額，一年比一年多。",
+     "facts": [
+      "WB06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "不過他也說，要做到這個目標，很大程度要看股市的表現。",
+     "say": "不過他也說，要做到這個目標，很大程度，要看股市的表現。",
+     "facts": [
+      "WB07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "最後看第三件事：為什麼這樣安排。",
+     "say": "最後看第三件事：為什麼這樣安排。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一個原因：他不想建立家族王朝。",
+     "say": "第一個原因：他不想建立家族王朝。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "他說自己了解、也完全信任三個孩子，但對再下一代，誰也看不準。",
+     "say": "他說，自己了解、也完全信任三個孩子，但對再下一代，誰也看不準。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "他寫得很直接：他從來不想讓財富的安排，一直傳到孩子以後的世代。",
+     "say": "他寫得很直接：他從來不想讓財富的安排，一直傳到孩子以後的世代。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "這個想法，他的第一任太太也一樣。",
+     "say": "這個想法，他的第一任太太，也一樣。",
+     "facts": [
+      "WB09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "蘇珊 2004 年過世，遺產大約 30 億美元，其中大約 96% 給了基金會。",
+     "say": "蘇珊二零零四年過世，遺產大約三十億美元，其中大約百分之九十六，給了基金會。",
+     "facts": [
+      "WB09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "另外，蘇珊給三個孩子每人 1,000 萬美元，巴菲特說，那是夫妻兩人第一次給孩子這麼大筆的錢。",
+     "say": "另外，蘇珊給三個孩子，每人一千萬美元，巴菲特說，那是夫妻兩人第一次，給孩子這麼大筆的錢。",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "巴菲特 2024 年 11 月的信",
+      "big": "每人 1,000 萬美元",
+      "note": "蘇珊留給三個孩子的錢｜波克夏新聞稿"
+     },
+     "dim": true,
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "巴菲特寫下他們夫妻的原則：",
+     "say": "巴菲特寫下，他們夫妻的原則：",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "很有錢的父母，留給孩子的錢，要多到讓他們能做任何事，但不能多到讓他們什麼都不做。",
+     "say": "很有錢的父母，留給孩子的錢，要多到讓他們能做任何事，但不能多到，讓他們什麼都不做。",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "他還把自己的財富，叫做「延後的消費」。",
+     "say": "他還把自己的財富，叫做，延後的消費。",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "意思是：他自己用不完，可以轉給那些一出生運氣就比較差的人。",
+     "say": "意思是：他自己用不完，可以轉給那些，一出生運氣就比較差的人。",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "他和兩任太太都認為，公平的機會，應該從出生就開始。",
+     "say": "他和兩任太太都認為，公平的機會，應該從出生就開始。",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "他也寫：刻意炫富的生活方式，合法，但不值得欣賞。",
+     "say": "他也寫：刻意炫富的生活方式，合法，但是不值得欣賞。",
+     "facts": [
+      "WB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二個原因：孩子也老了。",
+     "say": "第二個原因：孩子也老了。",
+     "facts": [
+      "WB06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年他寫，三個孩子已經 72、70、67 歲。",
+     "say": "二零二五年他寫，三個孩子，已經七十二、七十、六十七歲。",
+     "facts": [
+      "WB06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "巴菲特 2025 年 11 月的信",
+      "big": "72、70、67 歲",
+      "note": "三個孩子的年齡｜波克夏新聞稿"
+     },
+     "dim": true,
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以他加快生前捐贈的速度，讓孩子在自己還有體力的時候，就開始把錢捐出去。",
+     "say": "所以他加快生前捐贈的速度，讓孩子在自己還有體力的時候，就開始把錢捐出去。",
+     "facts": [
+      "WB06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "萬一孩子來不及捐完，他也先指定了三位比較年輕的候補受託人。",
+     "say": "萬一孩子來不及捐完，他也先指定了，三位比較年輕的候補受託人。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三個原因，是一條很特別的規定：信託的每個決定，三個孩子都要一致同意。",
+     "say": "第三個原因，是一條很特別的規定：信託的每個決定，三個孩子，都要一致同意。",
+     "facts": [
+      "WB04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "聽起來很難運作，對吧？",
+     "say": "聽起來很難運作，對吧？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "巴菲特的解釋是：管這麼多錢的人，每天都會有人上門要捐款。",
+     "say": "巴菲特的解釋是：管這麼多錢的人，每天都會有人上門要捐款。",
+     "facts": [
+      "WB04b"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_ph"
+    },
+    {
+     "speaker": "narr",
+     "text": "有了這條規定，孩子就可以直接回答：我兄弟不會同意的。",
+     "say": "有了這條規定，孩子就可以直接回答：我兄弟不會同意的。",
+     "facts": [
+      "WB04b"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_ph"
+    },
+    {
+     "speaker": "narr",
+     "text": "一句話，就能拒絕人情壓力，也保護孩子的生活。",
+     "say": "一句話，就能拒絕人情壓力，也保護孩子的生活。",
+     "facts": [
+      "WB04b"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "那這麼大一筆遺產，要繳多少遺產稅？",
+     "say": "那這麼大一筆遺產，要繳多少遺產稅？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "美國聯邦遺產稅的規定是：捐給合格慈善機構的財產，可以從遺產總額裡扣除。",
+     "say": "美國聯邦遺產稅的規定是：捐給合格慈善機構的財產，可以從遺產總額裡扣除。",
+     "facts": [
+      "WB10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年，遺產的基本免稅額是 1,500 萬美元。",
+     "say": "二零二六年，遺產的基本免稅額，是一千五百萬美元。",
+     "facts": [
+      "WB10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國聯邦遺產稅 2026 年免稅額",
+      "big": "1,500 萬美元",
+      "note": "留給合格慈善機構的財產可扣除｜美國國稅局"
+     },
+     "dim": true,
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "實際要繳多少，還要看扣除項目和申報，目前沒有公開數字，這裡不猜。",
+     "say": "實際要繳多少，還要看扣除項目和申報，目前沒有公開數字，這裡不猜。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以這筆遺產的重點，不在稅，而在怎麼捐。",
+     "say": "所以這筆遺產的重點，不在稅，而在怎麼捐。",
+     "facts": [
+      "WB10",
+      "WB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "但照他生前公布的安排，大部分遺產預計會流向慈善，不是流向繼承人。",
+     "say": "但照他生前公布的安排，大部分遺產，預計會流向慈善，不是流向繼承人。",
+     "facts": [
+      "WB03",
+      "WB10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法是：比起留多少錢，巴菲特花更多力氣在安排錢怎麼離開。",
+     "say": "我們的看法是：比起留多少錢，巴菲特花更多力氣，在安排錢怎麼離開。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "對一般家庭來說，金額小很多，但問題其實一樣。",
+     "say": "對一般家庭來說，金額小很多，但問題其實一樣。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_ph"
+    },
+    {
+     "speaker": "narr",
+     "text": "要留多少給孩子？交給誰管？別人來借、來要的時候，怎麼開口拒絕？",
+     "say": "要留多少給孩子？交給誰管？別人來借、來要的時候，怎麼開口拒絕？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_ph"
+    },
+    {
+     "speaker": "narr",
+     "text": "巴菲特的做法，是生前就把答案公開寫下來，指定好由誰來執行。",
+     "say": "巴菲特的做法，是生前就把答案，公開寫下來，指定好由誰來執行。",
+     "facts": [
+      "WB04",
+      "WB06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "誰來捐、多久捐完、怎麼拒絕別人，他在生前就一條一條寫好、公開了。",
+     "say": "誰來捐、多久捐完、怎麼拒絕別人，他在生前，就一條一條寫好、公開了。",
+     "facts": [
+      "WB04",
+      "WB06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "他最後一封感恩節信，只強調一件事。",
+     "say": "他最後一封感恩節信，只強調一件事。",
+     "facts": [
+      "WB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "去年他寫：善意不用花錢，卻無價。",
+     "say": "去年他寫：善意不用花錢，卻無價。",
+     "facts": [
+      "WB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "今年他補一句：善意會複利，而且報酬率，比他和蒙格買過的任何東西都好。",
+     "say": "今年他補一句：善意會複利，而且報酬率，比他和蒙格買過的任何東西，都好。",
+     "facts": [
+      "WB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "他說，自己的好運，很多來自不求回報的人，像他的老師葛拉漢。",
+     "say": "他說，自己的好運，很多來自不求回報的人，像他的老師葛拉漢。",
+     "facts": [
+      "WB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以他留給大家的建議是：謝謝那個不求回報幫過你的人；更好的是，自己也去當別人的貴人。",
+     "say": "所以他留給大家的建議是：謝謝那個，不求回報幫過你的人；更好的是，自己也去當別人的貴人。",
+     "facts": [
+      "WB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "回頭看這一集的三件事。",
+     "say": "回頭看這一集的三件事。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "錢有多少：照 11 月公告的 A 股股數和收盤價試算，大約 1,566 億美元。",
+     "say": "錢有多少：照十一月公告的A股股數，和收盤價試算，大約一千五百六十六億美元。",
+     "facts": [
+      "WB08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "錢流去哪：他說約 99.5% 遺產用於慈善，希望 2034 年底前把股票捐給四個家族基金會；給蓋茲基金會的承諾已經結束。",
+     "say": "錢流去哪：他說，約百分之九十九點五遺產用於慈善，希望二零三四年底前，把股票捐給四個家族基金會；給蓋茲基金會的承諾，已經結束。",
+     "facts": [
+      "WB03",
+      "WB06",
+      "WB05",
+      "WB08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "為什麼這樣安排：不建立家族王朝、趁孩子還有體力、三人一致同意才能動用。",
+     "say": "為什麼這樣安排：不建立家族王朝、趁孩子還有體力、三人一致同意，才能動用。",
+     "facts": [
+      "WB04",
+      "WB06",
+      "WB08",
+      "WB03"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "多少",
+        "what": "約 1,566 億美元（試算）"
+       },
+       {
+        "date": "流去哪",
+        "what": "99.5% 慈善，2034 年底前捐完"
+       },
+       {
+        "date": "為什麼",
+        "what": "不留王朝、三人一致決定"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "wb_oma",
+     "card_at": [
+      1.0,
+      3.5,
+      6.0
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來要看：巴菲特說，他走了以後，那份遺囑就會公開。",
+     "say": "接下來要看：巴菲特說過，他走了以後，那份遺主，就會公開。",
+     "facts": [
+      "WB12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "還有波克夏說，會在下一屆股東年會追思他。",
+     "say": "還有，波克夏說，會在下一屆股東年會，追思他。",
+     "facts": [
+      "WB01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_oma"
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 3 日。",
+     "say": "內容整理到，二零二六年，十二月三號。",
+     "facts": [
+      "WB00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果是你，你會把錢留給孩子，還是交給孩子去捐？留言告訴我們。",
+     "say": "如果是你，你會把錢留給孩子，還是交給孩子去捐？留言告訴我們。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "wb_ph"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }

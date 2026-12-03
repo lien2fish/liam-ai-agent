@@ -12007,6 +12007,1184 @@
           "quote": "第15條：無力一次繳納保險費及利息之被保險人，得向保險人申請分期或延期繳納；其申請條件、審核程序……之辦法，由保險人擬訂"
         }
       ]
+    },
+    "SX01": {
+      "claim": "星宇航空 2020 年 1 月 23 日開航，首航澳門、越南峴港、馬來西亞檳城",
+      "tokens": [
+        "2020",
+        "1",
+        "23",
+        "3"
+      ],
+      "sources": [
+        {
+          "name": "公視新聞〈星宇航空今開航 首航早上7:25飛澳門〉（2020-01-23）",
+          "url": "https://news.pts.org.tw/article/464000",
+          "official": false,
+          "quote": "星宇航空今開航 首航早上7:25飛澳門"
+        },
+        {
+          "name": "台灣英文新聞（中文版）星宇航空開航報導（2019-12）",
+          "url": "https://www.taiwannews.com.tw/zh/news/3838061",
+          "official": false,
+          "quote": "2020年1月23日開航，首航航點為澳門、峴港與檳城"
+        }
+      ],
+      "exception": "開航日為公開事件，兩家媒體一致；公司當時未上市、無重大訊息"
+    },
+    "SX02": {
+      "claim": "星宇 2020 年營收 3.92 億元；2021 年營收 7.96 億元、稅後淨損 30.19 億元；2021 年底待彌補虧損 69.34 億元",
+      "tokens": [
+        "2020",
+        "2021",
+        "3.9",
+        "3.92",
+        "4",
+        "7.96",
+        "8",
+        "30",
+        "30.19",
+        "69",
+        "69.34"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）110 年度綜合損益表（含 109 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "營業收入合計 795,857 | 391,504 … 本期淨利（淨損） -3,018,725 | -2,416,035"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）111 年度資產負債表（含 110 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "未分配盈餘（或待彌補虧損） -12,205,348 | -6,934,455"
+        },
+        {
+          "name": "數位時代〈華航大賺、星宇大虧！一張圖看懂2021國籍航空成績單〉（2022）",
+          "url": "https://www.bnext.com.tw/article/68727/2021-tw-aviation-industry",
+          "official": false,
+          "quote": "2021年總營收為7.96億元，較2020年營收3.91億元，增加103.28%，稅後淨損30.19億元，累計虧損69.34億"
+        }
+      ]
+    },
+    "SX03": {
+      "claim": "星宇 2021 年第 3 季累積虧損 61 億餘元，超過資本額一半，民航局要求增資",
+      "tokens": [
+        "2021",
+        "3",
+        "61",
+        "一半"
+      ],
+      "sources": [
+        {
+          "name": "科技新報〈星宇航空累虧逾資本額半數，民航局示警要求增資〉（2021-11）",
+          "url": "https://technews.tw/?p=830106",
+          "official": false,
+          "quote": "至今年第三季，星宇航空累積虧損達61億2,415萬6,000元，超過資本額一半 … 民航局示警要求增資"
+        },
+        {
+          "name": "自由時報〈星宇累虧122億 K董5度掏腰包填坑〉（2023）",
+          "url": "https://ec.ltn.com.tw/article/paper/1579586",
+          "official": false,
+          "quote": "K董只能第五度自掏腰包填錢坑"
+        }
+      ],
+      "exception": "民航局要求屬當時報導，片中只說「累積虧損超過資本額一半」並以財報待彌補虧損佐證年底數字",
+      "must_say": true
+    },
+    "SX04": {
+      "claim": "星宇 2022 年營收 33.62 億元、稅後淨損 52.71 億元、每股虧損 3.47 元；2022 年底待彌補虧損 122.05 億元",
+      "tokens": [
+        "2022",
+        "33.62",
+        "34",
+        "52.71",
+        "53",
+        "3.47",
+        "122",
+        "122.05"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）112 年度綜合損益表（含 111 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "營業收入合計 22,472,128 | 3,362,135 … 本期淨利（淨損） 149,196 | -5,270,893 … 基本每股盈餘 0.08 | -3.47"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）111 年度資產負債表（含 110 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "未分配盈餘（或待彌補虧損） -12,205,348"
+        },
+        {
+          "name": "中央社（2023-03）星宇航空 2022 年財報報導",
+          "url": "https://www.taiwannews.com.tw/zh/news/4382126",
+          "official": false,
+          "quote": "總營收為新台幣33億6,200萬元、年增322%，全年稅後淨損52億7,100萬元，每股淨損3.47元"
+        },
+        {
+          "name": "自由時報〈星宇累虧122億 K董5度掏腰包填坑〉（2023）",
+          "url": "https://ec.ltn.com.tw/article/paper/1579586",
+          "official": false,
+          "quote": "星宇航空到去年底累積虧損逾一二二億元，再度燒掉逾二分之一資本額"
+        }
+      ]
+    },
+    "SX05": {
+      "claim": "星宇現金流量表的「現金增資」：2020 年 23.06 億、2021 年 29.79 億、2022 年 73.00 億、2023 年 49.86 億、2024 年 185.49 億、2025 年 0；2020～2024 五年合計 361.2 億元",
+      "tokens": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "23",
+        "23.06",
+        "29.79",
+        "30",
+        "73",
+        "49.86",
+        "50",
+        "185",
+        "185.49",
+        "361",
+        "361.2",
+        "5",
+        "五"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）110 年度現金流量表（含 109 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "現金增資 2,978,772 | 2,306,358"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）112 年度現金流量表（含 111 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "現金增資 4,986,000 | 7,300,000"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）114 年度現金流量表（含 113 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "現金增資 0 | 18,548,973"
+        }
+      ]
+    },
+    "SX06": {
+      "claim": "星宇 2024 年 10 月 25 日上市，承銷價每股 20 元；上市前現金增資發行 4.7 億股",
+      "tokens": [
+        "2024",
+        "10",
+        "25",
+        "20",
+        "4.7"
+      ],
+      "sources": [
+        {
+          "name": "臺灣證券交易所 個股日成交資訊 2646",
+          "url": "https://www.twse.com.tw/zh/trading/historical/stock-day.html",
+          "official": true,
+          "quote": "113年10月 2646 星宇航空 各日成交資訊：113/10/25 收盤 30.75（該月第一個交易日）"
+        },
+        {
+          "name": "中央社〈星宇航空掛牌上市 首日早盤股價漲逾49%〉（2024-10-25）",
+          "url": "https://www.cna.com.tw/news/aall/202410250040.aspx",
+          "official": false,
+          "quote": "星宇航空今天以每股新台幣20元掛牌上市"
+        },
+        {
+          "name": "數位時代〈星宇航空將轉上市！每股溢價20元，預計募集94億元〉（2024）",
+          "url": "https://www.bnext.com.tw/article/80346/starlux-air-ipo-2024-q4",
+          "official": false,
+          "quote": "配合初次上市前公開承銷辦理現金增資47億元，發行普通股4.7億股"
+        }
+      ]
+    },
+    "SX07": {
+      "claim": "星宇 2023 年稅後淨利 1.49 億元；2024 年 13.24 億元（EPS 0.53）；2025 年營收 440.53 億元、稅後淨利 2.73 億元（EPS 0.09），2025 年度不分派股利",
+      "tokens": [
+        "2023",
+        "2024",
+        "2025",
+        "1.49",
+        "1.5",
+        "13.24",
+        "13",
+        "0.53",
+        "440",
+        "440.53",
+        "2.73",
+        "2.7",
+        "0.09"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）114 年度綜合損益表（含 113 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "營業收入合計 44,053,262 | 35,546,851 … 本期淨利（淨損） 272,608 | 1,324,438 … 基本每股盈餘 0.09 | 0.53"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）112 年度綜合損益表（含 111 年比較）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb04",
+          "official": true,
+          "quote": "本期淨利（淨損） 149,196"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/03/10 公告本公司董事會決議114年度不分派股利"
+        },
+        {
+          "name": "ETtoday〈星宇航空去年獲利年增788%、每股賺0.53元 擬不配息〉（2025-03）",
+          "url": "https://finance.ettoday.net/news/2923539",
+          "official": false,
+          "quote": "稅後淨利為13.24億元，年增788%，EPS為0.53元 … 跟2023年只賺1.49億元相較"
+        },
+        {
+          "name": "經濟日報〈虎航2月營收創新高 星宇去年每股賺0.09元〉（2026-03）",
+          "url": "https://money.udn.com/money/story/5607/9371683",
+          "official": false,
+          "quote": "星宇去年每股賺0.09元"
+        }
+      ]
+    },
+    "SX08": {
+      "claim": "星宇 2026 年前三季營收 448.35 億元（去年同期 326.97 億元）、營業成本 398.84 億元（去年同期 274.86 億元）、稅後淨損 6.38 億元（去年同期淨利 4.75 億元）、每股虧損 0.21 元；第三季單季營收 162.82 億元、淨損 2.93 億元；折舊 66.75 億元（去年同期 52.25 億元）；財務成本 13.15 億元（去年同期 10.11 億元）",
+      "tokens": [
+        "2026",
+        "3",
+        "9",
+        "448",
+        "448.35",
+        "326.97",
+        "327",
+        "398.84",
+        "399",
+        "274.86",
+        "275",
+        "6.38",
+        "6.4",
+        "4.75",
+        "0.21",
+        "162.82",
+        "2.93",
+        "66.75",
+        "67",
+        "52.25",
+        "52",
+        "13.15",
+        "13",
+        "10.11",
+        "10"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）115 年第 3 季財務報表（損益表、資產負債表、現金流量表）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb05",
+          "official": true,
+          "quote": "營業收入合計 … 44,835,107 | 32,696,823；營業成本合計 39,883,733 | 27,486,202；本期淨利（淨損） -638,367 | 474,641；基本每股盈餘 -0.21；財務成本淨額 1,315,214 | 1,010,680；折舊費用 6,675,260 | 5,225,069"
+        },
+        {
+          "name": "公開資訊觀測站 XBRL 財務報告 星宇航空 2026 年第 3 季",
+          "url": "https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2646&SYEAR=2026&SSEASON=3&REPORT_ID=A",
+          "official": true,
+          "quote": "本期淨利（淨損） Profit (loss) from continuing operations ( 292,847 ) ( 448,602 ) ( 638,367 )"
+        },
+        {
+          "name": "民報〈星宇營收暴增59%仍虧錢 張國煒擴張航網面兩大考驗〉",
+          "url": "https://www.peoplenews.tw/?p=67317",
+          "official": false,
+          "quote": "第三季營收162.82億元，稅後淨損2.93億元，累計前三季營收448.35億元，稅後淨損6.38億元，每股虧損0.21元"
+        }
+      ]
+    },
+    "SX09": {
+      "claim": "星宇 2026 年前三季現金流：營業活動淨流入 121.74 億元（其中合約負債增加 59.50 億元）；取得不動產、廠房及設備 324.96 億元（去年同期 127.80 億元）；舉借長期借款 231.62 億元、償還長期借款 40.22 億元；發行公司債 20.18 億元；租賃本金償還 31.32 億元；支付利息 14.59 億元（去年同期 7.60 億元）",
+      "tokens": [
+        "2026",
+        "3",
+        "9",
+        "121.74",
+        "122",
+        "59.50",
+        "59.5",
+        "60",
+        "324.96",
+        "325",
+        "127.80",
+        "128",
+        "231.62",
+        "232",
+        "40.22",
+        "40",
+        "20.18",
+        "20",
+        "31.32",
+        "31",
+        "14.59",
+        "14.6",
+        "15",
+        "7.60",
+        "7.6",
+        "2.5",
+        "兩倍"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）115 年第 3 季財務報表（損益表、資產負債表、現金流量表）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb05",
+          "official": true,
+          "quote": "營業活動之淨現金流入（流出） 12,173,701；合約負債增加（減少） 5,949,851；取得不動產、廠房及設備 -32,496,390 | -12,779,955；舉借長期借款 23,162,000；償還長期借款 -4,022,221；發行公司債 2,017,748；租賃本金償還 -3,131,885；支付之利息 -1,459,043 | -760,230"
+        },
+        {
+          "name": "公開資訊觀測站 XBRL 財務報告 星宇航空 2026 年第 3 季",
+          "url": "https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2646&SYEAR=2026&SSEASON=3&REPORT_ID=A",
+          "official": true,
+          "quote": "取得不動產、廠房及設備 ( 32,496,390 ) ( 12,779,955 ) … 舉借長期借款 23,162,000 … 支付之利息 ( 1,459,043 ) ( 760,230 )"
+        }
+      ]
+    },
+    "SX10": {
+      "claim": "星宇 2026 年 9 月 30 日：資產 1,747.49 億元、負債 1,440.66 億元（占 82.44%）、權益 306.83 億元；長期借款 650.02 億元＋一年內到期 35.91 億元，合計 685.93 億元；不動產、廠房及設備 807.36 億元（2025 年底 554.04 億元）；流動合約負債 143.73 億元",
+      "tokens": [
+        "2026",
+        "9",
+        "30",
+        "1747",
+        "1,747",
+        "1440",
+        "1,440",
+        "1441",
+        "82.44",
+        "82",
+        "8",
+        "306.83",
+        "307",
+        "650",
+        "35.91",
+        "685.93",
+        "686",
+        "807",
+        "807.36",
+        "554",
+        "554.04",
+        "143.73",
+        "144"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）115 年第 3 季財務報表（損益表、資產負債表、現金流量表）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb05",
+          "official": true,
+          "quote": "資產總額 174,749,152；負債總額 144,066,444 82.44%；權益總額 30,682,708；長期借款 65,002,003；不動產、廠房及設備 80,736,364 | 55,404,060；合約負債－流動 14,372,818"
+        },
+        {
+          "name": "公開資訊觀測站 XBRL 財務報告 星宇航空 2026 年第 3 季",
+          "url": "https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2646&SYEAR=2026&SSEASON=3&REPORT_ID=A",
+          "official": true,
+          "quote": "長期借款 Long-term borrowings, current portion 3,590,638 … 負債總計 144,066,444 … 資產總計 174,749,152"
+        },
+        {
+          "name": "民報〈星宇營收暴增59%仍虧錢 張國煒擴張航網面兩大考驗〉",
+          "url": "https://www.peoplenews.tw/?p=67317",
+          "official": false,
+          "quote": "負債逾1,440億元"
+        }
+      ]
+    },
+    "SX11": {
+      "claim": "星宇 2026 年 1 月 5 日、3 月 17 日、7 月 3 日、8 月 14 日、10 月 16 日、10 月 28 日各公告「取得 1 架 A350 自有客機」（自購），共 6 架；3 月 10 日公告承租 8 架 A321neo",
+      "tokens": [
+        "2026",
+        "1",
+        "5",
+        "3",
+        "17",
+        "7",
+        "8",
+        "14",
+        "10",
+        "16",
+        "28",
+        "6",
+        "A350",
+        "A321"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/01/05、115/03/17 本公司取得1架A350自有客機相關訊息；115/03/10 公告本公司承租8架A321neo型客機之相關訊息"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/07/03、115/08/14、115/10/16、115/10/28 本公司取得1架A350自有客機相關訊息 … 發生緣由:本公司以自購方式取得1架A350客機"
+        }
+      ]
+    },
+    "SX12": {
+      "claim": "星宇 2026 年 5 月 12 日董事會通過出售 3 架 A330-900 給一銀租賃、台新大安租賃（每架不超過 1.15 億美元），同時向同兩家公司承租 3 架 A330-900（每架約新台幣 38 億元）；第一架處分利益約 1.6 億元、第二架約 1.5 億元",
+      "tokens": [
+        "2026",
+        "5",
+        "12",
+        "3",
+        "330",
+        "900",
+        "A330",
+        "1.15",
+        "38",
+        "1.6",
+        "1.5"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/05/12 出售：交易單位數量：3架A330-900型客機 每架交易金額不超過美金1.15億元 交易相對人：一銀租賃股份有限公司及台新大安租賃股份有限公司；承租：3架A330-900型客機 每架約新台幣38億元"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/08/13 第一架A330-900型客機，處分利益約新臺幣1.6億元；115/10/05 第二架A330-900型客機，處分利益約新臺幣1.5億元"
+        }
+      ]
+    },
+    "SX13": {
+      "claim": "星宇 2026 年 5 月 12 日董事會決議發行兩次無擔保可轉換公司債，合計不超過 20 億元、票面利率 0%、期限 5 年，用途償還銀行借款及充實營運資金；9 月 29、30 日發行",
+      "tokens": [
+        "2026",
+        "5",
+        "12",
+        "20",
+        "0",
+        "5",
+        "9",
+        "29",
+        "30",
+        "兩次"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/05/12 發行總面額合計不超過新台幣2,000,000仟元 … 發行期間：5年 … 票面利率0% … 償還銀行借款及充實營運資金"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/11/27 本公司國內第一次無擔保可轉換公司債自115年9月29日發行 … 第二次 … 自115年9月30日發行"
+        }
+      ]
+    },
+    "SX14": {
+      "claim": "星宇現金增資：2026 年 5 月 12 日董事會決議發行上限 3 億股，用途償還銀行借款及充實營運資金；8 月 18 日金管會申報生效；10 月 20 日以市場行情變化不定、避免遽然訂價損及股東權益為由申請延長募集 3 個月，11 月 5 日准予備查，延至 2027 年 2 月 17 日前",
+      "tokens": [
+        "2026",
+        "5",
+        "12",
+        "3",
+        "8",
+        "18",
+        "10",
+        "20",
+        "11",
+        "2027",
+        "2",
+        "17"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/05/12 本公司擬發行普通股上限300,000仟股 … 本次增資資金用途:償還銀行借款及充實營運資金"
+        },
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/11/06 茲因近期國內外政經情勢變化，致近期國內資本市場行情變化不定，為避免遽然訂價發行損及本公司股東權益 … 延長募集期間三個月，展延至116年2月17日以前募集完成 … 115年11月05日 … 准予備查"
+        }
+      ]
+    },
+    "SX15": {
+      "claim": "星宇 2026 年 11 月 27 日公告現金增資每股發行價 15.5 元、3 億股，募資約 46.5 億元；80% 原股東認購、10% 員工、10% 公開承銷；資金用途償還銀行借款；原股東及員工繳款 12 月 17 日至 28 日；當天收盤價 18.70 元",
+      "tokens": [
+        "2026",
+        "11",
+        "27",
+        "15.5",
+        "3",
+        "46.5",
+        "80",
+        "10",
+        "12",
+        "17",
+        "28",
+        "18.7",
+        "18.70",
+        "八成"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空重大訊息",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01",
+          "official": true,
+          "quote": "115/11/27 發行總股數:300,000,000股 … 發行價格:每股發行價格新臺幣15.5元 … 員工認股 10% … 原股東認購比率:增資發行股數之80% … 對外公開承銷 10% … 本次增資資金用途:償還銀行借款 … 原股東及員工股款繳納期間：115/12/17~115/12/28"
+        },
+        {
+          "name": "臺灣證券交易所 個股日成交資訊 2646",
+          "url": "https://www.twse.com.tw/zh/trading/historical/stock-day.html",
+          "official": true,
+          "quote": "115年11月 2646 星宇航空 各日成交資訊 115/11/27 收盤 18.70"
+        },
+        {
+          "name": "中央社〈星宇航空決議辦理現增發行3億股 用於償還銀行借款〉（2026-11-27）",
+          "url": "https://www.cna.com.tw/news/afe/202611270243.aspx",
+          "official": false,
+          "quote": "每股發行價格15.5元，預計發行3億股，以發行價格計算，募資總額約新台幣46.5億元，主要用於償還銀行借款"
+        },
+        {
+          "name": "工商時報〈星宇航空現增價每股15.5元 募資46.5億元〉（2026-11-27）",
+          "url": "https://www.ctee.com.tw/news/20261127701515-430201",
+          "official": false,
+          "quote": "星宇航空現增價每股15.5元 募資46.5億元"
+        }
+      ]
+    },
+    "SXCALC": {
+      "claim": "本頻道試算：前三季營收年增約 37%（448.35÷326.97）、營業成本年增約 45%（398.84÷274.86）；現增 46.5 億元約占 9 月底長期借款 685.93 億元的 7%；發行價 15.5 元比 11/27 收盤 18.70 元低約 17%；支付利息 14.59 億約是去年同期 7.60 億的 1.9 倍；買設備 324.96 億約是去年同期 127.80 億的 2.5 倍；2020～2022 三年待彌補虧損從 0 累積到 122 億",
+      "tokens": [
+        "37",
+        "45",
+        "46.5",
+        "685.93",
+        "686",
+        "7",
+        "15.5",
+        "18.7",
+        "17",
+        "1.9",
+        "2.5",
+        "兩倍半",
+        "將近兩倍",
+        "122"
+      ],
+      "sources": [
+        {
+          "name": "公開資訊觀測站 星宇航空（2646）115 年第 3 季財務報表（損益表、資產負債表、現金流量表）",
+          "url": "https://mopsov.twse.com.tw/mops/web/t164sb05",
+          "official": true,
+          "quote": "營業收入合計 44,835,107 | 32,696,823；營業成本合計 39,883,733 | 27,486,202；長期借款 65,002,003"
+        },
+        {
+          "name": "公開資訊觀測站 XBRL 財務報告 星宇航空 2026 年第 3 季",
+          "url": "https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=2646&SYEAR=2026&SSEASON=3&REPORT_ID=A",
+          "official": true,
+          "quote": "長期借款 Long-term borrowings, current portion 3,590,638"
+        }
+      ],
+      "exception": "比例為本頻道依財報試算，片中標明「算一下」"
+    },
+    "WB01": {
+      "claim": "波克夏 2026 年 12 月 1 日宣布，名譽董事長巴菲特當天辭世，享壽 96 歲；將在下一屆股東年會追思",
+      "tokens": [
+        "2026",
+        "12",
+        "1",
+        "96"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿〈Berkshire Hathaway Announces the Passing of Warren E. Buffett〉（2026-12-01）",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "official": true,
+          "quote": "Warren E. Buffett, its Chairman Emeritus, passed away peacefully today at the age of 96 … will honor Warren's life at the next Berkshire annual meeting"
+        },
+        {
+          "name": "自由財經〈「股神」巴菲特過世享耆壽96歲 生平大事記一次看〉（2026-12-02）",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5660134",
+          "official": false,
+          "quote": "「股神」巴菲特過世享耆壽96歲"
+        },
+        {
+          "name": "經理人〈股神巴菲特辭世，享壽96歲，波克夏發聲明哀悼全文一次看〉（2026-12）",
+          "url": "https://www.managertoday.com.tw/articles/view/73496",
+          "official": false,
+          "quote": "股神巴菲特辭世，享壽96歲，波克夏發聲明哀悼"
+        }
+      ]
+    },
+    "WB02": {
+      "claim": "巴菲特 2025 年底把執行長交給阿貝爾；2026 年 9 月 18 日改任名譽董事長，兒子霍華德接任董事長",
+      "tokens": [
+        "2025",
+        "2026",
+        "9",
+        "18"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2025-11-10）",
+          "url": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+          "official": true,
+          "quote": "Greg Abel will become the boss at yearend"
+        },
+        {
+          "name": "波克夏新聞稿〈Warren E. Buffett Becomes Chairman Emeritus; Howard G. Buffett Elected Chairman〉（2026-09-18）",
+          "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+          "official": true,
+          "quote": "Warren E. Buffett has been named Chairman Emeritus, effective immediately … the Board has elected Howard G. Buffett … as Chairman of the Board"
+        },
+        {
+          "name": "OPB／美聯社〈Billionaire Warren Buffett steps down as Berkshire Hathaway chairman〉（2026-09-18）",
+          "url": "https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/",
+          "official": false,
+          "quote": "His son, Howard, will become Berkshire Hathaway's new chairman … Greg Abel is CEO"
+        }
+      ]
+    },
+    "WB03": {
+      "claim": "2006 年 6 月 26 日巴菲特承諾分年捐贈五個基金會，當時持有 474,998 股 A 股、約 430 億美元、超過身家 98%；到 2025 年 6 月，五個基金會收到的股票在收到時價值約 600 億美元；當時剩下的 A 股約 1,450 億美元，超過身家 99%；遺囑約 99.5% 遺產用於慈善",
+      "tokens": [
+        "5",
+        "19",
+        "2",
+        "3",
+        "2006",
+        "6",
+        "26",
+        "474998",
+        "474,998",
+        "47",
+        "43",
+        "430",
+        "98",
+        "2025",
+        "60",
+        "600",
+        "145",
+        "1450",
+        "1,450",
+        "99",
+        "99.5",
+        "五"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特捐贈與說明（2025-06-27）",
+          "url": "https://www.berkshirehathaway.com/news/jun2725.pdf",
+          "official": true,
+          "quote": "The schedule for annual grants was made on June 26, 2006 … I owned 474,998 Berkshire A shares worth about $43 billion and those shares represented more than 98% of my net worth … The five foundations have received Berkshire B shares that had a value when received of about $60 billion … my remaining A shares are worth about $145 billion, well over 99% of my net worth … My will provides that about 99½% of my estate is destined for philanthropic usage"
+        },
+        {
+          "name": "數位時代〈巴菲特計畫捐出99.5%財產！1200字親筆信揭遺產分配心法〉（2024-11）",
+          "url": "https://www.bnext.com.tw/article/81441/warren-buffett-will-2024ver",
+          "official": false,
+          "quote": "巴菲特計畫捐出99.5%財產"
+        }
+      ]
+    },
+    "WB04": {
+      "claim": "巴菲特遺囑：三名子女是遺囑執行人，也是將收到 99% 以上財富的慈善信託的受託人；信託的決定必須三人一致同意；另指定三位較年輕的候補受託人；他不想建立家族王朝",
+      "tokens": [
+        "3",
+        "99",
+        "三"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2023-11-21）",
+          "url": "https://www.berkshirehathaway.com/news/nov2123.pdf",
+          "official": true,
+          "quote": "My three children are the executors of my current will as well as the named trustees of the charitable trust that will receive 99%-plus of my wealth … the three must act unanimously"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2024-11-25）",
+          "url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
+          "official": true,
+          "quote": "three potential successor trustees have been designated … They are also somewhat younger than my children … I've never wished to create a dynasty or pursue any plan that extended beyond the children … all foundation actions will require a unanimous vote"
+        },
+        {
+          "name": "數位時代〈巴菲特修改遺囑！身後不捐蓋茲基金會了〉（2024-11）",
+          "url": "https://www.bnext.com.tw/article/79631/warren-buffett-will-2024",
+          "official": false,
+          "quote": "遺產將捐入一個新設立的慈善信託，由女兒蘇西、兩個兒子霍華德與彼得共同管理，三人必須一致決定"
+        }
+      ]
+    },
+    "WB05": {
+      "claim": "巴菲特對五個基金會（含蓋茲基金會信託）的分年捐贈承諾，在他過世時終止；他過世後蓋茲基金會不會再收到他的錢",
+      "tokens": [
+        "4",
+        "2",
+        "5",
+        "五"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特捐贈與說明（2025-06-27）",
+          "url": "https://www.berkshirehathaway.com/news/jun2725.pdf",
+          "official": true,
+          "quote": "The lifetime commitments expire upon my death … 9,433,839 to the Bill & Melinda Gates Foundation Trust"
+        },
+        {
+          "name": "數位時代〈巴菲特修改遺囑！身後不捐蓋茲基金會了〉（2024-11）",
+          "url": "https://www.bnext.com.tw/article/79631/warren-buffett-will-2024",
+          "official": false,
+          "quote": "巴菲特修改遺囑！身後不捐蓋茲基金會了 … 在他去世後蓋茲基金會將不再收到任何資金"
+        }
+      ]
+    },
+    "WB06": {
+      "claim": "2024 年巴菲特說子女已 71、69、66 歲；2025 年 72、70、67 歲，因此加快生前捐給三個子女基金會；2026 年 7 月說目標在約 8 年內、2034 年 12 月 31 日前把波克夏股票全部捐出",
+      "tokens": [
+        "3",
+        "4",
+        "2",
+        "2024",
+        "71",
+        "69",
+        "66",
+        "2025",
+        "72",
+        "70",
+        "67",
+        "2026",
+        "7",
+        "8",
+        "2034",
+        "12",
+        "31",
+        "三"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2024-11-25）",
+          "url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
+          "official": true,
+          "quote": "The expected life span of my children has materially diminished since the 2006 pledge. They are now 71, 69 and 66"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2025-11-10）",
+          "url": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+          "official": true,
+          "quote": "reached 72, 70 and 67 … I need to step up the pace of lifetime gifts to their three foundations"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特捐贈（2026-07-14）",
+          "url": "https://www.berkshirehathaway.com/news/jul1426.pdf",
+          "official": true,
+          "quote": "My goal is to dispose of all of my Berkshire shares within about eight years … by December 31, 2034"
+        }
+      ]
+    },
+    "WB07": {
+      "claim": "2026 年捐贈：7 月 14 日 1,200 萬股 B 股（蘇珊基金會 900 萬股，三個子女基金會各 100 萬股）；11 月 16 日 922.5 萬股 B 股（蘇珊基金會 369 萬股，三個子女基金會各 184.5 萬股）；之後持有 182,140 股 A 股與 1,162 股 B 股",
+      "tokens": [
+        "2",
+        "4",
+        "3",
+        "2026",
+        "7",
+        "14",
+        "1200",
+        "1,200",
+        "900",
+        "100",
+        "11",
+        "16",
+        "922.5",
+        "369",
+        "184.5",
+        "182140",
+        "182,140",
+        "1162",
+        "1,162",
+        "4",
+        "四"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特捐贈（2026-07-14）",
+          "url": "https://www.berkshirehathaway.com/news/jul1426.pdf",
+          "official": true,
+          "quote": "donate the 12,000,000 Class B shares to four foundations: 9,000,000 shares to the Susan Thompson Buffett Foundation and 1,000,000 shares to each of the Sherwood Foundation, Howard G. Buffett Foundation and Novo Foundation"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節捐贈（2026-11-16）",
+          "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+          "official": true,
+          "quote": "9,225,000 Class B shares … 3,690,000 shares to The Susan Thompson Buffett Foundation and 1,845,000 shares to each … Following the donations, Mr. Buffett's ownership of Berkshire will consist of 182,140 Class A shares and 1,162 Class B shares … All my Berkshire shares will be donated to the four foundations"
+        }
+      ]
+    },
+    "WB08": {
+      "claim": "波克夏 A 股 2026 年 12 月 1 日收盤 859,800 美元；本頻道試算 182,140 股約 1,566 億美元，約新台幣 5.2 兆元（臺灣銀行 12/1 即期中間價 32.955）",
+      "tokens": [
+        "2026",
+        "12",
+        "1",
+        "859800",
+        "859,800",
+        "86",
+        "182140",
+        "1566",
+        "1,566",
+        "1500",
+        "1,500",
+        "5.2",
+        "32.955"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance BRK-A 歷史收盤價",
+          "url": "https://finance.yahoo.com/quote/BRK-A/history/",
+          "official": false,
+          "quote": "BRK-A 2026-12-01 close 859,800.00"
+        },
+        {
+          "name": "臺灣銀行牌告匯率（2026-12-01 07:31）",
+          "url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
+          "official": true,
+          "quote": "美金 (USD) 即期匯率 32.88 / 33.03（牌價最新掛牌時間：2026/12/01 07:31）"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節捐贈（2026-11-16）",
+          "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+          "official": true,
+          "quote": "182,140 Class A shares"
+        }
+      ],
+      "exception": "市值為本頻道以收盤價試算，片中標明試算"
+    },
+    "WB09": {
+      "claim": "2024 年巴菲特持有 206,363 股 A 股，比 2006 年承諾時少 56.6%；第一任妻子蘇珊 2004 年過世，遺產約 30 億美元，約 96% 給基金會",
+      "tokens": [
+        "2024",
+        "206363",
+        "206,363",
+        "56.6",
+        "57",
+        "2006",
+        "2004",
+        "30",
+        "3",
+        "96"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2024-11-25）",
+          "url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
+          "official": true,
+          "quote": "reduce my holdings of Berkshire Hathaway Class A shares to 206,363, a 56.6% decrease since my 2006 pledge … When Susie died, her estate was roughly $3 billion, with about 96% of this sum going to our foundation"
+        },
+        {
+          "name": "數位時代〈巴菲特計畫捐出99.5%財產！1200字親筆信揭遺產分配心法〉（2024-11）",
+          "url": "https://www.bnext.com.tw/article/81441/warren-buffett-will-2024ver",
+          "official": false,
+          "quote": "1200字親筆信揭遺產分配心法"
+        }
+      ]
+    },
+    "WB10": {
+      "claim": "美國聯邦遺產稅：留給合格慈善機構的財產可從遺產總額扣除；2026 年基本免稅額 1,500 萬美元",
+      "tokens": [
+        "2026",
+        "1500",
+        "1,500",
+        "15000000"
+      ],
+      "sources": [
+        {
+          "name": "美國國稅局 IRS〈Estate tax〉",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax",
+          "official": true,
+          "quote": "These deductions may include … property that passes to surviving spouses and qualified charities … 2026 $15,000,000"
+        },
+        {
+          "name": "美國國稅局 IRS〈Frequently asked questions on estate taxes〉",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-estate-taxes",
+          "official": true,
+          "quote": "Charitable deduction: If the decedent leaves property to a qualifying charity, it is deductible from the gross estate … 2026 $15,000,000"
+        }
+      ]
+    },
+    "WB11": {
+      "claim": "蓋茲基金會 2025 年 5 月宣布 2045 年 12 月 31 日關閉，之前 20 年預計花超過 2,000 億美元",
+      "tokens": [
+        "2025",
+        "5",
+        "2045",
+        "12",
+        "31",
+        "20",
+        "2000",
+        "2,000",
+        "200"
+      ],
+      "sources": [
+        {
+          "name": "蓋茲基金會〈The next chapter〉比爾・蓋茲（2025-05-08）",
+          "url": "https://www.gatesfoundation.org/stories/next-chapter",
+          "official": true,
+          "quote": "December 31, 2045, as the day the foundation will close its doors permanently … more than $200 billion"
+        },
+        {
+          "name": "PBS NewsHour〈Bill Gates pledges remaining fortune to Gates Foundation, which will close in 2045〉（2025-05）",
+          "url": "https://www.pbs.org/newshour/nation/bill-gates-pledges-remaining-fortune-to-gates-foundation-which-will-close-in-2045",
+          "official": false,
+          "quote": "Gates Foundation, which will close in 2045"
+        }
+      ]
+    },
+    "WBCALC": {
+      "claim": "本頻道試算：A 股從 2006 年 474,998 股到 182,140 股，少了約 62%；1,566 億美元的 99.5% 約 1,558 億美元；剩下 0.5% 約 7.8 億美元；1,558 億美元約是蓋茲基金會未來 20 年預計花費 2,000 億美元的 78%；1 股 A 股換 1,500 股 B 股（8,000 股 A 換 12,000,000 股 B）",
+      "tokens": [
+        "1500",
+        "1,500",
+        "8000",
+        "12000000",
+        "78",
+        "八成",
+        "2000",
+        "2,000",
+        "20",
+        "2024",
+        "206363",
+        "206,363",
+        "2006",
+        "474998",
+        "182140",
+        "62",
+        "1566",
+        "99.5",
+        "1558",
+        "1,558",
+        "0.5",
+        "7.8",
+        "8"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特捐贈與說明（2025-06-27）",
+          "url": "https://www.berkshirehathaway.com/news/jun2725.pdf",
+          "official": true,
+          "quote": "474,998 Berkshire A shares … about 99½% of my estate"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節捐贈（2026-11-16）",
+          "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+          "official": true,
+          "quote": "182,140 Class A shares"
+        }
+      ],
+      "exception": "比例為本頻道試算，片中標明試算"
+    },
+    "WB05b": {
+      "claim": "2025 年 6 月 27 日巴菲特捐出 12,358,321 股 B 股，其中 9,433,839 股給蓋茲基金會信託",
+      "tokens": [
+        "2025",
+        "6",
+        "27",
+        "12358321",
+        "1235",
+        "1,235",
+        "9433839",
+        "943"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特捐贈與說明（2025-06-27）",
+          "url": "https://www.berkshirehathaway.com/news/jun2725.pdf",
+          "official": true,
+          "quote": "donate 12,358,321 shares of Berkshire Hathaway B stock to five foundations: 9,433,839 to the Bill & Melinda Gates Foundation Trust"
+        },
+        {
+          "name": "數位時代〈巴菲特修改遺囑！身後不捐蓋茲基金會了〉（2024-11）",
+          "url": "https://www.bnext.com.tw/article/79631/warren-buffett-will-2024",
+          "official": false,
+          "quote": "先前他曾規劃大部分捐給蓋茲基金會與四個家族相關基金會"
+        }
+      ]
+    },
+    "WB04b": {
+      "claim": "巴菲特解釋一致同意條款：管大筆錢的人會一直被請求捐款，有這條規定就能直接回答「我兄弟不會同意」，也讓孩子生活更好",
+      "tokens": [],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2024-11-25）",
+          "url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
+          "official": true,
+          "quote": "my children will forever be besieged with earnest requests … Hence, the unanimous decision provision. That restriction enables an immediate and final reply to grant-seekers: It's not something that would ever receive my brother's consent. And that answer will improve the lives of my children"
+        },
+        {
+          "name": "數位時代〈巴菲特計畫捐出99.5%財產！1200字親筆信揭遺產分配心法〉（2024-11）",
+          "url": "https://www.bnext.com.tw/article/81441/warren-buffett-will-2024ver",
+          "official": false,
+          "quote": "1200字親筆信揭遺產分配心法"
+        }
+      ]
+    },
+    "WB12": {
+      "claim": "巴菲特 2025 年 6 月說：他過世時的遺囑會公開；2023 年 11 月公告的遺囑程序不太可能再改",
+      "tokens": [
+        "2025",
+        "2023"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特捐贈與說明（2025-06-27）",
+          "url": "https://www.berkshirehathaway.com/news/jun2725.pdf",
+          "official": true,
+          "quote": "My November 21, 2023 release set forth procedures of my will that are unlikely to be changed before my death. My then-current will becomes public upon my death"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2023-11-21）",
+          "url": "https://www.berkshirehathaway.com/news/nov2123.pdf",
+          "official": true,
+          "quote": "My three children are the executors of my current will"
+        }
+      ]
+    },
+    "WB00": {
+      "claim": "本集資料查詢日 2026 年 12 月 3 日",
+      "tokens": [
+        "2026",
+        "12",
+        "3"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿〈Berkshire Hathaway Announces the Passing of Warren E. Buffett〉（2026-12-01）",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "official": true,
+          "quote": "December 1, 2026"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節捐贈（2026-11-16）",
+          "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+          "official": true,
+          "quote": "November 16, 2026"
+        }
+      ]
+    },
+    "WB13": {
+      "claim": "巴菲特 2026 年 9 月致股東信：1965 年起服務波克夏、34 歲接手、做了 60 多年仍是世上最好的工作；兒子霍華德任波克夏董事 33 年，阿貝爾管公司、霍華德守護文化",
+      "tokens": [
+        "2026",
+        "9",
+        "1965",
+        "34",
+        "60",
+        "33"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿〈Warren E. Buffett Becomes Chairman Emeritus; Howard G. Buffett Elected Chairman〉（2026-09-18）",
+          "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+          "official": true,
+          "quote": "I have served Berkshire since 1965. Sixty-plus years in, I still have the best job in the world … Howard has been a Berkshire Director for 33 years … before taking the reins at the age of 34 … Greg runs the company; Howard will guard its culture and values"
+        },
+        {
+          "name": "OPB／美聯社〈Billionaire Warren Buffett steps down as Berkshire Hathaway chairman〉（2026-09-18）",
+          "url": "https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/",
+          "official": false,
+          "quote": "Warren Buffett steps down as Berkshire Hathaway chairman, a post he has held since 1970 … His son, Howard, will become Berkshire Hathaway's new chairman"
+        }
+      ]
+    },
+    "WB14": {
+      "claim": "霍華德 1999 年起擔任霍華德・巴菲特基金會董事長兼執行長，重點是全球糧食安全與減少衝突",
+      "tokens": [
+        "1999"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿〈Warren E. Buffett Becomes Chairman Emeritus; Howard G. Buffett Elected Chairman〉（2026-09-18）",
+          "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+          "official": true,
+          "quote": "Howard Buffett has served since 1999 as Chairman and Chief Executive Officer of the Howard G. Buffett Foundation, a charitable foundation focused on global food security and conflict mitigation"
+        },
+        {
+          "name": "OPB／美聯社〈Billionaire Warren Buffett steps down as Berkshire Hathaway chairman〉（2026-09-18）",
+          "url": "https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/",
+          "official": false,
+          "quote": "His son, Howard, will become Berkshire Hathaway's new chairman"
+        }
+      ]
+    },
+    "WB15": {
+      "claim": "巴菲特 2024 年信：蘇珊過世時給三個孩子每人 1,000 萬美元，是他們第一次收到大筆錢；有錢父母留給孩子的錢，要多到能做任何事，但不能多到什麼都不做；財富是「延後的消費」，可以轉給出生時抽到短籤的人；他和兩任太太都不相信家族王朝式財富，認為公平機會應從出生開始；2023 年信說生在美國很幸運",
+      "tokens": [
+        "2024",
+        "1000",
+        "1,000",
+        "10",
+        "3",
+        "2",
+        "2023",
+        "三",
+        "兩"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2024-11-25）",
+          "url": "https://www.berkshirehathaway.com/news/nov2524.pdf",
+          "official": true,
+          "quote": "she left $10 million to each of our three children, the first large gift we had given to any of them … hugely wealthy parents should leave their children enough so they can do anything but not enough that they can do nothing … units of deferred consumption – that can be passed along to others who were given a very short straw at birth … Neither I, Susie Sr. nor Astrid … believed in dynastic wealth … equal opportunity should begin at birth and extreme “look-at-me” styles of living should be legal but not admirable"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2023-11-21）",
+          "url": "https://www.berkshirehathaway.com/news/nov2123.pdf",
+          "official": true,
+          "quote": "the four of us feel lucky that we beat very long odds when we were born in the U.S."
+        },
+        {
+          "name": "數位時代〈巴菲特計畫捐出99.5%財產！1200字親筆信揭遺產分配心法〉（2024-11）",
+          "url": "https://www.bnext.com.tw/article/81441/warren-buffett-will-2024ver",
+          "official": false,
+          "quote": "遺產分配心法：不能多到讓子女躺平"
+        }
+      ]
+    },
+    "WB16": {
+      "claim": "巴菲特 2025 年信寫「善意不花錢，卻無價」；2026 年 11 月補充：善意會複利，而且報酬率比他和蒙格買過的任何東西都好；他從葛拉漢等老師得到不求回報的幫助",
+      "tokens": [
+        "2025",
+        "2026",
+        "11"
+      ],
+      "sources": [
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節致股東信（2025-11-10）",
+          "url": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+          "official": true,
+          "quote": "Kindness is costless but also priceless"
+        },
+        {
+          "name": "波克夏新聞稿：巴菲特感恩節捐贈（2026-11-16）",
+          "url": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+          "official": true,
+          "quote": "I would only add that it compounds, and at a better rate than anything Charlie and I ever bought. Both of us received beyond measurement costless benefits from a few teachers such as Ben Graham … This Thanksgiving, thank one of those selfless people in your own life. Better yet, be a benefactor for someone else."
+        }
+      ]
     }
   },
   "rejected": {
