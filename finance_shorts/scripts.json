@@ -29470,6 +29470,1797 @@
      }
     }
    ]
+  },
+  "tw-06": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "星宇開航快七年，擴張的錢從哪裡來？",
+   "caption": "資料：公開資訊觀測站 星宇航空財報與重大訊息",
+   "note": "資訊整理，非投資建議｜百分比與倍數為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_jx_00",
+    "broll/tw_jx_09",
+    "broll/tw_jx_29",
+    "broll/tw_jx_30",
+    "broll/tw_jx_31",
+    "broll/tw_jx_32",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/tw_tpe_00",
+    "broll/tw_tpe_11",
+    "broll/tw_tpe_13",
+    "broll/tw_tpe_14",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_02",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "sx_jx": [
+     "broll/tw_jx_01",
+     "broll/tw_jx_02",
+     "broll/tw_jx_03",
+     "broll/tw_jx_04",
+     "broll/tw_jx_05",
+     "broll/tw_jx_06",
+     "broll/tw_jx_07",
+     "broll/tw_jx_08",
+     "broll/tw_jx_10",
+     "broll/tw_jx_11",
+     "broll/tw_jx_12",
+     "broll/tw_jx_13",
+     "broll/tw_jx_14",
+     "broll/tw_jx_15",
+     "broll/tw_jx_16",
+     "broll/tw_jx_17",
+     "broll/tw_jx_18",
+     "broll/tw_jx_19",
+     "broll/tw_jx_20",
+     "broll/tw_jx_21",
+     "broll/tw_jx_22",
+     "broll/tw_jx_23",
+     "broll/tw_jx_24",
+     "broll/tw_jx_25",
+     "broll/tw_jx_26",
+     "broll/tw_jx_27",
+     "broll/tw_jx_28"
+    ],
+    "sx_tpe": [
+     "broll/tw_tpe_01",
+     "broll/tw_tpe_02",
+     "broll/tw_tpe_03",
+     "broll/tw_tpe_04",
+     "broll/tw_tpe_05",
+     "broll/tw_tpe_06",
+     "broll/tw_tpe_07",
+     "broll/tw_tpe_08",
+     "broll/tw_tpe_09",
+     "broll/tw_tpe_10",
+     "broll/tw_tpe_12",
+     "broll/tw_tpe_15",
+     "broll/tw_tpe_16",
+     "broll/tw_tpe_17",
+     "broll/tw_tpe_18",
+     "broll/tw_tpe_19"
+    ],
+    "sx_fin": [
+     "broll/tw_stock_00",
+     "broll/tw_stock_01",
+     "broll/tw_stock_02",
+     "broll/tw_stock_03",
+     "broll/tw_stock_04",
+     "broll/tw_stock_06",
+     "broll/tw_stock_07",
+     "broll/tw_stock_08",
+     "broll/us_stock_00",
+     "broll/us_stock_04",
+     "broll/us_stock_06",
+     "broll/us_stock_07",
+     "broll/us_stock_08",
+     "broll/us_stock_09",
+     "broll/us_stock_11",
+     "broll/us_stock_12",
+     "broll/us_stock_13",
+     "broll/us_stock_14",
+     "broll/us_stock_15",
+     "broll/us_stock_16",
+     "broll/us_stock_17",
+     "broll/us_stock_18",
+     "broll/us_stock_19"
+    ],
+    "sx_city": [
+     "broll/tw_city_08",
+     "broll/tw_city_09",
+     "broll/tw_city_10",
+     "broll/tw_city_14",
+     "broll/tw_city_15",
+     "broll/tw_city_16",
+     "broll/tw_city_17",
+     "broll/tw_city_18",
+     "broll/tw_city_19",
+     "broll/tw_city_20",
+     "broll/tw_city_21",
+     "broll/tw_city_22",
+     "broll/tw_res_21",
+     "broll/tw_res_22",
+     "broll/tw_res_23",
+     "broll/tw_res_24",
+     "broll/tw_mrt_02",
+     "broll/tw_mrt_04",
+     "broll/tw_mrt_06",
+     "broll/tw_mrt_08",
+     "broll/tw_mrt_11",
+     "broll/tw_mrt_12",
+     "broll/tw_mrt_13",
+     "broll/tw_khh_00",
+     "broll/tw_khh_01",
+     "broll/tw_khh_02",
+     "broll/tw_khh_03",
+     "broll/tw_khh_04",
+     "broll/tw_alley_01",
+     "broll/tw_alley_03",
+     "broll/tw_alley_06",
+     "broll/tw_alley_07",
+     "broll/tw_alley_08",
+     "broll/tw_tm_00",
+     "broll/tw_tm_01",
+     "broll/tw_tm_02",
+     "broll/tw_tm_03",
+     "broll/tw_tm_04",
+     "broll/tw_tm_05",
+     "broll/tw_tm_06",
+     "broll/tw_tm_07",
+     "broll/tw_tm_08",
+     "broll/tw_tm_09"
+    ],
+    "sx_doc": [
+     "broll/bk_law_00",
+     "broll/bk_law_01",
+     "broll/bk_law_02",
+     "broll/bk_law_03",
+     "broll/bk_law_04",
+     "broll/fr_fin_03",
+     "broll/fr_fin_04",
+     "broll/bk_atm_10",
+     "broll/bk_bank_00",
+     "broll/bk_bank_01",
+     "broll/bk_phone_00",
+     "broll/bk_phone_04",
+     "broll/bk_phone_10",
+     "broll/bk_phone_11",
+     "broll/bk_phone_12",
+     "broll/bk_phone_13",
+     "broll/mm_phone_00",
+     "broll/mm_phone_01",
+     "broll/mm_phone_02",
+     "broll/mm_phone_03"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年 11 月 27 日，星宇航空公布現金增資的價格：每股 15.5 元。",
+     "say": "二零二六年十一月二十七號，星宇航空公布現金增資的價格：每股十五塊五。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "一共 3 億股，按公告條件估算，預計募資 46.5 億元，用途是償還銀行借款。",
+     "say": "一共三億股，按公告條件估算，預計募資四十六點五億元，用途是償還銀行借款。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "星宇現金增資（2026-11-27 公告，預計）",
+      "big": "約 46.5 億元",
+      "note": "每股 15.5 元 × 3 億股｜用途：償還銀行借款｜公開資訊觀測站"
+     },
+     "dim": true,
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是同一年，星宇前三季的營收是 448 億元，比前一年同期多了大約 37%。",
+     "say": "可是同一年，星宇前三季的營收，是四百四十八億元，比前一年同期，多了大約百分之三十七。",
+     "facts": [
+      "SX08",
+      "SXCALC"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "營收變多了，最後卻還是虧了 6.38 億元。",
+     "say": "營收變多了，最後卻還是虧了六點三八億元。",
+     "facts": [
+      "SX08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "星宇 2026 年前三季",
+      "big": "淨損 6.38 億元",
+      "note": "去年同期淨利 4.75 億元｜公開資訊觀測站"
+     },
+     "dim": true,
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "每股虧 0.21 元。光是第 3 季單季，營收 162.82 億元，也還是虧了 2.93 億元。",
+     "say": "每股虧，零點二一元。光是第三季單季，營收一百六十二點八二億元，也還是虧了二點九三億元。",
+     "facts": [
+      "SX08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "生意變大了，為什麼還要跟股東拿錢？",
+     "say": "生意變大了，為什麼，還要跟股東拿錢？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：錢花去哪、錢從哪來、這次增資代表什麼。",
+     "say": "這一集看三件事：錢花去哪、錢從哪來、這次增資，代表什麼。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "一",
+        "what": "錢花去哪"
+       },
+       {
+        "date": "二",
+        "what": "錢從哪來"
+       },
+       {
+        "date": "三",
+        "what": "這次增資代表什麼"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sx_city",
+     "card_at": [
+      1.0,
+      2.2,
+      3.4
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先說清楚：這一集以公開財報和公司公告為主，也用到證交所的交易數字和媒體報導；不講股票買賣、不預測股價。",
+     "say": "先說清楚：這一集以公開財報和公司公告為主，也用到證交所的交易數字和媒體報導；不講股票買賣、不預測股價。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看星宇是怎麼走到今天的。",
+     "say": "先看星宇，是怎麼走到今天的。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "2020 年 1 月 23 日，星宇開航，第一批航點是澳門、越南峴港，還有馬來西亞檳城。",
+     "say": "二零二零年一月二十三號，星宇開航，第一批航點，是澳門、越南的現港，還有馬來西亞的賓城。",
+     "facts": [
+      "SX01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "開航後頭兩年，營收都很少。",
+     "say": "開航後頭兩年，營收都很少。",
+     "facts": [
+      "SX02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2021 年，星宇全年營收只有 7.96 億元，卻虧了 30.19 億元。",
+     "say": "二零二一年，星宇全年營收，只有七點九六億元，卻虧了三十點一九億元。",
+     "facts": [
+      "SX02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "星宇 2021 年",
+      "big": "淨損 30.19 億元",
+      "note": "全年營收 7.96 億元｜公開資訊觀測站年度財報"
+     },
+     "dim": true,
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "那一年年底，帳面上待彌補的虧損已經有 69.34 億元。",
+     "say": "那一年年底，帳面上，待彌補的虧損，已經有六十九點三四億元。",
+     "facts": [
+      "SX02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "那一年，星宇現金增資 29.79 億元。",
+     "say": "那一年，星宇現金增資二十九點七九億元。",
+     "facts": [
+      "SX05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2022 年營收成長到 33.62 億元，但還是虧了 52.71 億元。",
+     "say": "二零二二年，營收成長到三十三點六二億元，但還是虧了五十二點七一億元。",
+     "facts": [
+      "SX04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "換算下來，每股虧 3.47 元。",
+     "say": "換算下來，每股虧三點四七元。",
+     "facts": [
+      "SX04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 2022 年底，帳上待彌補的虧損累積到 122 億元。",
+     "say": "到二零二二年底，帳上待彌補的虧損，累積到一百二十二億元。",
+     "facts": [
+      "SX04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "星宇 2022 年底 待彌補虧損",
+      "big": "122 億元",
+      "note": "公開資訊觀測站年度財報"
+     },
+     "dim": true,
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "照我們的試算，2020 到 2022 年，現金增資合計約 125.85 億元。",
+     "say": "照我們的試算，二千零二十到二零二二年，現金增資合計約一百二十五點八五億元。",
+     "facts": [
+      "SXCALC",
+      "SX05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "虧錢的那幾年，星宇也一直靠現金增資補錢。",
+     "say": "虧錢的那幾年，星宇也一直靠現金增資補錢。",
+     "facts": [
+      "SX05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "2023 年，星宇轉虧為盈，賺了 1.49 億元。",
+     "say": "二零二三年，星宇轉虧為盈，賺了一點四九億元。",
+     "facts": [
+      "SX07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "2024 年 10 月 25 日上市，承銷價每股 20 元；那一年獲利 13.24 億元。",
+     "say": "二零二四年十月二十五日上市，承銷價每股二十元；那一年獲利十三點二四億元。",
+     "facts": [
+      "SX06",
+      "SX07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "那一年每股賺 0.53 元。",
+     "say": "那一年，每股賺零點五三元。",
+     "facts": [
+      "SX07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年營收衝到 440.53 億元，但獲利縮到 2.73 億元，每股只賺 0.09 元，也沒有發股利。",
+     "say": "二零二五年，營收衝到四百四十點五三億元，但獲利縮到二點七三億元，每股只賺零點零九元，也沒有發股利。",
+     "facts": [
+      "SX07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看第一件事：錢花去哪。",
+     "say": "先看第一件事：錢，花去哪。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年前三季，營收多了大約 37%，可是營業成本多了大約 45%。",
+     "say": "二零二六年前三季，營收多了大約百分之三十七，可是營業成本，多了大約百分之四十五。",
+     "facts": [
+      "SXCALC",
+      "SX08"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "2026 年前三季 vs 去年同期（億元）",
+      "bars": [
+       {
+        "label": "營收 2025",
+        "v": 326.97,
+        "show": "326.97"
+       },
+       {
+        "label": "營收 2026",
+        "v": 448.35,
+        "show": "448.35"
+       },
+       {
+        "label": "成本 2025",
+        "v": 274.86,
+        "show": "274.86"
+       },
+       {
+        "label": "成本 2026",
+        "v": 398.84,
+        "show": "398.84"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "營業成本增幅比營收大，獲利就被壓縮。",
+     "say": "營業成本的增幅，比營收大，獲利，就被壓縮。",
+     "facts": [
+      "SXCALC"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一時間，帳上的折舊和財務成本也都變多。",
+     "say": "同一時間，帳上的折舊和財務成本也都變多。",
+     "facts": [
+      "SX08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看折舊和利息這兩項。",
+     "say": "先看折舊和利息這兩項。",
+     "facts": [
+      "SX08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "其中一項是折舊：前三季 66.75 億元，去年同期是 52.25 億元。",
+     "say": "其中一項是折舊：前三季六十六點七五億元，去年同期，是五十二點二五億元。",
+     "facts": [
+      "SX08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "前三季折舊費用，多了 14.50 億元。",
+     "say": "前三季折舊費用，多了十四點五億元。",
+     "facts": [
+      "SXCALC",
+      "SX08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "9 月底，星宇帳上的不動產、廠房和設備是 807 億元，2025 年底只有 554 億元。",
+     "say": "九月底，星宇帳上的不動產、廠房和設備，是八百零七億元，二零二五年底，只有五百五十四億元。",
+     "facts": [
+      "SX10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年前三季，取得不動產、廠房和設備的現金支出是 324.96 億元，大約是去年同期的 2.5 倍。",
+     "say": "二零二六年前三季，取得不動產、廠房和設備的現金支出是三百二十四點九六億元，大約是去年同期的二點五倍。",
+     "facts": [
+      "SX09",
+      "SXCALC"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2026 年前三季 取得不動產廠房設備",
+      "big": "324.96 億元",
+      "note": "去年同期 127.80 億元，約 2.5 倍｜現金流量表"
+     },
+     "dim": true,
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "從公告看，2026 年 1 月到 10 月，星宇一共公告 6 次「取得 1 架 A350 自有客機」。",
+     "say": "從公告看，二零二六年一月到十月，星宇一共公告六次，取得一架A三五零自有客機。",
+     "facts": [
+      "SX11"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "2026 年取得 A350 自有客機公告",
+      "items": [
+       {
+        "date": "1/5",
+        "what": "第 1 架"
+       },
+       {
+        "date": "3/17",
+        "what": "第 2 架"
+       },
+       {
+        "date": "7/3",
+        "what": "第 3 架"
+       },
+       {
+        "date": "8/14",
+        "what": "第 4 架"
+       },
+       {
+        "date": "10/16",
+        "what": "第 5 架"
+       },
+       {
+        "date": "10/28",
+        "what": "第 6 架"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "「自有」的意思是自己買，不是租的。",
+     "say": "自有的意思，是自己買，不是租的。",
+     "facts": [
+      "SX11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "自己買的飛機，照合約付款，開始使用以後，每年提折舊。",
+     "say": "自己買的飛機，照合約付款，開始使用以後，每年提折舊。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "租來的飛機，則是照租約分期付款。",
+     "say": "租來的飛機，則是照租約分期付款。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年前三季，公司整體還掉的租約本金是 31.32 億元。",
+     "say": "二零二六年前三季，公司整體還掉的租約本金是三十一點三二億元。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "另外，3 月還公告要承租 8 架 A321neo。",
+     "say": "另外，三月還公告，要承租八架A三二一新款客機。",
+     "facts": [
+      "SX11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一段時間，長期借款也變多了。",
+     "say": "同一段時間，長期借款也變多了。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "前三季的財務成本淨額 13.15 億元，去年同期是 10.11 億元。",
+     "say": "前三季的財務成本淨額十三點一五億元，去年同期是十點一一億元。",
+     "facts": [
+      "SX08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "實際付出去的利息 14.59 億元，將近是去年同期的兩倍。",
+     "say": "實際付出去的利息，十四點五九億元，將近是去年同期的兩倍。",
+     "facts": [
+      "SX09",
+      "SXCALC"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2026 年前三季 支付利息",
+      "big": "14.59 億元",
+      "note": "去年同期 7.60 億元，約 1.9 倍｜現金流量表"
+     },
+     "dim": true,
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看第二件事：錢從哪來。",
+     "say": "接著看第二件事：錢，從哪來。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "星宇的錢，大致有幾個來路：股東增資、銀行借款、旅客預付，還有賣飛機再租回。",
+     "say": "星宇的錢，大致有幾個來路：股東增資、銀行借款、旅客預付，還有賣飛機再租回。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "錢從哪來",
+      "items": [
+       {
+        "date": "一",
+        "what": "股東"
+       },
+       {
+        "date": "二",
+        "what": "銀行"
+       },
+       {
+        "date": "三",
+        "what": "旅客預付"
+       },
+       {
+        "date": "四",
+        "what": "賣飛機再租回"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sx_doc",
+     "card_at": [
+      1.5,
+      2.5,
+      3.5,
+      4.8
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "第一個來源是股東。",
+     "say": "第一個來源，是股東。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "照現金流量表，2020 年到 2024 年，星宇每年都有現金增資，5 年加起來大約 361.2 億元。",
+     "say": "照現金流量表，二零二零年到二零二四年，星宇每年都有現金增資，五年加起來，大約三百六十一點二億元。",
+     "facts": [
+      "SX05"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "星宇現金增資（億元，現金流量表）",
+      "bars": [
+       {
+        "label": "2020",
+        "v": 23.06,
+        "show": "23.06"
+       },
+       {
+        "label": "2021",
+        "v": 29.79,
+        "show": "29.79"
+       },
+       {
+        "label": "2022",
+        "v": 73.0,
+        "show": "73.00"
+       },
+       {
+        "label": "2023",
+        "v": 49.86,
+        "show": "49.86"
+       },
+       {
+        "label": "2024",
+        "v": 185.49,
+        "show": "185.49"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "這五年中，2024 年最多，全年合計 185.49 億元，當年也辦了上市前的 4.7 億股現增。",
+     "say": "這五年中，二零二四年最多，全年合計一百八十五點四九億元，當年也辦了上市前的四點七億股現增。",
+     "facts": [
+      "SX05",
+      "SX06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年，現金增資是 0。",
+     "say": "二零二五年，現金增資，是零。",
+     "facts": [
+      "SX05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二個來源是銀行。",
+     "say": "第二個來源，是銀行。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年前三季，星宇新借了 231.62 億元的長期借款，還掉 40.22 億元。",
+     "say": "二零二六年前三季，星宇新借了，兩百三十一點六二億元的長期借款，還掉四十點二二億元。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 9 月底，長期借款加上一年內要還的部分，一共 685.93 億元。",
+     "say": "到九月底，長期借款，加上一年內要還的部分，一共六百八十五點九三億元。",
+     "facts": [
+      "SX10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "星宇長期借款（2026 年 9 月底）",
+      "big": "685.93 億元",
+      "note": "650.02 億＋一年內到期 35.91 億｜公開資訊觀測站"
+     },
+     "dim": true,
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "總負債 1,440.66 億元，占總資產的 82.44%。",
+     "say": "總負債，一千四百四十點六六億元，占總資產的百分之八十二點四四。",
+     "facts": [
+      "SX10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "星宇負債占資產比（2026 年 9 月底）",
+      "big": "82.44%",
+      "note": "負債 1,440.66 億元／資產 1,747.49 億元"
+     },
+     "dim": true,
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "換個角度看：每 100 元資產，大約對應 82 元負債。",
+     "say": "換個角度看：每一百元資產，大約對應八十二元負債。",
+     "facts": [
+      "SX10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "資產扣掉負債，帳面淨值是 306.83 億元。",
+     "say": "資產扣掉負債，帳面淨值是三百零六點八三億元。",
+     "facts": [
+      "SX10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三個管道，是旅客預付。",
+     "say": "第三個管道，是旅客預付。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "前三季，星宇營業活動淨流入的現金有 121.74 億元。",
+     "say": "前三季，星宇營業活動淨流入的現金有一百二十一點七四億元。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "其中，合約負債增加了 59.50 億元。",
+     "say": "其中，合約負債增加了，五十九點五億元。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "合約負債的一個例子，是旅客已經付錢、但航空公司還沒提供服務的機票。",
+     "say": "合約負債的一個例子，是旅客已經付錢、但航空公司還沒提供服務的機票。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "票先賣、錢先收，飛機之後才飛，是航空業常見的情況。",
+     "say": "票先賣、錢先收，飛機之後才飛，是航空業常見的情況。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以營業現金看起來很多，有一部分其實是預收的。",
+     "say": "所以營業現金看起來很多，有一部分，其實是預收的。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "這筆錢先進了公司口袋，之後要用提供服務來換。",
+     "say": "這筆錢先進了公司口袋，之後要用提供服務來換。",
+     "facts": [
+      "SX10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "9 月底，帳面上流動合約負債的餘額是 143.73 億元。",
+     "say": "九月底，帳面上，流動合約負債的餘額，是一百四十三點七三億元。",
+     "facts": [
+      "SX10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "第四個管道比較特別：把飛機賣掉，再租回來。",
+     "say": "第四個管道比較特別：把飛機賣掉，再租回來。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年 5 月 12 日，董事會通過賣 3 架 A330-900 給兩家租賃公司，每架不超過 1.15 億美元。",
+     "say": "二零二六年五月十二號，董事會通過，賣三架A三三零客機，給兩家租賃公司，每架不超過一點一五億美元。",
+     "facts": [
+      "SX12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "董事會同時通過，向同兩家公司承租這 3 架飛機，每架公告的交易金額大約新台幣 38 億元。",
+     "say": "董事會同時通過，向同兩家公司，承租這三架飛機，每一架公告的交易金額，大約新台幣三十八億元。",
+     "facts": [
+      "SX12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "飛機照樣飛；後續公告列出，前兩架各有大約 1.6 億、1.5 億元的處分利益。",
+     "say": "飛機照樣飛；後續公告列出，前兩架各有大約一點六億、一點五億元的處分利益。",
+     "facts": [
+      "SX12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一天，董事會還通過兩次可轉換公司債，發行總面額合計不超過 20 億元，票面利率 0%。",
+     "say": "同一天，董事會還通過兩次可轉換公司債，發行總面額，合計不超過二十億元，票面利率零。",
+     "facts": [
+      "SX13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "票面利率 0%，代表不付票面利息；持有人之後可以照條款，申請換成股票。",
+     "say": "票面利率零，代表不付票面利息；持有人之後，可以照條款，申請換成股票。",
+     "facts": [
+      "SX13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "這兩批可轉債在 9 月 29、30 日發行，用途一樣是還銀行借款，和補充營運需要的錢。",
+     "say": "這兩批可轉債在九月二十九、三十日發行，用途一樣是還銀行借款，和補充營運需要的錢。",
+     "facts": [
+      "SX13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "前三季現金流量表上，發行公司債拿到 20.18 億元。",
+     "say": "前三季現金流量表上，發行公司債，拿到二十點一八億元。",
+     "facts": [
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "最後看第三件事：這次增資代表什麼。",
+     "say": "最後看第三件事：這次增資，代表什麼。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "現金增資也是 5 月 12 日那天通過的，上限 3 億股。",
+     "say": "現金增資，也是五月十二號那天通過的，上限三億股。",
+     "facts": [
+      "SX14",
+      "SX15"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "星宇現金增資時間表",
+      "items": [
+       {
+        "date": "5/12",
+        "what": "董事會通過"
+       },
+       {
+        "date": "8/18",
+        "what": "申報生效"
+       },
+       {
+        "date": "11/27",
+        "what": "定價 15.5 元"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sx_doc",
+     "card_at": [
+      0.3,
+      1.4,
+      2.5
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "8 月 18 日，這個增資案申報生效。",
+     "say": "八月十八日，這個增資案申報生效。",
+     "facts": [
+      "SX14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是 10 月 20 日，星宇申請延長募集 3 個月。",
+     "say": "可是十月二十號，星宇申請延長募集三個月。",
+     "facts": [
+      "SX14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "公告寫的理由是：市場行情變化不定，避免太快訂價，傷害股東的利益。",
+     "say": "公告寫的理由是：市場行情變化不定，避免太快訂價，傷害股東的利益。",
+     "facts": [
+      "SX14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 5 日獲准，募集期限延到 2027 年 2 月 17 日以前。",
+     "say": "十一月五日獲准，募集期限延到二零二七年二月十七日以前。",
+     "facts": [
+      "SX14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "從申報生效到定價，中間隔了 3 個多月。",
+     "say": "從申報生效到定價，中間隔了三個多月。",
+     "facts": [
+      "SX14",
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 27 日定價 15.5 元，那天星宇收盤價是 18.70 元。",
+     "say": "十一月二十七號定價十五塊五，那天星宇收盤價，是十八點七元。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "發行價 vs 11/27 收盤價",
+      "big": "15.5 元 vs 18.70 元",
+      "note": "本頻道試算：低約 17%｜公開資訊觀測站、證交所"
+     },
+     "dim": true,
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "照我們的試算，發行價比收盤價低了大約 17%。",
+     "say": "照我們的試算，發行價比收盤價低了大約百分之十七。",
+     "facts": [
+      "SXCALC"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "新股的八成給原股東認購，10% 給員工，10% 公開承銷。",
+     "say": "新股的八成，給原股東認股，百分之十給員工，百分之十，公開承銷。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "依當時公告，原股東和員工的繳款期間，是 2026 年 12 月 17 日到 28 日；實募結果以公司後續公告為準。",
+     "say": "依當時公告，原股東和員工的繳款期間，是二零二六年十二月十七日到二十八日；實募結果以公司後續公告為準。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "預計募資 46.5 億元，照我們的試算，大約是 9 月底長期借款餘額的 7%，只是用來比較規模。",
+     "say": "預計募資四十六點五億元，照我們的試算，大約是九月底長期借款餘額的百分之七，只是用來比較規模。",
+     "facts": [
+      "SXCALC"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算（9 月底長期借款餘額）",
+      "big": "約 7%",
+      "note": "現增 46.5 億元 ÷ 長期借款 685.93 億元"
+     },
+     "dim": true,
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "依公告，這筆錢要用來償還銀行借款。",
+     "say": "依公告，這筆錢要用來償還銀行借款。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果照計畫還款，那部分借款之後的利息就省下來；但新股發行後，股本會增加。",
+     "say": "如果照計畫還款，那部分借款之後的利息就省下來；但新股發行後，股本會增加。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果增資完成、原股東持股數不變，持股比例就會下降。",
+     "say": "如果增資完成，原來的股東持股數不變，持股比例，就會下降。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以原股東要決定：繳錢認股，還是接受持股比例下降。",
+     "say": "所以原股東要決定：繳錢認股，還是，接受持股比例下降。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法是：2026 年前三季，星宇營收成長，稅後卻由盈轉虧；同一時間，買飛機和設備的支出明顯增加。",
+     "say": "我們的看法是：二零二六年前三季，星宇營收成長，稅後卻由盈轉虧；同一時間，買飛機和設備的支出明顯增加。",
+     "facts": [
+      "SX08",
+      "SX09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "買飛機、付租金，和收票款，各有不同的時點。",
+     "say": "買飛機、付租金，和收票款，各有不同的時點。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "2026 年 1 到 10 月，星宇公告取得 6 架自有 A350，另外在 3 月公告承租 8 架 A321neo。",
+     "say": "二零二六年一到十月，星宇公告取得六架自有A三五零，另外在三月公告承租八架A三二一新款客機。",
+     "facts": [
+      "SX11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "這些投資多久能回收，要看票價、載客率和營運成本。",
+     "say": "這些投資多久能回收，要看票價、載客率和營運成本。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "這幾年，股東增資、銀行借款、發債和售後租回，都是星宇籌錢的管道。",
+     "say": "這幾年，股東增資、銀行借款、發債和售後租回，都是星宇籌錢的管道。",
+     "facts": [
+      "SX05",
+      "SX09",
+      "SX12",
+      "SX13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "對一般人來說，這也是一個看公司很實用的角度：",
+     "say": "對一般人來說，這也是一個看公司，很實用的角度：",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "不要只看營收成長，也要看成本、利息和借款，是不是長得更快。",
+     "say": "不要只看營收成長，也要看成本、利息和借款，是不是長得更快。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "回頭看這一集的三件事。",
+     "say": "回頭看這一集的三件事。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "錢花去哪：2026 年前三季，取得不動產、廠房和設備 324.96 億元；1 到 10 月公告取得 6 架自有 A350。",
+     "say": "錢花去哪：二零二六年前三季，取得不動產、廠房和設備三百二十四點九六億元；一到十月公告取得六架自有A三五零。",
+     "facts": [
+      "SX09",
+      "SX11",
+      "SX15",
+      "SX05",
+      "SX12"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "錢花去哪",
+        "what": "設備支出 324.96 億元"
+       },
+       {
+        "date": "錢從哪來",
+        "what": "增資、借款、發債、售後租回"
+       },
+       {
+        "date": "這次增資",
+        "what": "預計 46.5 億元還銀行"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sx_jx",
+     "card_at": [
+      1.0,
+      3.5,
+      6.0
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "錢從哪來：2020 到 2024 年增資約 361.2 億元，9 月底長期借款餘額 685.93 億元，加上發債和售後租回。",
+     "say": "錢從哪來：二零二零到二零二四年，增資約三百六十一點二億元，九月底長期借款餘額，六百八十五點九三億元，加上發債，和售後租回。",
+     "facts": [
+      "SX05",
+      "SX10",
+      "SX13",
+      "SX12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "這次增資：每股 15.5 元，預計募資約 46.5 億元，擬償還銀行借款。",
+     "say": "這次增資：每股十五塊五，預計募資，約四十六點五億元，擬償還銀行借款。",
+     "facts": [
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_doc"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來要看：增資實際募到多少，還有 2026 年全年財報。",
+     "say": "接下來要看：增資實際募到多少，還有二零二六年全年財報。",
+     "facts": [
+      "SX08",
+      "SX15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 3 日。",
+     "say": "內容整理到，二零二六年，十二月三號。",
+     "facts": [
+      "SX00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果是你，你會怎麼看一家營收成長、獲利卻轉虧的公司？留言告訴我們。",
+     "say": "如果是你，你會怎麼看一家營收成長、獲利卻轉虧的公司？留言告訴我們。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sx_jx"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
