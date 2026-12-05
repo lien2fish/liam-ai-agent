@@ -17,6 +17,7 @@ import sys
 
 from build import (
     GAP,
+    clone,
     HF,
     hf_render,
     REPO,
@@ -572,8 +573,9 @@ window.__timelines["{cid}"] = tl;
         ROOT / "shared",
         pdir / "shared",
         ignore=shutil.ignore_patterns("chars", "_candidates"),
+        copy_function=clone,
     )
-    shutil.copytree(REPO / "hyperframes_trial/vendor", pdir / "vendor")
+    shutil.copytree(REPO / "hyperframes_trial/vendor", pdir / "vendor", copy_function=clone)
     print(f"  {eid}：{len(lines)} 頁、{total:.1f} 秒")
     return pdir
 

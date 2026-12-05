@@ -13,6 +13,7 @@ import sys
 
 from build import (
     GAP,
+    clone,
     HF,
     hf_render,
     REPO,
@@ -170,8 +171,8 @@ window.__timelines["{cid}"] = tl;
     for d in ("shared", "vendor"):
         if (pdir / d).exists():
             shutil.rmtree(pdir / d)
-    shutil.copytree(ROOT / "shared", pdir / "shared")
-    shutil.copytree(REPO / "hyperframes_trial/vendor", pdir / "vendor")
+    shutil.copytree(ROOT / "shared", pdir / "shared", copy_function=clone)
+    shutil.copytree(REPO / "hyperframes_trial/vendor", pdir / "vendor", copy_function=clone)
     print(
         f"  {eid}：{len(lines)} 句、{total:.1f} 秒（{'版面預覽，無對嘴' if preview else '完整'}）"
     )

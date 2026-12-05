@@ -8,8 +8,10 @@
   python3 finance_shorts/build.py ins-01 --render   # verify → check → render
 """
 
+import ctypes
 import html
 import json
+import os
 import pathlib
 import shutil
 import subprocess
@@ -17,6 +19,16 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
 REPO = ROOT.parent
+_LIBC = ctypes.CDLL(None, use_errno=True)
+
+
+def clone(src, dst, *, follow_symlinks=True):
+    """12-05：每集渲染都把 shared（7GB+）整包複製進集數資料夾，45 集吃掉約 80GB 實際空間。
+    改用 APFS 複製參照（clonefile）：內容跟來源共用磁碟區塊，改其中一邊才另外佔空間；不支援就照常複製。"""
+    if _LIBC.clonefile(os.fsencode(src), os.fsencode(dst), 0) == 0:
+        return dst
+    return shutil.copy2(src, dst, follow_symlinks=follow_symlinks)
+
 SCRIPTS = json.loads((ROOT / "scripts.json").read_text())
 sys.path.insert(0, str(REPO / "tools"))
 from hf_render import HF, render as hf_render
@@ -297,8 +309,8 @@ window.__timelines["{cid}"] = tl;
     for d in ("shared", "vendor"):
         if (pdir / d).exists():
             shutil.rmtree(pdir / d)
-    shutil.copytree(ROOT / "shared", pdir / "shared")
-    shutil.copytree(REPO / "hyperframes_trial/vendor", pdir / "vendor")
+    shutil.copytree(ROOT / "shared", pdir / "shared", copy_function=clone)
+    shutil.copytree(REPO / "hyperframes_trial/vendor", pdir / "vendor", copy_function=clone)
     print(f"  {eid}：{len(lines)} 句、{total:.1f} 秒 → {pdir / 'index.html'}")
     return pdir
 
