@@ -565,6 +565,24 @@ for ln in EP["lines"]:
         ln["pool"] = ROTATE[p][n % len(ROTATE[p])]
         _seen[p] = n + 1
 
+# 12-05 Lien：背景要跟主題相關——歐盟段原本是巴黎街景、台灣段是天母綠地與捷運，改成歐盟執委會＋歐洲機場、台灣機場＋民航局照片
+EP["reject"] = sorted(set(EP["reject"]) | {"broll/us_air_22"})  # 路人迎面近景
+REMAP = {"fr_paris": "ap_eu", "tw_tm": "ap_tw", "tw_mrt": "ap_tw"}
+for ln in EP["lines"]:
+    ln["pool"] = REMAP.get(ln.get("pool"), ln.get("pool"))
+    if not ln["pool"]:
+        ln.pop("pool")
+EP["lines"][47]["pool"] = "us_plane"  # 拿掉 us_air_22 後機場池少一段，試算句改配飛機
+EP.setdefault("pool_extra", {}).update(
+    {
+        "ap_eu": [f"bg/ap_ec_{n}" for n in (0, 2, 7, 10)]
+        + ["bg/ap_eu_0"]
+        + [f"bg/ap_cdg_{n}" for n in (0, 2, 4, 10, 11)],
+        "ap_tw": [f"bg/ap_tpe_{n}" for n in (0, 2, 3, 4)]
+        + [f"bg/ap_tsa_{n}" for n in (1, 5, 8, 10)],  # ap_tsa_7、ap_caa_7 是 2015 復興空難當天拍的，不用
+    }
+)
+
 d = json.loads(P.read_text())
 d["episodes"]["us-01"] = EP
 P.write_text(json.dumps(d, ensure_ascii=False, indent=1))

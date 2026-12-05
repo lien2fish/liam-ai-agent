@@ -664,6 +664,35 @@ CARD_TIMING = {
     "這一集的總結": {"card_at": [1.0, 7.0, 14.0], "hold": 0.8},
 }
 
+# 12-05 Lien：背景要跟主題、最好跟該句旁白相關，影片照片可交錯——依句子內容分到四個主題池，不再用街景空拍填空
+def _g(*prefixes):
+    return [
+        f"broll/{f.stem}"
+        for pre in prefixes
+        for f in sorted((P.parent / "shared" / "broll").glob(f"{pre}_*.mp4"))
+    ]
+
+
+TOPIC = {
+    "lf_work": [f"bg/lf_wk4_{n}" for n in (4, 6, 7, 9, 10)]
+    + _g("tw_market")
+    + ["broll/tw_mrt_12", "broll/tw_mrt_13"],
+    "lf_bli": [f"bg/lf_bli_{n}" for n in (2, 4, 5, 6, 8, 10)] + _g("bk_phone", "bk_atm", "mm_phone"),
+    "lf_fund": ["bg/lf_twse2_2"]
+    + [c for c in _g("tw_stock") if c[-2:] not in ("04", "05", "06", "07")]  # 04~07 是街景，不是盤面
+    + _g("us_stock"),
+    "lf_law": ["bg/tw_ly"] + _g("bk_law", "mm_laptop", "bk_bank"),
+}
+GROUP = {
+    "lf_fund": [1, 2, 3, 4, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 44, 45, 46, 47, 48, 49, 50, 51],
+    "lf_bli": [5, 6, 13, 14, 28, 30, 34, 35, 36, 37, 38, 42, 43, 52, 58, 59, 62, 63, 64, 65, 66, 67, 69],
+    "lf_law": [7, 9, 15, 29, 31, 32, 33, 39, 40, 41, 53, 54, 55, 56],
+    "lf_work": [8, 10, 11, 12, 57, 60, 61, 68],
+}
+LINE_POOL = {i: g for g, ns in GROUP.items() for i in ns}
+assert len(LINE_POOL) == sum(len(v) for v in GROUP.values()), "同一句分到兩組"
+L = [(t, s, f, sc, LINE_POOL.get(i + 1, p)) for i, (t, s, f, sc, p) in enumerate(L)]
+
 EPS = json.loads(P.read_text())["episodes"]
 REJECT = set()
 for e in EPS.values():
@@ -710,8 +739,9 @@ EP["pool_extra"]["tw_tm"] += ["broll/tw101_01", "broll/tw101_02"]
 EP["pool_extra"]["tw_stock"] = [f"broll/us_stock_{n:02d}" for n in range(20)]  # 12-01 台股盤面不夠，用通用股價盤面補
 EP["pool_extra"]["tw_mrt"] = [f"broll/tw_city_{n:02d}" for n in range(8, 14)]  # 12-01 維基 CC BY 4.0；tw101_00 是登山步道，不用
 EP["reject"] = sorted(set(EP["reject"]) | {"broll/tw101_00"})
+EP["pool_extra"].update(TOPIC)
 EP["pool_extra"] = {
-    k: [c for c in v if (P.parent / "shared" / f"{c}.mp4").exists()]
+    k: [c for c in v if (P.parent / "shared" / f"{c}.{'jpg' if c.startswith('bg/') else 'mp4'}").exists()]
     for k, v in EP["pool_extra"].items()
 }
 

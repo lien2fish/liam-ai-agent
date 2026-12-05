@@ -732,6 +732,24 @@ EP = {
     ],
 }
 
+# 12-05 Lien：背景要跟主題相關——tw_city／tw_tm 是街景與天母綠地，依句子改配：中研院調查→中研院，國發會／審計部／財政部→機關與公文，其餘→消費場景
+BY_LINE = {
+    **{i: "pf_as" for i in (33, 35, 36, 37)},
+    **{i: "pf_gov" for i in (67, 68, 69, 70, 71, 74, 75, 76)},
+    **{i: "tw_market" for i in (8, 9, 38, 72, 73)},
+    **{i: "mm_store" for i in (39, 58)},
+}
+for i, ln in enumerate(EP["lines"], 1):
+    if i in BY_LINE:
+        ln["pool"] = BY_LINE[i]
+assert not [i for i, ln in enumerate(EP["lines"], 1) if ln.get("pool") in ("tw_city", "tw_tm")], "還有句子配街景"
+EP["pool_extra"].pop("tw_city", None)
+EP["pool_extra"]["tw_market"] = [c for c in EP["pool_extra"].get("tw_market", []) if "tw_alley" not in c]  # 巷口、水溝、天際線，跟消費無關
+EP["pool_extra"]["pf_as"] = [f"bg/pf_as_{n}" for n in (2, 3, 7, 11)]
+EP["pool_extra"]["pf_gov"] = ["bg/pf_na_1", "bg/pf_mof_0", "bg/pf_mof_1", "bg/tw_ly"] + [
+    f"broll/bk_law_{n:02d}" for n in range(5)
+]
+
 d = json.loads(P.read_text())
 d["episodes"]["pf-01"] = EP
 P.write_text(json.dumps(d, ensure_ascii=False, indent=1))

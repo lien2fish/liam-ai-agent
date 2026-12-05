@@ -59,6 +59,9 @@ def line_starts(ep_dir, speed):
 YT_CC = "https://creativecommons.org/licenses/by/3.0/"  # YouTube「創用 CC」＝CC BY 3.0
 
 
+PHOTO_LIC = {}
+
+
 def credits(ep_dir, only=None):
     """片中實際用到的照片與 CC 影片，作者標註是授權條件，一定要列。
     only：Short 實際用到的素材（make_shorts 產的 assets.json），不給就是整集。"""
@@ -84,10 +87,10 @@ def credits(ep_dir, only=None):
             artist = c["artist"].replace(
                 "Unknown authorUnknown author", "Unknown author"
             )
-            lic = c["license"] + (
-                f"（{c['license_url']}）" if c.get("license_url") else ""
-            )
-            line = f"・{artist}／{lic}／{c['page']}"
+            lic = c["license"]
+            if c.get("license_url"):
+                PHOTO_LIC[lic] = c["license_url"]
+            line = (artist, lic, c["page"])
             bucket = photos
         else:
             # 12-05：欄位缺漏或授權認不得就擋——不能讓殘缺紀錄被當成 CC BY 3.0 列出
@@ -169,8 +172,14 @@ def credit_block(ep_dir, only=None):
     photos, videos = credits(ep_dir, only)
     out = []
     if photos:
+        # 12-05：us-01 照片多到說明欄超過 5000 字——同作者同授權併一行，授權網址只在標題列一次
+        groups = {}
+        for artist, lic, page in photos:
+            groups.setdefault((artist, lic), []).append(page)
+        legend = "；".join(f"{k}＝{v}" for k, v in sorted(PHOTO_LIC.items()))
         out.append(
-            "📷 畫面照片（Wikimedia Commons；已裁切、加上文字）\n" + "\n".join(photos)
+            f"📷 畫面照片（Wikimedia Commons；已裁切、加上文字；{legend}）\n"
+            + "\n".join(f"・{a}（{l}）{'、'.join(p)}" for (a, l), p in groups.items())
         )
     if videos:
         out.append(

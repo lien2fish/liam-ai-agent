@@ -16167,6 +16167,7 @@
     "broll/us_air_02",
     "broll/us_air_06",
     "broll/us_air_07",
+    "broll/us_air_22",
     "broll/us_empty_09",
     "broll/us_plane_00",
     "broll/us_tower_01"
@@ -16862,7 +16863,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "us_air"
+     "pool": "us_plane"
     },
     {
      "speaker": "narr",
@@ -16901,7 +16902,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -16932,7 +16933,7 @@
       ]
      },
      "dim": true,
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -16944,7 +16945,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -16956,7 +16957,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -16968,7 +16969,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -16984,7 +16985,7 @@
       "note": "仍須個別航班舉證"
      },
      "dim": true,
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -16996,7 +16997,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -17012,7 +17013,7 @@
       "note": "依距離提供餐飲｜延誤 5 小時以上可退款（7 天內退）"
      },
      "dim": true,
-     "pool": "fr_paris"
+     "pool": "ap_eu"
     },
     {
      "speaker": "narr",
@@ -17022,7 +17023,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "ap_tw"
     },
     {
      "speaker": "narr",
@@ -17038,7 +17039,7 @@
       "note": "國內 15 分｜國際 30 分｜無法準時出發就要說明"
      },
      "dim": true,
-     "pool": "tw_mrt"
+     "pool": "ap_tw"
     },
     {
      "speaker": "narr",
@@ -17054,7 +17055,7 @@
       "note": "旅客不接受安排時"
      },
      "dim": true,
-     "pool": "tw_tm"
+     "pool": "ap_tw"
     },
     {
      "speaker": "narr",
@@ -17066,7 +17067,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_mrt"
+     "pool": "ap_tw"
     },
     {
      "speaker": "narr",
@@ -17078,7 +17079,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "ap_tw"
     },
     {
      "speaker": "narr",
@@ -17090,7 +17091,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_mrt"
+     "pool": "ap_tw"
     },
     {
      "speaker": "narr",
@@ -17105,7 +17106,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "ap_tw"
     },
     {
      "speaker": "narr",
@@ -17135,7 +17136,7 @@
        }
       ]
      },
-     "pool": "tw_mrt",
+     "pool": "ap_tw",
      "dim": true,
      "card_at": [
       0.3,
@@ -17266,7 +17267,31 @@
       "btn": "訂閱"
      }
     }
-   ]
+   ],
+   "pool_extra": {
+    "ap_eu": [
+     "bg/ap_ec_0",
+     "bg/ap_ec_2",
+     "bg/ap_ec_7",
+     "bg/ap_ec_10",
+     "bg/ap_eu_0",
+     "bg/ap_cdg_0",
+     "bg/ap_cdg_2",
+     "bg/ap_cdg_4",
+     "bg/ap_cdg_10",
+     "bg/ap_cdg_11"
+    ],
+    "ap_tw": [
+     "bg/ap_tpe_0",
+     "bg/ap_tpe_2",
+     "bg/ap_tpe_3",
+     "bg/ap_tpe_4",
+     "bg/ap_tsa_1",
+     "bg/ap_tsa_5",
+     "bg/ap_tsa_8",
+     "bg/ap_tsa_10"
+    ]
+   }
   },
   "gt-01": {
    "format": "slides",
@@ -21171,28 +21196,6 @@
    ],
    "clip_max": 5.9,
    "pool_extra": {
-    "tw_city": [
-     "broll/tw_res_09",
-     "broll/tw_res_10",
-     "broll/tw_res_11",
-     "broll/tw_res_12",
-     "broll/tw_res_13",
-     "broll/tw_res_14",
-     "broll/tw_res_15",
-     "broll/tw_res_16",
-     "broll/tw_res_17",
-     "broll/tw_res_18",
-     "broll/tw_res_19",
-     "broll/tw_res_20",
-     "broll/tw_res_21",
-     "broll/tw_res_22",
-     "broll/tw_res_23",
-     "broll/tw_mrt_02",
-     "broll/tw_mrt_04",
-     "broll/tw_mrt_06",
-     "broll/tw_mrt_08",
-     "broll/tw_mrt_11"
-    ],
     "mm_store": [
      "broll/bk_phone_00",
      "broll/bk_phone_04",
@@ -21203,13 +21206,23 @@
      "broll/bk_phone_17",
      "broll/bk_phone_18"
     ],
-    "tw_market": [
-     "broll/tw_alley_01",
-     "broll/tw_alley_03",
-     "broll/tw_alley_04",
-     "broll/tw_alley_06",
-     "broll/tw_alley_07",
-     "broll/tw_alley_08"
+    "tw_market": [],
+    "pf_as": [
+     "bg/pf_as_2",
+     "bg/pf_as_3",
+     "bg/pf_as_7",
+     "bg/pf_as_11"
+    ],
+    "pf_gov": [
+     "bg/pf_na_1",
+     "bg/pf_mof_0",
+     "bg/pf_mof_1",
+     "bg/tw_ly",
+     "broll/bk_law_00",
+     "broll/bk_law_01",
+     "broll/bk_law_02",
+     "broll/bk_law_03",
+     "broll/bk_law_04"
     ]
    },
    "lines": [
@@ -21323,7 +21336,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_city",
+     "pool": "tw_market",
      "card_at": [
       1.2,
       2.4,
@@ -21343,7 +21356,7 @@
       "note": ""
      },
      "dim": true,
-     "pool": "tw_city"
+     "pool": "tw_market"
     },
     {
      "speaker": "narr",
@@ -21710,7 +21723,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_city"
+     "pool": "pf_as"
     },
     {
      "speaker": "narr",
@@ -21748,7 +21761,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "pf_as"
     },
     {
      "speaker": "narr",
@@ -21760,7 +21773,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "pf_as"
     },
     {
      "speaker": "narr",
@@ -21772,7 +21785,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "pf_as"
     },
     {
      "speaker": "narr",
@@ -21805,7 +21818,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_city"
+     "pool": "tw_market"
     },
     {
      "speaker": "narr",
@@ -21817,7 +21830,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "mm_store"
     },
     {
      "speaker": "narr",
@@ -22112,7 +22125,7 @@
       "note": ""
      },
      "dim": true,
-     "pool": "tw_city"
+     "pool": "mm_store"
     },
     {
      "speaker": "narr",
@@ -22230,7 +22243,7 @@
       "note": "以振興三倍券經驗推估"
      },
      "dim": true,
-     "pool": "tw_city"
+     "pool": "pf_gov"
     },
     {
      "speaker": "narr",
@@ -22242,7 +22255,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "pf_gov"
     },
     {
      "speaker": "narr",
@@ -22254,7 +22267,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "pf_gov"
     },
     {
      "speaker": "narr",
@@ -22282,7 +22295,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_tm",
+     "pool": "pf_gov",
      "card_at": [
       0.3,
       2.0,
@@ -22300,7 +22313,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "pf_gov"
     },
     {
      "speaker": "narr",
@@ -22310,7 +22323,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "tw_market"
     },
     {
      "speaker": "narr",
@@ -22320,7 +22333,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "tw_market"
     },
     {
      "speaker": "narr",
@@ -22332,7 +22345,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "pf_gov"
     },
     {
      "speaker": "narr",
@@ -22360,7 +22373,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_city",
+     "pool": "pf_gov",
      "card_at": [
       0.3,
       1.0,
@@ -22378,7 +22391,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_city"
+     "pool": "pf_gov"
     },
     {
      "speaker": "narr",
@@ -24421,6 +24434,7 @@
     "broll/bk_atm_00",
     "broll/bk_atm_01",
     "broll/bk_atm_02",
+    "broll/bk_atm_11",
     "broll/bk_atm_12",
     "broll/bk_atm_15",
     "broll/bk_atm_16",
@@ -24555,6 +24569,12 @@
     "broll/tw_city_11",
     "broll/tw_city_12",
     "broll/tw_city_13",
+    "broll/tw_jx_00",
+    "broll/tw_jx_09",
+    "broll/tw_jx_29",
+    "broll/tw_jx_30",
+    "broll/tw_jx_31",
+    "broll/tw_jx_32",
     "broll/tw_market_04",
     "broll/tw_market_11",
     "broll/tw_market_12",
@@ -24592,6 +24612,10 @@
     "broll/tw_stock_05",
     "broll/tw_tm_14",
     "broll/tw_tm_19",
+    "broll/tw_tpe_00",
+    "broll/tw_tpe_11",
+    "broll/tw_tpe_13",
+    "broll/tw_tpe_14",
     "broll/ty_hk_02",
     "broll/ty_jp_06",
     "broll/ty_tw_09",
@@ -24711,6 +24735,135 @@
      "broll/tw_city_11",
      "broll/tw_city_12",
      "broll/tw_city_13"
+    ],
+    "lf_work": [
+     "bg/lf_wk4_4",
+     "bg/lf_wk4_6",
+     "bg/lf_wk4_7",
+     "bg/lf_wk4_9",
+     "bg/lf_wk4_10",
+     "broll/tw_market_00",
+     "broll/tw_market_01",
+     "broll/tw_market_02",
+     "broll/tw_market_03",
+     "broll/tw_market_04",
+     "broll/tw_market_05",
+     "broll/tw_market_06",
+     "broll/tw_market_07",
+     "broll/tw_market_08",
+     "broll/tw_market_09",
+     "broll/tw_market_10",
+     "broll/tw_market_11",
+     "broll/tw_market_12",
+     "broll/tw_market_13",
+     "broll/tw_market_14",
+     "broll/tw_market_15",
+     "broll/tw_market_16",
+     "broll/tw_market_17",
+     "broll/tw_market_18",
+     "broll/tw_market_19",
+     "broll/tw_market_20",
+     "broll/tw_market_21",
+     "broll/tw_market_22",
+     "broll/tw_market_23",
+     "broll/tw_market_24",
+     "broll/tw_market_25",
+     "broll/tw_mrt_12",
+     "broll/tw_mrt_13"
+    ],
+    "lf_bli": [
+     "bg/lf_bli_2",
+     "bg/lf_bli_4",
+     "bg/lf_bli_5",
+     "bg/lf_bli_6",
+     "bg/lf_bli_8",
+     "bg/lf_bli_10",
+     "broll/bk_phone_00",
+     "broll/bk_phone_01",
+     "broll/bk_phone_02",
+     "broll/bk_phone_03",
+     "broll/bk_phone_04",
+     "broll/bk_phone_05",
+     "broll/bk_phone_06",
+     "broll/bk_phone_10",
+     "broll/bk_phone_11",
+     "broll/bk_phone_12",
+     "broll/bk_phone_13",
+     "broll/bk_phone_14",
+     "broll/bk_phone_15",
+     "broll/bk_phone_16",
+     "broll/bk_phone_17",
+     "broll/bk_phone_18",
+     "broll/bk_phone_19",
+     "broll/bk_atm_00",
+     "broll/bk_atm_01",
+     "broll/bk_atm_02",
+     "broll/bk_atm_10",
+     "broll/bk_atm_11",
+     "broll/bk_atm_12",
+     "broll/bk_atm_13",
+     "broll/bk_atm_14",
+     "broll/bk_atm_15",
+     "broll/bk_atm_16",
+     "broll/mm_phone_00",
+     "broll/mm_phone_01",
+     "broll/mm_phone_02",
+     "broll/mm_phone_03",
+     "broll/mm_phone_04",
+     "broll/mm_phone_05",
+     "broll/mm_phone_06",
+     "broll/mm_phone_07",
+     "broll/mm_phone_08"
+    ],
+    "lf_fund": [
+     "bg/lf_twse2_2",
+     "broll/tw_stock_00",
+     "broll/tw_stock_01",
+     "broll/tw_stock_02",
+     "broll/tw_stock_03",
+     "broll/tw_stock_08",
+     "broll/us_stock_00",
+     "broll/us_stock_01",
+     "broll/us_stock_02",
+     "broll/us_stock_03",
+     "broll/us_stock_04",
+     "broll/us_stock_05",
+     "broll/us_stock_06",
+     "broll/us_stock_07",
+     "broll/us_stock_08",
+     "broll/us_stock_09",
+     "broll/us_stock_10",
+     "broll/us_stock_11",
+     "broll/us_stock_12",
+     "broll/us_stock_13",
+     "broll/us_stock_14",
+     "broll/us_stock_15",
+     "broll/us_stock_16",
+     "broll/us_stock_17",
+     "broll/us_stock_18",
+     "broll/us_stock_19"
+    ],
+    "lf_law": [
+     "bg/tw_ly",
+     "broll/bk_law_00",
+     "broll/bk_law_01",
+     "broll/bk_law_02",
+     "broll/bk_law_03",
+     "broll/bk_law_04",
+     "broll/mm_laptop_00",
+     "broll/mm_laptop_01",
+     "broll/mm_laptop_02",
+     "broll/mm_laptop_03",
+     "broll/mm_laptop_04",
+     "broll/mm_laptop_05",
+     "broll/mm_laptop_06",
+     "broll/mm_laptop_20",
+     "broll/mm_laptop_21",
+     "broll/mm_laptop_22",
+     "broll/mm_laptop_23",
+     "broll/mm_laptop_24",
+     "broll/bk_bank_00",
+     "broll/bk_bank_01"
     ]
    },
    "lines": [
@@ -24722,7 +24875,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_mrt"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24735,7 +24888,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24747,7 +24900,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24763,7 +24916,7 @@
       "note": "截至 9 月底 1 兆 7,044 億 → 截至 10 月底 1 兆 5,466 億｜勞動基金運用局月報"
      },
      "dim": true,
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24773,7 +24926,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -24799,7 +24952,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_mrt",
+     "pool": "lf_bli",
      "card_at": [
       1.0,
       2.2,
@@ -24815,7 +24968,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "mm_laptop"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -24825,7 +24978,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_work"
     },
     {
      "speaker": "narr",
@@ -24841,7 +24994,7 @@
       "note": "勞工可再自提 6% 以內｜自提部分不計入當年薪資所得"
      },
      "dim": true,
-     "pool": "tw_alley"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -24854,7 +25007,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_mrt"
+     "pool": "lf_work"
     },
     {
      "speaker": "narr",
@@ -24866,7 +25019,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_law"
+     "pool": "lf_work"
     },
     {
      "speaker": "narr",
@@ -24878,7 +25031,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_work"
     },
     {
      "speaker": "narr",
@@ -24891,7 +25044,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -24903,7 +25056,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_phone"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -24915,7 +25068,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_alley"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -24927,7 +25080,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24939,7 +25092,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24951,7 +25104,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24963,7 +25116,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -24996,7 +25149,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25008,7 +25161,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25020,7 +25173,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25032,7 +25185,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25063,7 +25216,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25076,7 +25229,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_law"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25088,7 +25241,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25104,7 +25257,7 @@
       "note": "110～114 年｜114 年全年 15.60%"
      },
      "dim": true,
-     "pool": "tw_tm"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25114,7 +25267,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_phone"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25130,7 +25283,7 @@
       "note": "9 月底約 13 萬｜實際依專戶每日餘額累計比例分配"
      },
      "dim": true,
-     "pool": "mm_laptop"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25142,7 +25295,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_alley"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25154,7 +25307,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_phone"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25170,7 +25323,7 @@
       "note": "個人專戶每日結餘累計數 ÷ 整體專戶每日結餘累計數"
      },
      "dim": true,
-     "pool": "tw_tm"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25182,7 +25335,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "mm_laptop"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25194,7 +25347,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25206,7 +25359,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25218,7 +25371,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25244,7 +25397,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_market"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25256,7 +25409,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_alley"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25269,7 +25422,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_phone"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25281,7 +25434,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25293,7 +25446,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "mm_laptop"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25303,7 +25456,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_mrt"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25332,7 +25485,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_tm",
+     "pool": "lf_bli",
      "card_at": [
       0.3,
       2.0,
@@ -25350,7 +25503,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25362,7 +25515,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25372,7 +25525,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_alley"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25388,7 +25541,7 @@
       "note": "分配入個人專戶的收益為負數｜111 年度也是負數"
      },
      "dim": true,
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25400,7 +25553,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25412,7 +25565,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_stock"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25424,7 +25577,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25434,7 +25587,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_alley"
+     "pool": "lf_fund"
     },
     {
      "speaker": "narr",
@@ -25446,7 +25599,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_atm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25458,7 +25611,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25474,7 +25627,7 @@
       "note": "累計收益不低於二年定存利率計算的收益｜115 年 12 月最低保證收益率 1.7108%"
      },
      "dim": true,
-     "pool": "bk_atm"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25486,7 +25639,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "mm_laptop"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25499,7 +25652,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_alley"
+     "pool": "lf_law"
     },
     {
      "speaker": "narr",
@@ -25511,7 +25664,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_work"
     },
     {
      "speaker": "narr",
@@ -25523,7 +25676,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_mrt"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25535,7 +25688,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_atm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25547,7 +25700,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_work"
     },
     {
      "speaker": "narr",
@@ -25559,7 +25712,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_work"
     },
     {
      "speaker": "narr",
@@ -25571,7 +25724,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_market"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25584,7 +25737,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_tm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25594,7 +25747,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_phone"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25607,7 +25760,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_phone"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25619,7 +25772,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_atm"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25631,7 +25784,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "bk_phone"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -25663,7 +25816,7 @@
       ]
      },
      "dim": true,
-     "pool": "tw_tm",
+     "pool": "lf_work",
      "card_at": [
       1.0,
       7.0,
@@ -25679,7 +25832,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "tw_alley"
+     "pool": "lf_bli"
     },
     {
      "speaker": "narr",
@@ -29695,6 +29848,7 @@
     "broll/us_air_02",
     "broll/us_air_06",
     "broll/us_air_07",
+    "broll/us_air_22",
     "broll/us_bf_11",
     "broll/us_dc_05",
     "broll/us_dc_11",
@@ -29771,9 +29925,6 @@
      "broll/tw_stock_01",
      "broll/tw_stock_02",
      "broll/tw_stock_03",
-     "broll/tw_stock_04",
-     "broll/tw_stock_06",
-     "broll/tw_stock_07",
      "broll/tw_stock_08",
      "broll/us_stock_00",
      "broll/us_stock_04",
@@ -29792,49 +29943,29 @@
      "broll/us_stock_19"
     ],
     "sx_city": [
-     "broll/tw_city_08",
-     "broll/tw_city_09",
-     "broll/tw_city_10",
-     "broll/tw_city_14",
-     "broll/tw_city_15",
-     "broll/tw_city_16",
-     "broll/tw_city_17",
-     "broll/tw_city_18",
-     "broll/tw_city_19",
-     "broll/tw_city_20",
-     "broll/tw_city_21",
-     "broll/tw_city_22",
-     "broll/tw_res_21",
-     "broll/tw_res_22",
-     "broll/tw_res_23",
-     "broll/tw_res_24",
-     "broll/tw_mrt_02",
-     "broll/tw_mrt_04",
-     "broll/tw_mrt_06",
-     "broll/tw_mrt_08",
-     "broll/tw_mrt_11",
-     "broll/tw_mrt_12",
-     "broll/tw_mrt_13",
-     "broll/tw_khh_00",
-     "broll/tw_khh_01",
-     "broll/tw_khh_02",
-     "broll/tw_khh_03",
-     "broll/tw_khh_04",
-     "broll/tw_alley_01",
-     "broll/tw_alley_03",
-     "broll/tw_alley_06",
-     "broll/tw_alley_07",
-     "broll/tw_alley_08",
-     "broll/tw_tm_00",
-     "broll/tw_tm_01",
-     "broll/tw_tm_02",
-     "broll/tw_tm_03",
-     "broll/tw_tm_04",
-     "broll/tw_tm_05",
-     "broll/tw_tm_06",
-     "broll/tw_tm_07",
-     "broll/tw_tm_08",
-     "broll/tw_tm_09"
+     "bg/sx_c1_1",
+     "bg/sx_c1_3",
+     "bg/sx_c1_4",
+     "bg/sx_c1_6",
+     "bg/sx_c1_7",
+     "bg/sx_c1_8",
+     "bg/sx_c1_10",
+     "bg/sx_c2_0",
+     "bg/sx_c2_8",
+     "bg/sx_c2_10",
+     "bg/sx_c3_0",
+     "bg/sx_c3_2",
+     "bg/sx_c3_5",
+     "bg/sx_c3_10",
+     "bg/sx_c3_11",
+     "bg/sx_c5_4",
+     "bg/sx_c5_5",
+     "bg/sx_c5_7",
+     "bg/ap_tpe_0",
+     "bg/ap_tpe_2",
+     "bg/ap_tpe_3",
+     "bg/ap_tpe_4",
+     "bg/lf_twse2_2"
     ],
     "sx_doc": [
      "broll/bk_law_00",
@@ -29847,16 +29978,11 @@
      "broll/bk_atm_10",
      "broll/bk_bank_00",
      "broll/bk_bank_01",
-     "broll/bk_phone_00",
-     "broll/bk_phone_04",
-     "broll/bk_phone_10",
-     "broll/bk_phone_11",
-     "broll/bk_phone_12",
-     "broll/bk_phone_13",
-     "broll/mm_phone_00",
-     "broll/mm_phone_01",
-     "broll/mm_phone_02",
-     "broll/mm_phone_03"
+     "broll/mm_laptop_20",
+     "broll/mm_laptop_21",
+     "broll/mm_laptop_22",
+     "broll/mm_laptop_23",
+     "broll/mm_laptop_24"
     ]
    },
    "lines": [
@@ -29909,7 +30035,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_jx"
+     "pool": "sx_tpe"
     },
     {
      "speaker": "narr",
@@ -30023,7 +30149,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_tpe"
     },
     {
      "speaker": "narr",
@@ -30063,7 +30189,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_doc"
     },
     {
      "speaker": "narr",
@@ -30248,7 +30374,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_doc"
+     "pool": "sx_tpe"
     },
     {
      "speaker": "narr",
@@ -30386,7 +30512,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_jx"
+     "pool": "sx_tpe"
     },
     {
      "speaker": "narr",
@@ -30398,7 +30524,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_doc"
     },
     {
      "speaker": "narr",
@@ -30584,7 +30710,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_doc"
     },
     {
      "speaker": "narr",
@@ -30662,7 +30788,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_tpe"
     },
     {
      "speaker": "narr",
@@ -30698,7 +30824,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_doc"
+     "pool": "sx_tpe"
     },
     {
      "speaker": "narr",
@@ -30744,7 +30870,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_doc"
     },
     {
      "speaker": "narr",
@@ -30826,7 +30952,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_doc"
     },
     {
      "speaker": "narr",
@@ -30944,7 +31070,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_doc"
     },
     {
      "speaker": "narr",
@@ -31079,7 +31205,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_jx"
+     "pool": "sx_tpe"
     },
     {
      "speaker": "narr",
@@ -31126,7 +31252,7 @@
      "screen": {
       "kind": "broll"
      },
-     "pool": "sx_city"
+     "pool": "sx_doc"
     },
     {
      "speaker": "narr",

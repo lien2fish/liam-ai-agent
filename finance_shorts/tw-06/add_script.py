@@ -796,20 +796,14 @@ FIX3 = {
 }
 L = [((v[0] or t_), (v[1] or zh(v[0])), f, sc, p_) if (v := next((v for k, v in FIX3.items() if t_.startswith(k)), None)) else (t_, s_, f, sc, p_) for t_, s_, f, sc, p_ in L]
 
-_d = 0
+# 12-05 Lien：背景要跟主題相關——原本為了守重複上限把句子輪換到街景／手機池，已拿掉；改把 CITY 換成星宇機隊與機場照片
+# 財務數字句比盤面素材多：輪流配盤面、星宇機隊影片、星宇照片（都跟星宇或財報有關）
 _f = 0
-_t = 0
 L4 = []
 for t_, s_, f, sc, p_ in L:
-    if p_ == DOC:
-        _d += 1
-        p_ = [DOC, CITY, DOC][_d % 3]
-    elif p_ == FIN:
+    if p_ == FIN:
         _f += 1
         p_ = [FIN, JX, FIN, CITY][_f % 4]
-    elif p_ == TPE:
-        _t += 1
-        p_ = [TPE, JX, TPE, CITY, TPE, DOC][_t % 6]
     L4.append((t_, s_, f, sc, p_))
 L = L4
 
@@ -844,21 +838,20 @@ EP = {
     "pool_extra": {
         JX: [f"broll/tw_jx_{n:02d}" for n in range(30)],
         TPE: [f"broll/tw_tpe_{n:02d}" for n in range(20)],
-        FIN: [f"broll/tw_stock_{n:02d}" for n in range(30)]
+        FIN: [f"broll/tw_stock_{n:02d}" for n in range(30) if n not in (4, 5, 6, 7)]  # 04~07 是街景
         + [f"broll/mm_laptop_{n:02d}" for n in range(12)]
         + [f"broll/us_stock_{n:02d}" for n in range(20)],
-        CITY: [f"broll/tw_city_{n:02d}" for n in range(30)]
-        + [f"broll/tw_res_{n:02d}" for n in range(30)]
-        + [f"broll/tw_mrt_{n:02d}" for n in range(20)]
-        + [f"broll/tw_khh_{n:02d}" for n in range(10)]
-        + [f"broll/tw_alley_{n:02d}" for n in range(10)]
-        + [f"broll/tw_tm_{n:02d}" for n in range(10)],
+        CITY: [f"bg/sx_c1_{n}" for n in (1, 3, 4, 6, 7, 8, 10)]
+        + [f"bg/sx_c2_{n}" for n in (0, 8, 10)]  # sx_c2_5＝sx_c1_3
+        + [f"bg/sx_c3_{n}" for n in (0, 2, 5, 10, 11)]
+        + [f"bg/sx_c5_{n}" for n in (4, 5, 7)]  # sx_c5_2＝sx_c1_4
+        + [f"bg/ap_tpe_{n}" for n in (0, 2, 3, 4)]
+        + ["bg/lf_twse2_2"],
         DOC: [f"broll/bk_law_{n:02d}" for n in range(9)]
         + [f"broll/fr_fin_{n:02d}" for n in range(5)]
         + [f"broll/bk_atm_{n:02d}" for n in range(12)]
         + [f"broll/bk_bank_{n:02d}" for n in range(4)]
-        + [f"broll/bk_phone_{n:02d}" for n in range(17)]
-        + [f"broll/mm_phone_{n:02d}" for n in range(9)],
+        + [f"broll/mm_laptop_{n:02d}" for n in range(20, 25)],
     },
     "lines": [
         {
@@ -875,7 +868,7 @@ EP = {
     ],
 }
 EP["pool_extra"] = {
-    k: [c for c in v if (P.parent / "shared" / f"{c}.mp4").exists() and c not in REJECT]
+    k: [c for c in v if (P.parent / "shared" / f"{c}.{'jpg' if c.startswith('bg/') else 'mp4'}").exists() and c not in REJECT]
     for k, v in EP["pool_extra"].items()
 }
 
