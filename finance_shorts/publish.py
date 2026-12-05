@@ -90,6 +90,15 @@ def credits(ep_dir, only=None):
             line = f"・{artist}／{lic}／{c['page']}"
             bucket = photos
         else:
+            # 12-05：欄位缺漏或授權認不得就擋——不能讓殘缺紀錄被當成 CC BY 3.0 列出
+            if not all(isinstance(c.get(k), str) and c[k] for k in ("title", "url", "channel")):
+                missing.append(f"{kind}/{f}")
+                continue
+            if not c.get("source") and not re.match(
+                r"creative commons|cc by", c.get("license") or "", re.I
+            ):
+                missing.append(f"{kind}/{f}")
+                continue
             # CC 影片的原標題可能自帶 #hashtag，抄進來會讓總數破 15 而全部失效
             title = re.sub(r"#(\w)", r"\1", c["title"])
             # 11-24：素材多的集數說明欄會破 5000 字——標題截到 20 字、網址用短網址，作者／授權／連結照列
@@ -98,7 +107,8 @@ def credits(ep_dir, only=None):
             url = c["url"].replace("https://www.youtube.com/watch?v=", "https://youtu.be/")
             if c.get("source"):
                 # 12-01 起 footage.py 的維基／NASA 素材：授權與授權連結照各段紀錄列，缺欄就擋
-                if not c.get("license_short") or not c.get("channel") or not c.get("url"):
+                public = re.search(r"public domain|公有領域", c.get("license_short") or "", re.I)
+                if not c.get("license_short") or not (c.get("license_url") or public):
                     missing.append(f"{kind}/{f}")
                     continue
                 lic = c["license_short"] + (
@@ -111,7 +121,7 @@ def credits(ep_dir, only=None):
         if line not in bucket:
             bucket.append(line)
     if missing:
-        sys.exit(f"❌ 這些素材查不到授權紀錄，不能上片：{missing}")
+        sys.exit(f"❌ 這些素材查不到授權紀錄或紀錄不完整，不能上片：{missing}")
     return photos, videos
 
 

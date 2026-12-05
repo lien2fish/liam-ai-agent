@@ -124,6 +124,14 @@ def peek(vid):
 
 
 def take(name, vid, start, dur):
+    # 12-05：同名會覆蓋舊素材，已渲染影片的出處就對不上——比照 footage.py 一律拒絕
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", name):
+        raise SystemExit(f"⛔ 名稱只能用英數、底線、點、連字號：{name}")
+    cpath = OUT / "credits.json"
+    credits = json.loads(cpath.read_text()) if cpath.exists() else {}
+    final = OUT / f"{name}.mp4"
+    if name in credits or final.exists():
+        raise SystemExit(f"⛔ {name} 已經存在，換一個名稱")
     meta = info(vid)
     lic = meta.get("license") or ""
     gov = GOV.get(meta.get("channel_id"))
@@ -135,8 +143,12 @@ def take(name, vid, start, dur):
         )
     OUT.mkdir(parents=True, exist_ok=True)
     raw = OUT / f"_raw_{name}.mp4"
+    tmp = OUT / f"_tmp_{name}.mp4"
+    for f in (raw, tmp):
+        if f.exists():
+            f.unlink()
     start, dur = float(start), float(dur)
-    ytdlp(
+    dl = ytdlp(
         "-f",
         "bv*[height<=1080][ext=mp4]/bv*[height<=1080]",
         "--download-sections",
@@ -146,6 +158,8 @@ def take(name, vid, start, dur):
         str(raw),
         f"https://www.youtube.com/watch?v={vid}",
     )
+    if dl.returncode or not raw.exists():
+        raise SystemExit(f"⛔ 下載失敗：{dl.stderr.strip()[-200:]}")
     subprocess.run(
         [
             "ffmpeg",
@@ -165,13 +179,12 @@ def take(name, vid, start, dur):
             "20",
             "-pix_fmt",
             "yuv420p",
-            str(OUT / f"{name}.mp4"),
+            str(tmp),
         ],
         check=True,
     )
     raw.unlink()
-    cpath = OUT / "credits.json"
-    credits = json.loads(cpath.read_text()) if cpath.exists() else {}
+    tmp.rename(final)
     credits[name] = {
         "id": vid,
         "title": meta.get("title"),
