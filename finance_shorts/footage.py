@@ -5,6 +5,9 @@ slides.py 與 publish.py 不用分辨來源。只收這兩種：
 
   commons  維基共享資源影片：授權名稱完整比對允許清單（公有領域、CC0、CC BY 2.0～4.0），不收 BY-SA、NC、ND
   nasa     NASA 影像庫：NASA 自製影像不受美國著作權保護；描述提到第三方版權（©、courtesy of…）就不收
+  europeana  歐洲數位典藏（12-05 加）：只收 CC0、公有領域標示、CC BY（跟 commons 一樣不收 BY-SA、NC、ND），
+             授權看每筆紀錄的 rights 網址；多是荷蘭影音研究院等機構的舊新聞片，適合歷史題
+             金鑰：環境變數 EUROPEANA_KEY，沒設用官方示範金鑰 api2demo（測試用，量大要申請免費個人金鑰）
 
 ⛔ Mixkit 不收（12-01 Codex 審查後查證）：詳情頁的結構化資料每支都同時寫「Restricted License」與 Free License，
 程式分不出單支授權，用錯會有商用風險。
@@ -12,14 +15,16 @@ slides.py 與 publish.py 不用分辨來源。只收這兩種：
 用法：
   python3 finance_shorts/footage.py search commons "data center"
   python3 finance_shorts/footage.py search nasa "earth night lights"
+  python3 finance_shorts/footage.py search europeana "harbour"
   python3 finance_shorts/footage.py peek 來源 代號            # 每 5 秒一格拼成總覽，挑時間點
   python3 finance_shorts/footage.py take 名稱 來源 代號 開始秒 [長度秒=8]
 
-代號：commons＝檔名（File: 之後那段）；nasa＝nasa_id。名稱只能英數、底線、點、連字號，且不能跟現有素材同名。
+代號：commons＝檔名（File: 之後那段）；nasa＝nasa_id；europeana＝紀錄 id（/2051906/… 那串）。名稱只能英數、底線、點、連字號，且不能跟現有素材同名。
 """
 
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -176,8 +181,95 @@ def nasa_meta(nid):
     }
 
 
-META = {"commons": commons_meta, "nasa": nasa_meta}
-SEARCH = {"commons": commons_search, "nasa": nasa_search}
+# ── Europeana ───────────────────────────────────────────────
+EUROPEANA_KEY = os.environ.get("EUROPEANA_KEY", "api2demo")
+# 完整比對 rights 網址（不收 by-sa、nc、nd）
+EUROPEANA_OK = re.compile(
+    r"https?://creativecommons\.org/(publicdomain/(zero|mark)/1\.0|licenses/by/(2\.0|2\.5|3\.0|4\.0))/?"
+)
+EUROPEANA_ID = re.compile(r"/\d+/[A-Za-z0-9_.-]+")
+
+
+def rights_ok(url):
+    return bool(EUROPEANA_OK.fullmatch(url or ""))
+
+
+def europeana_license(url):
+    m = re.search(r"publicdomain/(zero|mark)|licenses/by/(\d\.\d)", url)
+    if m.group(1):
+        return "CC0 1.0" if m.group(1) == "zero" else "Public Domain Mark 1.0"
+    return f"CC BY {m.group(2)}"
+
+
+def europeana_api(query, rows):
+    q = urllib.parse.urlencode(
+        {
+            "wskey": EUROPEANA_KEY,
+            "query": query,
+            "qf": "TYPE:VIDEO",
+            "media": "true",
+            "reusability": "open",
+            "profile": "rich",
+            "rows": rows,
+        }
+    )
+    d = get(f"https://api.europeana.eu/record/v2/search.json?{q}")
+    if not d.get("success", True):
+        raise SystemExit(f"⛔ Europeana API 錯誤：{d.get('error')}")
+    return d.get("items", [])
+
+
+def europeana_search(query):
+    for x in europeana_api(query, 50):
+        rights = (x.get("rights") or [""])[0]
+        media = (x.get("edmIsShownBy") or [""])[0]
+        if not rights_ok(rights) or not media:
+            continue
+        print(
+            f"{x['id']}|{europeana_license(rights)}|{(x.get('dataProvider') or [''])[0][:30]}|{media.rsplit('.', 1)[-1][:4]}|{(x.get('title') or [''])[0][:50]}"
+        )
+
+
+def europeana_meta(rid):
+    if not EUROPEANA_ID.fullmatch(rid):
+        raise SystemExit(f"⛔ Europeana 紀錄 id 格式不對：{rid}")
+    items = europeana_api(f'europeana_id:"{rid}"', 1)
+    if not items or items[0].get("id") != rid:
+        raise SystemExit(f"⛔ Europeana 查無 {rid}")
+    x = items[0]
+    # 12-05 Codex 審查：整筆紀錄標 CC0、影片檔本身卻標 BY-NC-ND 的情況實際存在——以影片檔自己的聲明為準
+    agg = get(
+        f"https://api.europeana.eu/record/v2{rid}.json?"
+        + urllib.parse.urlencode({"wskey": EUROPEANA_KEY})
+    )["object"]["aggregations"][0]
+    media = agg.get("edmIsShownBy") or ""
+    if not media:
+        raise SystemExit(f"⛔ {rid} 沒有可直接下載的影片檔")
+    web = next((w for w in agg.get("webResources", []) if w.get("about") == media), {})
+    rights_all = (web.get("webResourceEdmRights") or agg.get("edmRights") or {}).get("def", [])
+    if len(set(rights_all)) != 1 or not rights_ok(rights_all[0]):
+        raise SystemExit(f"⛔ {rid} 影片檔授權是 {rights_all}，只收 CC0／公有領域標示／CC BY")
+    rights = rights_all[0]
+    provider = (x.get("dataProvider") or [""])[0]
+    if not provider:
+        raise SystemExit(f"⛔ {rid} 查不到提供機關，不收")
+    artist = provider
+    creator = (x.get("dcCreator") or [""])[0]
+    if "licenses/by/" in rights and creator:  # CC BY 要署名原作者，機關另列
+        artist = f"{creator}／{provider}"
+    return {
+        "url": re.sub(r"^http://", "https://", media),
+        "page": x.get("edmIsShownAt", [""])[0]
+        or f"https://www.europeana.eu/item{urllib.parse.quote(rid)}",
+        "license": europeana_license(rights),
+        "license_url": rights,
+        "artist": artist,
+        "title": (x.get("title") or [rid])[0],
+    }
+
+
+META = {"commons": commons_meta, "nasa": nasa_meta, "europeana": europeana_meta}
+SEARCH = {"commons": commons_search, "nasa": nasa_search, "europeana": europeana_search}
 
 
 def search(src, *q):
@@ -231,8 +323,9 @@ def take(name, src, code, start, dur=8):
     OUT.mkdir(parents=True, exist_ok=True)
     tmp = OUT / f"_tmp_{name}.mp4"
     src_in, raw = m["url"], None
-    if src == "commons":  # 維基的 ogv／webm 直接從網址跳秒常抓不到畫面，先整檔下載
-        raw = OUT / f"_raw_{name}.{m['url'].rsplit('.', 1)[-1]}"
+    if src in ("commons", "europeana"):  # ogv／webm 直接從網址跳秒常抓不到畫面，先整檔下載
+        ext = urllib.parse.urlparse(m["url"]).path.rsplit(".", 1)[-1].lower()
+        raw = OUT / f"_raw_{name}.{ext if re.fullmatch(r'[a-z0-9]{2,4}', ext) else 'bin'}"
         raw.write_bytes(get(m["url"], raw=True))
         src_in = str(raw)
     r = subprocess.run(

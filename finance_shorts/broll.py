@@ -4,23 +4,48 @@
 1. 下載前先讀 YouTube 回報的授權欄位，不是 Creative Commons 一律拒絕
 2. 出處（頻道、標題、網址、授權）寫進 shared/broll/credits.json，上片時列進說明欄
 ⚠️ 有人會把別人的影片重傳再標 CC——優先挑原創者自己拍的（街拍、空拍頻道）
+例外（12-05 加）：GOV 白名單裡的政府官方頻道，YouTube 標的是標準授權，但官方版權政策另有開放規定，
+  以 channel_id 比對（頻道名可以冒用，ID 不行）。片中夾帶的第三方畫面（新聞台片段、別人的影片）不在開放範圍，抽格要看
+  首相官邸：直播開頭的待機畫面有桐紋標誌（標誌不在 PDL 範圍），從正式開始後剪
+  白宮：畫面下方常疊「TEXT POTUS」字條，挑沒有字條的段落
 
 用法：
   python3 finance_shorts/broll.py search "tokyo residential walk"     # 列出 CC 搜尋結果
   python3 finance_shorts/broll.py peek VIDEO_ID                       # 每 1/12 長度抽一格拼成總覽，挑時間點
   python3 finance_shorts/broll.py take 名稱 VIDEO_ID 開始秒 長度秒      # 剪出 shared/broll/名稱.mp4
+  python3 finance_shorts/broll.py gov kantei "記者会見"               # 在白名單政府頻道裡搜尋（kantei／whitehouse）
 """
 
 import json
 import pathlib
+import re
 import subprocess
 import sys
+import urllib.parse
 
 from build import ROOT
 
 YTDLP = str(pathlib.Path.home() / ".local/share/ytdlp-venv/bin/yt-dlp")
 OUT = ROOT / "shared" / "broll"
 CC = "EgIwAQ%253D%253D"  # YouTube 搜尋的「創用 CC」篩選
+# channel_id 都從官網連到的頻道頁核對過（12-05）
+GOV = {
+    "UCogK43-0HpBQXPahOswXJ0g": {
+        "key": "kantei",
+        "name": "首相官邸",
+        # https://www.kantei.go.jp/jp/terms.html：未另標權利者適用 PDL1.0（可商用），官邸 YouTube 在範圍內；
+        # 要寫出典，加工過要寫加工者
+        "license": "PDL1.0（出典：首相官邸YouTube；金錢怪物剪輯加工）",
+        "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    },
+    "UCYxRlFDqcWM4y7FfpiAN3KQ": {
+        "key": "whitehouse",
+        "name": "The White House",
+        # https://www.whitehouse.gov/copyright/：政府自製內容不受著作權保護
+        "license": "美國聯邦政府作品，公有領域",
+        "license_url": "https://www.whitehouse.gov/copyright/",
+    },
+}
 
 
 def ytdlp(*args):
@@ -30,7 +55,11 @@ def ytdlp(*args):
 
 
 def info(vid):
+    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+        raise SystemExit(f"⛔ 影片 ID 格式不對：{vid}")
     r = ytdlp("-J", "--skip-download", f"https://www.youtube.com/watch?v={vid}")
+    if r.returncode:
+        raise SystemExit(f"⛔ 讀不到 {vid} 的資料：{r.stderr.strip()[-200:]}")
     return json.loads(r.stdout)
 
 
@@ -97,7 +126,10 @@ def peek(vid):
 def take(name, vid, start, dur):
     meta = info(vid)
     lic = meta.get("license") or ""
-    if "creative commons" not in lic.lower():
+    gov = GOV.get(meta.get("channel_id"))
+    if gov:
+        print(f"  ⚠️ {gov['name']} 官方頻道：片中若夾帶新聞台或別人的畫面，那段不能用，剪完要抽格看")
+    elif "creative commons" not in lic.lower():
         raise SystemExit(
             f"⛔ {vid} 授權是「{lic or '標準 YouTube 授權'}」，不是創用 CC，不能用"
         )
@@ -149,10 +181,37 @@ def take(name, vid, start, dur):
         "start": start,
         "dur": dur,
     }
+    if gov:
+        credits[name].update(
+            source=gov["key"],
+            channel=gov["name"],
+            license=gov["license"],
+            license_short=gov["license"],
+            license_url=gov["license_url"],
+        )
+        lic = gov["license"]
     cpath.write_text(json.dumps(credits, ensure_ascii=False, indent=1))
     print(f"  ✅ {name}.mp4  {dur:.1f}s  {meta.get('channel')}｜{lic}")
 
 
+def gov(key, *q):
+    cid = next((c for c, g in GOV.items() if g["key"] == key), None)
+    if not cid:
+        raise SystemExit(f"⛔ 白名單只有：{[g['key'] for g in GOV.values()]}")
+    query = urllib.parse.quote(" ".join(q))
+    r = ytdlp(
+            "--flat-playlist",
+            "-I",
+            "1:30",
+            "--print",
+            "%(id)s|%(duration_string)s|%(title)s",
+            f"https://www.youtube.com/channel/{cid}/search?query={query}",
+        )
+    if r.returncode:
+        raise SystemExit(f"⛔ 搜尋失敗：{r.stderr.strip()[-200:]}")
+    print(r.stdout or "（沒有結果）")
+
+
 if __name__ == "__main__":
     cmd, *a = sys.argv[1:]
-    {"search": search, "peek": peek, "take": take}[cmd](*a)
+    {"search": search, "peek": peek, "take": take, "gov": gov}[cmd](*a)
