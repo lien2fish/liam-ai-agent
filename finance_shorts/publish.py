@@ -90,7 +90,8 @@ def credits(ep_dir, only=None):
             lic = c["license"]
             if c.get("license_url"):
                 PHOTO_LIC[lic] = c["license_url"]
-            line = (artist, lic, c["page"])
+            # 12-07：tw-07 照片網址太長破 5000 字——有 Commons curid 短網址就用短的（同一頁）
+            line = (artist, lic, c.get("page_short") or c["page"])
             bucket = photos
         else:
             # 12-05：欄位缺漏或授權認不得就擋——不能讓殘缺紀錄被當成 CC BY 3.0 列出
@@ -104,6 +105,7 @@ def credits(ep_dir, only=None):
                 continue
             # CC 影片的原標題可能自帶 #hashtag，抄進來會讓總數破 15 而全部失效
             title = re.sub(r"#(\w)", r"\1", c["title"])
+            channel = re.sub(r"#(\w)", r"\1", c["channel"])  # 12-07：頻道名也可能自帶 hashtag
             # 11-24：素材多的集數說明欄會破 5000 字——標題截到 20 字、網址用短網址，作者／授權／連結照列
             if len(title) > 20:
                 title = title[:20] + "…"
@@ -117,9 +119,9 @@ def credits(ep_dir, only=None):
                 lic = c["license_short"] + (
                     f"（{c['license_url']}）" if c.get("license_url") else ""
                 )
-                line = f"・{c['channel']}〈{title}〉／{lic}／{c['url']}"
+                line = f"・{channel}〈{title}〉／{lic}／{c['url']}"
             else:
-                line = f"・{c['channel']}〈{title}〉／CC BY 3.0／{url}"
+                line = f"・{channel}〈{title}〉／CC BY 3.0／{url}"
             bucket = videos
         if line not in bucket:
             bucket.append(line)

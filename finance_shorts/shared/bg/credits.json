@@ -228,7 +228,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Legislative_Yuan_(0212).JPG",
   "license": "Public domain",
   "license_url": "",
-  "artist": "Jiang"
+  "artist": "Jiang",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=3239560"
  },
  "tw_cpc_1": {
   "title": "File:Group of motorscooter riders waiting at CPC Lyudao Gas Station on 2 July 2005.jpg",
@@ -242,14 +243,16 @@
   "page": "https://commons.wikimedia.org/wiki/File:CPC_(Taiwan)_Chenggong_Road,_Tainan_Petrol_station_20230514_160357_(cropped).jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Anas1712"
+  "artist": "Anas1712",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=159841353"
  },
  "tw_cpc_5": {
   "title": "File:CPC HINO 700 Tank Rigid Truck Supplying Minsheng East Road Petrol Station 20160530b.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:CPC_HINO_700_Tank_Rigid_Truck_Supplying_Minsheng_East_Road_Petrol_Station_20160530b.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=49118093"
  },
  "tw_power": {
   "title": "File:TPC Taipei City Branch 2473-PD left side at Wei Yi Dental Clinic (46526142785).jpg",
@@ -312,7 +315,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Group_of_motorscooter_riders_waiting_outside_CPC_Lyudao_Gas_Station_on_2_July_2005.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "thinkcat"
+  "artist": "thinkcat",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=118341500"
  },
  "tw_cpc_3": {
   "title": "File:CPC (Taiwan) Chenggong Road, Tainan Petrol station 20230514 160357.jpg",
@@ -326,14 +330,16 @@
   "page": "https://commons.wikimedia.org/wiki/File:CPCCT_Guanyuan_Station_20140831.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "JianEn Yu"
+  "artist": "JianEn Yu",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=63896835"
  },
  "tw_cpc_7": {
   "title": "File:北竿加油站 - Beigan Gas Station - 2014.04 - panoramio.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E7%AB%BF%E5%8A%A0%E6%B2%B9%E7%AB%99_-_Beigan_Gas_Station_-_2014.04_-_panoramio.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "rheins"
+  "artist": "rheins",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=58060640"
  },
  "tw_cy": {
   "title": "File:Control Yuan Building 20070527.jpg",
@@ -718,14 +724,16 @@
   "page": "https://commons.wikimedia.org/wiki/File:ROC_Ministry_of_Finance_on_Aiguo_West_Road_20100731.jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=11054354"
  },
  "pf_mof_1": {
   "title": "File:ROC Ministry of Finance on Aiguo West Road 20110314.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:ROC_Ministry_of_Finance_on_Aiguo_West_Road_20110314.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "燈火闌珊處"
+  "artist": "燈火闌珊處",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=14693945"
  },
  "sx_c1_1": {
   "title": "File:Starlux Airlines Airbus A321neo B-58208 departing Taoyuan February 2026.jpg",
@@ -866,5 +874,219 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "artist": "DUNCAN KIRK from Coeur d'Alene, United States"
+ },
+ "op_jpg_2": {
+  "title": "File:Self service Gas station of Japan.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Self_service_Gas_station_of_Japan.JPG",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Corpse Reviver",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=11278350"
+ },
+ "op_jpg_3": {
+  "title": "File:Gas station, Tokyo (8125704088).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gas_station,_Tokyo_(8125704088).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "C.E. Kent",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=36717848"
+ },
+ "op_jpg_8": {
+  "title": "File:Self-service gas station of Idemitsu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Self-service_gas_station_of_Idemitsu.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Corpse Reviver",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=6902507"
+ },
+ "op_hmz_3": {
+  "title": "File:Strait of Hormuz (MODIS 2020-12-04).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=144938834"
+ },
+ "op_hmz_4": {
+  "title": "File:Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "MODIS Land Rapid Response Team, NASA GSFC"
+ },
+ "op_tkr_1": {
+  "title": "File:Oil tanker ship 'Alkinoos' (IMO 9792864) at the anchorage of the Port of Haifa, Israel - 2023-07-01 (DSC5705).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oil_tanker_ship_%27Alkinoos%27_(IMO_9792864)_at_the_anchorage_of_the_Port_of_Haifa,_Israel_-_2023-07-01_(DSC5705).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "DmitTrix",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=134721929"
+ },
+ "op_tkr_2": {
+  "title": "File:VIew of Oil Tanker in 1972, facing Stern.png",
+  "page": "https://commons.wikimedia.org/wiki/File:VIew_of_Oil_Tanker_in_1972,_facing_Stern.png",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Roger Vreeland",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=136380706"
+ },
+ "op_tkr_3": {
+  "title": "File:VIew of Oil Tanker in 1972, facing Bow.png",
+  "page": "https://commons.wikimedia.org/wiki/File:VIew_of_Oil_Tanker_in_1972,_facing_Bow.png",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Roger Vreeland",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=136380708"
+ },
+ "op_scoot_3": {
+  "title": "File:Scooters in Taipei street 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scooters_in_Taipei_street_02.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jim Epler",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=4226496"
+ },
+ "op_scoot_7": {
+  "title": "File:TW 台灣 Taiwan 台北 Taipei 遼寧街 Liaoning Street morning March 2024 R12S 121.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E9%81%BC%E5%AF%A7%E8%A1%97_Liaoning_Street_morning_March_2024_R12S_121.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "HONMI Kamoonia NLANI WO",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=146779112"
+ },
+ "op_scoot_11": {
+  "title": "File:TW 台灣 Taiwan 台北 Taipei 遼寧街 Liaoning Street shop Jexer Fitness and SPA n motorbike parking March 2024 R12S 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E9%81%BC%E5%AF%A7%E8%A1%97_Liaoning_Street_shop_Jexer_Fitness_and_SPA_n_motorbike_parking_March_2024_R12S_01.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Ounfs Robmmy 238",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=146493055"
+ },
+ "op_lpg_0": {
+  "title": "File:2009-07-05 Liquefied petroleum gas cylinders delivery at Taipei.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2009-07-05_Liquefied_petroleum_gas_cylinders_delivery_at_Taipei.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Yukiko Yamamoto",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=116212940"
+ },
+ "op_jpg_7": {
+  "title": "File:Gas truck around Ichigaya.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gas_truck_around_Ichigaya.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Syced",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=158850174"
+ },
+ "tw_pres_cover": {
+  "title": "總統府公布〈115年度中央政府總預算追加預算案審查報告（修正本）〉（2026-11-27）",
+  "page": "https://www.president.gov.tw/Page/294/50460",
+  "license": "政府公文（著作權法第 9 條不得為著作權之標的）",
+  "license_url": "",
+  "artist": "總統府／立法院"
+ },
+ "tw_pres_bubu": {
+  "title": "總統府公布〈115年度中央政府總預算追加預算案審查報告（修正本）〉（2026-11-27）",
+  "page": "https://www.president.gov.tw/Page/294/50460",
+  "license": "政府公文（著作權法第 9 條不得為著作權之標的）",
+  "license_url": "",
+  "artist": "總統府／立法院"
+ },
+ "tw_pres_cpc": {
+  "title": "總統府公布〈115年度中央政府總預算追加預算案審查報告（修正本）〉（2026-11-27）",
+  "page": "https://www.president.gov.tw/Page/294/50460",
+  "license": "政府公文（著作權法第 9 條不得為著作權之標的）",
+  "license_url": "",
+  "artist": "總統府／立法院"
+ },
+ "op_cpcg_0": {
+  "title": "File:Kaohsiung Branch of CPC Corporation, Taiwan 20140508.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Branch_of_CPC_Corporation,_Taiwan_20140508.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=32768124"
+ },
+ "op_cpcg_5": {
+  "title": "File:CPC Building 20180314.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CPC_Building_20180314.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "六都春秋編輯室",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=115840825"
+ },
+ "op_cpcg_6": {
+  "title": "File:Bellavita and CPC Building 20200919.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bellavita_and_CPC_Building_20200919.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jirka Matousek",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=103858266"
+ },
+ "op_cpcg_7": {
+  "title": "File:CPC Head Office Building 20100808a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CPC_Head_Office_Building_20100808a.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=32965620"
+ },
+ "op_twps_0": {
+  "title": "File:Taiwan Sugar Chengkungling Petrol Station 20131012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Sugar_Chengkungling_Petrol_Station_20131012.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=29883846"
+ },
+ "op_twps_6": {
+  "title": "File:Wenxin Road Station, Formosa Petroleum Station (53657194363).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wenxin_Road_Station,_Formosa_Petroleum_Station_(53657194363).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Chaplain iMonk",
+  "page_short": "https://commons.wikimedia.org/w/index.php?curid=157654525"
+ },
+ "tw_pres_lpg": {
+  "title": "總統府公布〈115年度中央政府總預算追加預算案審查報告（修正本）〉（2026-11-27）",
+  "page": "https://www.president.gov.tw/Page/294/50460",
+  "license": "政府公文（著作權法第 9 條不得為著作權之標的）",
+  "license_url": "",
+  "artist": "總統府／立法院"
+ },
+ "tw_pres_debt": {
+  "title": "總統府公布〈115年度中央政府總預算追加預算案審查報告（修正本）〉（2026-11-27）",
+  "page": "https://www.president.gov.tw/Page/294/50460",
+  "license": "政府公文（著作權法第 9 條不得為著作權之標的）",
+  "license_url": "",
+  "artist": "總統府／立法院"
+ },
+ "tw_ey_cover": {
+  "title": "行政院主計總處「115年度中央政府總預算追加預算案」簡報（行政院第4019次會議，2026-09-03）",
+  "page": "https://www.ey.gov.tw/File/ABB1CE53EBE639A2?A=C",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "tw_ey_orig": {
+  "title": "行政院主計總處「115年度中央政府總預算追加預算案」簡報（行政院第4019次會議，2026-09-03）",
+  "page": "https://www.ey.gov.tw/File/ABB1CE53EBE639A2?A=C",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "tw_ey_dept": {
+  "title": "行政院主計總處「115年度中央政府總預算追加預算案」簡報（行政院第4019次會議，2026-09-03）",
+  "page": "https://www.ey.gov.tw/File/ABB1CE53EBE639A2?A=C",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "tw_ey_debt": {
+  "title": "行政院主計總處「115年度中央政府總預算追加預算案」簡報（行政院第4019次會議，2026-09-03）",
+  "page": "https://www.ey.gov.tw/File/ABB1CE53EBE639A2?A=C",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
  }
 }

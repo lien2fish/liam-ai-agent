@@ -31387,6 +31387,1609 @@
      }
     }
    ]
+  },
+  "tw-07": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "油價連 12 週不漲，中油要拿 3,353 億：這筆錢誰付？",
+   "caption": "資料：台灣中油新聞稿、公開資訊觀測站、行政院、主計總處、總統府公布之追加預算審查報告、內政部、日本首相官邸與資源エネルギー庁",
+   "note": "資訊整理，非投資建議｜負債比、每人金額為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_jx_00",
+    "broll/tw_jx_09",
+    "broll/tw_jx_29",
+    "broll/tw_jx_30",
+    "broll/tw_jx_31",
+    "broll/tw_jx_32",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/tw_tpe_00",
+    "broll/tw_tpe_11",
+    "broll/tw_tpe_13",
+    "broll/tw_tpe_14",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_02",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_air_22",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "op_gas": [
+     "bg/tw_cpc_0",
+     "bg/tw_cpc_2",
+     "bg/tw_cpc_6",
+     "bg/tw_cpc_7",
+     "broll/tw_gas_01",
+     "broll/tw_gas_02",
+     "bg/op_twps_0",
+     "bg/op_twps_6",
+     "broll/op_self_00",
+     "broll/op_self_01",
+     "broll/op_self_02",
+     "broll/op_self_03"
+    ],
+    "op_cpc": [
+     "broll/op_cship_00",
+     "broll/op_cship_02",
+     "broll/op_cship_03",
+     "broll/op_kship_00",
+     "broll/op_kship_02",
+     "broll/op_kship_03",
+     "broll/op_barge_00",
+     "broll/op_barge_01",
+     "broll/op_barge_02",
+     "broll/op_lng_00",
+     "broll/op_lng_01",
+     "broll/op_lng_02",
+     "broll/op_lng_03",
+     "broll/op_lng_04",
+     "bg/tw_pres_cpc",
+     "bg/op_cpcg_0",
+     "bg/op_cpcg_5",
+     "bg/op_cpcg_6",
+     "bg/op_cpcg_7",
+     "broll/op_crude_00",
+     "broll/op_crude_01",
+     "broll/op_crude_02",
+     "broll/op_crude_03",
+     "broll/op_crude_04",
+     "broll/op_yongan_00",
+     "broll/op_yongan_01",
+     "broll/op_yongan_02",
+     "broll/op_yongan_04"
+    ],
+    "op_tkr": [
+     "bg/op_tkr_1",
+     "bg/op_tkr_2",
+     "bg/op_tkr_3",
+     "broll/op_cship_01",
+     "broll/op_kship_01"
+    ],
+    "op_hmz": [
+     "bg/op_hmz_3",
+     "bg/op_hmz_4"
+    ],
+    "op_gov": [
+     "bg/tw_ly",
+     "bg/tw_ey_cpc",
+     "bg/tw_ey_oil",
+     "bg/tw_ey_total",
+     "bg/tw_ey_plan",
+     "bg/pf_mof_0",
+     "bg/pf_mof_1",
+     "bg/tw_pres_cover",
+     "bg/tw_pres_bubu",
+     "bg/tw_ey_6parts",
+     "bg/tw_pres_debt",
+     "bg/tw_ey_cover",
+     "bg/tw_ey_orig",
+     "bg/tw_ey_dept",
+     "bg/tw_ey_debt"
+    ],
+    "op_jp": [
+     "bg/op_jpg_2",
+     "bg/op_jpg_3",
+     "bg/op_jpg_7",
+     "bg/op_jpg_8",
+     "broll/op_jpump_00",
+     "broll/op_jpump_01",
+     "broll/op_jpump_02",
+     "broll/op_jpump_03",
+     "broll/jp_street1",
+     "broll/jp_street2"
+    ],
+    "op_trk": [
+     "bg/tw_cpc_5",
+     "bg/op_lpg_0",
+     "broll/tw_hwy_00"
+    ],
+    "op_scoot": [
+     "bg/op_scoot_3",
+     "bg/op_scoot_7",
+     "bg/op_scoot_11",
+     "broll/op_tpe_00",
+     "broll/op_tpe_01",
+     "broll/op_tpe_02",
+     "broll/op_tpe_03",
+     "broll/op_tpen_00",
+     "broll/op_tpen_01",
+     "broll/op_dusk_00",
+     "broll/op_dusk_01",
+     "broll/op_dusk_02",
+     "broll/op_daan_00",
+     "broll/op_daan_01",
+     "broll/op_tl_00",
+     "broll/op_tl_01",
+     "broll/op_tl_02"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "12 月 7 日這一週加油，92 無鉛一公升 31.2 元。",
+     "say": "十二月七號這一週加油，九二無牽，一公升三十一點二元。",
+     "facts": [
+      "OP01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "12/7–12/13 中油公告",
+      "big": "92 無鉛 31.2 元",
+      "note": "95 無鉛 32.7｜98 無鉛 34.7｜超級柴油 29.9｜台灣中油新聞稿"
+     },
+     "dim": true,
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "這個價格，從 9 月 21 日開始，已經連續 12 週沒有動。",
+     "say": "這個價格，從九月二十一號開始，已經十二週，都沒有動。",
+     "facts": [
+      "OP01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是國際油價沒有停。這一週，每加一公升汽油，政府跟中油合計幫你吸收 6.3 元。",
+     "say": "可是國季油價沒有停。這一週，每加一公升汽油，政府跟中油，合計幫你吸收六點三元。",
+     "facts": [
+      "OP02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "每公升汽油被吸收",
+      "big": "6.3 元",
+      "note": "貨物稅減徵 3.7 元＋中油 2.6 元｜12/7–12/13"
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "從 2 月 28 日到 12 月 6 日，中油光是汽油、柴油，就吸收了大約 370.7 億元。",
+     "say": "從二月二十八號，到十二月六號，中油光是汽油、柴油，就吸收了大約三百七十點七億元。",
+     "facts": [
+      "OP03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2/28–12/6 中油吸收汽柴油價差",
+      "big": "約 370.7 億元",
+      "note": "台灣中油新聞稿（12/5）"
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 20 日，立法院三讀通過追加預算，裡面編了補助中油 1,014 億元、增資中油 2,338 億元。",
+     "say": "十一月二十號，立法院三讀通過追加預算，裡面編了，補助中油一千零一十四億元、增加中油資本，兩千三百三十八億元。",
+     "facts": [
+      "OP14",
+      "OP15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "兩筆加起來，大約 3,353 億元。",
+     "say": "兩筆加起來，大約三千三百五十三億元。",
+     "facts": [
+      "OP14"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "撥補＋增資中油",
+      "big": "約 3,353 億元",
+      "note": "撥補 1,014.31 億＋增資 2,338.34 億｜本頻道相加"
+     },
+     "dim": true,
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "把這兩筆預算，用全台灣人口平均換算，每人大約 1.4 萬元。",
+     "say": "把這兩筆預算，用全台灣人口平均換算，每人，大約一點四萬元。",
+     "facts": [
+      "OP18"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：預算規模換算",
+      "big": "每人約 1.4 萬元",
+      "note": "3,352.65 億 ÷ 2,320.4 萬人（內政部 10 月底人口）｜不是每人實際負擔"
+     },
+     "dim": true,
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "油價沒漲，錢卻沒有消失。這筆錢，最後是誰在付？",
+     "say": "油價沒漲，錢卻沒有消失。這筆錢，最後是誰在付？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：油價怎麼被壓住、中油的帳、這筆錢從哪裡來。",
+     "say": "這一集看三件事：油價怎麼被壓住、中油的帳、這筆錢，是從哪來。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "一",
+        "what": "油價怎麼被壓住"
+       },
+       {
+        "date": "二",
+        "what": "中油的帳"
+       },
+       {
+        "date": "三",
+        "what": "這筆錢從哪裡來"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_cpc",
+     "card_at": [
+      1.6,
+      2.8,
+      3.6
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先說清楚：這一集只整理中油公告、政府文件和財報，不評政黨，也不預測油價。",
+     "say": "先說清楚：這一集，只整理中油公告、政府文件，和財報，不評政黨，也不預測油價。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看第一件事：油價怎麼被壓住。",
+     "say": "先看第一件事：油價，怎麼被壓住。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "中油每週看國際油價指標的週平均，算出下週該漲還是該跌。",
+     "say": "中油每週，看國季油價指標的週平均，算出下週，該漲還是該跌。",
+     "facts": [
+      "OP07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_tkr"
+    },
+    {
+     "speaker": "narr",
+     "text": "算出來之後，還有兩道關卡。",
+     "say": "算出來之後，還有兩道關卡。",
+     "facts": [
+      "OP21",
+      "OP06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一道叫「亞鄰最低價」：為了讓價格低於日本、韓國、香港、新加坡，中油自己吸收一部分。",
+     "say": "第一道，叫做亞林最低價：為了讓價格，低於日本、韓國、香港、新加坡，中油自己吸收一部分。",
+     "facts": [
+      "OP21"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "亞鄰最低價",
+      "big": "低於日、韓、港、星",
+      "note": "為維持價格低於亞洲鄰近國家，由中油吸收｜台灣中油新聞稿"
+     },
+     "dim": true,
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二道是這次戰事啟動的「專案平穩機制」：政府定一個比例，讓中油把剩下的漲幅再吸收一部分。",
+     "say": "第二道，是這次戰事啟動的專案平穩機制：政府定一個比例，讓中油，把剩下的漲幅，再吸收一部分。",
+     "facts": [
+      "OP06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "另外，政府也減了汽油、柴油的貨物稅，等於政府自己少收一點稅。",
+     "say": "另外，政府也減了汽油、柴油的貨物稅，等於政府自己，少收一點稅。",
+     "facts": [
+      "OP02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "中油說，2 月 28 日，中東爆發美伊戰爭。",
+     "say": "台灣中油說，二月二十八號，中東，爆發美伊戰爭。",
+     "facts": [
+      "OP04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_hmz"
+    },
+    {
+     "speaker": "narr",
+     "text": "開戰前，2 月 23 日起那一週，92 無鉛一公升 27.2 元。",
+     "say": "開戰前，二月二十三號起那一週，九二無牽，一公升二十七點二元。",
+     "facts": [
+      "OP04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "開戰前 2/23 起那週",
+      "big": "92 無鉛 27.2 元",
+      "note": "台灣中油新聞稿"
+     },
+     "dim": true,
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "3 月 9 日起那一週，照公式汽油每公升原本應漲 5.4 元，最後整體只漲大約 5%，92 無鉛到 28.9 元。",
+     "say": "三月九號起那一週，按公式，汽油每公升，原本應該漲五點四元，最後整體，只漲大約百分之五，九二無牽，到二十八點九元。",
+     "facts": [
+      "OP24"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來，國際油價急遽上漲。",
+     "say": "接下來，國季油價，急遽上漲。",
+     "facts": [
+      "OP05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_tkr"
+    },
+    {
+     "speaker": "narr",
+     "text": "3 月 23 日起那一週，照公式，汽油一公升原本應該漲 15 元。",
+     "say": "三月二十三號起那一週，照公式，汽油一公升，原本應該漲十五元。",
+     "facts": [
+      "OP06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "3/23 起那週 汽油照公式應漲",
+      "big": "15.0 元",
+      "note": "實際只漲 1.8 元｜台灣中油新聞稿"
+     },
+     "dim": true,
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "中油先照亞鄰最低價吸收 7.9 元；剩下的漲幅，吸收比例從六成拉高到七成五，再吸收 5.3 元。",
+     "say": "中油先照亞林最低價，吸收七點九元；剩下的漲幅，吸收比例，從六成拉高到七成五，再吸收五點三元。",
+     "facts": [
+      "OP06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "加起來吸收 13.2 元，最後只漲 1.8 元，92 無鉛變成 30.7 元。",
+     "say": "加起來吸收十三點二元，最後只漲一點八元，九二無牽，變成三十點七元。",
+     "facts": [
+      "OP06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "9 月 14 日起，汽油又漲 0.7 元，92 無鉛到 31.2 元。到 12 月 7 日為止，這是最近一次調漲。",
+     "say": "九月十四號起，汽油又漲零點七元，九二無牽，到三十一點二元。到十二月七號為止，這是最近一次調漲。",
+     "facts": [
+      "OP07",
+      "OP00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "9 月 14 到 18 日，國際油價指標週平均升到每桶 125.76 美元；9 月 21 日起，汽油每公升合計吸收 13 元，價格不變。",
+     "say": "九月十四到十八號，國季油價指標週平均，升到每桶一百二十五點七六美元；九月二十一號起，汽油每公升，合計吸收十三元，價格不變。",
+     "facts": [
+      "OP08",
+      "OP06",
+      "OP02"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "汽油每公升合計吸收（政府減徵＋中油）",
+      "bars": [
+       {
+        "label": "9/21 起",
+        "v": 13.0,
+        "show": "13.0 元"
+       },
+       {
+        "label": "11/2 起",
+        "v": 11.6,
+        "show": "11.6 元"
+       },
+       {
+        "label": "12/7 起",
+        "v": 6.3,
+        "show": "6.3 元"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_tkr"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 12 月 7 日這週，吸收降到 6.3 元，但價格一樣不動。",
+     "say": "到十二月七號這週，吸收降到六點三元，但價格，一樣不動。",
+     "facts": [
+      "OP02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "柴油這週也吸收 6.1 元，超級柴油的牌價一樣維持不變。",
+     "say": "柴油這週，也吸收六點一元，超級柴油的牌價，一樣維持不變。",
+     "facts": [
+      "OP02",
+      "OP01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_trk"
+    },
+    {
+     "speaker": "narr",
+     "text": "算一下：從開戰前的 27.2 元到現在 31.2 元，92 無鉛漲了 4 元，大約 15%。",
+     "say": "算一下：從開戰前的二十七點二元，到現在三十一點二元，九二無牽，漲了四元，大約百分之十五。",
+     "facts": [
+      "OPCALC"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：92 無鉛 開戰前→現在",
+      "big": "+4.0 元（約 15%）",
+      "note": "27.2 元 → 31.2 元｜台灣中油新聞稿"
+     },
+     "dim": true,
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "中油 11 月 17 日舉例估算：如果沒有這些穩價措施，一台車每月加 100 公升，",
+     "say": "中油十一月十七號舉例估算：如果沒有這些穩價措施，一台車，每個月加一百公升，",
+     "facts": [
+      "OP09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "油錢可能從 2,890 元變成 4,540 元，多 1,650 元。",
+     "say": "油錢，可能從兩千八百九十元，變成四千五百四十元，多一千六百五十元。",
+     "facts": [
+      "OP09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "中油估算：每月加 100 公升，可能多",
+      "big": "1,650 元",
+      "note": "2,890 元 → 4,540 元｜台灣中油新聞稿（11/17）"
+     },
+     "dim": true,
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "桶裝瓦斯也一樣：四口之家每月用 1.5 桶，中油估算如果不吸收，每月多 818 元。",
+     "say": "桶裝瓦斯也一樣：四口之家，每個月用一點五桶，中油估算，如果不吸收，每個月多八百一十八元。",
+     "facts": [
+      "OP09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_trk"
+    },
+    {
+     "speaker": "narr",
+     "text": "夜市攤商一個月用 3 到 30 桶，中油估算每月會多 1,635 元到 16,350 元。",
+     "say": "夜市的店家，一個月用三到三十桶，中油估算，每個月會多一千六百三十五元，到一萬六千三百五十元。",
+     "facts": [
+      "OP09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "中油估算：夜市攤商若不吸收，每月多",
+      "big": "1,635～16,350 元",
+      "note": "每月 3～30 桶桶裝瓦斯｜台灣中油新聞稿（11/17）"
+     },
+     "dim": true,
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果你這週加 40 公升，照每公升合計吸收 6.3 元算，就是 252 元。",
+     "say": "如果你這週加四十公升，照每公升合計吸收六點三元算，就是兩百五十二元。",
+     "facts": [
+      "OPCALC"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：這週加 40 公升",
+      "big": "被吸收約 252 元",
+      "note": "40 公升 × 6.3 元（12/7–12/13）"
+     },
+     "dim": true,
+     "pool": "op_gas"
+    },
+    {
+     "speaker": "narr",
+     "text": "對開車、騎車的人，這是實實在在的錢。那這個差額，由誰承擔？",
+     "say": "對開車、騎車的人，這是實實在在的錢。那這個差額，由誰承擔？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看第二件事：中油的帳。",
+     "say": "接著看第二件事：中油的帳。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "中油的財報，在公開資訊觀測站查得到。",
+     "say": "中油的財報，在公開資訊觀測站，查得到。",
+     "facts": [
+      "OP10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年底，中油還沒彌補的虧損，大約 836 億元。",
+     "say": "二零二五年底，中油還沒迷補的虧損，大約八百三十六億元。",
+     "facts": [
+      "OP10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "中油 2025 年底 待彌補虧損",
+      "big": "約 836 億元",
+      "note": "公開資訊觀測站 財務報告"
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 2026 年 6 月底，中油的負債是 1 兆 1,462 億元。",
+     "say": "到二零二六年六月底，中油的負債，是一兆一千四百六十二億元。",
+     "facts": [
+      "OP10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "資產是 1 兆 2,445 億元。算下來，負債比大約 92%。",
+     "say": "資產是一兆兩千四百四十五億元。算下來，負債比，大約百分之九十二。",
+     "facts": [
+      "OP10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：中油負債比（6 月底）",
+      "big": "約 92%",
+      "note": "負債 1 兆 1,462 億 ÷ 資產 1 兆 2,445 億｜2026/6/30 財報"
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "意思是：截至 6 月底，中油每 100 元的資產，大約對應 92 元的負債。",
+     "say": "意思是：截至六月底，中油每一百元的資產，大約對應九十二元的負債。",
+     "facts": [
+      "OP10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "而中油的股本，是 1,301 億元。",
+     "say": "而中油的股本，是一千三百零一億元。",
+     "facts": [
+      "OP10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "你可能會問：上半年的財報，中油不是還賺了 119 億元嗎？",
+     "say": "你可能會問：上半年的財報，中油不是還賺了，一百一十九億元嗎？",
+     "facts": [
+      "OP11"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "中油 2026 上半年 帳面稅後淨利",
+      "big": "119.2 億元",
+      "note": "公開資訊觀測站 財務報告"
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "帳面上是賺的。但到 9 月 13 日，中油已經累計吸收約 198.5 億元。",
+     "say": "帳面上是賺的。但到九月十三號，中油已經累計吸收，約一百九十八點五億元。",
+     "facts": [
+      "OP07",
+      "OPCALC"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "9 月 14 日到 12 月 6 日，相減下來，又多吸收大約 172 億元。",
+     "say": "九月十四號，到十二月六號，相減下來，又多吸收，大約一百七十二億元。",
+     "facts": [
+      "OPCALC"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "中油吸收汽柴油價差（2/28 起累計）",
+      "bars": [
+       {
+        "label": "到 3/22",
+        "v": 34.26,
+        "show": "34.26 億"
+       },
+       {
+        "label": "到 9/13",
+        "v": 198.5,
+        "show": "198.5 億"
+       },
+       {
+        "label": "到 12/6",
+        "v": 370.7,
+        "show": "370.7 億"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "而且，除了汽油、柴油，中油的天然氣價格，也配合凍漲、緩漲。",
+     "say": "而且，除了汽油、柴油，中油的天然氣價格，也配合凍漲、緩漲。",
+     "facts": [
+      "OP13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "中油自己說，成立 80 年，只在民國 92 年辦過一次現金增資，金額 1 億元。",
+     "say": "中油自己說，成立八十年，只在民國九十二年，辦過一次現金增資，金額一億元。",
+     "facts": [
+      "OP12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "十項天然氣建設，總經費 4,845 億元；行政院 11 月 19 日說，中油自有資金用完，過去只能靠舉債來做。",
+     "say": "十項天然氣建設，總經費四千八百四十五億元；行政院十一月十九號說，中油自己的錢用完，過去只能靠舉債來做。",
+     "facts": [
+      "OP17"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "十項天然氣建設總經費",
+      "big": "4,845 億元",
+      "note": "行政院（11/19）：中油自有資金殆盡，過去只能舉債辦理"
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "最後看第三件事：這筆錢，從哪裡來。",
+     "say": "最後看第三件事：這筆錢，是從哪來。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "9 月 3 日，行政院通過追加預算案 6,076 億元，裡面有兩筆跟中油直接有關。",
+     "say": "九月三號，行政院通過追加預算案，六千零七十六億元，裡面有兩筆，跟中油直接有關。",
+     "facts": [
+      "OP13",
+      "OP14"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "115 年度追加預算",
+      "big": "6,076 億元",
+      "note": "行政院 9/3 通過｜立法院 11/20 三讀照列"
+     },
+     "dim": true,
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一筆，撥補 1,014 億元：天然氣 592 億、汽柴油 423 億，補中油應漲沒漲的價差。",
+     "say": "第一筆，撥捕一千零一十四億元：天然氣五百九十二億、汽柴油四百二十三億，補中油，應漲沒漲的價差。",
+     "facts": [
+      "OP28"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "撥補中油 1,014 億元怎麼分",
+      "bars": [
+       {
+        "label": "天然氣",
+        "v": 591.56,
+        "show": "591.56 億"
+       },
+       {
+        "label": "汽柴油",
+        "v": 422.75,
+        "show": "422.75 億"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "這筆算的是 3 到 7 月的實際金額，加上 8 到 12 月的預估。",
+     "say": "這筆算的是，三到七月的實際金額，加上八到十二月的預估。",
+     "facts": [
+      "OP28"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二筆，增資 2,338 億元：政府投入資本，支持十項天然氣供應建設。",
+     "say": "第二筆，增資兩千三百三十八億元：政府投入資本，支持十項天然氣供應建設。",
+     "facts": [
+      "OP14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "行政院的說法是：撥補，是補過去因政策目標產生的虧損；增資，是讓公司未來能健全運作。",
+     "say": "行政院的說法是：撥捕，是補過去因政策目標產生的虧損；增資，是讓公司未來，能健全運作。",
+     "facts": [
+      "OP22"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "十項建設，包括台中液化天然氣廠第三期、洲際液化天然氣接收站。",
+     "say": "十項建設，包括台中液化天然氣廠第三期、洲際液化天然氣接收站。",
+     "facts": [
+      "OP14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "增資裡，截至 2026 年底要用的約 1,830 億元；2027 年起要用的約 508 億元，也一起編進今年。",
+     "say": "增加的資本當中，截至二零二六年底要用的，約一千八百三十億元；二零二七年起要用的，約五百零八億元，也一起編進今年。",
+     "facts": [
+      "OP25"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "增資 2,338 億元怎麼分",
+      "bars": [
+       {
+        "label": "截至 2026 年底要用",
+        "v": 1830.27,
+        "show": "1,830 億"
+       },
+       {
+        "label": "2027 年起要用",
+        "v": 508.07,
+        "show": "508 億"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "立法院預算中心認為，這 508 億屬於提前編列；中油的說法是，資金需求迫切。",
+     "say": "立法院預算中心認為，這五百零八億，算是提前編列；中油的說法是，需要錢很急。",
+     "facts": [
+      "OP25"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "這兩筆錢，都由中央政府的追加預算編列。",
+     "say": "這兩筆錢，都由中央政府的追加預算編列。",
+     "facts": [
+      "OP13",
+      "OP14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "而中央政府預算的財源，包括稅收，也包括借錢。",
+     "say": "而中央政府預算的財源，包括稅收，也包括借錢。",
+     "facts": [
+      "OP16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "追加之後，今年中央政府編列舉債 2,085 億元，沒有超過原本預算案列的 2,992 億元。",
+     "say": "追加之後，今年中央政府編列舉債，兩千零八十五億元，沒有超過原本預算案列的，兩千九百九十二億元。",
+     "facts": [
+      "OP16"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "今年中央政府舉債（含追加）",
+      "big": "2,085 億元",
+      "note": "未超過原預算案所列 2,992 億元｜主計總處"
+     },
+     "dim": true,
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "照人口換算，這兩筆預算每人大約 1.4 萬元；這是預算規模，不是每個人的帳單。",
+     "say": "照人口換算，這兩筆預算，每人，大約一點四萬元；這是預算的總數，不是每個人的帳單。",
+     "facts": [
+      "OP18"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "11 月 20 日，立法院三讀，這兩筆都照列，一毛沒刪。",
+     "say": "十一月二十號，立法院三讀，這兩筆都照列，一毛都沒減。",
+     "facts": [
+      "OP15",
+      "OP14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "立法院也通過一項主決議：要求政府在 2028 年 1 月底前凍漲油電價，油價不高於 2026 年油價。",
+     "say": "立法院，也通過一項主絕議：要求政府，在二零二八年一月底前，凍漲油電價，油價，不高於二零二六年油價。",
+     "facts": [
+      "OP15"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "立法院主決議（11/20）：要求凍漲到",
+      "big": "2028 年 1 月底",
+      "note": "油價不高於 2026 年油價｜總統府公布審查報告"
+     },
+     "dim": true,
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "電價方面，住宅每月 500 度、小商家每月 1,500 度以下的民生用電，也在要求凍漲的範圍。",
+     "say": "電價方面，住宅每個月五百度、小商家每個月一千五百度以下的民生用電，也在要求凍漲的範圍。",
+     "facts": [
+      "OP26"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一份預算裡，補助中油、台電，加上補助業者凍漲家用桶裝瓦斯，合計 1,809 億元。",
+     "say": "同一份預算裡，補助中油、台電，加上補助業者凍漲家用桶裝瓦斯，合計一千八百零九億元。",
+     "facts": [
+      "OP26"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來，就看政府怎麼執行這項主決議。",
+     "say": "接下來，就看政府，怎麼執行這項主絕議。",
+     "facts": [
+      "OP15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "其他國家怎麼做？我們看日本。",
+     "say": "其他國家怎麼做？我們看日本。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_jp"
+    },
+    {
+     "speaker": "narr",
+     "text": "3 月 11 日，日本首相說，汽油可能超過一公升 200 日圓。",
+     "say": "三月十一號，日本首相說，汽油，可能超過一公升兩百日圓。",
+     "facts": [
+      "OP27"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_jp"
+    },
+    {
+     "speaker": "narr",
+     "text": "3 月 19 日出貨起，日本預估的汽油全國平均價格，超過 170 日圓的部分，全額補助。",
+     "say": "三月十九號出貨起，日本預估的汽油全國平均價格，超過一百七十日圓的部分，全額補助。",
+     "facts": [
+      "OP19"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本 3/19 出貨起 汽油補助線",
+      "big": "170 日圓",
+      "note": "超過的部分全額補助｜依預估全國平均價格計算"
+     },
+     "dim": true,
+     "pool": "op_jp"
+    },
+    {
+     "speaker": "narr",
+     "text": "但日本官方寫得很清楚：這是緩和急漲的措施。",
+     "say": "但日本官方，寫得很清楚：這是緩和急漲的措施。",
+     "facts": [
+      "OP20"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_jp"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以從 12 月起，日本視原油走勢，原則上每個月把補助的基準價調高 5 日圓，一路調到明年春天。",
+     "say": "所以從十二月起，日本視原油走勢，原則上，每個月把補助的基準價，調高五日圓，一路調到明年春天。",
+     "facts": [
+      "OP20"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_jp"
+    },
+    {
+     "speaker": "narr",
+     "text": "12 月 3 日 172 日圓、10 日 174 日圓、17 日 175 日圓。",
+     "say": "十二月三號，一百七十二日圓；十號，一百七十四日圓；十七號，一百七十五日圓。",
+     "facts": [
+      "OP20"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "日本汽油補助基準價",
+      "items": [
+       {
+        "date": "12/3",
+        "what": "172 日圓"
+       },
+       {
+        "date": "12/10",
+        "what": "174 日圓"
+       },
+       {
+        "date": "12/17",
+        "what": "175 日圓"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_jp"
+    },
+    {
+     "speaker": "narr",
+     "text": "在其他條件不變下，基準價提高，每公升的補助就會減少。",
+     "say": "在其他條件不變下，基準價提高，每公升的補助，就會減少。",
+     "facts": [
+      "OP20"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_jp"
+    },
+    {
+     "speaker": "narr",
+     "text": "台灣走的是另一條路：價格先凍住，中油先吸收，再由追加預算撥補一部分。",
+     "say": "台灣走的是另一條路：價格先凍住，中油先吸收，再由追加預算，撥捕一部分。",
+     "facts": [
+      "OP14",
+      "OP28"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到開頭的問題：油價沒漲，這筆錢是誰付？",
+     "say": "回到開頭的問題：油價沒漲，這筆錢，是誰付？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "加油時，你確實少付了；但撥補中油的錢，從中央政府預算出，而預算的財源，包括稅收和舉債。",
+     "say": "加油時，你確實少付了；但撥捕中油的錢，從中央政府預算出，而預算的財源，包括稅收，和舉債。",
+     "facts": [
+      "OP13",
+      "OP16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "中油的說法是：吸收油氣上漲成本，是在替全民擋下通膨。",
+     "say": "中油的說法是：吸收油氣上漲成本，是在替全民，把通膨攔下來。",
+     "facts": [
+      "OP23"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_trk"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法是：凍漲不是免費的。少收的貨物稅、中油吸收的價差，有一部分要靠追加預算撥補。",
+     "say": "我們的看法是：凍漲不是不用錢的。少收的貨物稅、中油吸收的價差，有一部分，要靠追加預算撥捕。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一段時間加同樣的油，用得多的人直接省得比較多；不開車的人，可能透過運費間接受益，也一起分擔預算。",
+     "say": "同一段時間加同樣的油，用得多的人，直接省得比較多；不開車的人，可能透過運費，間接受益，也一起分擔預算。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "評估這種政策，可以一起看：誰受益、花多少、補多久、誰來負擔。",
+     "say": "評估這種政策，可以一起看：誰受益、花多少、補多久、誰來負擔。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "評估油價凍漲可以一起看",
+      "items": [
+       {
+        "date": "一",
+        "what": "誰受益"
+       },
+       {
+        "date": "二",
+        "what": "花多少"
+       },
+       {
+        "date": "三",
+        "what": "補多久"
+       },
+       {
+        "date": "四",
+        "what": "誰來負擔"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_gov",
+     "card_at": [
+      2.4,
+      3.0,
+      3.6,
+      4.2
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集的總結：一，油價連 12 週不動，這週每公升汽油被吸收 6.3 元；二，6 月底中油負債比大約 92%，過去十項天然氣建設靠借錢在做；三，撥補加增資大約 3,353 億元，由中央政府追加預算編列。",
+     "say": "這一集的總結：一，油價十二週都沒動，這週每公升汽油，被吸收六點三元；二，六月底，中油負債比，大約百分之九十二，過去十項天然氣建設，靠借錢在做；三，撥捕加增資，大約三千三百五十三億元，由中央政府追加預算編列。",
+     "facts": [
+      "OP01",
+      "OP02",
+      "OP10",
+      "OP17",
+      "OP14",
+      "OP13"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "一",
+        "what": "油價連 12 週不動\n這週每公升汽油被吸收 6.3 元"
+       },
+       {
+        "date": "二",
+        "what": "6 月底中油負債比約 92%\n過去十項天然氣建設靠借錢"
+       },
+       {
+        "date": "三",
+        "what": "撥補＋增資約 3,353 億\n由中央政府追加預算編列"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "op_cpc",
+     "card_at": [
+      1.8,
+      9.0,
+      17.5
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來要看三件事：中油每週公告的吸收金額、中油下一季財報，還有政府怎麼執行凍漲到 2028 年 1 月的主決議。",
+     "say": "接下來要看三件事：中油每週公告的吸收金額、中油下一季財報，還有政府，怎麼執行凍漲到二零二八年一月的主絕議。",
+     "facts": [
+      "OP15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 7 日。",
+     "say": "內容整理到，二零二六年，十二月七號。",
+     "facts": [
+      "OP00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_cpc"
+    },
+    {
+     "speaker": "narr",
+     "text": "你覺得評估油價凍漲，最該看哪一件：誰受益、花多少、補多久，還是誰來負擔？留言告訴我們。",
+     "say": "你覺得評估油價凍漲，最該看哪一件：誰受益、花多少、補多久，還是誰來負擔？留言告訴我們。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "op_scoot"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
