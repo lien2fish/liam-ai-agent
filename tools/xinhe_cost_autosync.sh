@@ -19,7 +19,8 @@ fail() {
   exit 1
 }
 
-NOW="$(shasum -a 256 "$SRC" 2>/dev/null | cut -d' ' -f1)" || fail "讀不到商品主檔"
+LOG_CSV="$(dirname "$SRC")/進價紀錄.csv"
+NOW="$(cat "$SRC" "$LOG_CSV" 2>/dev/null | shasum -a 256 | cut -d' ' -f1)" || fail "讀不到商品主檔"
 [ -n "$NOW" ] || fail "讀不到商品主檔"
 [ "$NOW" = "$(cat "$STATE" 2>/dev/null)" ] && exit 0
 
