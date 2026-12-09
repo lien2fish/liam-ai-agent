@@ -82,6 +82,8 @@ export default {
     },
     newCustomerSource: "LINE",
     syncNote: "LINE建檔，未記個人帳務表",
+    // 業務晨報的回報：/聯絡 姓名 內容 下次12/20（2026-12-09）。沒設這個變數就關掉 /聯絡。
+    leadsDb: "XINHE_LEADS_DB",
   },
 
   // 允許用 /改庫存 貼表更新數量（兩段式：先看差異清單，回 /確認 才寫入）。

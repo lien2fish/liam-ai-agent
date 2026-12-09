@@ -80,6 +80,7 @@ const HELP = [
   HAS_ACTIONS && "/跑 任務名        立刻跑一次（/r）",
   CAN_WRITE_INVENTORY && "/改庫存           貼一份表更新數量（/u，先看差異再確認）",
   PROFILE.orders && "訂單              給你填寫格式，填好傳回、確認後才建檔（炘和個人銷售）",
+  PROFILE.orders && PROFILE.orders.leadsDb && "/聯絡 姓名 內容 下次12/20   回報業務晨報（婉拒／勿擾／有興趣／成交 會改狀態）",
   "",
   "💰 講人話或傳語音＝走 AI",
   "",
@@ -379,6 +380,101 @@ function xinheEnv(env) {
   const token = env[ORDERS.tokenEnv];
   if (!token) return null;
   return { ...env, NOTION_TOKEN: token };
+}
+
+// ── 業務晨報回報：/聯絡 姓名 內容 [下次12/20｜下週｜3天後] ──
+// 寫炘和開發名單：上次聯絡＝今天、紀錄加一行、狀態依關鍵字、下次聯絡。不經過 AI。
+// 只動 Lien 自己的名單，不會傳任何東西給客戶，所以不設確認步驟（跟 /待辦 一樣）。
+const LEAD_STATUS = [
+  [/勿擾|請勿再聯絡|不要再傳/, "請勿再聯絡"],
+  [/婉拒|不需要|不用了/, "婉拒"],
+  [/成交|下單了|訂了/, "成交"],
+  [/有興趣|想看|要報價/, "有興趣"],
+];
+
+function twToday() {
+  return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+function parseNextDate(text, today) {
+  const base = new Date(today + "T00:00:00Z");
+  const plus = (n) => new Date(base.getTime() + n * 86400000).toISOString().slice(0, 10);
+  let m = text.match(/下次\s*(\d{1,2})\/(\d{1,2})/);
+  if (m) {
+    let y = base.getUTCFullYear();
+    let iso = `${y}-${m[1].padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+    if (iso < today) iso = `${y + 1}-${m[1].padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+    return iso;
+  }
+  if (/下週|下周|下禮拜/.test(text)) return plus(7);
+  if (/下個月/.test(text)) return plus(30);
+  m = text.match(/(\d{1,2})\s*天後/);
+  if (m) return plus(Number(m[1]));
+  return null;
+}
+
+async function logContact(env, rest) {
+  const xenv = xinheEnv(env);
+  const db = env[ORDERS.leadsDb];
+  if (!xenv || !db) return "⚠️ 還沒設定炘和開發名單，/聯絡 暫停。";
+  const sp = rest.search(/\s/);
+  const name = (sp < 0 ? rest : rest.slice(0, sp)).trim();
+  let note = sp < 0 ? "" : rest.slice(sp).trim();
+  const today = twToday();
+
+  let rows = await notionQuery(xenv, db, { property: "姓名", title: { equals: name } });
+  if (!rows.length) rows = await notionQuery(xenv, db, { property: "姓名", title: { contains: name } });
+  if (rows.length > 1) {
+    return [`名單裡有 ${rows.length} 位符合「${name}」，打完整一點：`, ...rows.slice(0, 8).map((r) => `・${plain(r.properties["姓名"])}`)].join("\n");
+  }
+
+  let page = rows[0];
+  if (!page) {
+    // 不在名單：是炘和客戶就自動補一筆（回購提醒挑出來的人），兩邊都沒有就不亂建，避免打錯字變垃圾資料
+    const cust = await findOrderCustomer(xenv, name);
+    if (cust.length !== 1 && !/^新增/.test(note)) {
+      return `開發名單和炘和客戶裡都找不到「${name}」。\n是新的人就打：/聯絡 ${name} 新增 講了什麼`;
+    }
+    note = note.replace(/^新增\s*/, "");
+    const props = {
+      姓名: { title: [{ type: "text", text: { content: name } }] },
+      狀態: { select: { name: "未聯絡" } },
+    };
+    if (cust.length === 1) {
+      props["客戶"] = { relation: [{ id: cust[0].id }] };
+      props["分群"] = { select: { name: "A 已下單" } };
+    }
+    page = await notionApi(xenv, "POST", "/pages", { parent: { database_id: db }, properties: props });
+  }
+
+  const p = page.properties;
+  const fullName = plain(p["姓名"]);
+  let status = plain(p["狀態"]) === "有興趣" ? "有興趣" : "已聯絡"; // 沒寫關鍵字就不把「有興趣」降回去
+  for (const [re, s] of LEAD_STATUS) if (re.test(note)) { status = s; break; }
+  // 沒講下次就預設 7 天後跟進——否則聯絡過的人會從晨報消失、再也沒人提醒
+  const open = status === "已聯絡" || status === "有興趣";
+  const next = open ? parseNextDate(note, today) || parseNextDate("7天後", today) : null;
+  const old = plain(p["紀錄"]);
+  const line = `${today.slice(5).replace("-", "/")} ${note || "（聯絡了，沒寫內容）"}`;
+  const log = (old ? `${old}\n${line}` : line).slice(-1900);
+
+  const props = {
+    狀態: { select: { name: status } },
+    上次聯絡: { date: { start: today } },
+    紀錄: { rich_text: [{ type: "text", text: { content: log } }] },
+    下次聯絡: next ? { date: { start: next } } : { date: null },
+  };
+  await notionApi(xenv, "PATCH", `/pages/${page.id}`, { properties: props });
+
+  const out = [`✅ ${fullName}：${status}`, next ? `下次聯絡 ${next.slice(5).replace("-", "/")}（晨報那天會提醒）` : "不再排跟進"];
+  // 請勿再聯絡：連動炘和客戶的「拒絕行銷」，回購／生日提醒也會跳過（個資法 §20）
+  const rel = (p["客戶"] && p["客戶"].relation) || [];
+  if (status === "請勿再聯絡" && rel.length) {
+    await notionApi(xenv, "PATCH", `/pages/${rel[0].id}`, { properties: { 拒絕行銷: { checkbox: true } } });
+    out.push("已在炘和客戶勾「拒絕行銷」，所有提醒都會跳過他。");
+  }
+  if (!rows.length) out.push("（原本不在名單，已新增一筆）");
+  return out.join("\n");
 }
 
 function isOrderForm(text) {
@@ -1457,9 +1553,10 @@ export default {
       if (!timingSafeEqual(auth, `Bearer ${env.NOTIFY_TOKEN}`)) {
         return new Response("unauthorized", { status: 401 });
       }
-      const { text } = await request.json();
+      const { text, texts } = await request.json();
       // ⚠️ push 計入免費額度（輕用量 200 則／月），推播要克制。
-      await linePush(env, toMessages([text]));
+      // texts：一次推多個對話框（最多 5 個），額度仍只算 1 則；業務晨報用它讓每段開場白能單獨長按複製。
+      await linePush(env, toMessages(Array.isArray(texts) ? texts : [text]));
       return new Response("ok");
     }
 
@@ -1534,6 +1631,11 @@ async function handle(env, event) {
       }
       if (isOrderForm(t)) {
         await send(await previewOrder(env, t));
+        return;
+      }
+      if (ORDERS.leadsDb && /^\/聯絡(\s|$)/.test(t)) {
+        const rest = t.replace(/^\/聯絡/, "").trim();
+        await send(rest ? await logContact(env, rest) : "格式：/聯絡 姓名 講了什麼 下次12/20");
         return;
       }
       if ((t === "/確認" || t === "確認") && env.CHAT) {

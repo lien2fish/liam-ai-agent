@@ -33,6 +33,7 @@ INV_SEAFOOD_DB = "3abf4149-a6aa-8111-b29a-d92909d6962c"
 # 炘和（LINE 建訂單用）。讀寫要配 secret XINHE_NOTION_TOKEN——只連炘和頁面與個人銷售的 integration。
 XINHE_SALES_DB = "c9c62280ec644107a804ceedbaab5681"      # 個人銷售（未開發票）
 XINHE_CUSTOMER_DB = "9cb11bd8a1944a5099b82564f887ab21"   # 炘和客戶
+XINHE_LEADS_DB = "431f4149a6aa8173a7f0d88145c17d12"      # 炘和開發名單（/聯絡 回報用，2026-12-09）
 
 # 金鑰不寫在這裡，用 wrangler secret put：
 #   ANTHROPIC_API_KEY     Claude 對話

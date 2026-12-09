@@ -1,0 +1,28 @@
+name: 炘和業務晨報
+
+on:
+# ⛔ 計時在 Cloudflare Worker `liam-scheduler`（台灣 08:07），這裡刻意不留 schedule——兩邊都留會一天推兩則。
+  workflow_dispatch:
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 推業務晨報到 LINE
+        env:
+          XINHE_NOTION_TOKEN: ${{ secrets.XINHE_NOTION_TOKEN }}
+          LINE_NOTIFY_URL:    ${{ secrets.LINE_NOTIFY_URL }}
+          LINE_NOTIFY_TOKEN:  ${{ secrets.LINE_NOTIFY_TOKEN }}
+        run: python xinhe_crm/morning_brief.py
+
+      # ⚠️ 不 commit、不印內容：晨報含客戶姓名與電話，repo 是 public。

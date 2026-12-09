@@ -26,7 +26,8 @@ import urllib.request
 MAX_LEN = 4000
 
 
-def notify(text, silent_fail=True):
+def notify(text, silent_fail=True, extra=None):
+    """extra：額外對話框（list，最多 4 個），與 text 同一次推播送出、額度只算 1 則。"""
     url = os.environ.get("LINE_NOTIFY_URL", "").rstrip("/")
     token = os.environ.get("LINE_NOTIFY_TOKEN", "")
     if not url or not token:
@@ -34,7 +35,11 @@ def notify(text, silent_fail=True):
 
     req = urllib.request.Request(
         url + "/notify",
-        data=json.dumps({"text": str(text)[:MAX_LEN]}).encode("utf-8"),
+        data=json.dumps(
+            {"texts": [str(t)[:MAX_LEN] for t in [text, *extra[:4]]]}
+            if extra
+            else {"text": str(text)[:MAX_LEN]}
+        ).encode("utf-8"),
         headers={
             "Content-Type": "application/json",
             "Authorization": "Bearer " + token,
