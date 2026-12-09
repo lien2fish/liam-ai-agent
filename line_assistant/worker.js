@@ -80,6 +80,7 @@ const HELP = [
   HAS_ACTIONS && "/跑 任務名        立刻跑一次（/r）",
   CAN_WRITE_INVENTORY && "/改庫存           貼一份表更新數量（/u，先看差異再確認）",
   PROFILE.orders && "訂單              給你填寫格式，填好傳回、確認後才建檔（炘和個人銷售）",
+  PROFILE.orders && "報價              給你填寫格式，回你毛利＋一段可轉傳給客戶的報價",
   PROFILE.orders && PROFILE.orders.leadsDb && "/聯絡 姓名 內容 下次12/20   回報業務晨報（婉拒／勿擾／有興趣／成交 會改狀態）",
   "",
   "💰 講人話或傳語音＝走 AI",
@@ -475,6 +476,113 @@ async function logContact(env, rest) {
   }
   if (!rows.length) out.push("（原本不在名單，已新增一筆）");
   return out.join("\n");
+}
+
+// ── LINE 報價：「報價」叫出格式 → 填好傳回 → 回兩則（給你看的毛利／給客戶的報價文字） ──
+// 單價由 Lien 自己打（海鮮是時價）；有進價的品項從 KV「xinhe_costs」查，順便算毛利。
+// KV 由電腦跑 tools/xinhe_cost_sync.py 從桌面商品主檔寫入——進價不進公開 repo。
+// 不會傳給客戶：給客戶那則要 Lien 自己長按複製轉傳。報價會記進開發名單（狀態有興趣、有效期隔天跟進）。
+const QUOTE_TEMPLATE = ["報價", "客戶：", "品項：", "品名 數量單位 單價", "（一行一項，例：紅喉 2尾 850）", "運費：", "有效天數：3", "備註："].join("\n");
+
+function isQuoteForm(text) {
+  const lines = text.split("\n");
+  return lines.length > 1 && /^\/?報價$/.test(lines[0].trim());
+}
+
+function parseQuote(text) {
+  const q = { customer: "", items: [], shipping: 0, days: 3, note: "" };
+  const errors = [];
+  let inItems = false;
+  for (const raw of text.split("\n").slice(1)) {
+    const line = raw.trim();
+    if (!line || /^（.*）$/.test(line) || line === "品名 數量單位 單價") continue;
+    const kv = line.match(/^(客戶|品項|運費|有效天數|有效|備註)[:：]\s*(.*)$/);
+    if (kv) {
+      inItems = kv[1] === "品項";
+      const v = kv[2].trim();
+      if (kv[1] === "客戶") q.customer = v;
+      else if (kv[1] === "運費") q.shipping = Number(v.replace(/[^\d.]/g, "")) || 0;
+      else if (kv[1].startsWith("有效")) q.days = Number(v.replace(/[^\d]/g, "")) || 3;
+      else if (kv[1] === "備註") q.note = v;
+      else if (v) q.items.push(v);
+      continue;
+    }
+    if (inItems) q.items.push(line);
+  }
+  q.items = q.items.map((l) => {
+    // 最後一個數字＝單價；前面若有「數字＋單位」＝數量；沒寫數量就是 1
+    const m = l.match(/^(.+?)\s+(?:(\d+(?:\.\d+)?)\s*([^\s\d]{0,3})\s+)?\$?(\d+(?:\.\d+)?)\s*元?$/);
+    if (!m) {
+      errors.push(`看不懂這行：${l}（格式：品名 數量單位 單價）`);
+      return null;
+    }
+    const qty = m[2] ? Number(m[2]) : 1;
+    return { name: m[1].trim(), qty, unit: m[3] || "", price: Number(m[4]), amount: Math.round(qty * Number(m[4])) };
+  }).filter(Boolean);
+  if (!q.customer) errors.push("客戶沒填");
+  if (!q.items.length && !errors.length) errors.push("品項沒填");
+  return { q, errors };
+}
+
+function findCost(costs, name) {
+  if (!costs) return null;
+  if (costs[name] != null) return costs[name];
+  // 品名可能多寫了規格或少打幾個字：取最長的互相包含
+  const hit = Object.keys(costs).filter((k) => name.includes(k) || k.includes(name)).sort((a, b) => b.length - a.length)[0];
+  return hit ? costs[hit] : null;
+}
+
+async function buildQuote(env, text) {
+  const { q, errors } = parseQuote(text);
+  if (errors.length) return [["❌ 報價還不能出：", ...errors.map((e) => `・${e}`), "", "改好整則再傳一次。"].join("\n")];
+
+  const fmt = (n) => Math.round(n).toLocaleString("en-US");
+  const costs = env.CHAT ? JSON.parse((await env.CHAT.get("xinhe_costs")) || "null") : null;
+  const today = twToday();
+  const until = new Date(new Date(today + "T00:00:00Z").getTime() + q.days * 86400000).toISOString().slice(0, 10);
+  const md = (iso) => `${Number(iso.slice(5, 7))}/${Number(iso.slice(8, 10))}`;
+  const subtotal = q.items.reduce((a, i) => a + i.amount, 0);
+  const total = subtotal + q.shipping;
+
+  // 給客戶：克制、不喊價、不寫折扣
+  const cust = [
+    "您好，以下是這次的報價：",
+    "",
+    ...q.items.map((i) => `・${i.name}${i.qty !== 1 || i.unit ? ` ${i.qty}${i.unit}` : ""} × ${fmt(i.price)} ＝ ${fmt(i.amount)}`),
+    ...(q.shipping ? [`・運費 ${fmt(q.shipping)}`] : []),
+    "",
+    `合計 NT$${fmt(total)}`,
+    ...(q.note ? [q.note] : []),
+    `報價有效至 ${md(until)}，有任何想調整的再跟我說。`,
+    "",
+    ORDERS.quoteSignature || "",
+  ].join("\n");
+
+  // 給自己：毛利只算查得到進價的品項
+  let known = 0, cost = 0;
+  const own = [`📝 報價　${q.customer}　合計 ${fmt(total)}`];
+  for (const i of q.items) {
+    const c = findCost(costs, i.name);
+    if (c != null) {
+      known += i.amount;
+      cost += c * i.qty;
+      own.push(`・${i.name}：進價 ${fmt(c)}，毛利 ${fmt(i.amount - c * i.qty)}（${Math.round(((i.amount - c * i.qty) / i.amount) * 100)}%）`);
+    } else {
+      own.push(`・${i.name}：主檔沒有進價，毛利沒算`);
+    }
+  }
+  if (known && known < subtotal) own.push(`有進價的部分合計毛利 ${fmt(known - cost)}`);
+  else if (known) own.push(`整張毛利 ${fmt(known - cost)}（${Math.round(((known - cost) / known) * 100)}%，不含運費）`);
+
+  // 記進開發名單：有興趣、有效期隔天跟進
+  if (ORDERS.leadsDb) {
+    const next = new Date(new Date(until + "T00:00:00Z").getTime() + 86400000).toISOString().slice(0, 10);
+    const items = q.items.map((i) => i.name).join("、").slice(0, 60);
+    const r = await logContact(env, `${q.customer} 有興趣 報價 ${fmt(total)} 元（${items}） 下次${md(next)}`);
+    own.push("", r.startsWith("✅") ? `已記進開發名單，${md(next)} 晨報會提醒你跟進。` : `⚠️ 沒記進開發名單：${r}`);
+  }
+  own.push("", "下一則是給客戶的，長按複製轉傳（我不會自己傳）。");
+  return [own.join("\n"), cust];
 }
 
 function isOrderForm(text) {
@@ -1631,6 +1739,14 @@ async function handle(env, event) {
       }
       if (isOrderForm(t)) {
         await send(await previewOrder(env, t));
+        return;
+      }
+      if (t === "報價" || t === "/報價") {
+        await send("長按下一則複製，填好整則傳回來。\n一行一個品項：品名 數量單位 單價（單價是一單位的價錢）。", QUOTE_TEMPLATE);
+        return;
+      }
+      if (isQuoteForm(t)) {
+        await send(...(await buildQuote(env, t)));
         return;
       }
       if (ORDERS.leadsDb && /^\/聯絡(\s|$)/.test(t)) {
