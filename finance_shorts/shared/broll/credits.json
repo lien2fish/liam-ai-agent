@@ -10151,7 +10151,8 @@
   "license_short": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "start": 1.0,
-  "dur": 8.0
+  "dur": 8.0,
+  "url_short": "https://commons.wikimedia.org/?curid=88980932"
  },
  "tw101_01": {
   "source": "commons",
@@ -10163,7 +10164,8 @@
   "license_short": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "start": 12.0,
-  "dur": 8.0
+  "dur": 8.0,
+  "url_short": "https://commons.wikimedia.org/?curid=88980932"
  },
  "tw101_02": {
   "source": "commons",
@@ -10175,7 +10177,8 @@
   "license_short": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "start": 23.0,
-  "dur": 8.0
+  "dur": 8.0,
+  "url_short": "https://commons.wikimedia.org/?curid=88980932"
  },
  "tw_city_14": {
   "source": "commons",
@@ -10187,7 +10190,8 @@
   "license_short": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "start": 18.0,
-  "dur": 8.0
+  "dur": 8.0,
+  "url_short": "https://commons.wikimedia.org/?curid=88980932"
  },
  "tw_market_24": {
   "source": "commons",
@@ -10199,7 +10203,8 @@
   "license_short": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "start": 8.0,
-  "dur": 8.0
+  "dur": 8.0,
+  "url_short": "https://commons.wikimedia.org/?curid=186095815"
  },
  "tw_market_25": {
   "source": "commons",
@@ -10211,7 +10216,8 @@
   "license_short": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "start": 43.0,
-  "dur": 8.0
+  "dur": 8.0,
+  "url_short": "https://commons.wikimedia.org/?curid=186095815"
  },
  "tw_res_24": {
   "source": "commons",
@@ -10223,7 +10229,8 @@
   "license_short": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
   "start": 0.0,
-  "dur": 8.0
+  "dur": 8.0,
+  "url_short": "https://commons.wikimedia.org/?curid=71390764"
  },
  "tw_rail_00": {
   "source": "commons",

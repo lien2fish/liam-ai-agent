@@ -109,7 +109,9 @@
   "bg/lf_wk4_4",
   "bg/lf_wk4_6",
   "bg/lf_wk4_7",
-  "bg/lf_wk4_9"
+  "bg/lf_wk4_9",
+  "broll/tw_res_09",
+  "broll/tw_res_19"
  ],
  "sl_hsc": [
   "bg/sl_tsmc_0",
@@ -153,5 +155,18 @@
   "bg/sl_mf_1",
   "bg/sl_mf_2",
   "bg/sl_mf_3"
+ ],
+ "sl_home": [
+  "broll/tw_res_13",
+  "broll/tw_res_14",
+  "broll/tw_res_15",
+  "broll/tw_res_16",
+  "broll/tw_res_17",
+  "broll/tw_res_18",
+  "broll/tw_res_20",
+  "broll/tw_res_21",
+  "broll/tw_res_22",
+  "broll/tw_res_23",
+  "broll/tw_res_24"
  ]
 }

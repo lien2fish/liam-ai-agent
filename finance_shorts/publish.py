@@ -119,7 +119,8 @@ def credits(ep_dir, only=None):
                 lic = c["license_short"] + (
                     f"（{c['license_url']}）" if c.get("license_url") else ""
                 )
-                line = f"・{channel}〈{title}〉／{lic}／{c['url']}"
+                # 12-10 tw-08：Commons 影片頁網址很長，有 curid 短網址（同一頁）就用短的
+                line = f"・{channel}〈{title}〉／{lic}／{c.get('url_short') or c['url']}"
             else:
                 line = f"・{channel}〈{title}〉／CC BY 3.0／{url}"
             bucket = videos
