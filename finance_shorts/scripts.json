@@ -33283,6 +33283,1773 @@
      }
     }
    ]
+  },
+  "tw-08": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "在台灣年薪 100 萬很多嗎？6 年前排前 20%，現在呢？",
+   "caption": "資料：行政院主計總處〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉、財政部綜合所得稅公告與申報書說明",
+   "note": "資訊整理，非投資或求職建議｜稅額為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_jx_00",
+    "broll/tw_jx_09",
+    "broll/tw_jx_29",
+    "broll/tw_jx_30",
+    "broll/tw_jx_31",
+    "broll/tw_jx_32",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/tw_tpe_00",
+    "broll/tw_tpe_11",
+    "broll/tw_tpe_13",
+    "broll/tw_tpe_14",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_gov_05",
+    "broll/uk_gov_06",
+    "broll/uk_gov_08",
+    "broll/uk_gov_10",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_00",
+    "broll/uk_london_02",
+    "broll/uk_london_05",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/uk_london_09",
+    "broll/uk_london_10",
+    "broll/uk_london_12",
+    "broll/uk_london_13",
+    "broll/uk_london_17",
+    "broll/uk_london_19",
+    "broll/uk_london_21",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_air_22",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "sl_work": [
+     "broll/tw_stock_04",
+     "broll/tw_stock_07",
+     "broll/op_daan_00",
+     "broll/op_daan_01",
+     "broll/tw_mrt_02",
+     "broll/tw_mrt_04",
+     "broll/tw_mrt_06",
+     "broll/tw_mrt_08",
+     "broll/tw_mrt_11",
+     "broll/tw101_01",
+     "broll/tw101_02",
+     "broll/tw_alley_07",
+     "broll/tw_alley_08",
+     "broll/mm_laptop_21",
+     "broll/mm_laptop_22",
+     "broll/mm_laptop_23",
+     "bg/sl_xy_2",
+     "bg/sl_xy_3",
+     "bg/sl_xy_4",
+     "bg/sl_cvs_4",
+     "bg/taipei",
+     "bg/taipei2",
+     "bg/lf_wk4_10",
+     "broll/tw_city_08",
+     "broll/tw_city_09",
+     "broll/tw_city_10",
+     "broll/tw_city_14",
+     "broll/tw_city_15",
+     "broll/tw_city_16",
+     "broll/tw_city_17",
+     "broll/tw_city_18",
+     "broll/tw_city_19"
+    ],
+    "sl_data": [
+     "bg/sl_dg_sum",
+     "bg/sl_dg_ind",
+     "bg/sl_dg_dist",
+     "bg/sl_dg_char",
+     "bg/sl_dg_city",
+     "bg/sl_dg_dec",
+     "bg/sl_dg_dec2",
+     "broll/mm_laptop_20",
+     "broll/mm_laptop_24",
+     "bg/sl_dg_t3",
+     "bg/sl_dg_t4",
+     "bg/sl_dg_t5a",
+     "bg/sl_dg_t5b",
+     "bg/sl_dg_t5c",
+     "bg/sl_dg_t6",
+     "bg/sl_dg_t7",
+     "bg/sl_dg_t9a",
+     "bg/sl_dg_t9b",
+     "bg/sl_dg_t9c",
+     "bg/sl_dg_t9d"
+    ],
+    "sl_tech": [
+     "broll/mm_chip_00",
+     "broll/mm_chip_01",
+     "broll/mm_chip_02",
+     "broll/mm_chip_03",
+     "broll/mm_chip_04",
+     "broll/mm_chip_06",
+     "broll/mm_chip_07",
+     "broll/mm_chip_20",
+     "broll/mm_chip_21",
+     "broll/mm_chip_22",
+     "broll/mm_server_15",
+     "broll/mm_server_17",
+     "bg/sl_tsmc_0",
+     "bg/sl_tsmc_1",
+     "bg/sl_tsmc_2",
+     "bg/sl_tsmc_3",
+     "bg/sl_tsmc_4",
+     "bg/sl_tsmc_5"
+    ],
+    "sl_fin": [
+     "broll/bk_bank_00",
+     "broll/bk_bank_01",
+     "broll/tw_stock_00",
+     "broll/tw_stock_01",
+     "broll/tw_stock_08",
+     "broll/tw_stock_02",
+     "broll/tw_stock_03",
+     "broll/tw_stock_06",
+     "bg/sl_bank_0",
+     "bg/sl_bank_1",
+     "bg/sl_bank_3",
+     "bg/sl_bank_4",
+     "bg/lf_twse2_2"
+    ],
+    "sl_serv": [
+     "broll/sl_bento_00",
+     "broll/tw_market_24",
+     "broll/tw_market_25",
+     "bg/sl_cvs_0",
+     "bg/sl_cvs_2",
+     "bg/lf_wk4_4",
+     "bg/lf_wk4_6",
+     "bg/lf_wk4_7",
+     "bg/lf_wk4_9"
+    ],
+    "sl_hsc": [
+     "bg/sl_tsmc_0",
+     "bg/sl_tsmc_1",
+     "bg/sl_tsmc_2",
+     "bg/sl_tsmc_3",
+     "bg/sl_tsmc_4",
+     "bg/sl_tsmc_5",
+     "bg/sl_hcc_0",
+     "bg/sl_hcc_2",
+     "bg/sl_hcc_3",
+     "bg/sl_hcc_4"
+    ],
+    "sl_study": [
+     "bg/sl_ntu_6",
+     "bg/sl_ntu_7",
+     "bg/sl_ntu_8",
+     "bg/sl_ntu_10"
+    ],
+    "sl_tax": [
+     "bg/sl_mof_2",
+     "bg/sl_mof_3",
+     "bg/sl_mof_5",
+     "bg/sl_mof_6",
+     "bg/sl_mof_7",
+     "bg/sl_mof_9",
+     "bg/sl_mof_10",
+     "bg/sl_tx_00",
+     "bg/sl_tx_01",
+     "bg/sl_tx_02",
+     "bg/sl_tx_03",
+     "bg/sl_tx_04",
+     "bg/sl_tx_05",
+     "bg/sl_tx_10",
+     "bg/sl_tx_11",
+     "bg/sl_tx_12",
+     "bg/sl_tx_13",
+     "bg/sl_tx_14",
+     "bg/sl_tx_15",
+     "bg/sl_mf_0",
+     "bg/sl_mf_1",
+     "bg/sl_mf_2",
+     "bg/sl_mf_3"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "年薪 100 萬，在台灣算多嗎？",
+     "say": "年薪一百萬，在台灣，算多嗎？",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "2019 年，在主計總處調查的本國籍全職員工裡，年薪 100 萬還排得進前兩成。",
+     "say": "二零一九年，在主計總處調查的本國籍全職員工裡，年薪一百萬，還排得進前兩成。",
+     "facts": [
+      "SL04",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2019 年 前 20% 的門檻",
+      "big": "89.6 萬",
+      "note": "工業及服務業本國籍全時受僱員工｜主計總處"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "到了 2025 年，前兩成的門檻，已經變成 106 萬。",
+     "say": "到了二零二五年，前兩成的門砍，已經變成，一百零六萬。",
+     "facts": [
+      "SL03",
+      "SL04",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2025 年 前 20% 的門檻",
+      "big": "106.0 萬",
+      "note": "主計總處 2026/11/30 公布｜本國籍全時受僱員工"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "就算年薪一直是 100 萬，6 年下來，也已經不在前兩成了。",
+     "say": "就算年薪一直是一百萬，六年下來，也已經不在前兩成了。",
+     "facts": [
+      "SL04",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "再換個地方看：在新竹市工作的全職員工，年薪中位數是 93.9 萬，100 萬只高了 6.1 萬。",
+     "say": "再換個地方看：在新竹市工作的全職員工，年薪中位數，是九十三點九萬，一百萬，只高了六點一萬。",
+     "facts": [
+      "SL08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "新竹市 年薪中位數",
+      "big": "93.9 萬",
+      "note": "本國籍全時｜依工作地點，不是戶籍｜主計總處"
+     },
+     "dim": true,
+     "pool": "sl_hsc"
+    },
+    {
+     "speaker": "narr",
+     "text": "在金融保險業，中位數是 114.3 萬，年薪 100 萬，還低於這一行的中位數。",
+     "say": "在金融保險業，中位數是一百一十四點三萬，年薪一百萬，還低於這一行的中位數。",
+     "facts": [
+      "SL06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "金融及保險業 年薪中位數",
+      "big": "114.3 萬",
+      "note": "主計總處 2026/11/30 公布｜本國籍全時受僱員工"
+     },
+     "dim": true,
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以，100 萬到底多不多？答案要看你跟誰比、在哪裡比。",
+     "say": "所以，一百萬到底多不多？答案要看，你跟誰比、在哪裡比。",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集，我們用主計總處 2026 年 11 月 30 日公布的 2025 年薪資分布，看三件事。",
+     "say": "這一集，我們用主計總處，二零二六年十一月三十號公布的，二零二五年薪資分布，看三件事。",
+     "facts": [
+      "SL00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一，100 萬在這份統計排第幾；第二，哪些人的年薪中位數超過 100 萬；第三，100 萬要繳多少所得稅。",
+     "say": "第一，一百萬在這份統計排第幾；第二，哪些人的年薪中位數，超過一百萬；第三，一百萬，要繳多少所得稅。",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "一",
+        "what": "100 萬排第幾"
+       },
+       {
+        "date": "二",
+        "what": "哪些人中位數破百萬"
+       },
+       {
+        "date": "三",
+        "what": "所得稅試算"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_data",
+     "card_at": [
+      0.3,
+      2.8,
+      5.4
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先看第一件事：100 萬排第幾。",
+     "say": "先看第一件事：一百萬，排第幾。",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "主計總處把工業和服務業的本國籍全職員工，從年薪最低排到最高。",
+     "say": "主計總處，把工業和服務業的本國籍全職員工，從年薪最低，排到最高。",
+     "facts": [
+      "SL00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "這裡的年薪是全年總薪資：雇主一整年付的本薪、津貼，加上年終、績效獎金、分紅和加班費。",
+     "say": "這裡的年薪，是全年總薪資：雇主一整年付的本薪、津貼，加上年終、績效獎金、分紅，和加班費。",
+     "facts": [
+      "SL00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "這是扣稅、扣保費之前的金額，也不算股利、利息、房租和其他兼職的收入。",
+     "say": "這是扣稅、扣保費之前的金額，也不算股利、利息、房租，和其他兼職的收入。",
+     "facts": [
+      "SL00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "另外，政府機關、小學以上的公私立學校、農林漁牧業等，都不在這份統計裡。",
+     "say": "另外，政府機關、小學以上的公私立學校、農林漁牧業等，都不在這份統計裡。",
+     "facts": [
+      "SL00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "排好之後，正中間的分界，也就是中位數，2025 年是 60.2 萬。",
+     "say": "排好之後，正中間的分界，也就是中位數，二零二五年，是六十點二萬。",
+     "facts": [
+      "SL01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2025 年 年薪中位數",
+      "big": "60.2 萬",
+      "note": "主計總處 2026/11/30 公布｜本國籍全時受僱員工"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "也就是說，大約一半的人，一整年連獎金加起來，在 60.2 萬以下。",
+     "say": "也就是說，大約一半的人，一整年連獎金加起來，在六十點二萬以下。",
+     "facts": [
+      "SL01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "再往上走，前四分之一的門檻是 93.6 萬，前兩成是 106 萬，前一成是 143.9 萬。",
+     "say": "再往上走，前四分之一的門砍，是九十三點六萬，前兩成，是一百零六萬，前一成，是一百四十三點九萬。",
+     "facts": [
+      "SL01",
+      "SL03",
+      "SL05",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "2025 年 年薪分界點（萬元）",
+      "bars": [
+       {
+        "label": "後 10%",
+        "v": 37.0,
+        "show": "37.0"
+       },
+       {
+        "label": "中位數",
+        "v": 60.2,
+        "show": "60.2"
+       },
+       {
+        "label": "前 25%",
+        "v": 93.6,
+        "show": "93.6"
+       },
+       {
+        "label": "前 20%",
+        "v": 106.0,
+        "show": "106.0"
+       },
+       {
+        "label": "前 10%",
+        "v": 143.9,
+        "show": "143.9"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "年薪 100 萬，就夾在前四分之一跟前兩成中間。",
+     "say": "年薪一百萬，就夾在，前四分之一，跟前兩成中間。",
+     "facts": [
+      "SL03",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "年薪 100 萬的位置",
+      "big": "約前 20%～25%",
+      "note": "93.6 萬 ＜ 100 萬 ＜ 106.0 萬｜主計總處"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "換句話說，在這份統計裡，至少四分之三的人，年薪比 100 萬低。",
+     "say": "換句話說，在這份統計裡，至少四分之三的人，年薪比一百萬低。",
+     "facts": [
+      "SL03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果把全年總薪資除以 12，100 萬大約是每個月 8.3 萬，這裡面也包含獎金。",
+     "say": "如果把全年總薪資除以十二，一百萬，大約是每個月八點三萬，這裡面也包含獎金。",
+     "facts": [
+      "SL13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以答案的第一層是：以這份統計來看，100 萬確實比大多數人高。",
+     "say": "所以答案的第一層是：以這份統計來看，一百萬，確實比大多數人高。",
+     "facts": [
+      "SL03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "可是新聞標題常寫的是平均數：2025 年的平均年薪是 80.6 萬。",
+     "say": "可是新聞標題常寫的是平均數：二零二五年的平均年薪，是八十點六萬。",
+     "facts": [
+      "SL01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2025 年 年薪平均數",
+      "big": "80.6 萬",
+      "note": "主計總處 2026/11/30 公布｜本國籍全時受僱員工"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "高薪的人，會把平均數往上拉。",
+     "say": "高薪的人，會把平均數，往上拉。",
+     "facts": [
+      "SL02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年，有 68.11% 的本國籍全職員工，年薪低於平均數。",
+     "say": "二零二五年，有百分之六十八點一一的本國籍全職員工，年薪，低於平均數。",
+     "facts": [
+      "SL02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "年薪低於平均數 80.6 萬",
+      "big": "68.11%",
+      "note": "主計總處 2026/11/30 公布｜本國籍全時受僱員工"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "大約每 3 個人裡，就有 2 個低於平均；拿自己跟平均比，比的其實不是中間值。",
+     "say": "大約每三個人裡，就有兩個，低於平均；拿自己跟平均比，比的其實不是中間值。",
+     "facts": [
+      "SL02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一份調查，把部分工時員工和產業移工也算進來，中位數是 56.6 萬，有 69% 的人低於這一組的平均 76.1 萬。",
+     "say": "同一份調查，把部分工時員工，和產業移工也算進來，中位數是五十六點六萬，有百分之六十九的人，低於這一組的平均，七十六點一萬。",
+     "facts": [
+      "SL15"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "工業及服務業全體受僱員工",
+      "big": "中位數 56.6 萬",
+      "note": "含部分工時、產業移工｜69% 低於平均數 76.1 萬"
+     },
+     "dim": true,
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "這份調查的部分工時員工，年薪中位數是 23.0 萬。",
+     "say": "這份調查的部分工時員工，年薪中位數，是二十三萬。",
+     "facts": [
+      "SL15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_serv"
+    },
+    {
+     "speaker": "narr",
+     "text": "要知道自己排在哪，看中位數和分界點，會比看平均數準。",
+     "say": "要知道自己排在哪，看中位數和分界點，會比看平均數準。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "再回到開頭：為什麼 100 萬會被擠出前兩成？",
+     "say": "再回到開頭：為什麼一百萬，會被擠出前兩成？",
+     "facts": [
+      "SL04",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "因為 2019 到 2025 年，前兩成的門檻從 89.6 萬漲到 106 萬，主計總處表列漲了 18.25%。",
+     "say": "因為二零一九到二零二五年，前兩成的門砍，從八十九點六萬，漲到一百零六萬，主計總處表列，漲了百分之十八點二五。",
+     "facts": [
+      "SL04",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "前 20% 的門檻（萬元）",
+      "bars": [
+       {
+        "label": "2019 年",
+        "v": 89.6,
+        "show": "89.6"
+       },
+       {
+        "label": "年薪 100 萬",
+        "v": 100.0,
+        "show": "100"
+       },
+       {
+        "label": "2025 年",
+        "v": 106.0,
+        "show": "106.0"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "九個分界點裡，漲最多的反而是後兩成的門檻：42.0 萬，6 年漲了 18.84%。",
+     "say": "九個分界點裡，漲最多的，反而是後兩成的門砍：四十二萬，六年漲了，百分之十八點八四。",
+     "facts": [
+      "SL10",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_serv"
+    },
+    {
+     "speaker": "narr",
+     "text": "主計總處副處長在發布時說明，最低的那一成，比較容易受到最低工資政策推動。",
+     "say": "主計總處副處長在發布時說明，最低的那一成，比較容易受到，最低工資政策推動。",
+     "facts": [
+      "SL07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_serv"
+    },
+    {
+     "speaker": "narr",
+     "text": "正中間的中位數，6 年只漲了 13.68%。",
+     "say": "正中間的中位數，六年只漲了，百分之十三點六八。",
+     "facts": [
+      "SL10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "扣掉物價之後，中位數 6 年實際只多了 1.96%。",
+     "say": "扣掉物價之後，中位數，六年實際，只多了百分之一點九六。",
+     "facts": [
+      "SL10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2019→2025 年薪中位數",
+      "big": "實質 ＋1.96%",
+      "note": "名目 ＋13.68%｜扣除物價後｜主計總處"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一段時間，平均數扣掉物價，多了 6.51%，比中位數多得多。",
+     "say": "同一段時間，平均數扣掉物價，多了百分之六點五一，比中位數，多得多。",
+     "facts": [
+      "SL10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以，扣掉物價之後，2019 到 2025 年的年薪中位數，只多了不到 2%。",
+     "say": "所以，扣掉物價之後，二零一九到二零二五年的年薪中位數，只多了不到百分之二。",
+     "facts": [
+      "SL10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "接著看第二件事：哪些人的年薪中位數，超過 100 萬？",
+     "say": "接著看第二件事：哪些人的年薪中位數，超過一百萬？",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tech"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看行業。2025 年，年薪中位數超過 100 萬的行業，包括這幾個。",
+     "say": "先看航業。二零二五年，年薪中位數超過一百萬的航業，包括這幾個。",
+     "facts": [
+      "SL06"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "部分年薪中位數破百萬的行業（萬元）",
+      "bars": [
+       {
+        "label": "石油及煤製品",
+        "v": 123.8,
+        "show": "123.8"
+       },
+       {
+        "label": "金融及保險",
+        "v": 114.3,
+        "show": "114.3"
+       },
+       {
+        "label": "電力及燃氣",
+        "v": 112.6,
+        "show": "112.6"
+       },
+       {
+        "label": "電子零組件",
+        "v": 107.7,
+        "show": "107.7"
+       },
+       {
+        "label": "電腦電子光學",
+        "v": 104.6,
+        "show": "104.6"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "金融及保險業 114.3 萬，電力及燃氣供應業 112.6 萬。",
+     "say": "金融及保險業，一百一十四點三萬，電力及燃氣供應業，一百一十二點六萬。",
+     "facts": [
+      "SL06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "製造業裡，石油及煤製品 123.8 萬，電子零組件 107.7 萬，電腦、電子和光學產品 104.6 萬。",
+     "say": "製造業裡，石油及煤製品，一百二十三點八萬，電子零組件，一百零七點七萬，電腦、電子和光學產品，一百零四點六萬。",
+     "facts": [
+      "SL06",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tech"
+    },
+    {
+     "speaker": "narr",
+     "text": "在這幾個行業，100 萬低於中位數。",
+     "say": "在這幾個航業，一百萬，低於中位數。",
+     "facts": [
+      "SL06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tech"
+    },
+    {
+     "speaker": "narr",
+     "text": "主計總處副處長在發布時說明，AI 需求強勁，半導體和電子廠商獲利增加，多發了年終、績效獎金和分紅。",
+     "say": "主計總處副處長在發布時說明，A I 需求強勁，半導體和電子廠商獲利增加，多發了年終、績效獎金，和分紅。",
+     "facts": [
+      "SL07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tech"
+    },
+    {
+     "speaker": "narr",
+     "text": "副處長也提到，台股受惠於 AI 題材，金融保險業獲利改善。",
+     "say": "副處長也提到，台股受惠於 A I 題材，金融保險業獲利改善。",
+     "facts": [
+      "SL07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "電子零組件製造業的中位數，2025 年一年就漲了 6.47%。",
+     "say": "電子零組件製造業的中位數，二零二五年，一年就漲了，百分之六點四七。",
+     "facts": [
+      "SL06",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "電子零組件製造業 年薪中位數",
+      "big": "107.7 萬",
+      "note": "一年 ＋6.47%｜主計總處"
+     },
+     "dim": true,
+     "pool": "sl_tech"
+    },
+    {
+     "speaker": "narr",
+     "text": "另一頭，住宿及餐飲業的中位數是 47.6 萬，一年只漲 0.63%。",
+     "say": "另一頭，住宿及餐飲業的中位數，是四十七點六萬，一年，只漲百分之零點六三。",
+     "facts": [
+      "SL06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "住宿及餐飲業 年薪中位數",
+      "big": "47.6 萬",
+      "note": "一年 ＋0.63%｜主計總處"
+     },
+     "dim": true,
+     "pool": "sl_serv"
+    },
+    {
+     "speaker": "narr",
+     "text": "保全、清潔這類支援服務業是 47.4 萬，美容美髮、維修這類其他服務業，是 39.8 萬。",
+     "say": "保全、清潔，這類支援服務業，是四十七點四萬，美容美髮、維修，這類其他服務業，是三十九點八萬。",
+     "facts": [
+      "SL06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_serv"
+    },
+    {
+     "speaker": "narr",
+     "text": "金融及保險業的中位數，是其他服務業的 2.87 倍，將近 3 倍。",
+     "say": "金融及保險業的中位數，是其他服務業的二點八七倍，將近三倍。",
+     "facts": [
+      "SL06"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "行業年薪中位數（萬元）",
+      "bars": [
+       {
+        "label": "金融及保險",
+        "v": 114.3,
+        "show": "114.3"
+       },
+       {
+        "label": "住宿及餐飲",
+        "v": 47.6,
+        "show": "47.6"
+       },
+       {
+        "label": "支援服務",
+        "v": 47.4,
+        "show": "47.4"
+       },
+       {
+        "label": "其他服務",
+        "v": 39.8,
+        "show": "39.8"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_serv"
+    },
+    {
+     "speaker": "narr",
+     "text": "再看地方。這份統計看的是工作地點，不是戶籍。",
+     "say": "再看地方。這份統計，看的是工作地點，不是戶籍。",
+     "facts": [
+      "SL08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_hsc"
+    },
+    {
+     "speaker": "narr",
+     "text": "年薪中位數最高的是新竹市 93.9 萬，第二是新竹縣 76.2 萬，第三是台北市 75.6 萬。",
+     "say": "年薪中位數最高的，是新竹市，九十三點九萬，第二是新竹縣，七十六點二萬，第三是台北市，七十五點六萬。",
+     "facts": [
+      "SL08",
+      "SL01"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "年薪中位數最高的三個市縣（萬元）",
+      "bars": [
+       {
+        "label": "新竹市",
+        "v": 93.9,
+        "show": "93.9"
+       },
+       {
+        "label": "新竹縣",
+        "v": 76.2,
+        "show": "76.2"
+       },
+       {
+        "label": "台北市",
+        "v": 75.6,
+        "show": "75.6"
+       },
+       {
+        "label": "調查總計",
+        "v": 60.2,
+        "show": "60.2"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_hsc"
+    },
+    {
+     "speaker": "narr",
+     "text": "主計總處說明，高薪產業密集的地方，薪資水準相對較高；副處長舉例，新竹縣市有新竹科學園區。",
+     "say": "主計總處說明，高薪產業密集的地方，薪資水準相對較高；副處長舉例，新竹縣市，有新竹科學園區。",
+     "facts": [
+      "SL08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_hsc"
+    },
+    {
+     "speaker": "narr",
+     "text": "台北市則有金融保險和資通訊業，也是很多企業總部所在的地方。",
+     "say": "台北市，則有金融保險，和資通訊業，也是很多企業總部，所在的地方。",
+     "facts": [
+      "SL08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以在新竹市，100 萬只比中位數高 6.1 萬。",
+     "say": "所以在新竹市，一百萬，只比中位數，高六點一萬。",
+     "facts": [
+      "SL08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_hsc"
+    },
+    {
+     "speaker": "narr",
+     "text": "再看學歷。研究所程度的年薪中位數是 116.6 萬，專科和大學程度是 62.7 萬。",
+     "say": "再看學歷。研究所程度的年薪中位數，是一百一十六點六萬，專科和大學程度，是六十二點七萬。",
+     "facts": [
+      "SL09"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "年薪中位數：學歷（萬元）",
+      "bars": [
+       {
+        "label": "研究所",
+        "v": 116.6,
+        "show": "116.6"
+       },
+       {
+        "label": "專科及大學",
+        "v": 62.7,
+        "show": "62.7"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_study"
+    },
+    {
+     "speaker": "narr",
+     "text": "研究所程度的中位數，已經超過 100 萬。",
+     "say": "研究所程度的中位數，已經超過一百萬。",
+     "facts": [
+      "SL09",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_study"
+    },
+    {
+     "speaker": "narr",
+     "text": "年齡也有差。未滿 30 歲的中位數是 51.9 萬，40 到 49 歲最高，66.0 萬。",
+     "say": "年齡也有差。未滿三十歲的中位數，是五十一點九萬，四十到四十九歲最高，六十六萬。",
+     "facts": [
+      "SL09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "性別上，男性中位數 65.6 萬，女性 55.3 萬，差了 10.3 萬。",
+     "say": "性別上，男性中位數，六十五點六萬，女性，五十五點三萬，差了十點三萬。",
+     "facts": [
+      "SL09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "年薪中位數：男性 vs 女性",
+      "big": "65.6 萬 vs 55.3 萬",
+      "note": "差 10.3 萬｜主計總處"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "這些都是各組的中位數，不代表你個人能領多少。",
+     "say": "這些都是各組的中位數，不代表你個人，能領多少。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "但它說明了一件事：同樣是年薪 100 萬，跟不同的群體比，位置差很多。",
+     "say": "但它說明了一件事：同樣是年薪一百萬，跟不同的群體比，位置差很多。",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "最後看第三件事：年薪 100 萬，要繳多少所得稅？",
+     "say": "最後看第三件事：年薪一百萬，要繳多少所得稅？",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們用 2025 年的所得、也就是 2026 年 5 月報的那一次稅來算。",
+     "say": "我們用二零二五年的所得，也就是二零二六年五月，報的那一次稅來算。",
+     "facts": [
+      "SL11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "假設一個未滿 70 歲的單身上班族，全年只有薪資 100 萬，沒有扶養，用標準扣除額，也沒有其他扣除。",
+     "say": "假設一個未滿七十歲的單身上班族，全年只有薪資一百萬，沒有扶養，用標準扣除額，也沒有其他扣除。",
+     "facts": [
+      "SL13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "先扣免稅額 9.7 萬，再扣標準扣除額 13.1 萬，再扣薪資特別扣除額 21.8 萬。",
+     "say": "先扣免稅額，九點七萬，再扣標準扣除額，十三點一萬，再扣薪資特別扣除額，二十一點八萬。",
+     "facts": [
+      "SL11"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "2025 年所得可以扣掉的",
+      "items": [
+       {
+        "date": "免稅額",
+        "what": "9.7 萬"
+       },
+       {
+        "date": "標準扣除額",
+        "what": "13.1 萬"
+       },
+       {
+        "date": "薪資特扣",
+        "what": "21.8 萬"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_tax",
+     "card_at": [
+      0.3,
+      2.6,
+      5.6
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "剩下的所得淨額，是 55.4 萬。",
+     "say": "剩下的所得淨額，是五十五點四萬。",
+     "facts": [
+      "SL13"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：所得淨額",
+      "big": "55.4 萬",
+      "note": "100 − 9.7 − 13.1 − 21.8｜單身、只有薪資"
+     },
+     "dim": true,
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "這落在最低的 5% 稅率，因為那一級的上限是 59 萬。",
+     "say": "這落在最低的，百分之五稅率，因為那一級的上限，是五十九萬。",
+     "facts": [
+      "SL12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "算出來，綜合所得稅大約 2.77 萬元，不到年薪的 3%。",
+     "say": "算出來，綜合所得稅，大約兩萬七千七百元，不到年薪的百分之三。",
+     "facts": [
+      "SL13"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：年薪 100 萬的所得稅",
+      "big": "約 2.77 萬",
+      "note": "55.4 萬 × 5%｜2025 年所得、未滿 70 歲單身、只有薪資"
+     },
+     "dim": true,
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果是年薪中位數 60.2 萬的人，同樣條件下，所得淨額 15.6 萬，稅大約 7,800 元。",
+     "say": "如果是年薪中位數，六十點二萬的人，同樣條件下，所得淨額十五點六萬，稅大約七千八百元。",
+     "facts": [
+      "SL13"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "本頻道試算：所得稅（元）",
+      "bars": [
+       {
+        "label": "年薪 60.2 萬",
+        "v": 7800,
+        "show": "7,800"
+       },
+       {
+        "label": "年薪 100 萬",
+        "v": 27700,
+        "show": "27,700"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "年薪大約多了 66%，稅卻是 3.55 倍。",
+     "say": "年薪大約多了百分之六十六，稅，卻是三點五五倍。",
+     "facts": [
+      "SL13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "這是因為免稅額和標準扣除額是固定金額，薪資特別扣除額也有上限，薪水越高，扣掉的比例就越低。",
+     "say": "這是因為，免稅額和標準扣除額，是固定金額，薪資特別扣除額，也有上限，薪水越高，扣掉的比例，就越低。",
+     "facts": [
+      "SL11",
+      "SL13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "在同樣條件下，年薪超過 103.6 萬，所得淨額就會超過 59 萬，超過 59 萬的那一段，改課 12%。",
+     "say": "在同樣條件下，年薪超過一百零三點六萬，所得淨額，就會超過五十九萬，超過五十九萬的那一段，改課百分之十二。",
+     "facts": [
+      "SL12",
+      "SL13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "要提醒，這裡只算所得稅，還沒扣勞保、健保的自付保費，也沒算勞退自提。",
+     "say": "要提醒，這裡只算所得稅，還沒扣，勞保、健保的自付保費，也沒算勞退自提。",
+     "facts": [
+      "SL13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "扣掉試算的所得稅，100 萬剩下 97 萬 2,300 元，實際入帳還會再少一些。",
+     "say": "扣掉試算的所得稅，一百萬，剩下九十七萬兩千三百元，實際入帳，還會再少一些。",
+     "facts": [
+      "SL13",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "另外，2026 年的所得，也就是 2027 年 5 月報稅時，免稅額會調高到 10.1 萬。",
+     "say": "另外，二零二六年的所得，也就是二零二七年五月報稅時，免稅額，會調高到十點一萬。",
+     "facts": [
+      "SL14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "標準扣除額調到 13.6 萬，薪資特別扣除額調到 22.7 萬，課稅級距也會一起調高。",
+     "say": "標準扣除額，調到十三點六萬，薪資特別扣除額，調到二十二點七萬，課稅級距，也會一起調高。",
+     "facts": [
+      "SL14"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "2025 → 2026 年所得可以扣掉的",
+      "items": [
+       {
+        "date": "免稅額",
+        "what": "9.7 → 10.1 萬"
+       },
+       {
+        "date": "標準扣除額",
+        "what": "13.1 → 13.6 萬"
+       },
+       {
+        "date": "薪資特扣",
+        "what": "21.8 → 22.7 萬"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_tax",
+     "card_at": [
+      0.2,
+      0.2,
+      2.4
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "財政部說，物價指數比上次調整時累計漲了 4.13%，達到 3% 的調整標準。",
+     "say": "財政部說，物價指數，比上次調整時，累計漲了百分之四點一三，達到百分之三的調整標準。",
+     "facts": [
+      "SL14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_tax"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到開頭的問題：在台灣，年薪 100 萬，很多嗎？",
+     "say": "回到開頭的問題：在台灣，年薪一百萬，很多嗎？",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "以主計總處調查的本國籍全職員工來看，100 萬大約排在前兩成到前四分之一之間。",
+     "say": "以主計總處調查的本國籍全職員工來看，一百萬，大約排在前兩成，到前四分之一之間。",
+     "facts": [
+      "SL03",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "但 2019 年，100 萬還高於前兩成的門檻；到了 2025 年，已經低於這道門檻。",
+     "say": "但二零一九年，一百萬，還高於前兩成的門砍；到了二零二五年，已經低於這道門砍。",
+     "facts": [
+      "SL04",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法是：100 萬多不多，比的不只是數字，還有你所在的行業、城市和年紀。",
+     "say": "我們的看法是：一百萬多不多，比的不只是數字，還有你所在的航業、城市，和年紀。",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "年薪 100 萬比新竹市的中位數高 6.1 萬，比金融保險業低 14.3 萬，是住宿餐飲業中位數的 2.1 倍。",
+     "say": "年薪一百萬，比新竹市的中位數，高六點一萬，比金融保險業，低十四點三萬，是住宿餐飲業中位數的，二點一倍。",
+     "facts": [
+      "SL06",
+      "SL08",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_serv"
+    },
+    {
+     "speaker": "narr",
+     "text": "而扣掉物價之後，整體的中位數，6 年只多了 1.96%。",
+     "say": "而扣掉物價之後，整體的中位數，六年，只多了百分之一點九六。",
+     "facts": [
+      "SL10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集的總結：一，年薪 100 萬大約排在前兩成到前四分之一之間；二，行業、工作地點和學歷，分組的中位數差很多；三，未滿 70 歲單身、只有薪資，試算所得稅大約 2.77 萬。",
+     "say": "這一集的總結：一，年薪一百萬，大約排在前兩成，到前四分之一之間；二，航業、工作地點，和學歷，分組的中位數，差很多；三，未滿七十歲單身、只有薪資，試算所得稅，大約兩萬七千七百元。",
+     "facts": [
+      "SL03",
+      "SL06",
+      "SL08",
+      "SL09",
+      "SL13"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "一",
+        "what": "年薪 100 萬\n約在前 20%～25% 之間"
+       },
+       {
+        "date": "二",
+        "what": "行業、地點、學歷\n分組中位數差很多"
+       },
+       {
+        "date": "三",
+        "what": "單身只有薪資\n試算所得稅約 2.77 萬"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_data",
+     "card_at": [
+      1.8,
+      8.0,
+      13.5
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來可以看兩件事：主計總處公布 2026 年薪資分布時，前兩成的門檻是多少；還有 2027 年報稅時，同樣條件的稅額是多少。",
+     "say": "接下來可以看兩件事：主計總處公布二零二六年薪資分布時，前兩成的門砍，是多少；還有二零二七年報稅時，同樣條件的稅額，是多少。",
+     "facts": [
+      "SL04",
+      "SL14",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 10 日。",
+     "say": "內容整理到，二零二六年，十二月十號。",
+     "facts": [
+      "SL16",
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "在你的行業，年薪 100 萬算多嗎？留言告訴我們。",
+     "say": "在你的航業，年薪一百萬，算多嗎？留言告訴我們。",
+     "facts": [
+      "SL16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }

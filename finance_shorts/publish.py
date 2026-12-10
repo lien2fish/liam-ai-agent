@@ -177,7 +177,9 @@ def credit_block(ep_dir, only=None):
         # 12-05：us-01 照片多到說明欄超過 5000 字——同作者同授權併一行，授權網址只在標題列一次
         groups = {}
         for artist, lic, page in photos:
-            groups.setdefault((artist, lic), []).append(page)
+            pages = groups.setdefault((artist, lic), [])
+            if page not in pages:  # 12-10 tw-08：同一份官方 PDF 截好幾張，網址只列一次
+                pages.append(page)
         legend = "；".join(f"{k}＝{v}" for k, v in sorted(PHOTO_LIC.items()))
         out.append(
             f"📷 畫面照片（Wikimedia Commons；已裁切、加上文字；{legend}）\n"

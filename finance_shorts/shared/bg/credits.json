@@ -4,203 +4,232 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ec_05_(26114196145)_(cropped).jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "Federalreserve"
+  "artist": "Federalreserve",
+  "page_short": "https://commons.wikimedia.org/?curid=129799209"
  },
  "fomc": {
   "title": "File:Federal Open Market Committee (FOMC) in Washington DC April 26-27, 2016.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Federal_Open_Market_Committee_(FOMC)_in_Washington_DC_April_26-27,_2016.jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "Federalreserve"
+  "artist": "Federalreserve",
+  "page_short": "https://commons.wikimedia.org/?curid=50927830"
  },
  "cbc": {
   "title": "File:Central Bank of the Republic of China and Bureau of Labor Insurance 07.23.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_the_Republic_of_China_and_Bureau_of_Labor_Insurance_07.23.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract."
+  "artist": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "page_short": "https://commons.wikimedia.org/?curid=135855805"
  },
  "ecb": {
   "title": "File:EZB, Frankfurt, from south.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:EZB,_Frankfurt,_from_south.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Gerda Arendt"
+  "artist": "Gerda Arendt",
+  "page_short": "https://commons.wikimedia.org/?curid=149096890"
  },
  "gas": {
   "title": "File:Shell Gas Station Prices @ Fort Pierce Service Plaza-01.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Shell_Gas_Station_Prices_@_Fort_Pierce_Service_Plaza-01.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "DanTD"
+  "artist": "DanTD",
+  "page_short": "https://commons.wikimedia.org/?curid=161299364"
  },
  "house": {
   "title": "File:3855 Kevington Avenue for sale in Eugene, Oregon.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:3855_Kevington_Avenue_for_sale_in_Eugene,_Oregon.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Rick Obst"
+  "artist": "Rick Obst",
+  "page_short": "https://commons.wikimedia.org/?curid=185806068"
  },
  "boj": {
   "title": "File:Bank of Japan building (14490).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_(14490).jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Syced"
+  "artist": "Syced",
+  "page_short": "https://commons.wikimedia.org/?curid=197738607"
  },
  "wall": {
   "title": "File:Stock Exchange - Manhattan - New York City (4854840095).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Stock_Exchange_-_Manhattan_-_New_York_City_(4854840095).jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Beraldo Leal from Natal / RN, Brazil"
+  "artist": "Beraldo Leal from Natal / RN, Brazil",
+  "page_short": "https://commons.wikimedia.org/?curid=45432384"
  },
  "taipei": {
   "title": "File:Night Skyline of Taipei 2020.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Night_Skyline_of_Taipei_2020.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Peter Chiu"
+  "artist": "Peter Chiu",
+  "page_short": "https://commons.wikimedia.org/?curid=89395388"
  },
  "taipei2": {
   "title": "File:Taipei Night Skyline 2013.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taipei_Night_Skyline_2013.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Sinchen.Lin"
+  "artist": "Sinchen.Lin",
+  "page_short": "https://commons.wikimedia.org/?curid=89864955"
  },
  "world": {
   "title": "File:LowerManhattanNightApril2015.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:LowerManhattanNightApril2015.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Anthony Quintano: https://www.flickr.com/photos/quintanomedia/"
+  "artist": "Anthony Quintano: https://www.flickr.com/photos/quintanomedia/",
+  "page_short": "https://commons.wikimedia.org/?curid=39405583"
  },
  "night": {
   "title": "File:Flying Home; Cityscapes (25887281606).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Flying_Home;_Cityscapes_(25887281606).jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Billie Grace Ward from New York, USA"
+  "artist": "Billie Grace Ward from New York, USA",
+  "page_short": "https://commons.wikimedia.org/?curid=74147713"
  },
  "skyline": {
   "title": "File:Twilight over the modern city skyline in Ratchadamri district, Bangkok, Thailand, July 2019 - Flickr - sergei.gussev.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Twilight_over_the_modern_city_skyline_in_Ratchadamri_district,_Bangkok,_Thailand,_July_2019_-_Flickr_-_sergei.gussev.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Sergei Gussev"
+  "artist": "Sergei Gussev",
+  "page_short": "https://commons.wikimedia.org/?curid=185331305"
  },
  "hook1": {
   "title": "File:512 Garfield Avenue (year b. 1890) - Kansas City, Missouri - Historic Pendleton Heights (This 2408 sq.f. single family home has 5 bedrooms and 2 bath.) - panoramio.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:512_Garfield_Avenue_(year_b._1890)_-_Kansas_City,_Missouri_-_Historic_Pendleton_Heights_(This_2408_sq.f._single_family_home_has_5_bedrooms_and_2_bath.)_-_panoramio.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "MARELBU"
+  "artist": "MARELBU",
+  "page_short": "https://commons.wikimedia.org/?curid=53605616"
  },
  "hook2": {
   "title": "File:Bank of Japan building (62865).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_building_(62865).jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Syced"
+  "artist": "Syced",
+  "page_short": "https://commons.wikimedia.org/?curid=197738631"
  },
  "hook3": {
   "title": "File:Night skyline of Taipei 20190421.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Night_skyline_of_Taipei_20190421.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "HC Lin"
+  "artist": "HC Lin",
+  "page_short": "https://commons.wikimedia.org/?curid=129101523"
  },
  "fr_women": {
   "title": "File:A Versailles, à Versailles 5 octobre 1789 - Restoration.png",
   "page": "https://commons.wikimedia.org/wiki/File:A_Versailles,_%C3%A0_Versailles_5_octobre_1789_-_Restoration.png",
   "license": "Public domain",
   "license_url": "",
-  "artist": "Unknown authorUnknown author; restored by Adam Cuerden"
+  "artist": "Unknown authorUnknown author; restored by Adam Cuerden",
+  "page_short": "https://commons.wikimedia.org/?curid=81752504"
  },
  "fr_estates": {
   "title": "File:Ouverture des États généraux à Versailles le 5 mai 1789.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Ouverture_des_%C3%89tats_g%C3%A9n%C3%A9raux_%C3%A0_Versailles_le_5_mai_1789.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Patas, Charles-Emmanuel, Graveur"
+  "artist": "Patas, Charles-Emmanuel, Graveur",
+  "page_short": "https://commons.wikimedia.org/?curid=95212010"
  },
  "lyon_ot": {
   "title": "File:Lyon 2e - Place Bellecour - Office de tourisme après les manifestations du 17 octobre 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Lyon_2e_-_Place_Bellecour_-_Office_de_tourisme_apr%C3%A8s_les_manifestations_du_17_octobre_2026.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Romainbehar"
+  "artist": "Romainbehar",
+  "page_short": "https://commons.wikimedia.org/?curid=201954679"
  },
  "uk_radiator": {
   "title": "File:247 Home Rescue radiator thermostat.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:247_Home_Rescue_radiator_thermostat.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "247homerescue"
+  "artist": "247homerescue",
+  "page_short": "https://commons.wikimedia.org/?curid=33348200"
  },
  "uk_terrace_a": {
   "title": "File:Terraced houses, Fore Street, Bugle, Cornwall - June 2024.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Terraced_houses,_Fore_Street,_Bugle,_Cornwall_-_June_2024.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Mutney"
+  "artist": "Mutney",
+  "page_short": "https://commons.wikimedia.org/?curid=149511681"
  },
  "uk_terrace_b": {
   "title": "File:Terraced houses, Fore Street, St Blazey, Cornwall - February 2024.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Terraced_houses,_Fore_Street,_St_Blazey,_Cornwall_-_February_2024.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Mutney"
+  "artist": "Mutney",
+  "page_short": "https://commons.wikimedia.org/?curid=147110769"
  },
  "uk_terrace_c": {
   "title": "File:Terraced houses on Westgate Street, Launceston, Cornwall - September 2024.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Westgate_Street,_Launceston,_Cornwall_-_September_2024.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Mutney"
+  "artist": "Mutney",
+  "page_short": "https://commons.wikimedia.org/?curid=175579804"
  },
  "uk_terrace_d": {
   "title": "File:Terraced houses on St Clare Street, Penzance, Cornwall - September 2026 (1).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_St_Clare_Street,_Penzance,_Cornwall_-_September_2026_(1).jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Mutney"
+  "artist": "Mutney",
+  "page_short": "https://commons.wikimedia.org/?curid=199277320"
  },
  "uk_terrace_e": {
   "title": "File:Terraced houses. Buccaneer Street, Penzance, Cornwall - September 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Terraced_houses._Buccaneer_Street,_Penzance,_Cornwall_-_September_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Mutney"
+  "artist": "Mutney",
+  "page_short": "https://commons.wikimedia.org/?curid=199260809"
  },
  "es_congreso": {
   "title": "File:Columnas y fachada del Congreso de los Diputados de España.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Columnas_y_fachada_del_Congreso_de_los_Diputados_de_Espa%C3%B1a.JPG",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "Dilema"
+  "artist": "Dilema",
+  "page_short": "https://commons.wikimedia.org/?curid=5671660"
  },
  "es_cortes": {
   "title": "File:Plaza de las Cortes.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_las_Cortes.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Francisco Anzola"
+  "artist": "Francisco Anzola",
+  "page_short": "https://commons.wikimedia.org/?curid=38235251"
  },
  "es_hemi": {
   "title": "File:Conmemoración del 40 Aniversario de la Constitución Española 05.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Conmemoraci%C3%B3n_del_40_Aniversario_de_la_Constituci%C3%B3n_Espa%C3%B1ola_05.jpg",
   "license": "Attribution",
   "license_url": "",
-  "artist": "Pool Moncloa/Fernando Calvo"
+  "artist": "Pool Moncloa/Fernando Calvo",
+  "page_short": "https://commons.wikimedia.org/?curid=74895015"
  },
  "es_sol": {
   "title": "File:126 Puerta del Sol (Madrid), al fons la Real Casa de Correos, seu de la Comunidad de Madrid.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:126_Puerta_del_Sol_(Madrid),_al_fons_la_Real_Casa_de_Correos,_seu_de_la_Comunidad_de_Madrid.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Enric"
+  "artist": "Enric",
+  "page_short": "https://commons.wikimedia.org/?curid=154186829"
  },
  "es_boe_derog": {
   "title": "BOE-A-2026-20526 眾議院廢止 RDL 26/2026 決議",
@@ -236,7 +265,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Group_of_motorscooter_riders_waiting_at_CPC_Lyudao_Gas_Station_on_2_July_2005.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "thinkcat"
+  "artist": "thinkcat",
+  "page_short": "https://commons.wikimedia.org/?curid=118341499"
  },
  "tw_cpc_2": {
   "title": "File:CPC (Taiwan) Chenggong Road, Tainan Petrol station 20230514 160357 (cropped).jpg",
@@ -259,7 +289,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:TPC_Taipei_City_Branch_2473-PD_left_side_at_Wei_Yi_Dental_Clinic_(46526142785).jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=91151570"
  },
  "tw_ey_6parts": {
   "title": "行政院主計總處「115年度中央政府總預算追加預算案」簡報（行政院第4019次會議，2026-09-03）",
@@ -323,7 +354,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:CPC_(Taiwan)_Chenggong_Road,_Tainan_Petrol_station_20230514_160357.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Anas1712"
+  "artist": "Anas1712",
+  "page_short": "https://commons.wikimedia.org/?curid=159831323"
  },
  "tw_cpc_6": {
   "title": "File:CPCCT Guanyuan Station 20140831.jpg",
@@ -346,378 +378,432 @@
   "page": "https://commons.wikimedia.org/wiki/File:Control_Yuan_Building_20070527.jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "Jiang"
+  "artist": "Jiang",
+  "page_short": "https://commons.wikimedia.org/?curid=3239584"
  },
  "tw_hall_tpe": {
   "title": "File:Walsin Lihwa Building and Taipei City Hall 20090622a.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Walsin_Lihwa_Building_and_Taipei_City_Hall_20090622a.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "susan curry"
+  "artist": "susan curry",
+  "page_short": "https://commons.wikimedia.org/?curid=52568227"
  },
  "tw_hall_ntpc": {
   "title": "File:Taipei County Hall far view 20100208.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taipei_County_Hall_far_view_20100208.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "Undefined"
+  "artist": "Undefined",
+  "page_short": "https://commons.wikimedia.org/?curid=98559584"
  },
  "cr_straw": {
   "title": "File:Yangcheng Lake large crabs.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Yangcheng_Lake_large_crabs.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Fumikas Sagisavas"
+  "artist": "Fumikas Sagisavas",
+  "page_short": "https://commons.wikimedia.org/?curid=153137727"
  },
  "cr_blue": {
   "title": "File:GD 廣東 Guangdong DG 東莞 DongGuan 萬江華南商場 WanJiang South China Mall shop 嘉榮 斯巴超市 SPAR HyperMarket crab December 2024 R12S 02.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_DG_%E6%9D%B1%E8%8E%9E_DongGuan_%E8%90%AC%E6%B1%9F%E8%8F%AF%E5%8D%97%E5%95%86%E5%A0%B4_WanJiang_South_China_Mall_shop_%E5%98%89%E6%A6%AE_%E6%96%AF%E5%B7%B4%E8%B6%85%E5%B8%82_SPAR_HyperMarket_crab_December_2024_R12S_02.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Sosnxiu Laim MingNaingh"
+  "artist": "Sosnxiu Laim MingNaingh",
+  "page_short": "https://commons.wikimedia.org/?curid=156910089"
  },
  "cr_blue2": {
   "title": "File:GD 廣東 Guangdong DG 東莞 DongGuan 萬江華南商場 WanJiang South China Mall shop 嘉榮 斯巴超市 SPAR HyperMarket crab December 2024 R12S 06.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_DG_%E6%9D%B1%E8%8E%9E_DongGuan_%E8%90%AC%E6%B1%9F%E8%8F%AF%E5%8D%97%E5%95%86%E5%A0%B4_WanJiang_South_China_Mall_shop_%E5%98%89%E6%A6%AE_%E6%96%AF%E5%B7%B4%E8%B6%85%E5%B8%82_SPAR_HyperMarket_crab_December_2024_R12S_06.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Sosnxiu Laim MingNaingh"
+  "artist": "Sosnxiu Laim MingNaingh",
+  "page_short": "https://commons.wikimedia.org/?curid=156910099"
  },
  "cr_red": {
   "title": "File:GD 廣東 Guangdong DG 東莞 DongGuan 萬江華南商場 WanJiang South China Mall shop 嘉榮 斯巴超市 SPAR HyperMarket crab December 2024 R12S 03.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_DG_%E6%9D%B1%E8%8E%9E_DongGuan_%E8%90%AC%E6%B1%9F%E8%8F%AF%E5%8D%97%E5%95%86%E5%A0%B4_WanJiang_South_China_Mall_shop_%E5%98%89%E6%A6%AE_%E6%96%AF%E5%B7%B4%E8%B6%85%E5%B8%82_SPAR_HyperMarket_crab_December_2024_R12S_03.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Sosnxiu Laim MingNaingh"
+  "artist": "Sosnxiu Laim MingNaingh",
+  "page_short": "https://commons.wikimedia.org/?curid=156910092"
  },
  "cr_rows": {
   "title": "File:June crab roe crab.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:June_crab_roe_crab.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Fumikas Sagisavas"
+  "artist": "Fumikas Sagisavas",
+  "page_short": "https://commons.wikimedia.org/?curid=149696114"
  },
  "cr_rows2": {
   "title": "File:Mini hairy crabs.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Mini_hairy_crabs.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Fumikas Sagisavas"
+  "artist": "Fumikas Sagisavas",
+  "page_short": "https://commons.wikimedia.org/?curid=153134640"
  },
  "cr_rope": {
   "title": "File:SZ 深圳 Shenzhen 羅湖 Luohu 羅沙路 Luosha Lu 蓮塘口岸 Liantang Port Commercial City mall shop 大閘蟹 crabs Eriocheir sinensis November 2023 R12S 05.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%BE%85%E6%B9%96_Luohu_%E7%BE%85%E6%B2%99%E8%B7%AF_Luosha_Lu_%E8%93%AE%E5%A1%98%E5%8F%A3%E5%B2%B8_Liantang_Port_Commercial_City_mall_shop_%E5%A4%A7%E9%96%98%E8%9F%B9_crabs_Eriocheir_sinensis_November_2023_R12S_05.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "KONGTSUIEN YuenaZie LauouH"
+  "artist": "KONGTSUIEN YuenaZie LauouH",
+  "page_short": "https://commons.wikimedia.org/?curid=148279888"
  },
  "cr_live": {
   "title": "File:Zoo Köln Eriocheir sinensis 31122014 1.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Zoo_K%C3%B6ln_Eriocheir_sinensis_31122014_1.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Vassil"
+  "artist": "Vassil",
+  "page_short": "https://commons.wikimedia.org/?curid=37744669"
  },
  "cn_mooncake": {
   "title": "File:Liz Gastronomie Mooncake Gift Box 20160915.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Liz_Gastronomie_Mooncake_Gift_Box_20160915.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=51410264"
  },
  "cn_lujia": {
   "title": "File:20191112 Lujiazui skyline-22.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:20191112_Lujiazui_skyline-22.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Balon Greyjoy"
+  "artist": "Balon Greyjoy",
+  "page_short": "https://commons.wikimedia.org/?curid=124610602"
  },
  "cn_lujia2": {
   "title": "File:20191112 Lujiazui skyline-16.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:20191112_Lujiazui_skyline-16.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Balon Greyjoy"
+  "artist": "Balon Greyjoy",
+  "page_short": "https://commons.wikimedia.org/?curid=124610559"
  },
  "cn_suzhou": {
   "title": "File:Suzhou Canal - panoramio.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Suzhou_Canal_-_panoramio.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "runt35"
+  "artist": "runt35",
+  "page_short": "https://commons.wikimedia.org/?curid=53696042"
  },
  "cn_suzhou2": {
   "title": "File:Suzhou Canal 蘇州運河 - panoramio.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Suzhou_Canal_%E8%98%87%E5%B7%9E%E9%81%8B%E6%B2%B3_-_panoramio.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "lienyuan lee"
+  "artist": "lienyuan lee",
+  "page_short": "https://commons.wikimedia.org/?curid=55296855"
  },
  "cr_yc": {
   "title": "File:Yangcheng Lake large crabs.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Yangcheng_Lake_large_crabs.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Fumikas Sagisavas"
+  "artist": "Fumikas Sagisavas",
+  "page_short": "https://commons.wikimedia.org/?curid=153137727"
  },
  "lf_bli_8": {
   "title": "File:BLI Taipei City Local Office main entrance (54279177789).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:BLI_Taipei_City_Local_Office_main_entrance_(54279177789).jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=158405191"
  },
  "lf_bli_6": {
   "title": "File:CKS Memorial Hall Station Exit 1 and BLI Taipei City Local Office Exit 20250121.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:CKS_Memorial_Hall_Station_Exit_1_and_BLI_Taipei_City_Local_Office_Exit_20250121.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=158405289"
  },
  "lf_bli_5": {
   "title": "File:Express Counter, BLI Taipei City Local Office (54268089685).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Express_Counter,_BLI_Taipei_City_Local_Office_(54268089685).jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=158094804"
  },
  "lf_bli_4": {
   "title": "File:Make & Receive Payments, BLI Taipei City Local Office (54278933431).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Make_%26_Receive_Payments,_BLI_Taipei_City_Local_Office_(54278933431).jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=158770592"
  },
  "lf_bli_2": {
   "title": "File:Taipei Cityscape (51901865320) (cropped).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taipei_Cityscape_(51901865320)_(cropped).jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Jirka Matousek"
+  "artist": "Jirka Matousek",
+  "page_short": "https://commons.wikimedia.org/?curid=125896626"
  },
  "lf_bli_10": {
   "title": "File:ROC-CLA-BLI National Pension Department 20080527.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:ROC-CLA-BLI_National_Pension_Department_20080527.jpg",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
-  "artist": "Tianmu peter"
+  "artist": "Tianmu peter",
+  "page_short": "https://commons.wikimedia.org/?curid=49139613"
  },
  "lf_wk4_6": {
   "title": "File:DPETC workers at Tianmu Sports Area 20150102.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:DPETC_workers_at_Tianmu_Sports_Area_20150102.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "billy1125"
+  "artist": "billy1125",
+  "page_short": "https://commons.wikimedia.org/?curid=61459026"
  },
  "lf_wk4_7": {
   "title": "File:Driver of Taiwan Pelican Unloaded Box from Truck 20150217.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Driver_of_Taiwan_Pelican_Unloaded_Box_from_Truck_20150217.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=49359642"
  },
  "lf_wk4_9": {
   "title": "File:Pipe Workers Working at Out Wall of 13th Floor, Taipei City Minsheng Community Center 20160102a.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Pipe_Workers_Working_at_Out_Wall_of_13th_Floor,_Taipei_City_Minsheng_Community_Center_20160102a.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=46041256"
  },
  "lf_wk4_10": {
   "title": "File:TW 台灣 Taiwan 台北 Taipei Metro station tour March 2024 R12S 24.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_Metro_station_tour_March_2024_R12S_24.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "MAm ROFOW 022"
+  "artist": "MAm ROFOW 022",
+  "page_short": "https://commons.wikimedia.org/?curid=146780207"
  },
  "lf_wk4_4": {
   "title": "File:TIBS North Hall Workers Cleaning Trash Bins 20140508.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:TIBS_North_Hall_Workers_Cleaning_Trash_Bins_20140508.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=32800772"
  },
  "lf_twse2_2": {
   "title": "File:Market data on display at Taiwan Stock Exchange 20210208.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Market_data_on_display_at_Taiwan_Stock_Exchange_20210208.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "​中華民國總統府"
+  "artist": "​中華民國總統府",
+  "page_short": "https://commons.wikimedia.org/?curid=103675610"
  },
  "ap_tpe_0": {
   "title": "File:Taoyuan Airport T3 under construction(2023).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taoyuan_Airport_T3_under_construction(2023).jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "桃園機場公司工程處"
+  "artist": "桃園機場公司工程處",
+  "page_short": "https://commons.wikimedia.org/?curid=133400563"
  },
  "ap_tpe_2": {
   "title": "File:Taiwan Taoyuan Airport Terminal 3 construction February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_Airport_Terminal_3_construction_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=184115651"
  },
  "ap_tpe_3": {
   "title": "File:Taiwan Taoyuan Airport Terminal 3 construction May 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_Airport_Terminal_3_construction_May_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=194018798"
  },
  "ap_tpe_4": {
   "title": "File:Taiwan Taoyuan Airport Terminal 2 May 2025.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_Airport_Terminal_2_May_2025.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=167737070"
  },
  "ap_tsa_1": {
   "title": "File:Taipei Songshan Airport 01.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Taipei_Songshan_Airport_01.JPG",
   "license": "Public domain",
   "license_url": "",
-  "artist": "Abasaa"
+  "artist": "Abasaa",
+  "page_short": "https://commons.wikimedia.org/?curid=34724487"
  },
  "ap_tsa_5": {
   "title": "File:Hyundai Starex 5526-UU end and Terminal 2, Taipei Songshan Airport.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Starex_5526-UU_end_and_Terminal_2,_Taipei_Songshan_Airport.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Twang_Dunga"
+  "artist": "Twang_Dunga",
+  "page_short": "https://commons.wikimedia.org/?curid=152914872"
  },
  "ap_tsa_7": {
   "title": "File:Flag of the ROC at Half Staff in 1st Terminal of Taipei Songshan Airport for TransAsia 235 Flight Accident 20150210.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_ROC_at_Half_Staff_in_1st_Terminal_of_Taipei_Songshan_Airport_for_TransAsia_235_Flight_Accident_20150210.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=38315166"
  },
  "ap_tsa_8": {
   "title": "File:Taipei Airport 1974.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Taipei_Airport_1974.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "kanegen"
+  "artist": "kanegen",
+  "page_short": "https://commons.wikimedia.org/?curid=104754382"
  },
  "ap_tsa_10": {
   "title": "File:COVID 19 pandemic - Asia - 094.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:COVID_19_pandemic_-_Asia_-_094.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=89846285"
  },
  "ap_caa_7": {
   "title": "File:News Reporters Waiting at Main Entrance of Civil Aeronautics Administration, MOTC for Interview Officers 20150210.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:News_Reporters_Waiting_at_Main_Entrance_of_Civil_Aeronautics_Administration,_MOTC_for_Interview_Officers_20150210.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=38315171"
  },
  "ap_eu_0": {
   "title": "File:Departures board, Flughafen, Frankfurt am Main, July 2023.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Departures_board,_Flughafen,_Frankfurt_am_Main,_July_2023.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Erica Fischer"
+  "artist": "Erica Fischer",
+  "page_short": "https://commons.wikimedia.org/?curid=133983039"
  },
  "ap_cdg_0": {
   "title": "File:Charles de Gaulle International Airport in France.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_International_Airport_in_France.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Wilfredo Rodríguez (Wilfredor)"
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page_short": "https://commons.wikimedia.org/?curid=33497159"
  },
  "ap_cdg_2": {
   "title": "File:Charles de Gaulle Airport Terminal Interior.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_Airport_Terminal_Interior.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Briancrowley12"
+  "artist": "Briancrowley12",
+  "page_short": "https://commons.wikimedia.org/?curid=168658928"
  },
  "ap_cdg_4": {
   "title": "File:CDG airport terminal 2 at dusk 10.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:CDG_airport_terminal_2_at_dusk_10.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Syced"
+  "artist": "Syced",
+  "page_short": "https://commons.wikimedia.org/?curid=111284868"
  },
  "ap_cdg_10": {
   "title": "File:CDG airport terminal 2 at dusk 4.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:CDG_airport_terminal_2_at_dusk_4.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Syced"
+  "artist": "Syced",
+  "page_short": "https://commons.wikimedia.org/?curid=111284112"
  },
  "ap_cdg_11": {
   "title": "File:CDG airport terminal 2 at dusk 8.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:CDG_airport_terminal_2_at_dusk_8.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Syced"
+  "artist": "Syced",
+  "page_short": "https://commons.wikimedia.org/?curid=111284694"
  },
  "ap_ec_0": {
   "title": "File:Bruxelles - Commission Européenne Berlaymont (23191436909).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23191436909).jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Fred Romero from Paris, France"
+  "artist": "Fred Romero from Paris, France",
+  "page_short": "https://commons.wikimedia.org/?curid=70681306"
  },
  "ap_ec_2": {
   "title": "File:Berlaymont building (DSCF7542-DSCF7548).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Trougnouf (Benoit Brummer)"
+  "artist": "Trougnouf (Benoit Brummer)",
+  "page_short": "https://commons.wikimedia.org/?curid=93055595"
  },
  "ap_ec_7": {
   "title": "File:Bruxelles - Commission Européenne Berlaymont (23263673420).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23263673420).jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Fred Romero from Paris, France"
+  "artist": "Fred Romero from Paris, France",
+  "page_short": "https://commons.wikimedia.org/?curid=70681303"
  },
  "ap_ec_10": {
   "title": "File:European Commission in Brussels.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:European_Commission_in_Brussels.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "Jai79"
+  "artist": "Jai79",
+  "page_short": "https://commons.wikimedia.org/?curid=88247101"
  },
  "pf_as_2": {
   "title": "File:Academia Sinica Administration building.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Academia_Sinica_Administration_building.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄 史生"
+  "artist": "玄 史生",
+  "page_short": "https://commons.wikimedia.org/?curid=151598575"
  },
  "pf_as_3": {
   "title": "File:Academia Sinica HSS building 2012.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Academia_Sinica_HSS_building_2012.jpg",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "othree"
+  "artist": "othree",
+  "page_short": "https://commons.wikimedia.org/?curid=157905649"
  },
  "pf_as_7": {
   "title": "File:Institute of Economics, Academia Sinica 2024.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Institute_of_Economics,_Academia_Sinica_2024.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄 史生"
+  "artist": "玄 史生",
+  "page_short": "https://commons.wikimedia.org/?curid=153596294"
  },
  "pf_as_11": {
   "title": "File:Academia Sinica Activity Center 20140315b.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Academia_Sinica_Activity_Center_20140315b.jpg",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=105330514"
  },
  "pf_na_1": {
   "title": "File:National Audit Office ROC 20100801a.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:National_Audit_Office_ROC_20100801a.jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "玄史生"
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=11061993"
  },
  "pf_mof_0": {
   "title": "File:ROC Ministry of Finance on Aiguo West Road 20100731.jpg",
@@ -740,140 +826,160 @@
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58208_departing_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=185610409"
  },
  "sx_c1_3": {
   "title": "File:Starlux Airlines Airbus A350-900 B-58509 at Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A350-900_B-58509_at_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=188129487"
  },
  "sx_c1_4": {
   "title": "File:Starlux Airlines Airbus A330-900 B-58301 taxiing at Taoyuan February 2026 02.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A330-900_B-58301_taxiing_at_Taoyuan_February_2026_02.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187407890"
  },
  "sx_c1_6": {
   "title": "File:Starlux Airlines Airbus A350-900 B-58501 departing Taoyuan February 2026 2.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A350-900_B-58501_departing_Taoyuan_February_2026_2.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187405990"
  },
  "sx_c1_7": {
   "title": "File:Starlux Airlines Airbus A321neo B-58203 at Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58203_at_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187946942"
  },
  "sx_c1_8": {
   "title": "File:Starlux Airlines Airbus A321neo B-58205 taking off from Taoyuan February 2026 2.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58205_taking_off_from_Taoyuan_February_2026_2.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187947449"
  },
  "sx_c1_10": {
   "title": "File:Starlux Airlines Airbus A321neo B-58205 at Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58205_at_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187947448"
  },
  "sx_c2_0": {
   "title": "File:Starlux Airbus A350-1000 B-58551 departing Taoyuan February 2026 4.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airbus_A350-1000_B-58551_departing_Taoyuan_February_2026_4.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=184104777"
  },
  "sx_c2_5": {
   "title": "File:Starlux Airlines Airbus A350-900 B-58509 at Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A350-900_B-58509_at_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=188129487"
  },
  "sx_c2_8": {
   "title": "File:Starlux Airlines Airbus A350-900 B-58505 departing Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A350-900_B-58505_departing_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187405979"
  },
  "sx_c2_10": {
   "title": "File:Starlux Airlines Airbus A350-900 B-58501 departing Taoyuan February 2026 3.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A350-900_B-58501_departing_Taoyuan_February_2026_3.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187405991"
  },
  "sx_c3_0": {
   "title": "File:Starlux Airlines Airbus A321neo B-58205 at Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58205_at_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187947448"
  },
  "sx_c3_2": {
   "title": "File:Starlux Airlines Airbus A321neo B-58203 at Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58203_at_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187946942"
  },
  "sx_c3_5": {
   "title": "File:Starlux Airlines Airbus A321neo B-58213 departing Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58213_departing_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=185610820"
  },
  "sx_c3_10": {
   "title": "File:Starlux Airlines Airbus A321neo B-58202 on final approach to Taoyuan February 2026 1.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58202_on_final_approach_to_Taoyuan_February_2026_1.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187369210"
  },
  "sx_c3_11": {
   "title": "File:Starlux Airlines Airbus A321neo B-58203 taking off from Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A321neo_B-58203_taking_off_from_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187946940"
  },
  "sx_c5_2": {
   "title": "File:Starlux Airlines Airbus A330-900 B-58301 taxiing at Taoyuan February 2026 02.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A330-900_B-58301_taxiing_at_Taoyuan_February_2026_02.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187407890"
  },
  "sx_c5_4": {
   "title": "File:Starlux Airlines Airbus A330-900 B-58301 taxiing at Taoyuan February 2026 01.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A330-900_B-58301_taxiing_at_Taoyuan_February_2026_01.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187407891"
  },
  "sx_c5_5": {
   "title": "File:Starlux Airlines Airbus A330-900 B-58301 departing Taoyuan February 2026.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Starlux_Airlines_Airbus_A330-900_B-58301_departing_Taoyuan_February_2026.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "4300streetcar"
+  "artist": "4300streetcar",
+  "page_short": "https://commons.wikimedia.org/?curid=187408186"
  },
  "sx_c5_7": {
   "title": "File:B-58304 A330-900, Starlux, Taipei Taoyuan 11-08-25 (55045772782).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:B-58304_A330-900,_Starlux,_Taipei_Taoyuan_11-08-25_(55045772782).jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "DUNCAN KIRK from Coeur d'Alene, United States"
+  "artist": "DUNCAN KIRK from Coeur d'Alene, United States",
+  "page_short": "https://commons.wikimedia.org/?curid=182588449"
  },
  "op_jpg_2": {
   "title": "File:Self service Gas station of Japan.JPG",
@@ -912,7 +1018,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
   "license": "Public domain",
   "license_url": "",
-  "artist": "MODIS Land Rapid Response Team, NASA GSFC"
+  "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+  "page_short": "https://commons.wikimedia.org/?curid=145434088"
  },
  "op_tkr_1": {
   "title": "File:Oil tanker ship 'Alkinoos' (IMO 9792864) at the anchorage of the Port of Haifa, Israel - 2023-07-01 (DSC5705).jpg",
@@ -1088,5 +1195,483 @@
   "license": "政府公開資訊",
   "license_url": "",
   "artist": "行政院主計總處"
+ },
+ "sl_tsmc_0": {
+  "title": "File:TSMC fabs in Hsinchu 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TSMC_fabs_in_Hsinchu_01.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "曾 成訓",
+  "page_short": "https://commons.wikimedia.org/?curid=154134870"
+ },
+ "sl_tsmc_1": {
+  "title": "File:TSMC Fab 12A 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_12A_02.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "曾 成訓",
+  "page_short": "https://commons.wikimedia.org/?curid=150874255"
+ },
+ "sl_tsmc_2": {
+  "title": "File:TSMC Fab 12A 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TSMC_Fab_12A_01.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "曾 成訓",
+  "page_short": "https://commons.wikimedia.org/?curid=150874256"
+ },
+ "sl_tsmc_3": {
+  "title": "File:Building of Taiwan Semiconductor Manufacturing Fab 12B at night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_of_Taiwan_Semiconductor_Manufacturing_Fab_12B_at_night.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "曾 成訓",
+  "page_short": "https://commons.wikimedia.org/?curid=98982166"
+ },
+ "sl_tsmc_4": {
+  "title": "File:Building of Taiwan Semiconductor Manufacturing Fab 12B at dusk1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_of_Taiwan_Semiconductor_Manufacturing_Fab_12B_at_dusk1.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "曾 成訓",
+  "page_short": "https://commons.wikimedia.org/?curid=139895468"
+ },
+ "sl_tsmc_5": {
+  "title": "File:Building of Taiwan Semiconductor Manufacturing Fab 12B at dusk2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_of_Taiwan_Semiconductor_Manufacturing_Fab_12B_at_dusk2.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "曾 成訓",
+  "page_short": "https://commons.wikimedia.org/?curid=139895469"
+ },
+ "sl_mof_2": {
+  "title": "File:ROC Ministry of Finance on Aiguo West Road 20100731.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ROC_Ministry_of_Finance_on_Aiguo_West_Road_20100731.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=11054354"
+ },
+ "sl_mof_3": {
+  "title": "File:ROC Ministry of Finance on Aiguo West Road 20110314.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ROC_Ministry_of_Finance_on_Aiguo_West_Road_20110314.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "燈火闌珊處",
+  "page_short": "https://commons.wikimedia.org/?curid=14693945"
+ },
+ "sl_mof_5": {
+  "title": "File:National Taxation Bureau of Taipei and Taipei Zhonghua Building at night (54254153059).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Taxation_Bureau_of_Taipei_and_Taipei_Zhonghua_Building_at_night_(54254153059).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "xiangyang17",
+  "page_short": "https://commons.wikimedia.org/?curid=157685654"
+ },
+ "sl_mof_6": {
+  "title": "File:Shilin Taxation Building, Taipei City 20110608.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shilin_Taxation_Building,_Taipei_City_20110608.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "susan curry",
+  "page_short": "https://commons.wikimedia.org/?curid=53555743"
+ },
+ "sl_mof_7": {
+  "title": "File:Shilin Taxation Building main entrance, Taipei City 20110608.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shilin_Taxation_Building_main_entrance,_Taipei_City_20110608.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "susan curry",
+  "page_short": "https://commons.wikimedia.org/?curid=53555754"
+ },
+ "sl_mof_9": {
+  "title": "File:Zhongxiao West Road zebra crossing and NTBT Building 20240314.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhongxiao_West_Road_zebra_crossing_and_NTBT_Building_20240314.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "DONGIE 829 EFUOA",
+  "page_short": "https://commons.wikimedia.org/?curid=150191551"
+ },
+ "sl_mof_10": {
+  "title": "File:From Hongqi Building to NTBT Building 20230321.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:From_Hongqi_Building_to_NTBT_Building_20230321.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Wutthichai Charoenburi",
+  "page_short": "https://commons.wikimedia.org/?curid=151085817"
+ },
+ "sl_hcc_0": {
+  "title": "File:Hsinchu, Taiwan skyline from Tofu Rocks 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hsinchu,_Taiwan_skyline_from_Tofu_Rocks_3.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Mark_JH",
+  "page_short": "https://commons.wikimedia.org/?curid=81858803"
+ },
+ "sl_hcc_2": {
+  "title": "File:Zhubei Skyline 2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhubei_Skyline_2017.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ఁ chc",
+  "page_short": "https://commons.wikimedia.org/?curid=93875768"
+ },
+ "sl_hcc_3": {
+  "title": "File:Zhubei Skyline from Tofu Rocks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhubei_Skyline_from_Tofu_Rocks.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Mark_JH",
+  "page_short": "https://commons.wikimedia.org/?curid=93785999"
+ },
+ "sl_hcc_4": {
+  "title": "File:Zhubei City 20120918.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhubei_City_20120918.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "曾 成訓",
+  "page_short": "https://commons.wikimedia.org/?curid=103378145"
+ },
+ "sl_ntu_6": {
+  "title": "File:National Taiwan University Shuiyuan Campus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Taiwan_University_Shuiyuan_Campus.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "midnightbreakfastcafe",
+  "page_short": "https://commons.wikimedia.org/?curid=154061673"
+ },
+ "sl_ntu_7": {
+  "title": "File:Gallery of NTU History - National Taiwan University - DSC01147.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Gallery_of_NTU_History_-_National_Taiwan_University_-_DSC01147.JPG",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Daderot",
+  "page_short": "https://commons.wikimedia.org/?curid=38895425"
+ },
+ "sl_ntu_8": {
+  "title": "File:National Taiwan Normal University Main Campus Buildings.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Taiwan_Normal_University_Main_Campus_Buildings.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄 史生",
+  "page_short": "https://commons.wikimedia.org/?curid=154061795"
+ },
+ "sl_ntu_10": {
+  "title": "File:National Taiwan University Department of Chemistry buildings (49242427661).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Taiwan_University_Department_of_Chemistry_buildings_(49242427661).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=154360296"
+ },
+ "sl_ntu_11": {
+  "title": "File:National Taiwan University Hospital and Taipei Guest House 20080805.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Taiwan_University_Hospital_and_Taipei_Guest_House_20080805.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Tianmu peter",
+  "page_short": "https://commons.wikimedia.org/?curid=49463751"
+ },
+ "sl_bank_0": {
+  "title": "File:Chang Hwa Bank Head Office Taipei 彰化商業銀行總行台北 (2025) - img 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chang_Hwa_Bank_Head_Office_Taipei_%E5%BD%B0%E5%8C%96%E5%95%86%E6%A5%AD%E9%8A%80%E8%A1%8C%E7%B8%BD%E8%A1%8C%E5%8F%B0%E5%8C%97_(2025)_-_img_04.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Chainwit.",
+  "page_short": "https://commons.wikimedia.org/?curid=163931373"
+ },
+ "sl_bank_1": {
+  "title": "File:Taipei TiT Tower Square and E.SUN Bank Chengjhong Branch 20150707a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_TiT_Tower_Square_and_E.SUN_Bank_Chengjhong_Branch_20150707a.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=41601932"
+ },
+ "sl_bank_3": {
+  "title": "File:Taipei Fubon Bank Taipei 101 Branch 20160422.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_Fubon_Bank_Taipei_101_Branch_20160422.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=48378056"
+ },
+ "sl_bank_4": {
+  "title": "File:Fountain in front of Taipei 101 Branch, Taipei Fubon Bank 20230731.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fountain_in_front_of_Taipei_101_Branch,_Taipei_Fubon_Bank_20230731.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=135510405"
+ },
+ "sl_cvs_0": {
+  "title": "File:Taipei convenience store (7013740801).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_convenience_store_(7013740801).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Twang_Dunga from Shinagawa Tokyo, Japan",
+  "page_short": "https://commons.wikimedia.org/?curid=66328867"
+ },
+ "sl_cvs_2": {
+  "title": "File:TSC Million Taipei Heping 2nd Store 20200125.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TSC_Million_Taipei_Heping_2nd_Store_20200125.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生",
+  "page_short": "https://commons.wikimedia.org/?curid=125616120"
+ },
+ "sl_cvs_4": {
+  "title": "File:Eslite Taipei MRT Mall.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Eslite_Taipei_MRT_Mall.JPG",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Taiwan Junior",
+  "page_short": "https://commons.wikimedia.org/?curid=2154334"
+ },
+ "sl_xy_2": {
+  "title": "File:宏泰交易廣場 202001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%8F%E6%B3%B0%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A0%B4_202001.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Wpcpey",
+  "page_short": "https://commons.wikimedia.org/?curid=89004119"
+ },
+ "sl_xy_3": {
+  "title": "File:光復南路與忠孝東路口 - panoramio - Tianmu peter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF%E8%88%87%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%8F%A3_-_panoramio_-_Tianmu_peter.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Tianmu peter",
+  "page_short": "https://commons.wikimedia.org/?curid=48544282"
+ },
+ "sl_xy_4": {
+  "title": "File:台北市建築攝影(光復南路與忠孝東路口) - panoramio (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%BB%BA%E7%AF%89%E6%94%9D%E5%BD%B1(%E5%85%89%E5%BE%A9%E5%8D%97%E8%B7%AF%E8%88%87%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E5%8F%A3)_-_panoramio_(2).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Tianmu peter",
+  "page_short": "https://commons.wikimedia.org/?curid=53944412"
+ },
+ "sl_dg_sum": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_ind": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_dist": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_char": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_city": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_dec": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_dec2": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t3": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t4": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t5a": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t5b": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t5c": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t6": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t7": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t9a": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t9b": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t9c": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_dg_t9d": {
+  "title": "行政院主計總處新聞稿〈114年工業及服務業受僱員工全年總薪資中位數及分布統計結果〉（2026-11-30）",
+  "page": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "行政院主計總處"
+ },
+ "sl_mf_0": {
+  "title": "財政部新聞稿〈暖心減負擔-所得稅及貨物稅惠民措施〉（2025-11-27）",
+  "page": "https://www.ey.gov.tw/File/4F046958F124A42F?A=C",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_mf_1": {
+  "title": "財政部新聞稿〈暖心減負擔-所得稅及貨物稅惠民措施〉（2025-11-27）",
+  "page": "https://www.ey.gov.tw/File/4F046958F124A42F?A=C",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_mf_2": {
+  "title": "財政部新聞稿〈暖心減負擔-所得稅及貨物稅惠民措施〉（2025-11-27）",
+  "page": "https://www.ey.gov.tw/File/4F046958F124A42F?A=C",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_mf_3": {
+  "title": "財政部新聞稿〈暖心減負擔-所得稅及貨物稅惠民措施〉（2025-11-27）",
+  "page": "https://www.ey.gov.tw/File/4F046958F124A42F?A=C",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_00": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_01": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_02": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_03": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_04": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_05": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_10": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_11": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_12": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_13": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_14": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
+ },
+ "sl_tx_15": {
+  "title": "財政部〈114年度綜合所得稅結算申報書說明〉",
+  "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
+  "license": "政府公開資訊",
+  "artist": "財政部"
  }
 }
