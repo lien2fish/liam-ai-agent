@@ -13,7 +13,7 @@
 有錯回傳 exit 1。
 """
 
-import json, os, re, sys
+import json, os, re, subprocess, sys
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -114,6 +114,66 @@ def cn_variants(n):
     return out
 
 
+def trailing_noise(wav, mlx_whisper):
+    """最後一個字唸完後多出來的聲音秒數（-40dB 以上才算聲音）"""
+    r = mlx_whisper.transcribe(
+        str(wav),
+        path_or_hf_repo="mlx-community/whisper-large-v3-mlx",
+        language="zh",
+        condition_on_previous_text=False,
+        word_timestamps=True,
+    )
+    words = [w for s in r["segments"] for w in s.get("words", [])]
+    end = words[-1]["end"] if words else 0
+    dur = float(
+        subprocess.check_output(
+            [
+                "ffprobe",
+                "-v",
+                "error",
+                "-show_entries",
+                "format=duration",
+                "-of",
+                "csv=p=0",
+                str(wav),
+            ]
+        )
+    )
+    log = subprocess.run(
+        [
+            "ffmpeg",
+            "-hide_banner",
+            "-i",
+            str(wav),
+            "-af",
+            "silencedetect=n=-40dB:d=0.12",
+            "-f",
+            "null",
+            "-",
+        ],
+        capture_output=True,
+        text=True,
+    ).stderr
+    marks = [
+        (k, float(v)) for k, v in re.findall(r"silence_(start|end): ([\d.]+)", log)
+    ]
+    sound, late, t, quiet = 0.0, 0.0, 0.0, False
+    # 靜音一路到檔尾時 ffmpeg 不會印 silence_end，這時不用補檔尾
+    closing = [] if marks and marks[-1][0] == "start" else [("start", dur)]
+    for k, v in marks + closing:
+        if k == "start":
+            seen_gap = quiet
+            if seen_gap:
+                sound += max(0.0, v - max(t, end + 0.5))
+            # 雜音緊接在最後一個字後面、中間沒停頓的（us-03 第 79 句）：Whisper 的字尾時間最多早約 0.5 秒，超過 1 秒還有聲音就算
+            late += max(0.0, v - max(t, end + 1.0))
+            t = v
+        else:
+            quiet = quiet or (v - t >= 0.3 and v > end)
+            t = v
+    return max(sound, late)
+
+
 def main():
     eid, *only = sys.argv[1:]
     ep = json.loads((ROOT / "scripts.json").read_text())["episodes"][eid]
@@ -131,6 +191,7 @@ def main():
         if only and str(i) not in only:
             continue
         wav = ROOT / eid / "audio" / f"l{i}.mp3"
+
         def listen():
             r = mlx_whisper.transcribe(
                 str(wav),
@@ -151,7 +212,11 @@ def main():
         problems, warns = [], []
 
         want = numbers(line["text"]) - {"1"}
-        miss = sorted(n for n in want if n not in numbers(raw) and not any(v in raw for v in cn_variants(n)))
+        miss = sorted(
+            n
+            for n in want
+            if n not in numbers(raw) and not any(v in raw for v in cn_variants(n))
+        )
         # 只差小數點的，多半是 Whisper 寫法不穩定（同一段音檔時有時無），重聽兩次再判
         for _ in range(2):
             if not any("." in n and n.replace(".", "") in numbers(raw) for n in miss):
@@ -164,9 +229,18 @@ def main():
         if [n for n in miss if n not in dotted]:
             problems.append(f"數字沒聽到 {[n for n in miss if n not in dotted]}")
 
+        # 12-11 tw-08 第 12、100 句：克隆配音唸完後多生成 1.5～4 秒雜音，Whisper 不是聽不到、
+        # 就是被下面的比對當成「多出來的字」略過，整句過關。改看最後一個字唸完後，隔一段靜音又出現的聲音
+        tail = trailing_noise(wav, mlx_whisper)
+        if tail >= 0.4:
+            problems.append(f"唸完後還有 {tail:.1f} 秒聲音，可能是多生成的雜音")
+
         sm = SequenceMatcher(None, ref, heard_cmp, autojunk=False)
         for tag, i1, i2, j1, j2 in sm.get_opcodes():
             s_, g_ = ref[i1:i2], heard_cmp[j1:j2]
+            if tag == "insert" and sum("一" <= c <= "鿿" for c in g_) >= 4:
+                problems.append(f"多出原文沒有的聲音「{g_[:20]}」")
+                continue
             if tag == "equal" or not any("一" <= c <= "鿿" for c in s_):
                 continue
             if not g_ or not any("一" <= c <= "鿿" for c in g_):
