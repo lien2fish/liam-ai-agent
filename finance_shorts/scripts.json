@@ -35329,6 +35329,337 @@
      }
     }
    ]
+  },
+  "ms-12": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "clip_max": 6.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "東京警方一年收到 45 億日圓，失主沒領的給誰？",
+   "caption": "資料：日本警視廳、警察廳、e-Gov、全國法規資料庫",
+   "note": "資訊整理，非法律建議｜資料來源見說明欄｜畫面為資料畫面",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_02",
+    "broll/jp_shop_05",
+    "broll/jp_shop_06",
+    "broll/jp_shop_08",
+    "broll/jp_shop_10",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_19",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_gov_05",
+    "broll/uk_gov_06",
+    "broll/uk_gov_08",
+    "broll/uk_gov_10",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_00",
+    "broll/uk_london_02",
+    "broll/uk_london_05",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/uk_london_09",
+    "broll/uk_london_10",
+    "broll/uk_london_12",
+    "broll/uk_london_13",
+    "broll/uk_london_17",
+    "broll/uk_london_19",
+    "broll/uk_london_21"
+   ],
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "撿到的錢交給警察，沒人來領，就是充公吧？",
+     "say": "檢到的錢交給警察，沒人來領，就是充公吧？",
+     "facts": [
+      "LC03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "在日本不一定。找不到失主，只要符合條件，錢會先歸撿到的人，而不是馬上給政府。",
+     "say": "在日本不一定。找不到失主，只要符合條件，錢會先歸檢到的人，而不是馬上給政府。",
+     "facts": [
+      "LC03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本民法第 240 條｜現金",
+      "big": "先歸撿到的人",
+      "note": "期限內交出｜公告後 3 個月仍找不到失主"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年，東京警方收到送來招領的現金，超過 45 億日圓，大約是台幣 9 億元。",
+     "say": "二零二五年，東京警方收到送來招領的現金，超過四十五億日圓，大約是台幣九億元。",
+     "facts": [
+      "LC01",
+      "LCFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "東京警視廳｜2025 年受理的撿獲現金",
+      "big": "45.1 億日圓",
+      "note": "約新台幣 9 億｜匯率 2026-12-04，1 日圓≈0.2057 元"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一年處理結案的現金，約 7 成還給失主，5.9 億日圓給了撿到的人，6.8 億日圓歸東京都。",
+     "say": "同一年處理結案的現金，大約七成還給失主，五點九億日圓給了檢到的人，六點八億日圓歸東京都。",
+     "facts": [
+      "LC02"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "2025 年結案金額主要去向（億日圓，與受理額分開統計）",
+      "bars": [
+       {
+        "label": "還給失主",
+        "v": 32.3,
+        "show": "32.3"
+       },
+       {
+        "label": "給撿到的人",
+        "v": 5.9,
+        "show": "5.9"
+       },
+       {
+        "label": "歸東京都",
+        "v": 6.8,
+        "show": "6.8"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "交得太晚會失去資格：在路上撿到的錢，期限是 7 天；在店裡、車站撿到的錢，期限是 24 小時。",
+     "say": "交得太晚，會失去資格。在路上檢到的錢，期限是七天；在店裡、車站檢到的錢，期限是二十四小時。",
+     "facts": [
+      "LC04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本遺失物法第 34 條｜保留權利的期限",
+      "big": "7 天／24 小時",
+      "note": "路上撿到：7 天內送警｜設施內撿到：24 小時內交管理方"
+     },
+     "dim": true,
+     "pool": "jp_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "公告 3 個月找不到失主，符合資格的人就取得這筆錢；取得後 2 個月沒去領，就歸東京都。",
+     "say": "公告三個月，找不到失主，符合資格的人，就取得這筆錢。取得之後，兩個月沒去領，就歸東京都。",
+     "facts": [
+      "LC03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本遺失物法第 36、37 條",
+      "big": "領取期 2 個月",
+      "note": "從取得所有權那天起算｜東京警方保管的現金"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "失主領回的話，要給謝禮，是金額的 5% 到 20%；如果是交給店家或站方，雙方各分一半。",
+     "say": "失主領回的話，要給謝禮，是金額的百分之五，到百分之二十。如果是交給店家或站方，雙方各分一半。",
+     "facts": [
+      "LC05"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本遺失物法第 28 條｜報勞金",
+      "big": "5%～20%",
+      "note": "交給設施管理方：撿到的人 2.5%～10%｜須符合請求資格"
+     },
+     "dim": true,
+     "pool": "jp_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "台灣呢？超過 500 元，過了 6 個月沒人認領，才歸撿到的人；失主認領，報酬最多是金額的 10%。",
+     "say": "台灣呢？超過五百元，過了六個月沒人認領，才歸檢到的人。失主認領，報酬最多，是金額的百分之十。",
+     "facts": [
+      "LC06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "台灣民法第 805、807 條",
+      "big": "逾 6 個月",
+      "note": "通知或最後招領起算｜報酬須符合請求條件"
+     },
+     "dim": true,
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "想查條文：日本看警察廳的官網，台灣看民法第 803 條到 807 條之 1。",
+     "say": "想查條文，日本看警察廳的官網，台灣看民法第八百零三條，到八百零七條之一。",
+     "facts": [
+      "LC05",
+      "LC06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "去哪裡看",
+      "big": "民法第 803 條起",
+      "note": "台灣：全國法規資料庫｜日本：警察廳遺失届情報網站"
+     },
+     "dim": true,
+     "pool": "tw_mrt"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
