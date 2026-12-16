@@ -35660,6 +35660,363 @@
      }
     }
    ]
+  },
+  "ms-13": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "clip_max": 6.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "日本故鄉稅捐 100 日圓，地方真正能用多少？",
+   "caption": "資料：日本總務省",
+   "note": "資訊整理，非法律建議｜資料來源見說明欄｜畫面為資料畫面",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_02",
+    "broll/jp_shop_05",
+    "broll/jp_shop_06",
+    "broll/jp_shop_07",
+    "broll/jp_shop_08",
+    "broll/jp_shop_10",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_19",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_gov_05",
+    "broll/uk_gov_06",
+    "broll/uk_gov_08",
+    "broll/uk_gov_10",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_00",
+    "broll/uk_london_02",
+    "broll/uk_london_05",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/uk_london_09",
+    "broll/uk_london_10",
+    "broll/uk_london_12",
+    "broll/uk_london_13",
+    "broll/uk_london_17",
+    "broll/uk_london_19",
+    "broll/uk_london_21"
+   ],
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "日本人捐故鄉稅給地方，這些錢，地方政府應該全都能拿去用吧？",
+     "say": "日本人捐故鄉稅給地方，這些錢，地方政府應該全都能拿去用吧？",
+     "facts": [
+      "FN02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "不是。每收到 100 日圓，扣掉募集費用，平均剩約 52 日圓能用。",
+     "say": "不是。每收到一百日圓，扣掉募集捐款的費用，平均剩下大約五十二日圓能用。",
+     "facts": [
+      "FN02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本總務省｜2025 年度故鄉稅",
+      "big": "100 → 約 52 日圓",
+      "note": "全國平均：扣掉募集費用後能用的財源占 52.1%"
+     },
+     "dim": true,
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年度，日本各地共收到 1 兆 3,314 億日圓，大約是台幣 2,728 億元。",
+     "say": "二零二五年度，日本各地一共收到一兆三千三百一十四億日圓，大約是台幣兩千七百二十八億元。",
+     "facts": [
+      "FN01",
+      "FNFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2025 年度（2025/4～2026/3，決算預估）全國收到",
+      "big": "1 兆 3,314 億日圓",
+      "note": "約新台幣 2,728 億｜匯率 2026-12-11，1 日圓≈0.2049 元"
+     },
+     "dim": true,
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "其中 6,382 億日圓，也就是 47.9%，花在募集捐款的費用上。",
+     "say": "其中六千三百八十二億日圓，也就是百分之四十七點九，花在募集捐款的費用上。",
+     "facts": [
+      "FN02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "募集故鄉稅的費用（全國合計）",
+      "big": "6,382 億日圓",
+      "note": "占收到金額 47.9%"
+     },
+     "dim": true,
+     "pool": "jp_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "其中採購回禮，占收到金額的 26.5%；事務費等再占 13.6%。",
+     "say": "其中採購回禮，佔收到金額的百分之二十六點五。事務費等費用，再佔百分之十三點六。",
+     "facts": [
+      "FN02"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "各項募集費用占收到金額（%，各項四捨五入）",
+      "bars": [
+       {
+        "label": "回禮採購",
+        "v": 26.5,
+        "show": "26.5"
+       },
+       {
+        "label": "事務費等",
+        "v": 13.6,
+        "show": "13.6"
+       },
+       {
+        "label": "回禮寄送",
+        "v": 5.7,
+        "show": "5.7"
+       },
+       {
+        "label": "金流",
+        "v": 1.5,
+        "show": "1.5"
+       },
+       {
+        "label": "宣傳",
+        "v": 0.7,
+        "show": "0.7"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jp_shop"
+    },
+    {
+     "speaker": "narr",
+     "text": "捐款扣掉 2,000 日圓的部分，在扣除上限內、完成申報或特例申請，可以從稅金抵減。",
+     "say": "捐款扣掉兩千日圓的部分，在扣除的上限之內，完成申報或特例申請，可以從稅金抵減。",
+     "facts": [
+      "FN03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本總務省｜捐款人的扣除",
+      "big": "減 2,000 可抵稅",
+      "note": "捐款減 2,000 日圓的部分｜限扣除上限內｜須報稅或申請一站式特例"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "住民稅那部分，減少的是捐款人居住地的稅收：2026 年度全國約 9,524 億日圓。",
+     "say": "住民稅那部分，減少的是捐款人居住地的稅收。二零二六年度，全國大約九千五百二十四億日圓。",
+     "facts": [
+      "FN04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2026 年度住民稅扣除額（全國）",
+      "big": "約 9,524 億日圓",
+      "note": "約 1,151 萬人｜反映 2025 年 1～12 月的捐款"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "住民稅扣除最多的是橫濱市，約 373 億日圓。",
+     "say": "住民稅扣除最多的，是橫濱市，大約三百七十三億日圓。",
+     "facts": [
+      "FN04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2026 年度住民稅扣除額最多｜橫濱市",
+      "big": "約 373 億日圓",
+      "note": "其次：名古屋市約 215 億、大阪市約 207 億"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "日本已修法：地方能用的比例，2026 年 10 月起至少 52.5%，2029 年 10 月起至少 60%。",
+     "say": "日本已經修法，地方能用的比例，二零二六年十月起，至少百分之五十二點五，二零二九年十月起，至少百分之六十。",
+     "facts": [
+      "FN05"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "令和 8 年度稅制改正｜地方能用的比例",
+      "big": "2029/10 起 ≥60%",
+      "note": "2026-10 起 52.5%，每年提高 2.5 個百分點｜每筆回禮採購費不得超過捐款 3 成"
+     },
+     "dim": true,
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "想看完整數字，查日本總務省的故鄉稅現況調查。",
+     "say": "想看完整的數字，查日本總務省的故鄉稅現況調查。",
+     "facts": [
+      "FN01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "去哪裡看",
+      "big": "總務省 現況調查",
+      "note": "ふるさと納税に関する現況調査結果（令和8年度実施）｜2026-07-31 公表"
+     },
+     "dim": true,
+     "pool": "jp_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
