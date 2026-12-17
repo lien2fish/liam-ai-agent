@@ -1673,5 +1673,68 @@
   "page": "https://download.tax.nat.gov.tw/irx/doc/114%E5%B9%B4%E5%BA%A6%E7%B6%9C%E5%90%88%E6%89%80%E5%BE%97%E7%A8%85%E7%B5%90%E7%AE%97%E7%94%B3%E5%A0%B1%E6%9B%B8%E8%AA%AA%E6%98%8E.pdf",
   "license": "政府公開資訊",
   "artist": "財政部"
+ },
+ "qa_ntpc": {
+  "title": "File:20230714 Xindian, New Taipei Cityscape.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230714_Xindian,_New_Taipei_Cityscape.jpg",
+  "license": "Attribution",
+  "license_url": "",
+  "artist": "New Taipei City Government 新北市政府"
+ },
+ "qa_bot": {
+  "title": "File:Department of Business, Taiwan Cooperative Bank 20160505.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Department_of_Business,_Taiwan_Cooperative_Bank_20160505.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "玄史生"
+ },
+ "sl_qa_rate": {
+  "title": "財政部〈青年安心成家購屋優惠貸款〉優惠利率附表（112/8/1～115/7/31 撥貸案件）",
+  "page": "https://www.mof.gov.tw/download/3b32f91a4af94a9eb393d8d6f8ff82c7",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "財政部"
+ },
+ "sl_qa_nta115": {
+  "title": "財政部國庫署〈公股銀行辦理青年安心成家貸款〉截至115年7月底",
+  "page": "https://www.nta.gov.tw/multiplehtml/111",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "財政部國庫署"
+ },
+ "sl_qa_nta112": {
+  "title": "財政部國庫署〈公股銀行辦理青年安心成家貸款〉截至112年8月底",
+  "page": "https://www.nta.gov.tw/multiplehtml/111",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "財政部國庫署"
+ },
+ "sl_qa_fsr_cause": {
+  "title": "中央銀行《金融穩定報告》（2026年5月）專欄3",
+  "page": "https://www.cbc.gov.tw/dl-227207-198fe3abe88c4346a805d046980135a4.html",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "中央銀行"
+ },
+ "sl_qa_fsr_conc": {
+  "title": "中央銀行《金融穩定報告》（2026年5月）圖2-27",
+  "page": "https://www.cbc.gov.tw/dl-227207-198fe3abe88c4346a805d046980135a4.html",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "中央銀行"
+ },
+ "sl_qa_cbc_conc": {
+  "title": "中央銀行理監事聯席會議後記者會參考資料（2024-09-19）",
+  "page": "https://www.cbc.gov.tw/tw/dl-208938-3389ecf976a647e498e539d906f4a8b9.html",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "中央銀行"
+ },
+ "sl_qa_cbc_queue": {
+  "title": "中央銀行理監事聯席會議後記者會參考資料（2024-09-19）",
+  "page": "https://www.cbc.gov.tw/tw/dl-208938-3389ecf976a647e498e539d906f4a8b9.html",
+  "license": "政府公開資訊",
+  "license_url": "",
+  "artist": "中央銀行"
  }
 }

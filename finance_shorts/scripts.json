@@ -36017,6 +36017,1498 @@
      }
     }
    ]
+  },
+  "tw-09": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "新青安三年撥出 1.38 兆：房市發生了什麼？未爆彈在哪？",
+   "caption": "資料：財政部與國庫署青安貸款新聞稿、利率計算表與月統計、行政院院會議案、中央銀行理監事會新聞稿與《金融穩定報告》、中央銀行不動產抵押貸款業務規定",
+   "note": "資訊整理，非投資或貸款建議｜月付為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_02",
+    "broll/jp_shop_05",
+    "broll/jp_shop_06",
+    "broll/jp_shop_07",
+    "broll/jp_shop_08",
+    "broll/jp_shop_10",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_jx_00",
+    "broll/tw_jx_09",
+    "broll/tw_jx_29",
+    "broll/tw_jx_30",
+    "broll/tw_jx_31",
+    "broll/tw_jx_32",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/tw_tpe_00",
+    "broll/tw_tpe_11",
+    "broll/tw_tpe_13",
+    "broll/tw_tpe_14",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_gov_05",
+    "broll/uk_gov_06",
+    "broll/uk_gov_08",
+    "broll/uk_gov_10",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_00",
+    "broll/uk_london_02",
+    "broll/uk_london_05",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/uk_london_09",
+    "broll/uk_london_10",
+    "broll/uk_london_12",
+    "broll/uk_london_13",
+    "broll/uk_london_17",
+    "broll/uk_london_19",
+    "broll/uk_london_21",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_air_22",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "sl_home": [
+     "broll/tw_res_13",
+     "broll/tw_res_14",
+     "broll/tw_res_15",
+     "broll/tw_res_16",
+     "broll/tw_res_17",
+     "broll/tw_res_18",
+     "broll/tw_res_20",
+     "broll/tw_res_21",
+     "broll/tw_res_22",
+     "broll/tw_res_23",
+     "broll/tw_res_24",
+     "broll/qa_ntpc_0",
+     "broll/qa_ntpc_1",
+     "broll/qa_ntpc_2",
+     "broll/qa_ntpc_4",
+     "broll/qa_ntpc_5",
+     "broll/qa_tm_0",
+     "broll/qa_tm_1",
+     "broll/qa_tm_2",
+     "broll/qa_tm_3",
+     "broll/qa_rm_0",
+     "broll/qa_rm_1",
+     "broll/qa_rm_2",
+     "broll/qa_rm_3",
+     "broll/qa_rm_4",
+     "broll/qa_rm_5",
+     "broll/qa_rm_6",
+     "broll/qa_cage_0",
+     "broll/qa_cage_1",
+     "bg/qa_ntpc"
+    ],
+    "sl_fin": [
+     "broll/bk_bank_00",
+     "broll/bk_bank_01",
+     "broll/tw_stock_00",
+     "broll/tw_stock_01",
+     "broll/tw_stock_08",
+     "broll/tw_stock_02",
+     "broll/tw_stock_03",
+     "broll/tw_stock_06",
+     "bg/sl_bank_0",
+     "bg/sl_bank_1",
+     "bg/sl_bank_3",
+     "bg/sl_bank_4",
+     "bg/lf_twse2_2",
+     "bg/qa_bot"
+    ],
+    "sl_mof": [
+     "bg/sl_qa_rate",
+     "bg/sl_qa_nta115",
+     "bg/sl_qa_nta112",
+     "bg/sl_mof_2",
+     "bg/sl_mof_3",
+     "bg/sl_mof_5",
+     "bg/sl_mof_6",
+     "bg/sl_mof_7",
+     "bg/sl_mof_9",
+     "bg/sl_mof_10"
+    ],
+    "sl_cbc": [
+     "bg/sl_qa_fsr_cause",
+     "bg/sl_qa_fsr_conc",
+     "bg/sl_qa_cbc_conc",
+     "bg/sl_qa_cbc_queue",
+     "bg/cbc"
+    ],
+    "sl_work": [
+     "broll/tw_stock_04",
+     "broll/tw_stock_07",
+     "broll/op_daan_00",
+     "broll/op_daan_01",
+     "broll/tw_mrt_02",
+     "broll/tw_mrt_04",
+     "broll/tw_mrt_06",
+     "broll/tw_mrt_08",
+     "broll/tw_mrt_11",
+     "broll/tw101_01",
+     "broll/tw101_02",
+     "broll/tw_alley_07",
+     "broll/tw_alley_08",
+     "broll/mm_laptop_21",
+     "broll/mm_laptop_22",
+     "broll/mm_laptop_23",
+     "bg/sl_xy_2",
+     "bg/sl_xy_3",
+     "bg/sl_xy_4",
+     "bg/sl_cvs_4",
+     "bg/taipei",
+     "bg/taipei2",
+     "bg/lf_wk4_10",
+     "broll/tw_city_08",
+     "broll/tw_city_09",
+     "broll/tw_city_10",
+     "broll/tw_city_14",
+     "broll/tw_city_15",
+     "broll/tw_city_16",
+     "broll/tw_city_17",
+     "broll/tw_city_18",
+     "broll/tw_city_19"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "2023 年 8 月上路的新青安，三年撥出去的房貸，大約 1.38 兆元。",
+     "say": "二零二三年八月上路的新青安，三年播出去的房代，大約一點三八兆元。",
+     "facts": [
+      "QA02",
+      "QA00"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "新青安 三年撥貸金額",
+      "big": "約 1.38 兆",
+      "note": "財政部國庫署 公股銀行辦理青年安心成家貸款統計"
+     },
+     "dim": true,
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "這個數字，差不多等於青安貸款前面 12 年多撥出去的總和。",
+     "say": "這個數字，差不多等於，青安代款前面十二年多，播出去的總和。",
+     "facts": [
+      "QA02"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "青安貸款 撥貸金額（兆元）",
+      "bars": [
+       {
+        "label": "之前 12 年多",
+        "v": 1.44,
+        "show": "1.44"
+       },
+       {
+        "label": "新青安 3 年",
+        "v": 1.38,
+        "show": "1.38"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "新青安在 2026 年 7 月底結束申辦，8 月起由青安 3.0 接手。",
+     "say": "新青安，在二零二六年七月底，結束申辦，八月起，由青安三點零接手。",
+     "facts": [
+      "QA00",
+      "QA15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "但這三年借出去的房貸，最長要還 40 年；有些還款壓力，接下來幾年才會真正浮現。",
+     "say": "但這三年借出去的房代，最長要還四十年；有些還款壓力，接下來幾年，才會真正浮現。",
+     "facts": [
+      "QA00"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：新青安改了什麼、上路之後發生了什麼，還有接下來值得注意的未爆彈。",
+     "say": "這一集看三件事：新青安改了什麼、上路之後，發生了什麼，還有接下來，值得注意的未爆彈。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "一",
+        "what": "新青安改了什麼"
+       },
+       {
+        "date": "二",
+        "what": "上路之後發生了什麼"
+       },
+       {
+        "date": "三",
+        "what": "接下來的未爆彈"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_home",
+     "card_at": [
+      0.3,
+      2.4,
+      4.2
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "先看它改了什麼。青安貸款從 2010 年就有，是公股銀行給沒有自己房子的家庭，辦的優惠房貸。",
+     "say": "先看它改了什麼。青安代款，從二零一零年就有，是公股銀行，給沒有自己房子的家庭，辦的悠惠房代。",
+     "facts": [
+      "QA03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "2023 年 8 月 1 日起，條件一次放寬：最高可以貸 1,000 萬，年限最長 40 年，經銀行核准，寬限期最長 5 年。",
+     "say": "二零二三年八月一號起，條件一次放寬：最高可以代一千萬，年限最長四十年，經銀行核准，寬限期，最長五年。",
+     "facts": [
+      "QA00"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "2023 年 8 月 1 日起 新青安",
+      "items": [
+       {
+        "date": "額度",
+        "what": "最高 1,000 萬"
+       },
+       {
+        "date": "年限",
+        "what": "最長 40 年"
+       },
+       {
+        "date": "寬限期",
+        "what": "最長 5 年"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "寬限期的意思是：這段時間只繳利息，不用還本金。",
+     "say": "寬限期的意思是：這段時間，只繳利息，不用還本金。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "利息也有優惠：照財政部的利率表，政府補貼 1.5 碼、公股銀行少收半碼，合計 2 碼。",
+     "say": "利息也有悠惠：照財政部的利率表，政府補貼一點五碼、公股銀行少收半碼，合計兩碼。",
+     "facts": [
+      "QA01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "以郵儲基準利率 1.72% 來算，從撥款日起，前 3 年的利率是 1.775%。",
+     "say": "以郵儲基準利率，百分之一點七二來算，從播款日起，前三年的利率，是百分之一點七七五。",
+     "facts": [
+      "QA01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "新青安 撥款後前 3 年 利率",
+      "big": "1.775%",
+      "note": "財政部 利率計算表｜一段式機動利率"
+     },
+     "dim": true,
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "滿 3 年之後，每年少半碼：第 4 年 1.9%、第 5 年 2.025%、第 6 年 2.15%，第 7 年起回到 2.275%。",
+     "say": "滿三年之後，每年少半碼：第四年，百分之一點九、第五年，百分之二點零二五、第六年，百分之二點一五，第七年起，回到百分之二點二七五。",
+     "facts": [
+      "QA01"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "貸款第幾年的利率（%）",
+      "bars": [
+       {
+        "label": "第 4 年",
+        "v": 1.9,
+        "show": "1.9%"
+       },
+       {
+        "label": "第 5 年",
+        "v": 2.025,
+        "show": "2.025%"
+       },
+       {
+        "label": "第 6 年",
+        "v": 2.15,
+        "show": "2.15%"
+       },
+       {
+        "label": "第 7 年起",
+        "v": 2.275,
+        "show": "2.275%"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "額度高、利率低、前幾年可以只繳息，疊在一起，前幾年的月付壓力一下子變輕了。",
+     "say": "額度高、利率低、前幾年可以只繳息，疊在一起，前幾年的月付壓力，一下子變輕了。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "上路之後發生了什麼？先看規模。",
+     "say": "上路之後，發生了什麼？先看數字有多大。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "財政部國庫署的統計，新青安三年，撥貸大約 17.7 萬戶。",
+     "say": "財政部國庫署的統計，新青安三年，放款大約十七點七萬戶。",
+     "facts": [
+      "QA02"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "金額大約 1 兆 3,842 億元，平均每戶大約 782 萬。",
+     "say": "金額大約一兆三千八百四十二億元，平均每戶，大約七百八十二萬。",
+     "facts": [
+      "QA02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "新青安 平均每戶撥貸",
+      "big": "約 782 萬",
+      "note": "財政部國庫署 公股銀行辦理青年安心成家貸款統計"
+     },
+     "dim": true,
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "新青安之前的 12 年多，平均每戶大約 418 萬；新青安大約是 1.87 倍。",
+     "say": "新青安之前的十二年多，平均每戶，大約四百一十八萬；新青安，大約是一點八七倍。",
+     "facts": [
+      "QA02"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "青安貸款 平均每戶撥貸（萬元）",
+      "bars": [
+       {
+        "label": "之前 12 年多",
+        "v": 418,
+        "show": "418"
+       },
+       {
+        "label": "新青安 3 年",
+        "v": 782,
+        "show": "782"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "換個口徑：財政部說，到 2026 年 6 月底，青安貸款累計協助超過 51 萬戶，其中新青安核貸 17 萬多戶。",
+     "say": "換個口徑：財政部說，到二零二六年六月底，青安代款，累計協助超過五十一萬戶，其中新青安，核代十七萬多戶。",
+     "facts": [
+      "QA03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "再看同一段時間的房市。央行在 2026 年 5 月的金融穩定報告裡寫：",
+     "say": "再看同一段時間的房市。央行在，二零二六年五月的金融穩定報告裡寫：",
+     "facts": [
+      "QA05",
+      "QA11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_cbc"
+    },
+    {
+     "speaker": "narr",
+     "text": "2023 年下半年起，隨著景氣復甦和新青安貸款施行，民眾看漲房價的預期心理升高，房價漲勢擴及全國。",
+     "say": "二零二三年下半年起，隨著景氣復甦，和新青安代款施行，民眾看漲房價的預期心理升高，房價漲勢，延伸到全國。",
+     "facts": [
+      "QA05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_cbc"
+    },
+    {
+     "speaker": "narr",
+     "text": "要注意，央行同時寫了兩個背景：景氣復甦，和新青安施行。",
+     "say": "要注意，央行同時寫了兩個背景：景氣復甦，和新青安施行。",
+     "facts": [
+      "QA05"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_cbc"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一段時間，銀行的購屋貸款也加速成長。2024 年 8 月底，購置住宅貸款的年增率是 11.0%，2006 年 5 月以來最高。",
+     "say": "同一段時間，銀行的買房代款，也加速成長。二零二四年八月底，購置住宅代款的年增率，是百分之十一，二零零六年五月以來最高。",
+     "facts": [
+      "QA06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2024 年 8 月底 購置住宅貸款年增率",
+      "big": "11.0%",
+      "note": "2006 年 5 月以來新高｜中央銀行"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "當時，不動產貸款占銀行總放款的 37.5%，接近 2009 年 10 月的歷史高點 37.9%。",
+     "say": "當時，不動產代款，占銀行總放款的，百分之三十七點五，接近二零零九年十月的歷史高點，百分之三十七點九。",
+     "facts": [
+      "QA06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "銀行還有另一道、算法不同的法定上限：銀行法第 72 條之 2，商業銀行依法計入的住宅和企業建築放款，不能超過存款和金融債券合計的 3 成。",
+     "say": "銀行還有另一道、算法不同的法定上限：銀行法第七十二條之二，商業銀行依法要算進去的住宅和企業建築放款，不能超過存款和金融債券合計的三成。",
+     "facts": [
+      "QA08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "這條規定常被叫做不動產放款天條；銀行接近上限，或碰到自己設的警戒值，就可能提前收緊放款。",
+     "say": "這條規定，常被叫做不動產放款天條；銀行接近上限，或碰到自己設的警戒值，就可能提前收緊放款。",
+     "facts": [
+      "QA08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "2024 年 8 月底，以不動產貸款餘額排名的前 15 大銀行，有 13 家的這個比率超過 26%。",
+     "say": "二零二四年八月底，以不動產代款餘額排名的，前十五大銀行，有十三家的這個比率，超過百分之二十六。",
+     "facts": [
+      "QA08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2024 年 8 月底 前 15 大銀行",
+      "big": "13 家 超過 26%",
+      "note": "銀行法第 72 條之 2 比率｜中央銀行"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "部分銀行因此拉長核貸時間、延後撥款，甚至暫停收件。",
+     "say": "部分銀行，因此拉長核代時間、延後播款，甚至暫停收件。",
+     "facts": [
+      "QA08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "央行也在 2024 年 9 月 20 日起，第七次調整信用管制。",
+     "say": "央行也在，二零二四年九月二十號起，第七次調整信用管制。",
+     "facts": [
+      "QA07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "名下已經有房子的自然人，申辦第 1 戶購屋貸款，原則上不能有寬限期；第 2 戶最高 5 成，擴及全國；第 3 戶以上最高 3 成。",
+     "say": "名下已經有房子的自然人，申辦第一戶買房代款，原則上，不能有寬限期；第二戶，最高五成，延伸到全國；第三戶以上，最高三成。",
+     "facts": [
+      "QA07"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "2024 年 9 月 20 日起 央行第七次管制",
+      "items": [
+       {
+        "date": "名下有房者",
+        "what": "第 1 戶房貸不得有寬限期"
+       },
+       {
+        "date": "第 2 戶",
+        "what": "最高 5 成，擴及全國"
+       },
+       {
+        "date": "第 3 戶以上",
+        "what": "最高 3 成"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一次會議也決定，10 月 1 日起，存款準備率調高 0.25 個百分點，進一步收緊銀行的資金。",
+     "say": "那一次，央行也決定，十月一號起，存款準備率，調高零點二五個百分點，讓銀行可以放出去的錢，變少。",
+     "facts": [
+      "QA07"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "排隊的情況也看得到：2025 年 8 月 22 日，公股銀行已經核貸、還在等撥款的新青安，有 12,923 件，大約 1,257 億元。",
+     "say": "排隊的情況也看得到：二零二五年八月二十二號，公股銀行已經核代、還在等播款的新青安，有一萬兩千九百二十三件，大約一千兩百五十七億元。",
+     "facts": [
+      "QA09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2025 年 8 月 22 日 已核貸、等撥款",
+      "big": "12,923 件",
+      "note": "約 1,257 億元｜財政部"
+     },
+     "dim": true,
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "原本預估要等 0.5 到 4 個月。",
+     "say": "原本預估，要等零點五，到四個月。",
+     "facts": [
+      "QA09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "後來的做法是：2025 年 9 月 1 日起撥款的新青安，不算進第 72 條之 2 的上限。",
+     "say": "後來的做法是：二零二五年九月一號起播款的新青安，不算進第七十二條之二的上限。",
+     "facts": [
+      "QA09"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "也有人拿優惠貸款做別的事。財政部持續查核轉租、人頭戶、做營業用的案件。",
+     "say": "也有人，拿悠惠代款做別的事。財政部持續查核，轉租、人頭戶、做營業用的案件。",
+     "facts": [
+      "QA10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 2025 年 7 月底，新青安追回補貼利息 1,852 件，大約 3,829 萬元。",
+     "say": "到二零二五年七月底，新青安，追回補貼利息一千八百五十二件，大約三千八百二十九萬元。",
+     "facts": [
+      "QA10"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "新青安 追回補貼利息（至 2025 年 7 月底）",
+      "big": "1,852 件",
+      "note": "約 3,829 萬元｜財政部"
+     },
+     "dim": true,
+     "pool": "sl_mof"
+    },
+    {
+     "speaker": "narr",
+     "text": "2024 年 6 月 27 日起也規定：2023 年 8 月 1 日以後核貸過新青安的人，不能再申請第二次。",
+     "say": "二零二四年六月二十七號起，也規定：二零二三年八月一號以後，核代過新青安的人，不能再申請第二次。",
+     "facts": [
+      "QA04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "後來房市降溫。內政部反映成屋價格的住宅價格指數，從 2024 年第 4 季的 151，降到 2025 年第 4 季的 146。",
+     "say": "後來，房市降溫。內政部反映成屋價格的住宅價格指數，從二零二四年第四季的一百五十一，降到二零二五年第四季的一百四十六。",
+     "facts": [
+      "QA11"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "內政部 住宅價格指數",
+      "bars": [
+       {
+        "label": "2024 年第 4 季",
+        "v": 151,
+        "show": "151"
+       },
+       {
+        "label": "2025 年第 4 季",
+        "v": 146,
+        "show": "146"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "不動產貸款占銀行放款的比率，從 2024 年 6 月底的 37.61%，降到 2026 年 4 月底的 35.42%。",
+     "say": "不動產代款，占銀行放款的比率，從二零二四年六月底的百分之三十七點六一，降到二零二六年四月底的，百分之三十五點四二。",
+     "facts": [
+      "QA11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_cbc"
+    },
+    {
+     "speaker": "narr",
+     "text": "管制也開始放鬆：2026 年 3 月，自然人第 2 戶上限從 5 成調到 6 成；9 月 18 日起，再調到 7 成，仍然沒有寬限期。",
+     "say": "管制也開始放鬆：二零二六年三月，自然人第二戶上限，從五成，調到六成；九月十八號起，再調到七成，仍然沒有寬限期。",
+     "facts": [
+      "QA13"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "2026 年 央行放寬第 2 戶",
+      "items": [
+       {
+        "date": "3 月",
+        "what": "5 成 → 6 成"
+       },
+       {
+        "date": "9/18 起",
+        "what": "6 成 → 7 成"
+       },
+       {
+        "date": "仍維持",
+        "what": "無寬限期"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "房市的熱度降下來了；但這三年累計撥出去的 1.38 兆，還款的考驗才剛開始。",
+     "say": "房市的熱度，降下來了；但這三年，累計播出去的一點三八兆，後面的還款，才是考驗。",
+     "facts": [
+      "QA02",
+      "QA11"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來，是我們認為值得注意的未爆彈。第一個，寬限期。",
+     "say": "接下來，是我們認為，值得注意的未爆彈。第一個，寬限期。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "新青安最長可以 5 年只繳息。最早一批 2023 年 8 月撥款的人，如果用滿 5 年，大約 2028 年 8 月開始還本金。",
+     "say": "新青安，最長可以五年只繳息。最早一批，二零二三年八月播款的人，如果用滿五年，大約二零二八年八月，開始還本金。",
+     "facts": [
+      "QA16"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "用滿 5 年寬限期 什麼時候開始還本",
+      "items": [
+       {
+        "date": "最早一批",
+        "what": "2023/8 撥款 → 2028/8 起"
+       },
+       {
+        "date": "最後一批",
+        "what": "2026/7 撥款 → 2031/7 以後"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "最後一批 2026 年 7 月撥款的，用滿 5 年要到 2031 年 7 月以後；實際日期看各自的貸款契約。",
+     "say": "最後一批，二零二六年七月播款的，用滿五年，要到二零三一年七月以後；實際日期，看各自的代款契約。",
+     "facts": [
+      "QA16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "也就是說，2028 到 2031 年，用滿寬限期的貸款戶，會陸續從只繳利息，變成本金利息一起繳。",
+     "say": "也就是說，二零二八，到二零三一年，用滿寬限期的代款戶，會一批一批地從只繳利息，變成本金利息一起繳。",
+     "facts": [
+      "QA16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二個，利息優惠逐年減少，可能和開始還本金的時間重疊。",
+     "say": "第二個，利息悠惠逐年減少，可能和開始還本金的時間，撞在一起。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "2023 年 8 月撥款的貸款戶，2026 年 8 月起已經滿 3 年；之後的人，依各自撥款日陸續進入遞減。",
+     "say": "二零二三年八月播款的代款戶，二零二六年八月起，已經滿三年；之後的人，依各自播款日，一批一批地開始少了悠惠。",
+     "facts": [
+      "QA01",
+      "QA16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們用一個假設情境來算：貸 1,000 萬、40 年、用滿 5 年寬限期，之後本息平均攤還，郵儲基準利率假設不變。",
+     "say": "我們用一個假設情境來算：代一千萬、四十年、用滿五年寬限期，之後本金利息，平均分期還，郵儲基準利率，假設不變。",
+     "facts": [
+      "QA14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "前 3 年只繳息，每月大約 14,792 元；第 4、第 5 年利率調高，變成 15,833 和 16,875 元。",
+     "say": "前三年，只繳息，每月大約一萬四千七百九十二元；第四、第五年，利率調高，變成一萬五千八百三十三，和一萬六千八百七十五元。",
+     "facts": [
+      "QA14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "第 6 年開始還本金，剩下 35 年，每月大約 33,901 元；第 7 年起利率回到 2.275%，大約 34,539 元。",
+     "say": "第六年，開始還本金，剩下三十五年，每月大約三萬三千九百零一元；第七年起，利率回到百分之二點二七五，大約三萬四千五百三十九元。",
+     "facts": [
+      "QA14"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "本頻道試算：貸 1,000 萬、40 年、寬限期 5 年（每月元）",
+      "bars": [
+       {
+        "label": "第 1～3 年",
+        "v": 14792,
+        "show": "14,792"
+       },
+       {
+        "label": "第 4 年",
+        "v": 15833,
+        "show": "15,833"
+       },
+       {
+        "label": "第 5 年",
+        "v": 16875,
+        "show": "16,875"
+       },
+       {
+        "label": "第 6 年",
+        "v": 33901,
+        "show": "33,901"
+       },
+       {
+        "label": "第 7 年起",
+        "v": 34539,
+        "show": "34,539"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "到了第 7 年，每月還款大約是前 3 年的 2.3 倍。",
+     "say": "到了第七年，每月還款，大約是前三年的，二點三倍。",
+     "facts": [
+      "QA14"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "本頻道試算：第 7 年起每月還款",
+      "big": "約前 3 年的 2.3 倍",
+      "note": "基準利率假設不變｜本息平均攤還"
+     },
+     "dim": true,
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果一開始不用寬限期，第 1 年起每月大約 29,112 元，之後隨利率慢慢調高。",
+     "say": "如果一開始，不用寬限期，第一年起，每月大約兩萬九千一百一十二元，之後，隨利率慢慢調高。",
+     "facts": [
+      "QA14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "寬限期沒有讓房貸變少，只是把本金，延到後面一起還。",
+     "say": "寬限期，沒有讓房代變少，只是把本金，延到後面一起還。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "40 年算下來，用滿 5 年寬限期，利息總共大約 542 萬；不用寬限期大約 498 萬，差了大約 44 萬。",
+     "say": "四十年算下來，用滿五年寬限期，利息總共，大約五百四十二萬；不用寬限期，大約四百九十八萬，差了大約四十四萬。",
+     "facts": [
+      "QA14"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "本頻道試算：40 年利息合計（萬元）",
+      "bars": [
+       {
+        "label": "不用寬限期",
+        "v": 498,
+        "show": "約 498"
+       },
+       {
+        "label": "用滿 5 年寬限期",
+        "v": 542,
+        "show": "約 542"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "在這組試算條件下，寬限期讓前幾年負擔較輕，但後面的月付和總利息都比較高。",
+     "say": "在這組試算條件下，寬限期，讓前幾年負擔較輕，但後面的月付，和總利息，都比較高。",
+     "facts": [
+      "QA14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "有多少人用滿 5 年寬限期，我們沒有找到官方公布的統計，所以沒辦法說會有多少人受影響。",
+     "say": "有多少人，用滿五年寬限期，我們沒有找到官方公布的統計，所以，沒辦法說會有多少人受影響。",
+     "facts": [
+      "QA16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三個，利率本身。新青安的利率，是用中華郵政 2 年期定儲機動利率再加碼；財政部利率表用的基準是 1.72%。",
+     "say": "第三個，利率本身。新青安的利率，是用中華郵政，兩年期定儲機動利率，再加碼；財政部利率表用的基準，是百分之一點七二。",
+     "facts": [
+      "QA01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果這個基準利率往上調，之後要繳的月付，也會跟著變高。",
+     "say": "如果這個基準利率，往上調，之後要繳的月付，也會跟著變高。",
+     "facts": [
+      "QA01",
+      "QA14"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "不過也要看另一面：從已經公布的資料來看，房貸逾放比還在低檔。",
+     "say": "不過，也要看另一面：從已經公布的統計來看，房代逾放比，還在低檔。",
+     "facts": [
+      "QA12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "逾放比的意思是：本金或利息逾期超過 3 個月的貸款，占全部貸款的比例。",
+     "say": "逾放比的意思是：本金或利息，逾期超過三個月的代款，占全部代款的比例。",
+     "facts": [
+      "QA12"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "央行統計，2025 年 1 月到 2026 年 4 月，購置住宅貸款的逾放比在 0.07% 到 0.08%；2025 年 7 月底，青安貸款的逾放比是 0.04%。",
+     "say": "央行統計，二零二五年一月，到二零二六年四月，購置住宅代款的逾放比，在百分之零點零七，到零點零八；二零二五年七月底，青安代款的逾放比，是百分之零點零四。",
+     "facts": [
+      "QA12"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2025 年 7 月底 青安貸款逾放比",
+      "big": "0.04%",
+      "note": "購置住宅貸款 0.07%～0.08%（2025 年 1 月～2026 年 4 月）"
+     },
+     "dim": true,
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "要注意，這些數字公布的時候，最早一批新青安都還沒走完 5 年寬限期，還看不出用滿之後的還款表現。",
+     "say": "要注意，這些數字公布的時候，最早一批新青安，都還沒走完五年寬限期，還看不出，用滿之後的還款表現。",
+     "facts": [
+      "QA12",
+      "QA16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "第四個，青安 3.0 接手了：2026 年 8 月起，到 2029 年 7 月底。",
+     "say": "第四個，青安三點零接手了：二零二六年八月起，到二零二九年七月底。",
+     "facts": [
+      "QA15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "3.0 加了限制：申請時未滿 50 歲、年齡加貸款年限不超過 80，本人年所得不超過 200 萬，台北市房價上限 3,500 萬。",
+     "say": "三點零，加了限制：申請時，未滿五十歲、年齡加代款年限，不超過八十，本人年所得，不超過兩百萬，台北市房價上限，三千五百萬。",
+     "facts": [
+      "QA15"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "青安 3.0 新增條件",
+      "items": [
+       {
+        "date": "年齡",
+        "what": "申請時未滿 50 歲"
+       },
+       {
+        "date": "所得",
+        "what": "本人年所得 ≤ 200 萬"
+       },
+       {
+        "date": "房價",
+        "what": "台北 ≤ 3,500 萬"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "但寬限期還是最長 5 年；新婚家庭最高可以貸 1,200 萬，有未成年子女的家庭 1,500 萬。",
+     "say": "但寬限期，還是最長五年；新婚家庭，最高可以代一千兩百萬，有未成年子女的家庭，一千五百萬。",
+     "facts": [
+      "QA15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "所以，符合條件的人，還是可以申請前幾年只繳息的寬限期。",
+     "say": "所以，符合條件的人，還是可以申請，前幾年只繳息的寬限期。",
+     "facts": [
+      "QA15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到開頭：新青安上路之後，發生了什麼？",
+     "say": "回到開頭：新青安上路之後，發生了什麼？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "央行的報告指出，隨著景氣復甦和新青安施行，民眾看漲房價的預期升高；之後部分銀行房貸排隊，央行收緊管制，現在又逐步放寬。",
+     "say": "央行的報告指出，隨著景氣復甦，和新青安施行，民眾看漲房價的預期升高；之後，部分銀行房代排隊，央行收緊管制，現在，又逐步放寬。",
+     "facts": [
+      "QA05",
+      "QA07",
+      "QA13"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法：這顆未爆彈不一定會爆，可以觀察三件事：房貸逾放比、郵儲基準利率，還有寬限期到期之後的實際還款表現。",
+     "say": "我們的看法：這顆未爆彈，不一定會爆，可以觀察三件事：房代逾放比、郵儲基準利率，還有寬限期到期之後，實際的還款表現。",
+     "facts": [
+      "QA12",
+      "QA01"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_fin"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果收入成長得比月付快，房貸占收入的比例會下降；如果利率上升、收入又跟不上，寬限期結束時，壓力就可能明顯增加。",
+     "say": "如果收入成長得比月付快，房代占收入的比例，會下降；如果利率上升、收入又跟不上，寬限期結束時，壓力，就可能明顯增加。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集的總結：一，新青安三年撥貸約 17.7 萬戶、1.38 兆元，平均每戶約 782 萬；二，央行指出，隨著景氣復甦和新青安施行，看漲房價的預期升高，之後管制收緊、房市降溫；三，用滿 5 年寬限期的人，2028 到 2031 年陸續開始還本，試算第 7 年的月付可能是前 3 年的 2.3 倍。",
+     "say": "這一集的總結：一，新青安三年，放款約十七點七萬戶、一點三八兆元，平均每戶，約七百八十二萬；二，央行指出，隨著景氣復甦，和新青安施行，看漲房價的預期升高，之後管制收緊、房市降溫；三，用滿五年寬限期的人，二零二八，到二零三一年，一批一批地開始還本，試算第七年的月付，可能是前三年的，二點三倍。",
+     "facts": [
+      "QA02",
+      "QA05",
+      "QA11",
+      "QA16",
+      "QA14"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "一",
+        "what": "三年撥貸約 17.7 萬戶\n1.38 兆，平均每戶約 782 萬"
+       },
+       {
+        "date": "二",
+        "what": "景氣復甦、新青安施行期間\n看漲預期升高，之後管制收緊"
+       },
+       {
+        "date": "三",
+        "what": "用滿 5 年寬限期：2028～2031 還本\n試算第 7 年月付約 2.3 倍"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "sl_home",
+     "card_at": [
+      1.8,
+      9.0,
+      17.5
+     ],
+     "hold": 0.8
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 17 日。",
+     "say": "內容整理到，二零二六年，十二月十七號。",
+     "facts": [
+      "QA16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "你身邊有人用新青安買房嗎？寬限期，你會選擇用嗎？留言告訴我們。",
+     "say": "你身邊，有人用新青安買房嗎？寬限期，你會選擇用嗎？留言告訴我們。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "sl_home"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
