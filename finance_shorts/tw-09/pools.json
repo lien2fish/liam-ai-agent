@@ -29,7 +29,17 @@
   "broll/qa_rm_6",
   "broll/qa_cage_0",
   "broll/qa_cage_1",
-  "bg/qa_ntpc"
+  "bg/qa_ntpc",
+  "broll/tw_res_25",
+  "broll/tw_res_26",
+  "broll/tw_res_27",
+  "broll/tw_res_28",
+  "broll/tw_res_29",
+  "broll/tw_res_30",
+  "broll/tw_res_36",
+  "broll/tw_res_37",
+  "broll/tw_res_41",
+  "broll/tw_res_46"
  ],
  "sl_fin": [
   "broll/bk_bank_00",
@@ -104,6 +114,40 @@
   "broll/tw_city_16",
   "broll/tw_city_17",
   "broll/tw_city_18",
-  "broll/tw_city_19"
+  "broll/tw_city_19",
+  "broll/tw_res_32",
+  "broll/tw_res_33",
+  "broll/tw_res_34",
+  "broll/tw_res_35",
+  "broll/tw_res_43",
+  "broll/tw_res_44"
+ ],
+ "sl_uk": [
+  "broll/uk_home_01",
+  "broll/uk_home_02",
+  "broll/uk_home_03",
+  "broll/uk_home_04",
+  "broll/uk_home_05",
+  "broll/uk_home_07"
+ ],
+ "sl_us": [
+  "broll/us_sub_00",
+  "broll/us_sub_01",
+  "broll/us_sub_02",
+  "broll/us_sub_03",
+  "broll/us_sub_04"
+ ],
+ "sl_kr": [
+  "broll/kr_seoul_03",
+  "broll/kr_seoul_04",
+  "broll/kr_seoul_05",
+  "broll/kr_seoul_07",
+  "broll/mm_korea_02"
+ ],
+ "sl_au": [
+  "broll/au_dubbo_00",
+  "broll/au_dubbo_03",
+  "broll/au_dubbo_07",
+  "broll/au_dubbo_04"
  ]
 }
