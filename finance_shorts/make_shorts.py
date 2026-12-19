@@ -8,6 +8,7 @@
 lines 是句號（1 起算），不連續也可以。每句從它的開頭切到下一句開頭。
 開場鉤子：{"hook": {"say": "餵給克隆聲音的字", "text": "字幕", "visual": 句號}}，
 畫面借 visual 那句的開頭、配同一首背景音樂。
+結尾導流到長片：{"cta": {"say": "完整分析，在頻道的長片。", "text": "字幕"}}，畫面定格在最後一句的最後一格。
 句首要去掉幾個字（例如脫離上下文的「第二，」）就寫 {"n": 19, "skip": 0.75, "text": "新字幕"}。
 版面：上標題、中間整張 16:9 畫面、下方放大字幕、背景是同一段畫面模糊放大。
 """
@@ -260,6 +261,26 @@ def main():
                            check=True)
             parts.append(part)
             spans.append((a, a + dur))
+        if "cta" in sh:
+            # 結尾導流：最後一句的最後一格定格，配克隆聲音一句，字幕換成「看長片」
+            ct = sh["cta"]
+            voice = hook_voice(ep_dir, ct["say"], speed)
+            dur = round((duration(voice) + 0.35) * 30) / 30
+            last = spans[-1][1]
+            png = tmp / "cta.png"
+            overlay_png(sh["title"], ct["text"], png)
+            part = tmp / "pz.mp4"
+            mix = (f"[3:a]volume={bgm_vol},afade=t=in:d=0.15[m];[2:a]volume=2dB[vo];[vo][m]amix=inputs=2:duration=longest:normalize=0,"
+                   if bgm.exists() else "[2:a]volume=2dB,apad,")
+            fc = VIDEO_FC.replace("[0:v]crop", f"[0:v]trim=end_frame=1,tpad=stop_mode=clone:stop_duration={dur:.3f},crop") + (
+                mix + f"atrim=0:{dur:.3f},afade=t=out:st={dur - 0.05:.3f}:d=0.05[au]"
+            )
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error",
+                            "-ss", f"{last - 0.1:.3f}", "-i", str(src),
+                            "-i", str(png), "-i", str(voice), *(["-i", str(bgm)] if bgm.exists() else []),
+                            "-filter_complex", fc, "-map", "[v]", "-map", "[au]", *ENC, "-t", f"{dur:.3f}", str(part)],
+                           check=True)
+            parts.append(part)
         lst = tmp / "list.txt"
         lst.write_text("".join(f"file '{p}'\n" for p in parts))
         out = ep_dir / "renders" / f"short_{sh['id']}.mp4"

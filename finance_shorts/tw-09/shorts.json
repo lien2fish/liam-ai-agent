@@ -1,5 +1,4 @@
 {
- "long": null,
  "shorts": [
   {
    "id": "a",
@@ -43,7 +42,12 @@
    },
    "old_video_id": "Ky6j3ZShwMA",
    "old_publish_at": "2026-12-25T10:55:00Z",
-   "video_id": "UZEjztuDlCs",
+   "cta": {
+    "say": "完整的分析，在頻道的長片。",
+    "text": "完整分析，請看頻道長片《新青安三年撥出 1.38 兆》"
+   },
+   "old_video_id_2": "UZEjztuDlCs",
+   "video_id": "bbs255ZFCSo",
    "publish_at": "2026-12-19T10:55:00Z"
   }
  ]

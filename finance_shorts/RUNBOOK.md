@@ -154,6 +154,7 @@ python3 finance_shorts/publish.py <集>             # 排程隔天 18:55，自�
 
 - 寫 `<集>/shorts.json`（格式看 `tw-01/shorts.json`），跑 `python3 finance_shorts/make_shorts.py <集>`
 - 每支要有**專為 Shorts 寫的開場鉤子**（`hook`）：第一句直接問觀眾或丟反直覺事實，答案在片中，不誤導；畫面借最有衝擊力的大數字卡
+- 🔴 **結尾一律加導流**（`cta`，2026-12-19 Lien 定）：最後一句定格，克隆聲音補一句「完整的分析，在頻道的長片。」，字幕寫「完整分析，請看頻道長片《長片短標題》」。Shorts 說明欄與留言連結手機點不了、相關影片要等手機驗證，畫面是目前唯一的導流。只加在長片預告 Short，獨立 Short 不加
 - `hook.say` 一樣要套發音替代字（颱風→台風、老闆→老版…），**產完用 Whisper 回聽開場**，唸錯就刪 `audio/hook_*.wav` 重產
 - 驗收要用 **macOS 原生解碼**（`afconvert` 轉 wav 再量各時間點音量）——Whisper 讀得到不代表播放器有聲音（10-26 單聲道接立體聲，播放器 3 秒後無聲）
 - 上片資料寫在每支的 `yt`（title／summary／hashtags／tags），**長片傳完才能傳 Shorts**（說明欄要附完整版連結）：
