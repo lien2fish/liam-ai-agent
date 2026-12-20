@@ -1,0 +1,36 @@
+name: Email 給 Lien（本機觸發）
+
+# 本機腳本要寄信時用 `gh workflow run mail_notify.yml -f subject="…" -f body="…"` 觸發，
+# 只寄給自己；Gmail 金鑰只留在 GitHub Secrets。⚠️ repo 是公開的，內容會出現在執行紀錄，客戶個資與財務不可走這裡。
+on:
+  workflow_dispatch:
+    inputs:
+      subject:
+        description: 主旨
+        required: true
+      body:
+        description: 內文（純文字）
+        required: true
+
+jobs:
+  mail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 寄出
+        env:
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SUBJECT: ${{ inputs.subject }}
+          BODY: ${{ inputs.body }}
+        run: |
+          python3 - <<'PY'
+          import os, smtplib
+          from email.mime.text import MIMEText
+          me = "lien2fish@gmail.com"
+          msg = MIMEText(os.environ["BODY"], "plain", "utf-8")
+          msg["Subject"], msg["From"], msg["To"] = os.environ["SUBJECT"], me, me
+          with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
+              s.login(me, os.environ["GMAIL_APP_PASSWORD"])
+              s.send_message(msg)
+          print("sent")
+          PY

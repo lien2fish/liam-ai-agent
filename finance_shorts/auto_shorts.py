@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """金錢怪物獨立 Short 自動開工：本機排程啟動 Claude Code 照 RUNBOOK_SHORTS.md 做一支。
 
-    python3 finance_shorts/auto_shorts.py install     # 裝排程（週日、二、四 00:20）並立刻自我測試
+    python3 finance_shorts/auto_shorts.py install     # 裝排程（週日、一、二、四、五 00:20）並立刻自我測試
     python3 finance_shorts/auto_shorts.py uninstall   # 停掉排程
     python3 finance_shorts/auto_shorts.py status      # 排程狀態、試跑進度、最近紀錄
     python3 finance_shorts/auto_shorts.py run         # 排程實際呼叫的入口（會真的做片並排程上片）
@@ -18,9 +18,9 @@ STATE = Path.home() / "Library/Logs/moneymonster"
 # 排程直接跑 python3 讀不到「下載項目」（系統隱私權擋掉、也不會跳授權視窗），
 # 包成一個小 App 才會正常跳出授權詢問，按一次允許就記住
 APP = Path.home() / "Applications/MoneyMonsterShorts.app"
-SLOTS = [(0, 0, 20), (2, 0, 20), (4, 0, 20)]  # (星期幾 0=週日 1=週一, 時, 分)；11-26 Lien 定每週 3 支，週二／四／六 18:55 公開
+SLOTS = [(0, 0, 20), (1, 0, 20), (2, 0, 20), (4, 0, 20), (5, 0, 20)]  # (星期幾 0=週日 1=週一, 時, 分)；12-20 Lien 定每週 5 支（原 11-26 的 3 支），公開日＝48 小時後第一個空的 18:55
 MODEL = "claude-opus-5-5"  # 寫死，不跟著互動視窗的預設模型變（11-16 用預設的 Fable 撞到週額度）
-TRIAL_LIMIT = 10  # 試跑支數，做滿就停下來等 Lien 決定（11-26 改每週 3 支、題目先經 Lien 核准，4→10）
+TRIAL_LIMIT = 30  # 試跑支數，做滿就停下來等 Lien 決定（11-26 改每週 3 支 4→10；12-20 Lien 同意每週 5 支、10→30，約再跑 4 週）
 TIMEOUT = 3 * 3600
 MIN_BATTERY = 50
 MAX_LIMIT_WAIT = 6 * 3600  # 撞到 5 小時用量上限就等恢復再接著做；超過這麼久（週額度）就不等
@@ -310,6 +310,22 @@ def on_low_battery():
     return "Battery Power" in b and pct and int(pct.group(1)) < MIN_BATTERY
 
 
+def weekly_report():
+    """週一那輪先寄每週數據（2026-12-20 Lien 同意），同一週只寄一次；失敗不影響做片。"""
+    now = datetime.datetime.now()
+    week = now.strftime("%G-W%V")
+    sent = STATE / "weekly_sent"
+    if now.weekday() != 0 or (sent.exists() and sent.read_text().strip() == week):
+        return
+    r = subprocess.run(["/usr/bin/python3", str(Path(__file__).resolve().parent / "weekly_stats.py")],
+                       capture_output=True, text=True, timeout=900)
+    if r.returncode == 0:
+        sent.write_text(week)
+        log("週報已寄出")
+    else:
+        log("週報失敗：" + (r.stderr or r.stdout)[-300:])
+
+
 def run():
     STATE.mkdir(parents=True, exist_ok=True)
     if (STATE / "selftest").exists():
@@ -321,6 +337,8 @@ def run():
         )
         log(f"自我測試 {'通過' if ok else '失敗'}")
         return
+
+    weekly_report()
 
     if done_count() >= TRIAL_LIMIT:
         if not (STATE / "trial_notified").exists():
