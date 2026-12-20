@@ -38099,6 +38099,340 @@
      }
     }
    ]
+  },
+  "ms-15": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "clip_max": 6.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "英國停車違規費最高 100 英鎊，看診超時能取消？",
+   "caption": "資料：英國住房、社區及地方政府部 Private Parking Code of Practice",
+   "note": "資訊整理，非法律建議｜資料來源見說明欄｜畫面為資料畫面",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_09",
+    "broll/jp_shop_01",
+    "broll/jp_shop_02",
+    "broll/jp_shop_05",
+    "broll/jp_shop_06",
+    "broll/jp_shop_07",
+    "broll/jp_shop_08",
+    "broll/jp_shop_10",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_19",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_gov_05",
+    "broll/uk_gov_06",
+    "broll/uk_gov_08",
+    "broll/uk_gov_10",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_00",
+    "broll/uk_london_02",
+    "broll/uk_london_05",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/uk_london_09",
+    "broll/uk_london_10",
+    "broll/uk_london_12",
+    "broll/uk_london_13",
+    "broll/uk_london_17",
+    "broll/uk_london_19",
+    "broll/uk_london_21"
+   ],
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "在英國私人停車場被開單，最高 100 英鎊，看診延誤也一定得付？",
+     "say": "在英國私人停車場被開單，最高一百英鎊，看診延誤，也一定得付？",
+     "facts": [
+      "PK02",
+      "PK03",
+      "PK04"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "uk_london"
+    },
+    {
+     "speaker": "narr",
+     "text": "那張單不是罰款，是業者照條款收的費用；守政府規範，才能查車籍寄單。",
+     "say": "那張單不是罰款，是業者照條款收的費用；守政府規範，才能查車籍寄單。",
+     "facts": [
+      "PK02"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "政府規範｜停車費用通知範本",
+      "big": "不是罰款",
+      "note": "This is not a fine nor a penalty｜守規範才能向 DVLA 取得車籍資料"
+     },
+     "dim": true,
+     "pool": "uk_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "12 月 21 日起，英國政府新規範在英格蘭、蘇格蘭、威爾斯生效，部分標準有過渡期。",
+     "say": "十二月二十一日起，英國政府新規範，在英格蘭、蘇格蘭、威爾斯生效，部分標準有過渡期。",
+     "facts": [
+      "PK01"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "Private Parking Code of Practice｜2026 年",
+      "big": "12 月 21 日生效",
+      "note": "私人土地停車場｜北愛爾蘭、公共道路路邊、地方政府停車場不適用｜過渡細節以 GOV.UK 為準"
+     },
+     "dim": true,
+     "pool": "uk_london"
+    },
+    {
+     "speaker": "narr",
+     "text": "開車的人或乘客突然生病、看診超時延誤、車子故障，申訴並附可靠證據，應整張取消。",
+     "say": "開車的人，或乘客突然生病、看診超時延誤、車子故障，申訴並附上可靠的證據，應該整張取消。",
+     "facts": [
+      "PK04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "規範第 19 條｜申訴後應取消",
+      "big": "整張取消",
+      "note": "突然生病｜看診超時延誤｜駕駛托育延誤｜車子故障｜要申訴、附證據"
+     },
+     "dim": true,
+     "pool": "uk_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "繳費機壞了又沒有合理替代方式，或已付款、只把 O 打成 0，也一樣。",
+     "say": "繳費機壞了，又沒有合理替代方式；或已經付款，只把字母歐，打成數字零，也一樣。",
+     "facts": [
+      "PK04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "同樣應取消",
+      "big": "機器故障或誤植",
+      "note": "無合理替代付款方式（場規要求離場就得離開）｜已付款、0 和 O 輕微誤植"
+     },
+     "dim": true,
+     "pool": "uk_london"
+    },
+    {
+     "speaker": "narr",
+     "text": "已付款卻填了別台車車牌，或停車證沒擺出來、事後補交，申訴後改收 20 英鎊。",
+     "say": "已經付款，卻填了別台車的車牌；或停車證沒擺出來、事後補交，申訴之後，改收二十英鎊。",
+     "facts": [
+      "PK05"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "第一階段申訴後減收",
+      "big": "20 英鎊",
+      "note": "補交當時有效證件副本｜14 天內付｜身障證首次減收，之後由業者裁量"
+     },
+     "dim": true,
+     "pool": "uk_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "公眾停車場通常至少有 5 分鐘決定要不要停，時間到還有至少 10 分鐘寬限，短時停車場除外。",
+     "say": "公眾停車場，通常至少有五分鐘決定要不要停；時間到了，還有至少十分鐘寬限，短時停車場除外。",
+     "facts": [
+      "PK06"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "停車時間到之後",
+      "big": "至少寬限 10 分鐘",
+      "note": "停車前考慮期通常至少 5 分鐘｜兩段不能合併當免費停車｜預約時已給條款可無考慮期"
+     },
+     "dim": true,
+     "pool": "uk_london"
+    },
+    {
+     "speaker": "narr",
+     "text": "但上限沒降，還是 100 英鎊；政府問意見時，回應的開車族有 58.8% 反對。",
+     "say": "但上限沒降，還是一百英鎊；政府問意見的時候，回應的開車族，有百分之五十八點八反對。",
+     "facts": [
+      "PK03",
+      "PK08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "政府諮詢｜回覆的駕駛人",
+      "big": "58.8% 反對",
+      "note": "反對維持 £100 上限｜開單 14 天內付清至少折 40%"
+     },
+     "dim": true,
+     "pool": "uk_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "逾期不付，業者最多可再加 70 英鎊追討費，但不代表每一案都有權收。",
+     "say": "逾期不付，業者最多可以再加七十英鎊追討費，但不代表每一案都有權收。",
+     "facts": [
+      "PK07"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "逾期未付",
+      "big": "最多加 70 英鎊",
+      "note": "只限追討用途｜政府：上限不代表每案都公平可收"
+     },
+     "dim": true,
+     "pool": "uk_london"
+    },
+    {
+     "speaker": "narr",
+     "text": "申訴條件，列在英國政府私人停車規範的第 19 條。",
+     "say": "申訴條件，列在英國政府私人停車規範的，第十九條。",
+     "facts": [
+      "PK04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "去哪裡看",
+      "big": "GOV.UK",
+      "note": "Private Parking Code of Practice｜第 19 條 Appeals Charter"
+     },
+     "dim": true,
+     "pool": "uk_gov"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }
