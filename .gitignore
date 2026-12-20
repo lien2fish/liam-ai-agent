@@ -91,6 +91,8 @@ hyperframes_trial/*/assets/
 hyperframes_trial/*/audio/
 # 渲染與檢查的中間產物
 hyperframes_trial/*/renders/
+hyperframes_trial/*/raw/
+hyperframes_trial/*/_review/
 hyperframes_trial/*/snapshots/
 hyperframes_trial/*/doctor.json
 hyperframes_trial/*/audio_edgetts_備份_*/
@@ -166,3 +168,5 @@ collab_video/yt2/
 
 # hf_render.py 每次渲染的電池溫度紀錄
 render_temp.log
+finance_shorts/fb_posted.json
+finance_shorts/fb_queue/

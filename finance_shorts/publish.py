@@ -24,7 +24,7 @@ Shorts 的上片資料寫在 <集>/shorts.json 每支的 "yt"：title／summary�
 不勾 AI 合成內容、不設自訂封面。
 """
 
-import argparse, datetime, json, re, subprocess, sys, time, urllib.parse, urllib.request
+import argparse, datetime, json, os, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -464,6 +464,11 @@ def main():
     )
     print(f"⬆️ 已上傳 https://youtu.be/{vid}（若下面寫檔失敗，不要重跑，手動補這個 ID）")
     save(vid, publish_at)
+    if a.short:
+        # FB 試跑（2026-12-20）：YouTube 擋下載，Short 原檔留一份給 fb_reels.py，破 1,000 觀看才發、30 天沒破就丟
+        (ROOT / "fb_queue").mkdir(exist_ok=True)
+        shutil.copy2(video, ROOT / "fb_queue" / f"{vid}.mp4")
+        os.utime(ROOT / "fb_queue" / f"{vid}.mp4")
 
     ok, _ = verify(vid, title, desc, yt["tags"])
     if not ok:
