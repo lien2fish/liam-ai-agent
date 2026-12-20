@@ -4,7 +4,7 @@
 2026-12-20 Lien 同意試 4 週（每天最多 1 則，只發已破 1,000 觀看的 Shorts）。
 ⚠️ FB 發出去 API 刪不掉：發之前先寫狀態檔，任何錯誤不重試、推 LINE。
 
-設定（不進版控）：config/moneymonster_fb.json  {"page_id": "...", "user_token": "..."}
+設定（不進版控）：config/moneymonster_fb.json  {"page_id": "..."}；user token 共用 config/instagram_config.json
 用法：
     python3 finance_shorts/fb_reels.py post [--dry-run]   # 發一則（排程每天呼叫）
     python3 finance_shorts/fb_reels.py install            # 裝本機排程（每天 20:07）
@@ -107,14 +107,14 @@ def candidates(done):
     return sorted(out, key=lambda v: -int(v["statistics"]["viewCount"]))
 
 
-def caption(v):
+def caption(v, link):
     desc = v["snippet"]["description"]
     summary = desc.split("\n\n")[0].strip()
     if len(summary) > 220:
         summary = summary[:220].rsplit("。", 1)[0] + "。"
     tags = [t for t in re.findall(r"#(\w+)", desc) if t.lower() != "shorts"][:4]
     return (
-        f"{v['snippet']['title']}\n\n{summary}\n\n完整說明和資料來源在 YouTube「金錢怪物」，連結放在留言。\n"
+        f"{v['snippet']['title']}\n\n{summary}\n\n完整說明和資料來源在 YouTube「金錢怪物」：\n{link}\n"
         "資訊整理，非投資建議。旁白為 AI 合成語音。\n\n"
         + " ".join(f"#{t}" for t in tags)
     )
@@ -128,9 +128,9 @@ def link_for(v):
 
 
 def page_token(cfg):
-    return fb_get(
-        cfg["page_id"], fields="access_token", access_token=cfg["user_token"]
-    )["access_token"]
+    """user token 跟連老闆共用 config/instagram_config.json 那把（ig_reauth.py 會更新），這裡不另存金鑰。"""
+    user = json.loads((REPO / "config" / "instagram_config.json").read_text())["long_lived_user_token"]
+    return fb_get(cfg["page_id"], fields="access_token", access_token=user)["access_token"]
 
 
 def upload(cfg, pt, path, text):
@@ -198,7 +198,8 @@ def post(dry_run=False):
         log("沒有新的已破 1,000 觀看 Shorts 可發")
         return
     v = cands[0]
-    text, comment = caption(v), link_for(v)
+    comment = link_for(v)
+    text = caption(v, comment.split('：', 1)[1].split()[0])
     log(
         f"選中 {v['id']} {v['snippet']['title']}（{v['statistics']['viewCount']} 觀看）"
     )
@@ -213,8 +214,7 @@ def post(dry_run=False):
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
     try:
         fb_vid, st = upload(cfg, pt, out, text)
-        post_id = st.get("post_id") or f"{cfg['page_id']}_{fb_vid}"
-        fb_post(f"{post_id}/comments", message=comment, access_token=pt)
+        # 留言要 pages_manage_engagement（需 Meta App Review，12-21 實測被拒），連結先放主文
     except Exception as e:
         log(f"❌ {e}")
         notify(f"🔴 金錢怪物 FB 發文失敗（{v['snippet']['title'][:20]}）：{str(e)[:150]}。不會自動重試。")
