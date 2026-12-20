@@ -464,6 +464,17 @@ def main():
     )
     print(f"⬆️ 已上傳 https://youtu.be/{vid}（若下面寫檔失敗，不要重跑，手動補這個 ID）")
     save(vid, publish_at)
+    thumb = ROOT / a.ep / "thumb.jpg"
+    if not a.short and thumb.exists():
+        # 2026-12-21 手機驗證後可自訂縮圖；thumb.jpg 由 long_thumbs.py 產生
+        req = urllib.request.Request(
+            f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+            data=thumb.read_bytes(), method="POST",
+            headers={"Authorization": "Bearer " + token(), "Content-Type": "image/jpeg"})
+        urllib.request.urlopen(req, timeout=120)
+        print("  ✅ 縮圖")
+    elif not a.short:
+        print("  ⚠️ 沒有 thumb.jpg，用 YouTube 自動截圖（先跑 long_thumbs.py）")
     if a.short:
         # FB 試跑（2026-12-20）：YouTube 擋下載，Short 原檔留一份給 fb_reels.py，破 1,000 觀看才發、30 天沒破就丟
         (ROOT / "fb_queue").mkdir(exist_ok=True)
