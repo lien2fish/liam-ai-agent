@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>比目魚的眼睛會搬家</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root { --bg-top:#0b2233; --bg-bottom:#05121d; --card:rgba(14,38,56,.85); --ink:#eef4f9; --dim:#86a0b4; --line:#2f5c78;
+  --gold:#e3b766; --coral:#ef8a5e; --teal:#7fd1c7; --sand:#c9a46b; --red:#e8604a; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .ray { position:absolute; top:-200px; width:180px; height:1500px; background:linear-gradient(180deg, rgba(127,209,199,.10), rgba(127,209,199,0));
+  transform-origin:50% 0; filter:blur(6px); }
+.abs { position:absolute; }
+.card { position:absolute; background:var(--card); border:2px solid var(--line); border-radius:24px; box-shadow:0 18px 40px rgba(0,0,0,.45); }
+#head { position:absolute; left:0; right:0; top:96px; text-align:center; font-size:44px; color:var(--gold); letter-spacing:.08em; }
+#foot { position:absolute; left:0; right:0; top:1836px; text-align:center; font-size:34px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1450px; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.85); border:1px solid var(--line); border-radius:14px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+
+/* 成長進度軸 */
+#axis { position:absolute; left:110px; top:196px; width:860px; height:90px; }
+#axis .rail { position:absolute; left:30px; right:30px; top:28px; height:6px; border-radius:3px; background:#24465c; }
+#axis .fill { position:absolute; left:30px; top:28px; height:6px; width:0; border-radius:3px; background:var(--teal); }
+#axis .st { position:absolute; top:16px; width:30px; height:30px; margin-left:-15px; border-radius:50%; background:#24465c; border:4px solid #0b2233; }
+#axis .lb { position:absolute; top:58px; width:220px; margin-left:-110px; text-align:center; font-size:30px; color:var(--dim); }
+#axis .lb.on { color:var(--teal); }
+#axis .knob { position:absolute; top:10px; width:42px; height:42px; margin-left:-21px; border-radius:50%; background:var(--teal);
+  box-shadow:0 0 22px rgba(127,209,199,.8); }
+
+.big { position:absolute; left:0; right:0; text-align:center; font-size:76px; font-weight:900; white-space:nowrap; }
+.big i { font-style:normal; color:var(--gold); }
+.mid { position:absolute; left:0; right:0; text-align:center; font-size:50px; white-space:nowrap; }
+.mid i { font-style:normal; color:var(--teal); }
+.tag { position:absolute; font-size:34px; color:var(--ink); background:rgba(4,14,24,.8); border:2px solid var(--teal); border-radius:12px;
+  padding:6px 18px; white-space:nowrap; }
+.tag.coral { border-color:var(--coral); }
+.ring { position:absolute; border:5px solid var(--gold); border-radius:50%; }
+
+/* 正面小框 */
+#front { left:640px; top:340px; width:340px; height:400px; }
+#front .ft { position:absolute; left:0; right:0; top:22px; text-align:center; font-size:30px; color:var(--dim); }
+#front .cnt { position:absolute; left:0; right:0; bottom:22px; text-align:center; font-size:40px; }
+#front .cnt b { color:var(--gold); }
+
+/* 搬家進度 */
+#prog, #prog2 { left:110px; top:1080px; width:860px; height:190px; }
+#prog .pt, #prog2 .pt { position:absolute; left:40px; top:28px; font-size:38px; color:var(--dim); }
+#prog .pv, #prog2 .pv { position:absolute; right:40px; top:28px; font-size:38px; color:var(--teal); }
+#prog .bar, #prog2 .bar { position:absolute; left:40px; right:40px; top:110px; height:34px; border-radius:17px; background:#1b3a4e; overflow:hidden; }
+#prog .bf, #prog2 .bf { position:absolute; left:0; top:0; bottom:0; width:0; border-radius:17px; background:linear-gradient(90deg, #4fb3a8, var(--teal)); }
+#prog .stop, #prog2 .stop { position:absolute; left:50%; top:96px; width:8px; height:62px; margin-left:-4px; background:var(--red); border-radius:4px; }
+
+/* 激素開關 */
+#sw { left:110px; top:330px; width:860px; height:220px; }
+#sw .nm { position:absolute; left:50px; top:40px; font-size:46px; }
+#sw .nm small { display:block; font-size:30px; color:var(--dim); margin-top:10px; font-weight:400; }
+#sw .tg { position:absolute; right:60px; top:62px; width:200px; height:96px; border-radius:48px; background:#33515f; }
+#sw .kn { position:absolute; left:8px; top:8px; width:80px; height:80px; border-radius:50%; background:#d8e3ea; }
+#sw .st2 { position:absolute; right:60px; top:166px; width:200px; text-align:center; font-size:30px; color:var(--dim); }
+.pt2 { position:absolute; width:22px; height:22px; border-radius:50%; background:var(--gold); box-shadow:0 0 14px rgba(227,183,102,.9); }
+
+/* 水底 */
+#seabed { position:absolute; left:0; right:0; top:1000px; height:420px; background:linear-gradient(180deg, #8a7048 0%, #5d4a2f 100%); }
+#seabed::before { content:""; position:absolute; left:0; right:0; top:-14px; height:28px; border-radius:50%;
+  background:repeating-radial-gradient(circle at 20px 14px, #9b7f55 0 10px, #8a7048 10px 22px); opacity:.8; }
+.flip { position:absolute; top:520px; width:440px; height:560px; }
+#fA { left:60px; } #fB { left:580px; }
+.flip .ft2 { position:absolute; left:0; right:0; bottom:26px; text-align:center; font-size:40px; }
+#src { position:absolute; left:30px; right:30px; top:1730px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species07" data-start="0" data-duration="58.59" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="58.59" data-track-index="0"><div class="ray" style="left:120px; transform:rotate(12deg)"></div><div class="ray" style="left:420px; transform:rotate(4deg)"></div><div class="ray" style="left:760px; transform:rotate(-8deg)"></div></div>
+<div class="clip" data-start="0" data-duration="58.59" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<div class="clip" data-start="0" data-duration="58.59" data-track-index="2"><div id="axis"><div class="rail"></div><div class="fill"></div><div class="st" style="left:30px"></div><div class="st" style="left:430px"></div><div class="st" style="left:830px"></div><div class="lb" id="al0" style="left:30px">剛孵出來</div><div class="lb" id="al1" style="left:430px">頭部改造</div><div class="lb" id="al2" style="left:830px">水底生活</div><div class="knob"></div></div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="4.94" data-track-index="3"><div class="clip" id="in-ask">
+<svg id="fAsk" class="abs" style="left:230px; top:470px; overflow:visible" width="620" height="384" viewBox="0 0 600 372">
+ <g>
+  <path d="M500,186 L590,120 L575,186 L590,252 Z" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="250" ry="160" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="222" ry="134" fill="#8d6c43"/>
+  <circle cx="250" cy="150" r="14" fill="#5e4528" opacity=".7"/><circle cx="320" cy="230" r="18" fill="#5e4528" opacity=".7"/><circle cx="390" cy="160" r="12" fill="#5e4528" opacity=".7"/><circle cx="300" cy="300" r="13" fill="#5e4528" opacity=".7"/><circle cx="420" cy="250" r="16" fill="#5e4528" opacity=".7"/><circle cx="220" cy="250" r="11" fill="#5e4528" opacity=".7"/><circle cx="360" cy="110" r="10" fill="#5e4528" opacity=".7"/><circle cx="460" cy="190" r="9" fill="#5e4528" opacity=".7"/><circle cx="270" cy="200" r="9" fill="#5e4528" opacity=".7"/><g class=""><circle cx="150" cy="160" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.2" cy="160.0" r="9.5" fill="#16222b"/></g><g class=""><circle cx="178" cy="122" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="174.2" cy="122.0" r="9.5" fill="#16222b"/></g>
+ </g>
+</svg>
+<div class="ring" id="rA" style="left:290px; top:520px; width:150px; height:150px;"></div>
+<div class="big" id="askT" style="top:1060px;">兩隻眼睛<i>都在同一邊</i>？</div></div></section>
+<section id="sc-baby" class="clip" data-start="4.94" data-duration="9.24" data-track-index="4"><div class="clip" id="in-baby">
+<svg id="fBaby" class="abs" style="left:40px; top:470px;" width="640" height="320" viewBox="0 0 600 300" style="overflow:visible">
+ <g class="body">
+  <path d="M70,150 C120,70 350,58 470,138 L556,84 L536,150 L556,216 L470,162 C350,242 120,230 70,150 Z" fill="#9fc6d6" fill-opacity=".85" stroke="#d9eef5" stroke-width="4"/>
+  <path d="M200,92 C260,40 360,48 420,100" fill="none" stroke="#d9eef5" stroke-width="4" opacity=".7"/>
+  <path d="M200,208 C260,256 360,250 420,198" fill="none" stroke="#d9eef5" stroke-width="4" opacity=".7"/>
+ </g>
+ <g class="near"><circle cx="140" cy="140" r="20" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="136.0" cy="140.0" r="10.0" fill="#16222b"/></g>
+ <g class="far">
+  <circle cx="150" cy="168" r="20" fill="none" stroke="#f6f1e6" stroke-width="4" stroke-dasharray="7 6"/>
+  <g class="farsolid" opacity="0"><g class=""><circle cx="150" cy="168" r="20" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.0" cy="168.0" r="10.0" fill="#16222b"/></g></g>
+ </g>
+</svg>
+<div class="card" id="front" data-anim="1">
+ <div class="ft">從正面看</div>
+ <svg class="abs" style="left:70px; top:90px" width="200" height="200" viewBox="0 0 200 200">
+  <ellipse cx="100" cy="100" rx="62" ry="86" fill="#9fc6d6" fill-opacity=".85" stroke="#d9eef5" stroke-width="4"/>
+  <circle id="feL" cx="38" cy="86" r="18" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/>
+  <circle id="feR" cx="162" cy="86" r="18" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/>
+ </svg>
+ <div class="cnt">左 <b id="nL">1</b>　右 <b id="nR">1</b></div>
+</div>
+<div class="tag" id="tFar" style="left:110px; top:860px;" data-anim="2">虛線＝另一側的眼睛</div>
+<div class="mid" id="babyT" style="top:1120px;" data-anim="3">跟一般的魚一樣，<i>左右各一隻</i></div></div></section>
+<section id="sc-move" class="clip" data-start="14.18" data-duration="7.80" data-track-index="5"><div class="clip" id="in-move">
+<svg id="fMove" class="abs" style="left:40px; top:430px;" width="640" height="320" viewBox="0 0 600 300" style="overflow:visible">
+ <g class="body">
+  <path d="M70,150 C120,70 350,58 470,138 L556,84 L536,150 L556,216 L470,162 C350,242 120,230 70,150 Z" fill="#9fc6d6" fill-opacity=".85" stroke="#d9eef5" stroke-width="4"/>
+  <path d="M200,92 C260,40 360,48 420,100" fill="none" stroke="#d9eef5" stroke-width="4" opacity=".7"/>
+  <path d="M200,208 C260,256 360,250 420,198" fill="none" stroke="#d9eef5" stroke-width="4" opacity=".7"/>
+ </g>
+ <g class="near"><circle cx="140" cy="140" r="20" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="136.0" cy="140.0" r="10.0" fill="#16222b"/></g>
+ <g class="far">
+  <circle cx="150" cy="168" r="20" fill="none" stroke="#f6f1e6" stroke-width="4" stroke-dasharray="7 6"/>
+  <g class="farsolid" opacity="0"><g class=""><circle cx="150" cy="168" r="20" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.0" cy="168.0" r="10.0" fill="#16222b"/></g></g>
+ </g>
+</svg>
+<div class="tag coral" id="tMove" style="left:110px; top:350px;" data-anim="4">頭部改造中</div>
+<div class="card" id="prog" data-anim="5">
+ <div class="pt">眼睛搬家進度</div><div class="pv" id="pv">0%</div>
+ <div class="bar"><div class="bf"></div></div>
+</div></div></section>
+<section id="sc-hormone" class="clip" data-start="21.98" data-duration="11.64" data-track-index="6"><div class="clip" id="in-hormone">
+<div class="card" id="sw" data-anim="6">
+ <div class="nm">甲狀腺激素<small>帶動這場改造</small></div>
+ <div class="tg"><div class="kn"></div></div>
+ <div class="st2" id="swS">開</div>
+</div><div class="pt2" id="p0" style="left:780px; top:480px; opacity:0"></div><div class="pt2" id="p1" style="left:750px; top:498px; opacity:0"></div><div class="pt2" id="p2" style="left:720px; top:516px; opacity:0"></div><div class="pt2" id="p3" style="left:690px; top:480px; opacity:0"></div><div class="pt2" id="p4" style="left:660px; top:498px; opacity:0"></div><div class="pt2" id="p5" style="left:630px; top:516px; opacity:0"></div><div class="pt2" id="p6" style="left:600px; top:480px; opacity:0"></div>
+<svg id="fHor" class="abs" style="left:260px; top:640px;" width="560" height="280" viewBox="0 0 600 300" style="overflow:visible">
+ <g class="body">
+  <path d="M70,150 C120,70 350,58 470,138 L556,84 L536,150 L556,216 L470,162 C350,242 120,230 70,150 Z" fill="#9fc6d6" fill-opacity=".85" stroke="#d9eef5" stroke-width="4"/>
+  <path d="M200,92 C260,40 360,48 420,100" fill="none" stroke="#d9eef5" stroke-width="4" opacity=".7"/>
+  <path d="M200,208 C260,256 360,250 420,198" fill="none" stroke="#d9eef5" stroke-width="4" opacity=".7"/>
+ </g>
+ <g class="near"><circle cx="140" cy="140" r="20" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="136.0" cy="140.0" r="10.0" fill="#16222b"/></g>
+ <g class="far">
+  <circle cx="150" cy="168" r="20" fill="none" stroke="#f6f1e6" stroke-width="4" stroke-dasharray="7 6"/>
+  <g class="farsolid" opacity="0"><g class=""><circle cx="150" cy="168" r="20" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.0" cy="168.0" r="10.0" fill="#16222b"/></g></g>
+ </g>
+</svg>
+<div class="card" id="prog2" data-anim="7" style="top:1110px;">
+ <div class="pt">眼睛搬家進度</div><div class="pv" id="pv2">0%</div>
+ <div class="bar"><div class="bf" id="bf2"></div></div>
+ <div class="stop" id="stopM" style="opacity:0"></div>
+</div>
+<div class="tag coral" id="tStop" style="left:330px; top:1000px; opacity:0">抑制激素 → 沒辦法搬完整</div></div></section>
+<section id="sc-settle" class="clip" data-start="33.62" data-duration="11.96" data-track-index="7"><div class="clip" id="in-settle">
+<div id="seabed"></div>
+<svg id="fSet" class="abs" style="left:230px; top:380px; overflow:visible" width="620" height="384" viewBox="0 0 600 372">
+ <g>
+  <path d="M500,186 L590,120 L575,186 L590,252 Z" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="250" ry="160" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="222" ry="134" fill="#8d6c43"/>
+  <circle cx="250" cy="150" r="14" fill="#5e4528" opacity=".7"/><circle cx="320" cy="230" r="18" fill="#5e4528" opacity=".7"/><circle cx="390" cy="160" r="12" fill="#5e4528" opacity=".7"/><circle cx="300" cy="300" r="13" fill="#5e4528" opacity=".7"/><circle cx="420" cy="250" r="16" fill="#5e4528" opacity=".7"/><circle cx="220" cy="250" r="11" fill="#5e4528" opacity=".7"/><circle cx="360" cy="110" r="10" fill="#5e4528" opacity=".7"/><circle cx="460" cy="190" r="9" fill="#5e4528" opacity=".7"/><circle cx="270" cy="200" r="9" fill="#5e4528" opacity=".7"/><g class=""><circle cx="150" cy="160" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.2" cy="160.0" r="9.5" fill="#16222b"/></g><g class=""><circle cx="178" cy="122" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="174.2" cy="122.0" r="9.5" fill="#16222b"/></g>
+ </g>
+</svg>
+<div class="tag" id="tDown" style="left:300px; top:1080px;" data-anim="8">沒有眼睛的那一面 ↓ 貼著水底</div>
+<div class="card flip" id="fA" data-anim="9"><div class="ft2">有眼睛的那面：<b style="color:var(--gold)">較深</b></div>
+<svg id="fa" class="abs" style="left:30px; top:60px; overflow:visible" width="380" height="236" viewBox="0 0 600 372">
+ <g>
+  <path d="M500,186 L590,120 L575,186 L590,252 Z" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="250" ry="160" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="222" ry="134" fill="#8d6c43"/>
+  <circle cx="250" cy="150" r="14" fill="#5e4528" opacity=".7"/><circle cx="320" cy="230" r="18" fill="#5e4528" opacity=".7"/><circle cx="390" cy="160" r="12" fill="#5e4528" opacity=".7"/><circle cx="300" cy="300" r="13" fill="#5e4528" opacity=".7"/><circle cx="420" cy="250" r="16" fill="#5e4528" opacity=".7"/><circle cx="220" cy="250" r="11" fill="#5e4528" opacity=".7"/><circle cx="360" cy="110" r="10" fill="#5e4528" opacity=".7"/><circle cx="460" cy="190" r="9" fill="#5e4528" opacity=".7"/><circle cx="270" cy="200" r="9" fill="#5e4528" opacity=".7"/><g class=""><circle cx="150" cy="160" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.2" cy="160.0" r="9.5" fill="#16222b"/></g><g class=""><circle cx="178" cy="122" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="174.2" cy="122.0" r="9.5" fill="#16222b"/></g>
+ </g>
+</svg></div>
+<div class="card flip" id="fB" data-anim="10"><div class="ft2">底下那面：<b style="color:var(--teal)">較淡</b></div>
+<svg id="fb" class="abs" style="left:30px; top:60px; overflow:visible" width="380" height="236" viewBox="0 0 600 372">
+ <g transform="translate(600,0) scale(-1,1)">
+  <path d="M500,186 L590,120 L575,186 L590,252 Z" fill="#e2d6c0"/>
+  <ellipse cx="300" cy="186" rx="250" ry="160" fill="#e2d6c0"/>
+  <ellipse cx="300" cy="186" rx="222" ry="134" fill="#efe6d6"/>
+  
+ </g>
+</svg></div></div></section>
+<section id="sc-side" class="clip" data-start="45.58" data-duration="5.14" data-track-index="8"><div class="clip" id="in-side">
+<svg id="fL" class="abs" style="left:60px; top:520px; overflow:visible" width="440" height="273" viewBox="0 0 600 372">
+ <g>
+  <path d="M500,186 L590,120 L575,186 L590,252 Z" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="250" ry="160" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="222" ry="134" fill="#8d6c43"/>
+  <circle cx="250" cy="150" r="14" fill="#5e4528" opacity=".7"/><circle cx="320" cy="230" r="18" fill="#5e4528" opacity=".7"/><circle cx="390" cy="160" r="12" fill="#5e4528" opacity=".7"/><circle cx="300" cy="300" r="13" fill="#5e4528" opacity=".7"/><circle cx="420" cy="250" r="16" fill="#5e4528" opacity=".7"/><circle cx="220" cy="250" r="11" fill="#5e4528" opacity=".7"/><circle cx="360" cy="110" r="10" fill="#5e4528" opacity=".7"/><circle cx="460" cy="190" r="9" fill="#5e4528" opacity=".7"/><circle cx="270" cy="200" r="9" fill="#5e4528" opacity=".7"/><g class=""><circle cx="150" cy="160" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.2" cy="160.0" r="9.5" fill="#16222b"/></g><g class=""><circle cx="178" cy="122" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="174.2" cy="122.0" r="9.5" fill="#16222b"/></g>
+ </g>
+</svg>
+<svg id="fR" class="abs" style="left:580px; top:520px; overflow:visible" width="440" height="273" viewBox="0 0 600 372">
+ <g transform="translate(600,0) scale(-1,1)">
+  <path d="M500,186 L590,120 L575,186 L590,252 Z" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="250" ry="160" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="222" ry="134" fill="#8d6c43"/>
+  <circle cx="250" cy="150" r="14" fill="#5e4528" opacity=".7"/><circle cx="320" cy="230" r="18" fill="#5e4528" opacity=".7"/><circle cx="390" cy="160" r="12" fill="#5e4528" opacity=".7"/><circle cx="300" cy="300" r="13" fill="#5e4528" opacity=".7"/><circle cx="420" cy="250" r="16" fill="#5e4528" opacity=".7"/><circle cx="220" cy="250" r="11" fill="#5e4528" opacity=".7"/><circle cx="360" cy="110" r="10" fill="#5e4528" opacity=".7"/><circle cx="460" cy="190" r="9" fill="#5e4528" opacity=".7"/><circle cx="270" cy="200" r="9" fill="#5e4528" opacity=".7"/><g class=""><circle cx="150" cy="160" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.2" cy="160.0" r="9.5" fill="#16222b"/></g><g class=""><circle cx="178" cy="122" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="174.2" cy="122.0" r="9.5" fill="#16222b"/></g>
+ </g>
+</svg>
+<div class="mid" style="top:860px;"><span style="display:inline-block; width:440px;">眼睛在左邊</span><span style="display:inline-block; width:80px;"></span><span style="display:inline-block; width:440px;">眼睛在右邊</span></div>
+<div class="big" id="sideT" style="top:1060px; font-size:66px;" data-anim="11">通常跟<i>種類</i>有關</div></div></section>
+<section id="sc-end" class="clip" data-start="50.72" data-duration="7.87" data-track-index="9"><div class="clip" id="in-end">
+<svg id="fEnd" class="abs" style="left:230px; top:440px; overflow:visible" width="620" height="384" viewBox="0 0 600 372">
+ <g>
+  <path d="M500,186 L590,120 L575,186 L590,252 Z" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="250" ry="160" fill="#a6855a"/>
+  <ellipse cx="300" cy="186" rx="222" ry="134" fill="#8d6c43"/>
+  <circle cx="250" cy="150" r="14" fill="#5e4528" opacity=".7"/><circle cx="320" cy="230" r="18" fill="#5e4528" opacity=".7"/><circle cx="390" cy="160" r="12" fill="#5e4528" opacity=".7"/><circle cx="300" cy="300" r="13" fill="#5e4528" opacity=".7"/><circle cx="420" cy="250" r="16" fill="#5e4528" opacity=".7"/><circle cx="220" cy="250" r="11" fill="#5e4528" opacity=".7"/><circle cx="360" cy="110" r="10" fill="#5e4528" opacity=".7"/><circle cx="460" cy="190" r="9" fill="#5e4528" opacity=".7"/><circle cx="270" cy="200" r="9" fill="#5e4528" opacity=".7"/><g class=""><circle cx="150" cy="160" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="146.2" cy="160.0" r="9.5" fill="#16222b"/></g><g class=""><circle cx="178" cy="122" r="19" fill="#f6f1e6" stroke="#1b2a35" stroke-width="4"/><circle cx="174.2" cy="122.0" r="9.5" fill="#16222b"/></g>
+ </g>
+</svg>
+<div class="big" id="endT" style="top:1010px;" data-anim="12">小時候<i>搬過家</i></div>
+<div id="src">資料：NOAA SWFSC 1984・Communications Biology 2024・Scientific Reports 2018・Nature Genetics 2017・Britannica<br>全片為示意動畫</div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="4.94" data-track-index="20"><span>你有沒有發現，比目魚的兩隻眼睛，都擠在同一邊？</span></div>
+<div class="sub clip" data-start="4.94" data-duration="4.42" data-track-index="20"><span>跟你講，牠剛孵出來的時候，可不是這個樣子。</span></div>
+<div class="sub clip" data-start="9.36" data-duration="4.82" data-track-index="20"><span>剛孵出來的比目魚，眼睛左右各一隻，跟一般的魚一樣。</span></div>
+<div class="sub clip" data-start="14.18" data-duration="3.94" data-track-index="20"><span>在成長的過程中，牠的頭會開始大改造。</span></div>
+<div class="sub clip" data-start="18.12" data-duration="3.86" data-track-index="20"><span>其中一隻眼睛，會慢慢移動，搬到另一邊去。</span></div>
+<div class="sub clip" data-start="21.98" data-duration="4.34" data-track-index="20"><span>研究發現，帶動這場改造的是甲狀腺激素。</span></div>
+<div class="sub clip" data-start="26.32" data-duration="7.30" data-track-index="20"><span>有研究人員抑制了牠的甲狀腺激素，結果那隻眼睛，就沒辦法完整搬過去。</span></div>
+<div class="sub clip" data-start="33.62" data-duration="5.94" data-track-index="20"><span>後來，牠會改成在水底生活，沒有眼睛的那一面，貼著水底。</span></div>
+<div class="sub clip" data-start="39.56" data-duration="6.02" data-track-index="20"><span>有眼睛的那一面，通常顏色比較深；底下那一面，通常比較淡。</span></div>
+<div class="sub clip" data-start="45.58" data-duration="5.14" data-track-index="20"><span>眼睛最後在左邊還是右邊，通常跟比目魚的種類有關。</span></div>
+<div class="sub clip" data-start="50.72" data-duration="6.42" data-track-index="20"><span>所以下次看到比目魚，兩隻眼睛在同一邊，那是牠小時候搬過家。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="4.44" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="5.09" data-duration="3.92" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="9.51" data-duration="4.32" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="14.33" data-duration="3.44" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="18.27" data-duration="3.36" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="22.13" data-duration="3.84" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="26.47" data-duration="6.80" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="33.77" data-duration="5.44" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="39.71" data-duration="5.52" src="audio/c09.wav"></audio>
+<audio id="a-c10" data-start="45.73" data-duration="4.64" src="audio/c10.wav"></audio>
+<audio id="a-c11" data-start="50.87" data-duration="5.92" src="audio/c11.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 4.69);
+tl.set("#in-ask", {opacity:0}, 4.94);
+tl.fromTo("[data-anim=\"1\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 9.66);
+tl.fromTo("[data-anim=\"2\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 10.56);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 11.76);
+tl.to("#in-baby", {opacity:0, duration:0.25, ease:"power1.in"}, 13.93);
+tl.set("#in-baby", {opacity:0}, 14.18);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 14.48);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 18.12);
+tl.to("#in-move", {opacity:0, duration:0.25, ease:"power1.in"}, 21.73);
+tl.set("#in-move", {opacity:0}, 21.98);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 21.98);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 22.98);
+tl.to("#in-hormone", {opacity:0, duration:0.25, ease:"power1.in"}, 33.37);
+tl.set("#in-hormone", {opacity:0}, 33.62);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 36.22);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 39.56);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 42.16);
+tl.to("#in-settle", {opacity:0, duration:0.25, ease:"power1.in"}, 45.33);
+tl.set("#in-settle", {opacity:0}, 45.58);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 47.78);
+tl.to("#in-side", {opacity:0, duration:0.25, ease:"power1.in"}, 50.47);
+tl.set("#in-side", {opacity:0}, 50.72);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 53.12);
+tl.set("#axis .knob", {left:30}, 0); tl.set("#axis .fill", {width:0}, 0);
+tl.fromTo("#axis", {autoAlpha:0}, {autoAlpha:1, duration:0.4}, 4.94);
+tl.to("#al0", {color:"#7fd1c7", duration:0.3}, 4.94+0.3);
+tl.to("#axis .knob", {left:430, duration:1.0, ease:"power2.inOut"}, 14.18);
+tl.to("#axis .fill", {width:400, duration:1.0, ease:"power2.inOut"}, 14.18);
+tl.to("#al1", {color:"#7fd1c7", duration:0.3}, 14.18+0.8);
+tl.to("#axis .knob", {left:830, duration:1.0, ease:"power2.inOut"}, 33.62);
+tl.to("#axis .fill", {width:800, duration:1.0, ease:"power2.inOut"}, 33.62);
+tl.to("#al2", {color:"#7fd1c7", duration:0.3}, 33.62+0.8);
+tl.to("#axis", {autoAlpha:0, duration:0.3}, 45.58-0.3);
+tl.fromTo("#rA", {scale:0.6, autoAlpha:0}, {scale:1, autoAlpha:1, duration:0.5, ease:"back.out(2)"}, 0.00+0.8);
+tl.to("#rA", {scale:1.12, duration:0.5, yoyo:true, repeat:3, ease:"sine.inOut"}, 0.00+1.4);
+tl.fromTo("#askT", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5}, 0.00+1.6);
+tl.fromTo("#fAsk", {y:0}, {y:-10, duration:2, yoyo:true, repeat:1, ease:"sine.inOut"}, 0.00);
+tl.fromTo("#fBaby", {x:120, autoAlpha:0}, {x:0, autoAlpha:1, duration:1.0, ease:"power2.out"}, 4.94);
+tl.to("#fBaby", {y:-16, duration:1.2, yoyo:true, repeat:5, ease:"sine.inOut"}, 4.94+1.0);
+tl.fromTo("#fBaby .far", {autoAlpha:0}, {autoAlpha:1, duration:0.5}, 9.36+1.0);
+tl.to("#fMove .body", {scaleY:1.28, transformOrigin:"50% 50%", duration:2.2, ease:"sine.inOut"}, 14.18+0.4);
+tl.to("#fMove .far", {x:32, y:-76, duration:2.6, ease:"power1.inOut"}, 18.12+0.4);
+tl.to("#fMove .far circle", {strokeDasharray:"0 0", duration:0.1}, 18.12+2.9);
+tl.to("#fMove .farsolid", {opacity:1, duration:0.5}, 18.12+2.6);
+tl.to("#prog .bf", {width:"100%", duration:2.8, ease:"power1.inOut"}, 18.12+0.3);
+tl.to({v:0}, {v:100, duration:2.8, ease:"power1.inOut", onUpdate:function(){var e=document.getElementById("pv"); if(e) e.textContent=Math.round(this.targets()[0].v)+"%";}}, 18.12+0.3);
+tl.set("#sw .tg", {background:"#2f8f84"}, 21.98); tl.set("#sw .kn", {x:104}, 21.98);
+tl.fromTo(".pt2", {autoAlpha:0, x:0, y:0}, {autoAlpha:1, x:-260, y:280, duration:1.4, ease:"power1.in", stagger:0.18, repeat:1}, 21.98+0.4);
+tl.to("#fHor .far", {x:16, y:-38, duration:1.4, ease:"power1.inOut"}, 21.98+1.6);
+tl.to("#bf2", {width:"40%", duration:1.4, ease:"power1.inOut"}, 21.98+1.6);
+tl.to({v:0}, {v:40, duration:1.4, ease:"power1.inOut", onUpdate:function(){var e=document.getElementById("pv2"); if(e) e.textContent=Math.round(this.targets()[0].v)+"%";}}, 21.98+1.6);
+tl.to("#sw .kn", {x:0, duration:0.35}, 26.32+0.6); tl.to("#sw .tg", {background:"#5a3a36", duration:0.35}, 26.32+0.6);
+tl.call(function(){var e=document.getElementById("swS"); if(e) e.textContent="抑制";}, null, 26.32+0.6);
+tl.to("#bf2", {width:"50%", duration:1.0, ease:"power2.out"}, 26.32+1.0);
+tl.to({v:40}, {v:50, duration:1.0, ease:"power2.out", onUpdate:function(){var e=document.getElementById("pv2"); if(e) e.textContent=Math.round(this.targets()[0].v)+"%";}}, 26.32+1.0);
+tl.to("#fHor .far", {x:22, y:-50, duration:1.0, ease:"power2.out"}, 26.32+1.0);
+tl.fromTo("#stopM", {opacity:0, scaleY:0.2}, {opacity:1, scaleY:1, duration:0.3}, 26.32+2.2);
+tl.fromTo("#tStop", {opacity:0, y:20}, {opacity:1, y:0, duration:0.4}, 26.32+2.4);
+tl.fromTo("#fSet", {y:-220, rotation:-8}, {y:0, rotation:0, duration:1.6, ease:"power2.out"}, 33.62+0.3);
+tl.to("#fSet, #tDown", {autoAlpha:0, duration:0.35}, 39.56-0.1);
+tl.fromTo("#fL", {x:-60, autoAlpha:0}, {x:0, autoAlpha:1, duration:0.6}, 45.58+0.2);
+tl.fromTo("#fR", {x:60, autoAlpha:0}, {x:0, autoAlpha:1, duration:0.6}, 45.58+0.5);
+tl.fromTo("#fEnd", {scale:0.9, autoAlpha:0}, {scale:1, autoAlpha:1, duration:0.6}, 50.72);
+window.__timelines["species07"] = tl;
+</script>
+</body>
+</html>

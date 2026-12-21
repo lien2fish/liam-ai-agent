@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>你吃的蝦蛄有個拳王親戚</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root { --bg-top:#0a2236; --bg-bottom:#04101b; --card:rgba(14,38,56,.85); --ink:#eef4f9; --dim:#86a0b4; --line:#2f5c78;
+  --gold:#e3b766; --teal:#7fd1c7; --coral:#ef8a5e; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .ray { position:absolute; top:-200px; width:180px; height:1500px; background:linear-gradient(180deg, rgba(127,209,199,.10), rgba(127,209,199,0));
+  transform-origin:50% 0; filter:blur(6px); }
+.abs { position:absolute; }
+#head { position:absolute; left:0; right:0; top:96px; text-align:center; font-size:44px; color:var(--gold); letter-spacing:.08em; }
+#foot { position:absolute; left:0; right:0; top:1836px; text-align:center; font-size:34px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1450px; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.85); border:1px solid var(--line); border-radius:14px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+.vclip { position:absolute; left:60px; top:210px; width:960px; height:540px; object-fit:cover; border-radius:20px; }
+.frame { position:absolute; left:56px; top:206px; width:968px; height:548px; border:4px solid rgba(127,209,199,.85); border-radius:24px;
+  box-shadow:0 0 32px rgba(127,209,199,.3); }
+.badge { position:absolute; left:84px; top:230px; font-size:30px; padding:4px 16px; border-radius:10px; background:rgba(4,14,24,.78); color:var(--teal); }
+.big { position:absolute; left:0; right:0; text-align:center; font-size:76px; font-weight:900; white-space:nowrap; }
+.big i { font-style:normal; color:var(--gold); }
+.mid { position:absolute; left:0; right:0; text-align:center; font-size:52px; white-space:nowrap; }
+.mid i { font-style:normal; color:var(--teal); }
+.tag { position:absolute; font-size:36px; color:var(--ink); background:rgba(4,14,24,.8); border:2px solid var(--teal); border-radius:12px;
+  padding:6px 18px; white-space:nowrap; }
+.tag.gold { border-color:var(--gold); }
+.lbl { position:absolute; font-size:40px; white-space:nowrap; }
+#src { position:absolute; left:30px; right:30px; top:1690px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+
+.study { position:absolute; inset:200px 48px auto; height:1150px; border:1px solid #31566c; border-radius:38px;
+  background:radial-gradient(ellipse at 44% 42%,#194457 0%,#102c40 53%,#091c2d 100%); overflow:hidden; }
+.study-title { position:absolute; inset:56px 44px auto; font-size:84px; line-height:1.12; letter-spacing:.03em; }
+.study-note { position:absolute; inset:auto 44px 66px; font-size:58px; line-height:1.2; color:var(--teal); font-weight:800; }
+.study-label { position:absolute; font-size:43px; font-weight:800; color:var(--gold); }
+.study svg { display:block; position:absolute; width:100%; height:auto; overflow:visible; }
+.study .current { left:8%; width:84%; }
+.study .water { stroke-dasharray:24 15; }
+.study .compare { position:absolute; left:44px; font-size:44px; font-weight:800; }
+
+.photo { position:absolute; left:60px; top:210px; width:960px; height:640px; object-fit:cover; border-radius:20px; }
+.pframe { position:absolute; left:56px; top:206px; width:968px; height:648px; border:4px solid rgba(127,209,199,.85); border-radius:24px; }
+.study svg.stage { left:4%; width:92%; }
+.slow { position:absolute; right:44px; top:70px; font-size:34px; padding:4px 16px; border-radius:10px; background:rgba(239,138,94,.18);
+  border:2px solid var(--coral); color:var(--coral); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species09" data-start="0" data-duration="43.29" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="43.29" data-track-index="0"><div class="ray" style="left:120px; transform:rotate(12deg)"></div><div class="ray" style="left:420px; transform:rotate(4deg)"></div><div class="ray" style="left:760px; transform:rotate(-8deg)"></div></div>
+<div class="clip" data-start="0" data-duration="43.29" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<video class="clip vclip" id="v-ask" src="assets/rp_a.mp4" muted data-volume="0" data-start="0.00" data-duration="3.78" data-track-index="12"></video>
+<video class="clip vclip" id="v-peacock" src="assets/rp_b.mp4" muted data-volume="0" data-start="3.78" data-duration="6.74" data-track-index="13"></video>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="3.78" data-track-index="3"><div class="clip" id="in-ask"><div class="frame"></div><div class="badge">實拍</div><div class="big" style="top:880px" data-anim="1">你吃的<i>蝦蛄</i></div><div class="mid" style="top:1010px" data-anim="2">有個<i>超會打架</i>的親戚</div></div></section>
+<section id="sc-peacock" class="clip" data-start="3.78" data-duration="6.74" data-track-index="4"><div class="clip" id="in-peacock"><div class="frame"></div><div class="badge">實拍</div><div class="big" style="top:880px" data-anim="3"><i>雀尾螳螂蝦</i></div><div class="mid" style="top:1010px" data-anim="4">住在珊瑚礁</div><div class="mid" style="top:1100px" data-anim="5">前肢像<i>拳頭</i></div></div></section>
+<section id="sc-punch" class="clip" data-start="10.52" data-duration="4.34" data-track-index="5"><div class="clip" id="in-punch"><div class="study"><div class="study-title">出拳</div><div class="slow">示意・慢動作</div>
+<svg id="sP" class="stage" style="top:300px" viewBox="100 170 620 300">
+ <g id="sP-snail">
+  <circle cx="196" cy="360" r="62" fill="#c9a77a" stroke="#f1dcb8" stroke-width="4"/>
+  <path d="M196,360 m-40,0 a40,40 0 1,1 80,0 a28,28 0 1,1 -56,0 a16,16 0 1,1 32,0" fill="none" stroke="#7a5a36" stroke-width="6"/>
+  <path class="crack" d="M242,330 L216,352 L230,366 L202,384 L212,402" fill="none" stroke="#1b1208" stroke-width="6" stroke-linecap="round" opacity="0"/>
+  <path class="crack" d="M216,352 L186,330 L172,342" fill="none" stroke="#1b1208" stroke-width="5" stroke-linecap="round" opacity="0"/>
+ </g>
+ <g id="sP-bub">
+  <circle cx="262" cy="330" r="16" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="276" cy="380" r="11" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="250" cy="396" r="8" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="284" cy="312" r="7" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle class="flash" cx="258" cy="360" r="34" fill="#fff3c4" opacity="0"/>
+ </g>
+ <path d="M460,300 C520,280 640,282 760,300 L770,330 C650,350 520,352 460,340 Z" fill="#3f8a4e" stroke="#9fe0a8" stroke-width="3"/>
+ <path d="M520,288 L520,346 M570,284 L570,350 M620,284 L620,350 M670,288 L670,348 M720,294 L720,342" stroke="#2a6036" stroke-width="4"/>
+ <path d="M760,300 L800,280 L796,318 L800,350 L770,330 Z" fill="#d9573e"/>
+ <path d="M400,292 C420,270 460,268 470,296 L470,344 C440,356 410,346 400,330 Z" fill="#4f9a5c" stroke="#9fe0a8" stroke-width="3"/>
+ <path d="M412,280 L392,214 M430,276 L420,206" stroke="#7fd1c7" stroke-width="6"/>
+ <circle cx="392" cy="206" r="13" fill="#7fd1c7" stroke="#e8fff9" stroke-width="3"/>
+ <circle cx="420" cy="198" r="13" fill="#7fd1c7" stroke="#e8fff9" stroke-width="3"/>
+ <g class="arm">
+  <polygon points="412,322 330,352 324,374 418,342" fill="#ef8a5e" stroke="#ffd0b6" stroke-width="3"/>
+  <g class="club">
+   <polygon points="334,350 270,350 268,372 330,376" fill="#ef8a5e" stroke="#ffd0b6" stroke-width="3"/>
+   <ellipse cx="270" cy="362" rx="22" ry="18" fill="#e3b766" stroke="#fff0c8" stroke-width="3"/>
+  </g>
+ </g>
+ <path class="trail" d="M300,250 Q250,290 252,350" fill="none" stroke="#e3b766" stroke-width="5" stroke-dasharray="10 10" opacity="0"/>
+</svg><div class="study-note" data-anim="6">最快每秒<br>超過 20 公尺</div></div></div></section>
+<section id="sc-bubble" class="clip" data-start="14.86" data-duration="6.26" data-track-index="6"><div class="clip" id="in-bubble"><div class="study"><div class="study-title">水被打出氣泡</div><div class="slow">示意・慢動作</div>
+<svg id="sB" class="stage" style="top:300px" viewBox="100 170 620 300">
+ <g id="sB-snail">
+  <circle cx="196" cy="360" r="62" fill="#c9a77a" stroke="#f1dcb8" stroke-width="4"/>
+  <path d="M196,360 m-40,0 a40,40 0 1,1 80,0 a28,28 0 1,1 -56,0 a16,16 0 1,1 32,0" fill="none" stroke="#7a5a36" stroke-width="6"/>
+  <path class="crack" d="M242,330 L216,352 L230,366 L202,384 L212,402" fill="none" stroke="#1b1208" stroke-width="6" stroke-linecap="round" opacity="0"/>
+  <path class="crack" d="M216,352 L186,330 L172,342" fill="none" stroke="#1b1208" stroke-width="5" stroke-linecap="round" opacity="0"/>
+ </g>
+ <g id="sB-bub">
+  <circle cx="262" cy="330" r="16" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="276" cy="380" r="11" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="250" cy="396" r="8" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="284" cy="312" r="7" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle class="flash" cx="258" cy="360" r="34" fill="#fff3c4" opacity="0"/>
+ </g>
+ <path d="M460,300 C520,280 640,282 760,300 L770,330 C650,350 520,352 460,340 Z" fill="#3f8a4e" stroke="#9fe0a8" stroke-width="3"/>
+ <path d="M520,288 L520,346 M570,284 L570,350 M620,284 L620,350 M670,288 L670,348 M720,294 L720,342" stroke="#2a6036" stroke-width="4"/>
+ <path d="M760,300 L800,280 L796,318 L800,350 L770,330 Z" fill="#d9573e"/>
+ <path d="M400,292 C420,270 460,268 470,296 L470,344 C440,356 410,346 400,330 Z" fill="#4f9a5c" stroke="#9fe0a8" stroke-width="3"/>
+ <path d="M412,280 L392,214 M430,276 L420,206" stroke="#7fd1c7" stroke-width="6"/>
+ <circle cx="392" cy="206" r="13" fill="#7fd1c7" stroke="#e8fff9" stroke-width="3"/>
+ <circle cx="420" cy="198" r="13" fill="#7fd1c7" stroke="#e8fff9" stroke-width="3"/>
+ <g class="arm">
+  <polygon points="412,322 330,352 324,374 418,342" fill="#ef8a5e" stroke="#ffd0b6" stroke-width="3"/>
+  <g class="club">
+   <polygon points="334,350 270,350 268,372 330,376" fill="#ef8a5e" stroke="#ffd0b6" stroke-width="3"/>
+   <ellipse cx="270" cy="362" rx="22" ry="18" fill="#e3b766" stroke="#fff0c8" stroke-width="3"/>
+  </g>
+ </g>
+ <path class="trail" d="M300,250 Q250,290 252,350" fill="none" stroke="#e3b766" stroke-width="5" stroke-dasharray="10 10" opacity="0"/>
+</svg><div class="study-note" data-anim="7">氣泡破掉，<br>又再撞一次</div></div></div></section>
+<section id="sc-shell" class="clip" data-start="21.12" data-duration="4.10" data-track-index="7"><div class="clip" id="in-shell"><div class="study"><div class="study-title">敲破螺殼</div>
+<svg id="sS" class="stage" style="top:300px" viewBox="100 170 620 300">
+ <g id="sS-snail">
+  <circle cx="196" cy="360" r="62" fill="#c9a77a" stroke="#f1dcb8" stroke-width="4"/>
+  <path d="M196,360 m-40,0 a40,40 0 1,1 80,0 a28,28 0 1,1 -56,0 a16,16 0 1,1 32,0" fill="none" stroke="#7a5a36" stroke-width="6"/>
+  <path class="crack" d="M242,330 L216,352 L230,366 L202,384 L212,402" fill="none" stroke="#1b1208" stroke-width="6" stroke-linecap="round" opacity="0"/>
+  <path class="crack" d="M216,352 L186,330 L172,342" fill="none" stroke="#1b1208" stroke-width="5" stroke-linecap="round" opacity="0"/>
+ </g>
+ <g id="sS-bub">
+  <circle cx="262" cy="330" r="16" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="276" cy="380" r="11" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="250" cy="396" r="8" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle cx="284" cy="312" r="7" fill="rgba(220,245,255,.25)" stroke="#dff6ff" stroke-width="3" opacity="0"/>
+  <circle class="flash" cx="258" cy="360" r="34" fill="#fff3c4" opacity="0"/>
+ </g>
+ <path d="M460,300 C520,280 640,282 760,300 L770,330 C650,350 520,352 460,340 Z" fill="#3f8a4e" stroke="#9fe0a8" stroke-width="3"/>
+ <path d="M520,288 L520,346 M570,284 L570,350 M620,284 L620,350 M670,288 L670,348 M720,294 L720,342" stroke="#2a6036" stroke-width="4"/>
+ <path d="M760,300 L800,280 L796,318 L800,350 L770,330 Z" fill="#d9573e"/>
+ <path d="M400,292 C420,270 460,268 470,296 L470,344 C440,356 410,346 400,330 Z" fill="#4f9a5c" stroke="#9fe0a8" stroke-width="3"/>
+ <path d="M412,280 L392,214 M430,276 L420,206" stroke="#7fd1c7" stroke-width="6"/>
+ <circle cx="392" cy="206" r="13" fill="#7fd1c7" stroke="#e8fff9" stroke-width="3"/>
+ <circle cx="420" cy="198" r="13" fill="#7fd1c7" stroke="#e8fff9" stroke-width="3"/>
+ <g class="arm">
+  <polygon points="412,322 330,352 324,374 418,342" fill="#ef8a5e" stroke="#ffd0b6" stroke-width="3"/>
+  <g class="club">
+   <polygon points="334,350 270,350 268,372 330,376" fill="#ef8a5e" stroke="#ffd0b6" stroke-width="3"/>
+   <ellipse cx="270" cy="362" rx="22" ry="18" fill="#e3b766" stroke="#fff0c8" stroke-width="3"/>
+  </g>
+ </g>
+ <path class="trail" d="M300,250 Q250,290 252,350" fill="none" stroke="#e3b766" stroke-width="5" stroke-dasharray="10 10" opacity="0"/>
+</svg><div class="study-note" data-anim="8">這一拳敲破硬殼</div></div></div></section>
+<section id="sc-ours" class="clip" data-start="25.22" data-duration="4.34" data-track-index="8"><div class="clip" id="in-ours"><img class="photo" src="assets/sk.jpg"><div class="pframe"></div><div class="badge">照片</div><div class="big" style="top:950px" data-anim="9">我們吃的<i>蝦蛄</i></div><div class="mid" style="top:1080px" data-anim="10">大多是<i>刺擊型</i></div></div></section>
+<section id="sc-spear" class="clip" data-start="29.56" data-duration="6.10" data-track-index="9"><div class="clip" id="in-spear"><div class="study"><div class="study-title">刺擊型</div><div class="slow">示意・慢動作</div>
+<svg id="spearSvg" class="stage" style="top:300px" viewBox="60 200 640 240">
+ <g id="prey">
+  <path d="M120,300 C150,280 200,282 220,300 C200,318 150,320 120,300 Z" fill="#b9c9d4" stroke="#eef4f9" stroke-width="3"/>
+  <path d="M120,300 L92,284 L96,316 Z" fill="#b9c9d4"/>
+  <circle cx="206" cy="296" r="4" fill="#10202d"/>
+ </g>
+ <path d="M520,300 C580,284 680,286 780,300 L780,330 C680,346 580,346 520,334 Z" fill="#c9b79a" stroke="#efe3cc" stroke-width="3"/>
+ <path d="M470,296 C490,276 520,276 528,300 L528,336 C500,346 476,340 470,326 Z" fill="#d4c4a6" stroke="#efe3cc" stroke-width="3"/>
+ <g class="sarm">
+  <polygon points="480,318 300,318 300,338 484,334" fill="#e8dcc4" stroke="#fff" stroke-width="3"/>
+  <path d="M300,318 L304,306 L312,318 L320,306 L328,318 L336,306 L344,318 L352,306 L360,318" fill="#fff" stroke="#fff" stroke-width="2"/>
+  <g class="dactyl">
+   <polygon points="300,320 196,326 196,334 300,334" fill="#e3b766" stroke="#fff0c8" stroke-width="3"/>
+   <path d="M210,334 L214,346 L222,334 L226,346 L234,334 L238,346 L246,334 L250,346 L258,334 L262,346 L270,334 L274,346 L282,334" fill="#fff0c8" stroke="#fff0c8" stroke-width="2"/>
+  </g>
+ </g>
+</svg><div class="study-note" data-anim="11">伸出去，<br>夾住、刺住</div></div></div></section>
+<section id="sc-end" class="clip" data-start="35.66" data-duration="7.63" data-track-index="10"><div class="clip" id="in-end"><img class="photo" src="assets/sk2.jpg" style="object-position:50% 40%"><div class="pframe"></div><div class="badge">照片</div><div class="big" style="top:950px" data-anim="12">下次吃蝦蛄</div><div class="mid" style="top:1080px" data-anim="13">看看那對<i>帶刺的前肢</i></div><div id="src">實拍：jeff~（CC BY 2.0）；照片：Totti、Rakurakuda（CC BY-SA 4.0），Wikimedia Commons<br>資料：Patek et al. 2004 Nature；deVries et al. 2012 J Exp Biol｜動畫為示意</div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="3.78" data-track-index="20"><span>你吃的蝦蛄，<br>有一個超會打架的親戚。</span></div>
+<div class="sub clip" data-start="3.78" data-duration="6.74" data-track-index="20"><span>牠叫雀尾螳螂蝦，住在珊瑚礁，<br>前面那對前肢，就像兩個拳頭。</span></div>
+<div class="sub clip" data-start="10.52" data-duration="4.34" data-track-index="20"><span>牠出拳的速度，<br>最快每秒超過二十公尺。</span></div>
+<div class="sub clip" data-start="14.86" data-duration="6.26" data-track-index="20"><span>快到旁邊的水，被打出一團氣泡，<br>氣泡破掉的時候，又再撞一次。</span></div>
+<div class="sub clip" data-start="21.12" data-duration="4.10" data-track-index="20"><span>牠就是靠這一拳，<br>把螺的硬殼敲破。</span></div>
+<div class="sub clip" data-start="25.22" data-duration="4.34" data-track-index="20"><span>那我們吃的蝦蛄，<br>大多是另一派，叫刺擊型。</span></div>
+<div class="sub clip" data-start="29.56" data-duration="6.10" data-track-index="20"><span>前肢上長了一排尖刺，<br>伸出去，把小魚小蝦夾住、刺住。</span></div>
+<div class="sub clip" data-start="35.66" data-duration="6.18" data-track-index="20"><span>所以下次吃蝦蛄，看看牠前面<br>那對帶刺的前肢，那就是牠的武器。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="3.28" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="3.93" data-duration="6.24" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="10.67" data-duration="3.84" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="15.01" data-duration="5.76" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="21.27" data-duration="3.60" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="25.37" data-duration="3.84" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="29.71" data-duration="5.60" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="35.81" data-duration="5.68" src="audio/c08.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("[data-anim=\"1\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 0.30);
+tl.fromTo("[data-anim=\"2\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 1.40);
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 3.53);
+tl.set("#in-ask", {opacity:0}, 3.78);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 4.18);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 5.58);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 7.38);
+tl.to("#in-peacock", {opacity:0, duration:0.25, ease:"power1.in"}, 10.27);
+tl.set("#in-peacock", {opacity:0}, 10.52);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 12.12);
+tl.to("#in-punch", {opacity:0, duration:0.25, ease:"power1.in"}, 14.61);
+tl.set("#in-punch", {opacity:0}, 14.86);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 18.06);
+tl.to("#in-bubble", {opacity:0, duration:0.25, ease:"power1.in"}, 20.87);
+tl.set("#in-bubble", {opacity:0}, 21.12);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 22.52);
+tl.to("#in-shell", {opacity:0, duration:0.25, ease:"power1.in"}, 24.97);
+tl.set("#in-shell", {opacity:0}, 25.22);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 25.52);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 27.42);
+tl.to("#in-ours", {opacity:0, duration:0.25, ease:"power1.in"}, 29.31);
+tl.set("#in-ours", {opacity:0}, 29.56);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 32.16);
+tl.to("#in-spear", {opacity:0, duration:0.25, ease:"power1.in"}, 35.41);
+tl.set("#in-spear", {opacity:0}, 35.66);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 36.06);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 37.66);
+tl.set("#sP .club, #sB .club, #sS .club", {rotation:-150, svgOrigin:"330 362"}, 0);
+tl.set("#sP .arm, #sB .arm, #sS .arm", {rotation:12, svgOrigin:"414 330"}, 0);
+tl.to("#sP .arm", {rotation:-6, svgOrigin:"414 330", duration:1.6, ease:"power2.in"}, 10.52+0.5);
+tl.to("#sP .club", {rotation:0, svgOrigin:"330 362", duration:1.6, ease:"power2.in"}, 10.52+0.5);
+tl.to("#sP .trail", {opacity:1, duration:0.2}, 10.52+1.2);
+tl.to("#sP .trail", {opacity:0, duration:0.6}, 10.52+2.4);
+tl.to("#sB .arm", {rotation:-6, svgOrigin:"414 330", duration:0.6, ease:"power3.in"}, 14.86+0.3);
+tl.to("#sB .club", {rotation:0, svgOrigin:"330 362", duration:0.6, ease:"power3.in"}, 14.86+0.3);
+tl.fromTo("#sB-bub circle:not(.flash)", {opacity:0, scale:0.2, transformOrigin:"50% 50%"}, {opacity:1, scale:1.25, duration:0.9, stagger:0.12, ease:"power2.out"}, 14.86+0.95);
+tl.to("#sB-bub circle:not(.flash)", {scale:0, duration:0.35, stagger:0.06, ease:"power3.in"}, 14.86+3.0);
+tl.fromTo("#sB .flash", {opacity:0, scale:0.4, transformOrigin:"50% 50%"}, {opacity:0.9, scale:1.4, duration:0.18}, 14.86+3.35);
+tl.to("#sB .flash", {opacity:0, duration:0.4}, 14.86+3.55);
+tl.to("#sS .arm", {rotation:-6, svgOrigin:"414 330", duration:0.45, ease:"power3.in"}, 21.12+0.5);
+tl.to("#sS .club", {rotation:0, svgOrigin:"330 362", duration:0.45, ease:"power3.in"}, 21.12+0.5);
+tl.to("#sS-snail", {x:-8, duration:0.06, yoyo:true, repeat:3}, 21.12+0.95);
+tl.to("#sS .crack", {opacity:1, duration:0.15, stagger:0.1}, 21.12+1.0);
+tl.set("#spearSvg .dactyl", {rotation:-110, svgOrigin:"300 327"}, 0);
+tl.set("#prey", {y:27}, 0);
+tl.to("#prey", {x:95, duration:1.3, ease:"sine.inOut"}, 29.56+0.5);
+tl.to("#spearSvg .dactyl", {rotation:0, svgOrigin:"300 327", duration:0.35, ease:"power3.in"}, 29.56+1.9);
+tl.to("#spearSvg .sarm, #prey", {x:"+=40", duration:0.7, ease:"power2.out"}, 29.56+2.4);
+window.__timelines["species09"] = tl;
+</script>
+</body>
+</html>

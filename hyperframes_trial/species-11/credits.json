@@ -1,0 +1,44 @@
+{
+ "live": {
+  "file": "File:Acanthosepion pharaonis.jpg",
+  "artist": "portioid",
+  "license": "CC BY-SA 4.0",
+  "desc": "Acanthosepion pharaonis. Hin Klai, Amphoe Mueang Krabi, Chang Wat Krabi, Thailand"
+ },
+ "bone": {
+  "file": "File:European Common Cuttlefish Cuttlebone (Osso di seppia comune) (Sepia officinalis) - Cagliari, Italy 2024-03-31 (02).jpg",
+  "artist": "Ryan Hodnett",
+  "license": "CC BY-SA 4.0",
+  "desc": "European Common Cuttlefish (Sepia officinalis) Cuttlebone in Cagliari, Italy."
+ },
+ "ct": {
+  "file": "File:3D visualisation of μCT-data of a cuttlebone 03.jpg",
+  "artist": "SecretDisc",
+  "license": "CC BY-SA 3.0",
+  "desc": "3D visualisation of µCT of a sepias cuttlebone. µCT was done using \"CT Alpha\" by company \"Procon X-Rays GmbH\", Garbsen, Germany. Visualisation was don"
+ },
+ "bottom": {
+  "file": "File:Pharaoh Cuttlefish, Ko Ha Yai, Thailand imported from iNaturalist photo 339538372.jpg",
+  "artist": "(c) portioid, some rights reserved (CC BY-SA)",
+  "license": "CC BY-SA 4.0",
+  "desc": "Photo of Pharaoh Cuttlefish (Acanthosepion pharaonis) uploaded from iNaturalist."
+ },
+ "vfloat": {
+  "file": "File:Cuttlefish.ogv",
+  "artist": "prilfish (Silke Baron)",
+  "license": "CC BY 2.0",
+  "desc": "Cuttlefish in their home environment"
+ },
+ "vsand": {
+  "file": "File:Common Cuttlefish.webm",
+  "artist": "Sgerbic",
+  "license": "CC BY-SA 4.0",
+  "desc": "Filmed at the Monterey Bay Aquarium"
+ },
+ "vswim": {
+  "file": "File:Giant cuttlefish (Sepia apama).webm",
+  "artist": "southoz",
+  "license": "CC BY 2.0",
+  "desc": "Giant cuttlefish (Sepia apama) pulsating its skin to deter other males in the vicinity. This video was taken in the shallow waters known as 'the fenceline' off "
+ }
+}

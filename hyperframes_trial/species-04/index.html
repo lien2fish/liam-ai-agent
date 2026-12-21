@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>螃蟹煮熟為什麼變紅</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root {
+  --bg-top:#091a29; --bg-bottom:#040e18; --card:rgba(16,40,60,.82); --ink:#eef4f9; --dim:#8098ac; --line:#2f5c78;
+  --gold:#d6a85c; --seal:#e0644a; --teal:#7abee2; --red:#ef6a3e;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .glow { position:absolute; left:0; right:0; top:0; height:1100px;
+  background:radial-gradient(60% 55% at 50% 30%, rgba(122,190,226,.13), rgba(122,190,226,0) 70%); }
+#bg .vignette { position:absolute; inset:0; background:radial-gradient(75% 60% at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); }
+.abs { position:absolute; }
+.card { position:absolute; background:var(--card); border:2px solid var(--line); border-radius:22px; box-shadow:var(--shadow); }
+.kraft { position:absolute; left:80px; top:200px; background:rgba(214,168,92,.12); color:var(--gold); border:2px solid var(--gold);
+  font-size:40px; padding:12px 30px; border-radius:10px; white-space:nowrap; letter-spacing:.06em; z-index:3; }
+.seal { position:absolute; color:var(--seal); border:8px solid var(--seal); border-radius:16px; padding:4px 24px;
+  font-size:84px; font-weight:900; letter-spacing:.12em; outline:3px solid var(--seal); outline-offset:7px; white-space:nowrap;
+  background:rgba(4,14,24,.75); z-index:4; }
+.polar { position:absolute; background:#0a1018; padding:0 0 46px; border:4px solid rgba(122,190,226,.85); border-radius:24px; overflow:hidden;
+  box-shadow:0 0 32px rgba(122,190,226,.35), var(--shadow); }
+.polar img { display:block; object-fit:cover; }
+.polar .pc { position:absolute; left:0; right:0; bottom:10px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; white-space:nowrap; overflow:hidden; }
+.polar .note { position:absolute; right:20px; top:20px; background:rgba(4,14,24,.75); color:var(--ink); font-size:24px; padding:4px 14px; border-radius:6px; }
+.chip { position:absolute; left:90px; width:900px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:50px; padding:22px 30px 22px 100px; box-shadow:var(--shadow); white-space:nowrap; }
+.chip .ck { position:absolute; left:28px; top:24px; width:52px; height:52px; border-radius:50%; background:var(--teal);
+  color:var(--bg-bottom); font-size:34px; display:flex; align-items:center; justify-content:center; }
+.chip.no .ck { background:#4d6475; color:var(--ink); } .chip.no s { color:var(--dim); }
+#head { position:absolute; left:0; right:0; top:100px; text-align:center; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#foot { position:absolute; left:0; right:0; top:1830px; text-align:center; font-size:40px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1440px; bottom:auto; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.82); border:1px solid var(--line); border-radius:12px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+
+/* 開場 */
+#ap { left:150px; top:190px; } #ap img { width:780px; height:585px; }
+#qc { left:80px; top:930px; width:920px; height:360px; padding:56px 40px; text-align:center; }
+#qc .q1 { font-size:56px; color:var(--dim); } #qc .q2 { font-size:92px; font-weight:900; margin-top:24px; white-space:nowrap; }
+#qc .q2 i { font-style:normal; color:var(--red); }
+
+/* 本來就在殼裡 */
+#ic { left:80px; top:420px; width:920px; height:620px; padding:70px 40px; text-align:center; }
+#ic .h1 { font-size:52px; color:var(--dim); }
+#ic .big { font-size:110px; font-weight:900; line-height:1.25; margin-top:40px; }
+#ic .big i { font-style:normal; color:var(--red); }
+
+/* 蝦紅素 */
+#pg { left:80px; top:300px; width:920px; height:960px; display:flex; flex-direction:column; align-items:center; padding-top:90px; }
+#pdot { width:420px; height:420px; border-radius:50%; background:radial-gradient(circle at 38% 34%, #f6a26d 0%, var(--red) 55%, #a8361b 100%);
+  box-shadow:0 18px 40px rgba(170,60,30,.35); display:flex; align-items:center; justify-content:center; color:#fff; font-size:72px; font-weight:900; letter-spacing:.06em; }
+#pg .cap { font-size:60px; font-weight:900; margin-top:70px; white-space:nowrap; } #pg .cap i { font-style:normal; color:var(--red); }
+
+/* 蛋白質抓住／鬆手 */
+#cpA { left:290px; top:190px; } #cpA img { width:500px; height:375px; }
+#cpB { left:290px; top:190px; } #cpB img { width:500px; height:375px; }
+#mol { left:80px; top:720px; width:920px; height:620px; }
+#dot, #tint { position:absolute; left:340px; top:150px; width:240px; height:240px; border-radius:50%; }
+#dot { background:radial-gradient(circle at 38% 34%, #f6a26d 0%, var(--red) 55%, #a8361b 100%); }
+#tint { background:radial-gradient(circle at 38% 34%, #8fb3b0 0%, #4f7f84 60%, #36585c 100%); }
+#dotlb { position:absolute; left:340px; top:236px; width:240px; text-align:center; color:#fff; font-size:44px; font-weight:900; }
+.half { position:absolute; top:110px; width:160px; height:320px; border:30px solid var(--teal); }
+#hl { left:280px; border-right:none; border-radius:160px 0 0 160px; }
+#hr { left:480px; border-left:none; border-radius:0 160px 160px 0; }
+#prot { position:absolute; left:0; right:0; top:40px; text-align:center; font-size:40px; color:var(--teal); font-weight:800; }
+#st1, #st2 { position:absolute; left:0; right:0; top:480px; text-align:center; font-size:58px; font-weight:900; white-space:nowrap; }
+#st1 i { font-style:normal; color:var(--teal); } #st2 i { font-style:normal; color:var(--red); }
+#fire { left:690px; top:250px; transform:rotate(6deg); font-size:64px; }
+
+/* 靠吃 */
+#dk { left:80px; top:200px; }
+.step { left:140px; width:800px; padding:40px 40px; text-align:center; font-size:64px; font-weight:900; }
+#d1 { top:380px; } #d2 { top:700px; } #d3 { top:1020px; }
+#d1 { color:#8fd19b; } #d3 i { font-style:normal; color:var(--red); }
+.arr { left:0; right:0; text-align:center; font-size:70px; color:var(--dim); }
+#r1 { top:575px; } #r2 { top:895px; }
+
+/* 總結 */
+#sm1 { top:620px; } #sm2 { top:780px; }
+#smt { left:0; right:0; top:420px; text-align:center; font-size:64px; font-weight:900; white-space:nowrap; }
+
+/* 結尾 */
+#ep { left:150px; top:190px; } #ep img { width:780px; height:585px; }
+#ew { left:80px; top:960px; width:920px; padding:46px 40px; text-align:center; font-size:62px; font-weight:900; }
+#ew i { font-style:normal; color:var(--teal); }
+#src { left:30px; right:30px; top:1720px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species04" data-start="0" data-duration="47.45" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="47.45" data-track-index="0"><div class="glow"></div><div class="vignette"></div></div>
+<div class="clip" data-start="0" data-duration="47.45" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="4.26" data-track-index="2"><div class="clip" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><img src="assets/steamed.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: Lilblackdog29 / CC BY-SA 4.0</div></div>
+<div class="card pop" id="qc" data-anim="2"><div class="q1">螃蟹煮熟</div><div class="q2">為什麼會變<i>紅</i>？</div></div></div></section>
+<section id="sc-inside" class="clip" data-start="4.26" data-duration="4.18" data-track-index="3"><div class="clip" id="in-inside">
+<div class="card pop" id="ic" data-anim="3"><div class="h1">跟你講</div><div class="big">紅色<br><i>本來就在</i>殼裡</div></div></div></section>
+<section id="sc-pigment" class="clip" data-start="8.44" data-duration="3.46" data-track-index="4"><div class="clip" id="in-pigment">
+<div class="card pop" id="pg" data-anim="4"><div id="pdot">蝦紅素</div><div class="cap">本身就是<i>橘紅色</i></div></div></div></section>
+<section id="sc-clasp" class="clip" data-start="11.90" data-duration="13.56" data-track-index="5"><div class="clip" id="in-clasp"><div class="polar pop" id="cpA" data-anim="5"><img src="assets/three_spot.jpg" alt="" /><div class="note">生・示意照片</div><div class="pc">Photo: Светлана Царахова / CC0</div></div><div class="polar" id="cpB"><img src="assets/redcrab.jpg" alt="" /><div class="note">熟・示意照片</div><div class="pc">Photo: Gdibnbvv / CC BY-SA 4.0</div></div>
+<div class="card pop" id="mol" data-anim="6">
+ <div id="dot"></div><div id="tint"></div><div id="dotlb">蝦紅素</div>
+ <div class="half" id="hl"></div><div class="half" id="hr"></div>
+ <div id="prot">蛋白質</div>
+ <div id="st1">生：被抓住 → <i>偏青、偏灰</i></div>
+ <div id="st2">一加熱 → 鬆手 → <i>橘紅</i></div>
+ <div class="seal" id="fire">加熱</div>
+</div></div></section>
+<section id="sc-diet" class="clip" data-start="25.46" data-duration="8.74" data-track-index="6"><div class="clip" id="in-diet">
+<div class="kraft pop" id="dk" data-anim="7">蝦蟹自己做不出來，要靠吃</div>
+<div class="card step pop" id="d1" data-anim="8">海裡的藻類</div>
+<div class="abs arr pop" id="r1" data-anim="9">↓</div>
+<div class="card step pop" id="d2" data-anim="10">一路吃進肚子</div>
+<div class="abs arr pop" id="r2" data-anim="11">↓</div>
+<div class="card step pop" id="d3" data-anim="12">存進蝦蟹的<i>殼</i></div></div></section>
+<section id="sc-sum" class="clip" data-start="34.20" data-duration="5.70" data-track-index="7"><div class="clip" id="in-sum">
+<div class="abs pop" id="smt" data-anim="13">煮紅，其實是——</div>
+<div class="chip no pop" id="sm1" data-anim="14"><span class="ck">✗</span><s>變出新顏色</s></div>
+<div class="chip pop" id="sm2" data-anim="15"><span class="ck">✓</span>放出藏起來的顏色</div></div></section>
+<section id="sc-end" class="clip" data-start="39.90" data-duration="7.55" data-track-index="8"><div class="clip" id="in-end"><div class="polar pop" id="ep" data-anim="16"><img src="assets/swimmers.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: H01 / CC BY 4.0</div></div>
+<div class="card pop" id="ew" data-anim="17">殼轉紅＝<i>蛋白質鬆手了</i></div>
+<div class="abs" id="src">資料：Cianci et al., PNAS 2002・Development &amp; Reproduction 2025・Metabolites 2024<br>照片：Wikimedia Commons，非實際販售商品</div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="4.26" data-track-index="20"><span>你有沒有想過，螃蟹一下鍋，怎麼就變紅了？</span></div>
+<div class="sub clip" data-start="4.26" data-duration="4.18" data-track-index="20"><span>跟你講，那個紅色啊，本來就藏在殼裡。</span></div>
+<div class="sub clip" data-start="8.44" data-duration="3.46" data-track-index="20"><span>它叫蝦紅素，本身就是橘紅色的。</span></div>
+<div class="sub clip" data-start="11.90" data-duration="7.22" data-track-index="20"><span>只是很多蝦蟹還生的時候，它被殼裡的蛋白質緊緊抓著，看起來就偏青、偏灰。</span></div>
+<div class="sub clip" data-start="19.12" data-duration="6.34" data-track-index="20"><span>等你一加熱，蛋白質就鬆手了，蝦紅素跑出來，紅色就冒出來啦。</span></div>
+<div class="sub clip" data-start="25.46" data-duration="8.74" data-track-index="20"><span>而且這個顏色，蝦蟹自己沒辦法從頭做出來，是吃進來的，源頭是海裡的藻類。</span></div>
+<div class="sub clip" data-start="34.20" data-duration="5.70" data-track-index="20"><span>所以說，煮紅不是變出新顏色，只是把藏起來的顏色放出來而已。</span></div>
+<div class="sub clip" data-start="39.90" data-duration="6.10" data-track-index="20"><span>下次你蒸螃蟹，看它慢慢轉紅，你就知道，是蛋白質鬆手了。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="3.76" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="4.41" data-duration="3.68" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="8.59" data-duration="2.96" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="12.05" data-duration="6.72" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="19.27" data-duration="5.84" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="25.61" data-duration="8.24" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="34.35" data-duration="5.20" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="40.05" data-duration="5.60" src="audio/c08.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 4.01);
+tl.set("#in-ask", {opacity:0}, 4.26);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:4.26, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 4.26);
+tl.to("#in-inside", {opacity:0, duration:0.25, ease:"power1.in"}, 8.19);
+tl.set("#in-inside", {opacity:0}, 8.44);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 8.44);
+tl.to("#in-pigment", {opacity:0, duration:0.25, ease:"power1.in"}, 11.65);
+tl.set("#in-pigment", {opacity:0}, 11.90);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 11.90);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 12.50);
+tl.to("#in-clasp", {opacity:0, duration:0.25, ease:"power1.in"}, 25.21);
+tl.set("#in-clasp", {opacity:0}, 25.46);
+tl.fromTo("#in-clasp .polar img", {scale:1}, {scale:1.05, duration:13.56, ease:"none"}, 11.90);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 25.46);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 29.06);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 29.66);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 30.06);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 30.66);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 31.06);
+tl.to("#in-diet", {opacity:0, duration:0.25, ease:"power1.in"}, 33.95);
+tl.set("#in-diet", {opacity:0}, 34.20);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 34.20);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 34.80);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 36.40);
+tl.to("#in-sum", {opacity:0, duration:0.25, ease:"power1.in"}, 39.65);
+tl.set("#in-sum", {opacity:0}, 39.90);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 39.90);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 41.90);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:7.55, ease:"none"}, 39.90);
+tl.set("#cpB", {autoAlpha:0}, 11.90);
+tl.set("#st1, #st2, #fire", {autoAlpha:0}, 11.90);
+tl.fromTo("#hl", {x:-170, autoAlpha:0}, {x:0, autoAlpha:1, duration:0.8, ease:"power2.inOut"}, 11.90+1.6);
+tl.fromTo("#hr", {x:170, autoAlpha:0}, {x:0, autoAlpha:1, duration:0.8, ease:"power2.inOut"}, 11.90+1.6);
+tl.fromTo("#tint", {autoAlpha:0}, {autoAlpha:1, duration:0.8}, 11.90+1.9);
+tl.fromTo("#st1", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5}, 11.90+3.6);
+tl.fromTo("#fire", {autoAlpha:0, scale:1.7}, {autoAlpha:1, scale:1, duration:0.35, ease:"power3.in"}, 19.12+0.1);
+tl.to("#st1", {autoAlpha:0, duration:0.3}, 19.12+0.6);
+tl.to("#hl", {x:-200, autoAlpha:0.35, duration:0.9, ease:"power2.inOut"}, 19.12+1.4);
+tl.to("#hr", {x:200, autoAlpha:0.35, duration:0.9, ease:"power2.inOut"}, 19.12+1.4);
+tl.to("#tint", {autoAlpha:0, duration:0.9}, 19.12+1.6);
+tl.to("#cpA", {autoAlpha:0, duration:0.6}, 19.12+2.4);
+tl.to("#cpB", {autoAlpha:1, duration:0.6}, 19.12+2.4);
+tl.fromTo("#st2", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5}, 19.12+2.8);
+window.__timelines["species04"] = tl;
+</script>
+</body>
+</html>

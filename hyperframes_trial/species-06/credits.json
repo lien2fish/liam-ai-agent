@@ -1,0 +1,32 @@
+{
+ "ice": {
+  "file": "Fish on ice. (15490845981).jpg",
+  "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_on_ice._(15490845981).jpg"
+ },
+ "sardine": {
+  "file": "Sardines Displayed at Toledo Market.jpg",
+  "artist": "QueenCityCebu",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sardines_Displayed_at_Toledo_Market.jpg"
+ },
+ "carp": {
+  "file": "Common Carp (Cyprinus carpio) (2) (51222524751).jpg",
+  "artist": "USFWS Mountain Prairie",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Common_Carp_(Cyprinus_carpio)_(2)_(51222524751).jpg"
+ },
+ "counter": {
+  "file": "Fish in ice January 2021.jpg",
+  "artist": "Martin Michlmayr",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_in_ice_January_2021.jpg"
+ },
+ "market": {
+  "file": "Fish market in Taipei, Taiwan 2.jpg",
+  "artist": "Dudva",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fish_market_in_Taipei,_Taiwan_2.jpg"
+ }
+}

@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>飛魚其實不會飛</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root { --ink:#fff9ea; --muted:#bad1d4; --gold:#efca87; --ice:#80e3d5; --warn:#ff9278; --rule:#49727a; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body,#root { width:1080px; height:1920px; overflow:hidden; background:#04131d; }
+body { font:600 48px/1.3 "PingFang TC",sans-serif; color:var(--ink); }
+#root { position:relative; }
+.clip,.stage { position:absolute; inset:0; }
+#in-ask { clip-path:inset(0% 0% 0% 0%); }
+.stage>* ,#head,#foot,.vnote { position:absolute; }
+#bg { background:linear-gradient(153deg,#123941,#061d2a 46%,#04131d 78%); }
+.glow { position:absolute; inset:-160px; background:radial-gradient(ellipse 52% 35% at 30% 28%,#24707488,transparent),linear-gradient(117deg,transparent 26%,#89e3db0d 30%,transparent 32%,#89e3db0a 36%,transparent 43%); }
+.tides { position:absolute; top:810px; left:-200px; width:1500px; }
+#head,#foot,.sub,#src { text-align:center; }
+#head,#foot { width:100%; }
+#head { top:100px; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#head:before,#head:after { content:""; display:inline-block; width:112px; height:2px; background:#efca8780; vertical-align:middle; margin:0 36px; }
+#foot { top:1830px; font-size:40px; color:var(--muted); letter-spacing:.14em; }
+.sub { inset:1440px 50px auto; display:flex; justify-content:center; }
+.sub span { padding:16px 24px; font-size:46px; line-height:1.4; background:#04131d; border-top:2px solid var(--rule); }
+i { font-style:normal; color:var(--gold); }
+.polar { border-top:3px solid var(--gold); }
+.crop { overflow:hidden; }
+.stage, .vclip, .vnote { opacity:0; visibility:hidden; }
+#in-ask { opacity:1; visibility:visible; }
+.crop img { width:100%; height:100%; display:block; object-fit:cover; }
+.pc { text-align:center; font-size:26px; line-height:52px; font-weight:500; color:var(--muted); }
+.note,.vnote { position:absolute; inset:24px 24px auto auto; background:#04131dec; padding:8px 18px; font-size:28px; }
+#ap { top:209px; width:1080px; }
+#ap .crop { height:740px; border-radius:0 0 240px 0; }
+
+#ap img { width:280%; height:280%; margin-left:-112%; margin-top:-77%; }
+#tp { top:202px; left:100px; width:880px; }
+#tp .crop { height:488px; border-radius:0 0 120px 0; }
+#tp img { object-position:50% 33%; }
+.art { top:210px; width:100%; }
+.art text { fill:var(--ink); font-size:54px; text-anchor:middle; }
+.art .gold { fill:var(--gold); }
+.art .mint { fill:var(--ice); }
+.label { left:78px; top:216px; font-size:32px; color:var(--muted); }
+#in-taxi .label { top:758px; }
+.word { width:100%; text-align:center; font-size:96px; color:var(--gold); }
+.q3 { top:1010px; text-align:left; padding-left:82px; line-height:1.12; }
+.q3 b { display:block; color:var(--ink); font-size:126px; }
+.stamp { top:1040px; left:322px; width:436px; border:5px solid; font-size:146px; }
+.icon { width:96px; height:96px; flex:none; color:var(--ice); }
+.bubbles { position:absolute; inset:0; width:100%; }
+.chapters { position:absolute; top:1390px; left:336px; width:408px; display:flex; gap:12px; }
+.chapters span { height:5px; flex:1; background:#45636b; border-radius:4px; }
+.chapters:before,.chapters:after { content:""; position:absolute; top:-11px; width:226px; height:28px; opacity:.18; background:repeat-x center / 28px 28px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M0 14Q7 5 14 14T28 14' fill='none' stroke='%2380e3d5' stroke-width='4'/%3E%3C/svg%3E"); }
+.chapters:before { right:440px; }
+.chapters:after { left:440px; }
+.chapters span.done { background:var(--gold); }
+
+#ep { top:219px; width:900px; left:90px; border:0; }
+#ep .crop { height:556px; border-radius:450px 450px 0 0 / 260px 260px 0 0; border-bottom:3px solid var(--gold); }
+.chip2 { left:90px; width:900px; font-size:68px; display:flex; align-items:center; gap:32px; border-bottom:2px solid var(--rule); padding-bottom:26px; }
+.chip2 i { margin-left:auto; }
+#e1 { top:889px; } #e2 { top:1032px; } #e3 { top:1211px; }
+#e3 i { margin:0 auto 0 0; }
+#src { left:24px; right:24px; top:1700px; font-size:25px; color:var(--muted); font-weight:500; line-height:1.55; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species12" data-start="0" data-duration="49.61" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="49.61" data-track-index="0"><div class="glow"></div><svg class="tides" viewBox="0 0 1500 620" fill="none"><path d="M0 120 C500 620 940 -210 1500 210" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 140 C500 611 940 -196 1500 232" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 160 C500 602 940 -182 1500 254" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 180 C500 593 940 -168 1500 276" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 200 C500 584 940 -154 1500 298" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 220 C500 575 940 -140 1500 320" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 240 C500 566 940 -126 1500 342" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 260 C500 557 940 -112 1500 364" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 280 C500 548 940 -98 1500 386" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 300 C500 539 940 -84 1500 408" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 320 C500 530 940 -70 1500 430" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 340 C500 521 940 -56 1500 452" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><circle cx="0" cy="0" r="2" fill="#80e3d5" opacity=".23"/><circle cx="137" cy="91" r="3" fill="#80e3d5" opacity=".23"/><circle cx="274" cy="182" r="4" fill="#80e3d5" opacity=".23"/><circle cx="411" cy="273" r="2" fill="#80e3d5" opacity=".23"/><circle cx="548" cy="364" r="3" fill="#80e3d5" opacity=".23"/><circle cx="685" cy="455" r="4" fill="#80e3d5" opacity=".23"/><circle cx="822" cy="546" r="2" fill="#80e3d5" opacity=".23"/><circle cx="959" cy="27" r="3" fill="#80e3d5" opacity=".23"/><circle cx="1096" cy="118" r="4" fill="#80e3d5" opacity=".23"/><circle cx="1233" cy="209" r="2" fill="#80e3d5" opacity=".23"/><circle cx="1370" cy="300" r="3" fill="#80e3d5" opacity=".23"/><circle cx="7" cy="391" r="4" fill="#80e3d5" opacity=".23"/><circle cx="144" cy="482" r="2" fill="#80e3d5" opacity=".23"/><circle cx="281" cy="573" r="3" fill="#80e3d5" opacity=".23"/><circle cx="418" cy="54" r="4" fill="#80e3d5" opacity=".23"/><circle cx="555" cy="145" r="2" fill="#80e3d5" opacity=".23"/><circle cx="692" cy="236" r="3" fill="#80e3d5" opacity=".23"/><circle cx="829" cy="327" r="4" fill="#80e3d5" opacity=".23"/></svg><svg class="bubbles" viewBox="0 0 1080 1920" fill="none" stroke="#80e3d5" stroke-width="2" opacity=".22"><circle cx="47" cy="760" r="9"/><circle cx="63" cy="802" r="4"/><circle cx="1012" cy="524" r="7"/><circle cx="1030" cy="960" r="11"/><circle cx="995" cy="1010" r="4"/><circle cx="51" cy="1328" r="6"/><circle cx="760" cy="1210" r="5"/><circle cx="321" cy="688" r="6"/></svg></div>
+<div class="clip" data-start="0" data-duration="49.61" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="2.26" data-track-index="2"><div class="stage" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><div class="crop"><img src="assets/glide.jpg" alt="" /></div><div class="pc">Photo: Ronald van der Graaf / CC BY 2.0</div></div><div class="word q3" data-anim="2">飛魚，<b>真的會飛嗎？</b></div><div class="chapters"><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-glide" class="clip" data-start="2.26" data-duration="2.98" data-track-index="3"><div class="stage" id="in-glide"><svg class="art" viewBox="0 0 1080 1140"><g fill="#efca87"><path d="M90 400L42 351L185 373Q270 350 354 363Q408 307 434 362L480 380L431 389Q361 464 183 411L48 439Z"/>
+<path id="flap" d="M301 390Q212 161 63 146L109 198L69 188L131 247L92 238Q165 357 237 398Z"/>
+<circle cx="402" cy="359" r="6" fill="#04131d"/></g><g transform="translate(658 397) scale(0.57)"><g class="swimmer">
+    <g transform="translate(440 -12)"><g class="wing">
+    <path d="M0 0Q-218.4 -292.6 -420 -266Q-414 -101.08 -289.79999999999995 -8Q-168.0 22 0 0" fill="#367f93" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-315.0 -66.5"/><path d="M0 0L-327.59999999999997 -90.44000000000001"/><path d="M0 0L-340.2 -114.38"/><path d="M0 0L-352.8 -138.32"/><path d="M0 0L-365.4 -162.26000000000002"/><path d="M0 0L-377.99999999999994 -186.2"/><path d="M0 0L-390.59999999999997 -210.14000000000001"/><path d="M0 0L-403.2 -234.07999999999998"/></g></g></g>
+    <g class="tail" stroke="#fff9ea" stroke-width="4">
+    <path fill="#69b9be" d="M18 -9Q-27 -26 -78 -79Q-71 -27 -32 0L14 11Z"/>
+    <path class="lower" fill="#80e3d5" d="M14 -6Q-30 13 -118 150Q-48 129 17 10Z"/>
+    </g>
+    <path fill="#39879b" stroke="#bad1d4" stroke-width="3" d="M80 -21L106 -70Q161 -69 207 -34M84 23L112 57L171 36"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="5" d="M0 -10C135 -20 482 -115 600 -9Q610 11 559 32C409 96 171 22 0 10Z"/>
+    <path fill="#195567" d="M4 -7C135 -17 482 -111 598 -8Q368 -25 4 2"/>
+    <path fill="#fff9ea" d="M77 9Q434 48 566 25Q446 91 77 9"/>
+    <path fill="none" stroke="#205263" stroke-width="4" d="M490 -42Q457 6 492 48M600 0L558 9"/>
+    <circle cx="536" cy="-11" r="23" fill="#efca87"/><circle cx="536" cy="-11" r="16" fill="#04131d"/><circle cx="542" cy="-17" r="5" fill="white"/>
+    <g transform="scale(1 -1)"></g>
+    <g transform="translate(453 6)"><g class="wing">
+    <path d="M0 0Q-231.4 -206.8 -445 -188Q-439 -71.44 -307.04999999999995 -8Q-178.0 22 0 0" fill="#80e3d5" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-333.75 -47.0"/><path d="M0 0L-347.09999999999997 -63.92"/><path d="M0 0L-360.45 -80.84"/><path d="M0 0L-373.8 -97.76"/><path d="M0 0L-387.1499999999999 -114.68000000000002"/><path d="M0 0L-400.49999999999994 -131.6"/><path d="M0 0L-413.84999999999997 -148.52"/><path d="M0 0L-427.2 -165.43999999999997"/></g></g></g>
+    </g></g>
+        <path d="M540 114V739" stroke="#49727a" stroke-width="3"/>
+        <text x="268" y="692">上下拍翅</text><text x="805" y="692" class="mint">翅膀固定不動</text></svg><div class="label">示意圖</div><div class="word stamp" data-anim="3">滑翔</div><div class="chapters"><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-fins" class="clip" data-start="5.24" data-duration="6.50" data-track-index="4"><div class="stage" id="in-fins"><svg class="art" viewBox="0 0 1080 1140"><g transform="translate(215 537) scale(1.26)"><g class="swimmer">
+    <g transform="translate(440 -12)"><g class="wing">
+    <path d="M0 0Q-218.4 -292.6 -420 -266Q-414 -101.08 -289.79999999999995 -8Q-168.0 22 0 0" fill="#367f93" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-315.0 -66.5"/><path d="M0 0L-327.59999999999997 -90.44000000000001"/><path d="M0 0L-340.2 -114.38"/><path d="M0 0L-352.8 -138.32"/><path d="M0 0L-365.4 -162.26000000000002"/><path d="M0 0L-377.99999999999994 -186.2"/><path d="M0 0L-390.59999999999997 -210.14000000000001"/><path d="M0 0L-403.2 -234.07999999999998"/></g></g></g>
+    <g class="tail" stroke="#fff9ea" stroke-width="4">
+    <path fill="#69b9be" d="M18 -9Q-27 -26 -78 -79Q-71 -27 -32 0L14 11Z"/>
+    <path class="lower" fill="#80e3d5" d="M14 -6Q-30 13 -118 150Q-48 129 17 10Z"/>
+    </g>
+    <path fill="#39879b" stroke="#bad1d4" stroke-width="3" d="M80 -21L106 -70Q161 -69 207 -34M84 23L112 57L171 36"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="5" d="M0 -10C135 -20 482 -115 600 -9Q610 11 559 32C409 96 171 22 0 10Z"/>
+    <path fill="#195567" d="M4 -7C135 -17 482 -111 598 -8Q368 -25 4 2"/>
+    <path fill="#fff9ea" d="M77 9Q434 48 566 25Q446 91 77 9"/>
+    <path fill="none" stroke="#205263" stroke-width="4" d="M490 -42Q457 6 492 48M600 0L558 9"/>
+    <circle cx="536" cy="-11" r="23" fill="#efca87"/><circle cx="536" cy="-11" r="16" fill="#04131d"/><circle cx="542" cy="-17" r="5" fill="white"/>
+    <g transform="scale(1 -1)"><g transform="translate(275 -38)"><g class="ventral">
+    <path d="M0 0Q-120.64 -192.50000000000003 -232 -175Q-226 -66.5 -160.07999999999998 -8Q-92.80000000000001 22 0 0" fill="#bb874c" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-174.0 -43.75"/><path d="M0 0L-180.95999999999998 -59.50000000000001"/><path d="M0 0L-187.92 -75.25"/><path d="M0 0L-194.88 -91.0"/><path d="M0 0L-201.83999999999997 -106.75000000000001"/><path d="M0 0L-208.79999999999998 -122.49999999999999"/><path d="M0 0L-215.76 -138.25"/><path d="M0 0L-222.72 -153.99999999999997"/></g></g></g><g transform="translate(296 -42)"><g class="ventral">
+    <path d="M0 0Q-111.8 -121.00000000000001 -215 -110Q-209 -41.8 -148.35 -8Q-86.0 22 0 0" fill="#efca87" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-161.25 -27.5"/><path d="M0 0L-167.7 -37.400000000000006"/><path d="M0 0L-174.14999999999998 -47.3"/><path d="M0 0L-180.6 -57.2"/><path d="M0 0L-187.04999999999998 -67.10000000000001"/><path d="M0 0L-193.49999999999997 -77.0"/><path d="M0 0L-199.95 -86.9"/><path d="M0 0L-206.4 -96.79999999999998"/></g></g></g></g>
+    <g transform="translate(453 6)"><g class="wing">
+    <path d="M0 0Q-231.4 -206.8 -445 -188Q-439 -71.44 -307.04999999999995 -8Q-178.0 22 0 0" fill="#80e3d5" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-333.75 -47.0"/><path d="M0 0L-347.09999999999997 -63.92"/><path d="M0 0L-360.45 -80.84"/><path d="M0 0L-373.8 -97.76"/><path d="M0 0L-387.1499999999999 -114.68000000000002"/><path d="M0 0L-400.49999999999994 -131.6"/><path d="M0 0L-413.84999999999997 -148.52"/><path d="M0 0L-427.2 -165.43999999999997"/></g></g></g>
+    </g></g>
+        <g id="pectoral"><path d="M518 351L660 134H787" stroke="#80e3d5" stroke-width="4" fill="none"/>
+        <text x="721" y="111" class="mint">胸鰭</text></g>
+        <g id="pelvic"><path d="M417 696L610 831H742" stroke="#efca87" stroke-width="4" fill="none"/>
+        <text x="678" y="806" class="gold">腹鰭</text></g></svg><div class="label">示意圖</div><div class="word" style="top:1170px" data-anim="4">四片翅膀</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-taxi" class="clip" data-start="11.74" data-duration="10.00" data-track-index="5"><div class="stage" id="in-taxi"><div class="polar pop" id="tp" data-anim="5"><div class="crop"><img src="assets/takeoff.jpg" alt="" /></div><div class="pc">Photo: NOAA / Public domain</div></div><svg class="art" viewBox="0 0 1080 1140"><path d="M0 835H1080V1140H0Z" fill="#105065" opacity=".72"/><path d="M0 835H1080" stroke="#80e3d5" stroke-width="5"/><path d="M0 865q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M173 882q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M346 899q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M519 916q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M692 933q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M865 950q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M58 967q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M231 984q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M404 1001q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M577 1018q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M750 1035q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M923 1052q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M116 1069q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M289 1086q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M462 1103q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M635 1120q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/>
+        <g id="wake" stroke="#fff9ea" stroke-width="5" fill="none" stroke-dasharray="54 18">
+        <path d="M-80 869L226 837M-80 953L226 841M-80 910L226 840"/></g><g transform="translate(217 835)"><g class="spray" fill="none" stroke="#fff9ea" stroke-width="7" stroke-linecap="round"><path d="M0 0Q-40 -77 -114 -60M-19 0Q-70 -37 -149 -19M8 0Q4 -52 28 -74"/><circle cx="-83" cy="-89" r="5"/><circle cx="-148" cy="-49" r="4"/></g></g><g id="close"><g transform="translate(279 754) scale(1.04)"><g class="swimmer">
+    <g transform="translate(440 -12)"><g class="wing">
+    <path d="M0 0Q-218.4 -292.6 -420 -266Q-414 -101.08 -289.79999999999995 -8Q-168.0 22 0 0" fill="#367f93" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-315.0 -66.5"/><path d="M0 0L-327.59999999999997 -90.44000000000001"/><path d="M0 0L-340.2 -114.38"/><path d="M0 0L-352.8 -138.32"/><path d="M0 0L-365.4 -162.26000000000002"/><path d="M0 0L-377.99999999999994 -186.2"/><path d="M0 0L-390.59999999999997 -210.14000000000001"/><path d="M0 0L-403.2 -234.07999999999998"/></g></g></g>
+    <g class="tail" stroke="#fff9ea" stroke-width="4">
+    <path fill="#69b9be" d="M18 -9Q-27 -26 -78 -79Q-71 -27 -32 0L14 11Z"/>
+    <path class="lower" fill="#80e3d5" d="M14 -6Q-30 13 -118 150Q-48 129 17 10Z"/>
+    </g>
+    <path fill="#39879b" stroke="#bad1d4" stroke-width="3" d="M80 -21L106 -70Q161 -69 207 -34M84 23L112 57L171 36"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="5" d="M0 -10C135 -20 482 -115 600 -9Q610 11 559 32C409 96 171 22 0 10Z"/>
+    <path fill="#195567" d="M4 -7C135 -17 482 -111 598 -8Q368 -25 4 2"/>
+    <path fill="#fff9ea" d="M77 9Q434 48 566 25Q446 91 77 9"/>
+    <path fill="none" stroke="#205263" stroke-width="4" d="M490 -42Q457 6 492 48M600 0L558 9"/>
+    <circle cx="536" cy="-11" r="23" fill="#efca87"/><circle cx="536" cy="-11" r="16" fill="#04131d"/><circle cx="542" cy="-17" r="5" fill="white"/>
+    <g transform="scale(1 -1)"></g>
+    <g transform="translate(453 6)"><g class="wing">
+    <path d="M0 0Q-231.4 -206.8 -445 -188Q-439 -71.44 -307.04999999999995 -8Q-178.0 22 0 0" fill="#80e3d5" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-333.75 -47.0"/><path d="M0 0L-347.09999999999997 -63.92"/><path d="M0 0L-360.45 -80.84"/><path d="M0 0L-373.8 -97.76"/><path d="M0 0L-387.1499999999999 -114.68000000000002"/><path d="M0 0L-400.49999999999994 -131.6"/><path d="M0 0L-413.84999999999997 -148.52"/><path d="M0 0L-427.2 -165.43999999999997"/></g></g></g>
+    </g></g></g><g id="leaf"><path d="M346 979L570 1024H845" stroke="#efca87" stroke-width="4" fill="none"/>
+        <text class="gold" x="711" y="1001">尾鰭下葉</text></g></svg><div class="label">示意圖</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-fly" class="clip" data-start="21.74" data-duration="9.16" data-track-index="6"><div class="stage" id="in-fly"><svg class="art" viewBox="0 0 1080 1140"><path d="M0 760H1080V1140H0Z" fill="#105065" opacity=".72"/><path d="M0 760H1080" stroke="#80e3d5" stroke-width="5"/><path d="M0 790q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M173 807q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M346 824q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M519 841q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M692 858q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M865 875q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M58 892q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M231 909q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M404 926q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M577 943q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M750 960q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M923 977q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M116 994q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M289 1011q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M462 1028q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M635 1045q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M808 1062q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M1 1079q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M174 1096q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M347 1113q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/>
+        <defs><clipPath id="trace"><rect id="trail" width="0" height="1140"/></clipPath></defs>
+        <path clip-path="url(#trace)" d="M32 915Q110 720 172 720Q347 720 490 727Q550 730 606 760Q642 722 683 722Q750 722 807 730" fill="none" stroke="#efca87" stroke-width="6" stroke-dasharray="14 15"/><g transform="translate(606 760)"><g class="spray" fill="none" stroke="#fff9ea" stroke-width="7" stroke-linecap="round"><path d="M0 0Q-40 -77 -114 -60M-19 0Q-70 -37 -149 -19M8 0Q4 -52 28 -74"/><circle cx="-83" cy="-89" r="5"/><circle cx="-148" cy="-49" r="4"/></g></g><g transform="translate(0 0) scale(0.34)"><g class="swimmer">
+    <g transform="translate(440 -12)"><g class="wing">
+    <path d="M0 0Q-218.4 -292.6 -420 -266Q-414 -101.08 -289.79999999999995 -8Q-168.0 22 0 0" fill="#367f93" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-315.0 -66.5"/><path d="M0 0L-327.59999999999997 -90.44000000000001"/><path d="M0 0L-340.2 -114.38"/><path d="M0 0L-352.8 -138.32"/><path d="M0 0L-365.4 -162.26000000000002"/><path d="M0 0L-377.99999999999994 -186.2"/><path d="M0 0L-390.59999999999997 -210.14000000000001"/><path d="M0 0L-403.2 -234.07999999999998"/></g></g></g>
+    <g class="tail" stroke="#fff9ea" stroke-width="4">
+    <path fill="#69b9be" d="M18 -9Q-27 -26 -78 -79Q-71 -27 -32 0L14 11Z"/>
+    <path class="lower" fill="#80e3d5" d="M14 -6Q-30 13 -118 150Q-48 129 17 10Z"/>
+    </g>
+    <path fill="#39879b" stroke="#bad1d4" stroke-width="3" d="M80 -21L106 -70Q161 -69 207 -34M84 23L112 57L171 36"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="5" d="M0 -10C135 -20 482 -115 600 -9Q610 11 559 32C409 96 171 22 0 10Z"/>
+    <path fill="#195567" d="M4 -7C135 -17 482 -111 598 -8Q368 -25 4 2"/>
+    <path fill="#fff9ea" d="M77 9Q434 48 566 25Q446 91 77 9"/>
+    <path fill="none" stroke="#205263" stroke-width="4" d="M490 -42Q457 6 492 48M600 0L558 9"/>
+    <circle cx="536" cy="-11" r="23" fill="#efca87"/><circle cx="536" cy="-11" r="16" fill="#04131d"/><circle cx="542" cy="-17" r="5" fill="white"/>
+    <g transform="scale(1 -1)"></g>
+    <g transform="translate(453 6)"><g class="wing">
+    <path d="M0 0Q-231.4 -206.8 -445 -188Q-439 -71.44 -307.04999999999995 -8Q-178.0 22 0 0" fill="#80e3d5" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-333.75 -47.0"/><path d="M0 0L-347.09999999999997 -63.92"/><path d="M0 0L-360.45 -80.84"/><path d="M0 0L-373.8 -97.76"/><path d="M0 0L-387.1499999999999 -114.68000000000002"/><path d="M0 0L-400.49999999999994 -131.6"/><path d="M0 0L-413.84999999999997 -148.52"/><path d="M0 0L-427.2 -165.43999999999997"/></g></g></g>
+    </g></g></svg><div class="label">示意圖</div><div class="word" style="top:328px" data-anim="6">貼著海面滑出去</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-tunnel" class="clip" data-start="30.90" data-duration="6.66" data-track-index="7"><div class="stage" id="in-tunnel"><svg class="art" viewBox="0 0 1080 1140"><defs><clipPath id="duct"><rect x="52" y="149" width="470" height="530"/></clipPath></defs>
+        <path d="M52 149H522M52 679H522M287 679V437" stroke="#bad1d4" stroke-width="8"/>
+        <g clip-path="url(#duct)" id="wind" stroke="#80e3d5" fill="none" stroke-dasharray="35 25" stroke-width="4"><path d="M-130 220h140q100 0 189 -36t201 0t202 36" /><path d="M-130 280h140q100 0 189 -52t201 0t202 52" /><path d="M-130 355h140q100 0 189 -98t201 0t202 98" /><path d="M-130 402h140q100 0 189 -60t201 0t202 60" /><path d="M-130 478h140q100 0 189 45t201 0t202 -45" /><path d="M-130 541h140q100 0 189 52t201 0t202 -52" /><path d="M-130 604h140q100 0 189 38t201 0t202 -38" /></g>
+        <g transform="translate(145 437) scale(0.57)"><g class="swimmer">
+    <g transform="translate(440 -12)"><g class="wing">
+    <path d="M0 0Q-218.4 -292.6 -420 -266Q-414 -101.08 -289.79999999999995 -8Q-168.0 22 0 0" fill="#367f93" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-315.0 -66.5"/><path d="M0 0L-327.59999999999997 -90.44000000000001"/><path d="M0 0L-340.2 -114.38"/><path d="M0 0L-352.8 -138.32"/><path d="M0 0L-365.4 -162.26000000000002"/><path d="M0 0L-377.99999999999994 -186.2"/><path d="M0 0L-390.59999999999997 -210.14000000000001"/><path d="M0 0L-403.2 -234.07999999999998"/></g></g></g>
+    <g class="tail" stroke="#fff9ea" stroke-width="4">
+    <path fill="#69b9be" d="M18 -9Q-27 -26 -78 -79Q-71 -27 -32 0L14 11Z"/>
+    <path class="lower" fill="#80e3d5" d="M14 -6Q-30 13 -118 150Q-48 129 17 10Z"/>
+    </g>
+    <path fill="#39879b" stroke="#bad1d4" stroke-width="3" d="M80 -21L106 -70Q161 -69 207 -34M84 23L112 57L171 36"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="5" d="M0 -10C135 -20 482 -115 600 -9Q610 11 559 32C409 96 171 22 0 10Z"/>
+    <path fill="#195567" d="M4 -7C135 -17 482 -111 598 -8Q368 -25 4 2"/>
+    <path fill="#fff9ea" d="M77 9Q434 48 566 25Q446 91 77 9"/>
+    <path fill="none" stroke="#205263" stroke-width="4" d="M490 -42Q457 6 492 48M600 0L558 9"/>
+    <circle cx="536" cy="-11" r="23" fill="#efca87"/><circle cx="536" cy="-11" r="16" fill="#04131d"/><circle cx="542" cy="-17" r="5" fill="white"/>
+    <g transform="scale(1 -1)"></g>
+    <g transform="translate(453 6)"><g class="wing">
+    <path d="M0 0Q-231.4 -206.8 -445 -188Q-439 -71.44 -307.04999999999995 -8Q-178.0 22 0 0" fill="#80e3d5" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-333.75 -47.0"/><path d="M0 0L-347.09999999999997 -63.92"/><path d="M0 0L-360.45 -80.84"/><path d="M0 0L-373.8 -97.76"/><path d="M0 0L-387.1499999999999 -114.68000000000002"/><path d="M0 0L-400.49999999999994 -131.6"/><path d="M0 0L-413.84999999999997 -148.52"/><path d="M0 0L-427.2 -165.43999999999997"/></g></g></g>
+    </g></g><g id="compare"><text x="578" y="449" class="gold" style="font-size:92px">≈</text><path fill="#efca87" d="M840 410Q809 363 757 364L644 305L681 350L641 337L682 380L650 373Q697 446 799 461L777 520Q848 542 897 520L875 460Q981 440 1028 367L997 378L1037 331L996 348L1030 302L918 363Q885 357 863 409Q862 376 834 382L820 397Z"/></g></svg><div class="label">示意圖</div><div class="word" style="top:1000px;font-size:72px" data-anim="7">滑翔效率 ≈ 很會滑翔的鳥</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span></div></div></section>
+<section id="sc-why" class="clip" data-start="37.56" data-duration="4.90" data-track-index="8"><div class="stage" id="in-why"><svg class="art" viewBox="0 0 1080 1140"><path d="M0 600H1080V1140H0Z" fill="#105065" opacity=".72"/><path d="M0 600H1080" stroke="#80e3d5" stroke-width="5"/><path d="M0 630q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M173 647q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M346 664q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M519 681q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M692 698q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M865 715q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M58 732q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M231 749q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M404 766q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M577 783q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M750 800q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M923 817q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M116 834q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M289 851q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M462 868q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M635 885q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M808 902q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M1 919q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M174 936q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M347 953q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M520 970q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M693 987q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M866 1004q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M59 1021q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M232 1038q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M405 1055q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M578 1072q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M751 1089q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M924 1106q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/><path d="M117 1123q54 -12 105 0" stroke="#80e3d5" opacity=".28" stroke-width="4"/>
+        <g id="hunter" fill="#8d4342" stroke="#ff9278" stroke-width="6" stroke-linejoin="round">
+        <path d="M-75 906L-179 759L32 862Q151 778 261 784L162 657Q310 684 407 791Q536 806 605 867L479 895L589 942Q384 1104 31 934L-170 1053Z"/>
+        <path d="M407 823Q334 900 414 979M314 875L136 945L278 871" fill="none"/>
+        <circle cx="483" cy="852" r="21" fill="#04131d"/><circle cx="490" cy="845" r="6" fill="#fff9ea"/></g><g transform="translate(514 600)"><g class="spray" fill="none" stroke="#fff9ea" stroke-width="7" stroke-linecap="round"><path d="M0 0Q-40 -77 -114 -60M-19 0Q-70 -37 -149 -19M8 0Q4 -52 28 -74"/><circle cx="-83" cy="-89" r="5"/><circle cx="-148" cy="-49" r="4"/></g></g><g transform="translate(0 0) scale(0.48)"><g class="swimmer">
+    <g transform="translate(440 -12)"><g class="wing">
+    <path d="M0 0Q-218.4 -292.6 -420 -266Q-414 -101.08 -289.79999999999995 -8Q-168.0 22 0 0" fill="#367f93" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-315.0 -66.5"/><path d="M0 0L-327.59999999999997 -90.44000000000001"/><path d="M0 0L-340.2 -114.38"/><path d="M0 0L-352.8 -138.32"/><path d="M0 0L-365.4 -162.26000000000002"/><path d="M0 0L-377.99999999999994 -186.2"/><path d="M0 0L-390.59999999999997 -210.14000000000001"/><path d="M0 0L-403.2 -234.07999999999998"/></g></g></g>
+    <g class="tail" stroke="#fff9ea" stroke-width="4">
+    <path fill="#69b9be" d="M18 -9Q-27 -26 -78 -79Q-71 -27 -32 0L14 11Z"/>
+    <path class="lower" fill="#80e3d5" d="M14 -6Q-30 13 -118 150Q-48 129 17 10Z"/>
+    </g>
+    <path fill="#39879b" stroke="#bad1d4" stroke-width="3" d="M80 -21L106 -70Q161 -69 207 -34M84 23L112 57L171 36"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="5" d="M0 -10C135 -20 482 -115 600 -9Q610 11 559 32C409 96 171 22 0 10Z"/>
+    <path fill="#195567" d="M4 -7C135 -17 482 -111 598 -8Q368 -25 4 2"/>
+    <path fill="#fff9ea" d="M77 9Q434 48 566 25Q446 91 77 9"/>
+    <path fill="none" stroke="#205263" stroke-width="4" d="M490 -42Q457 6 492 48M600 0L558 9"/>
+    <circle cx="536" cy="-11" r="23" fill="#efca87"/><circle cx="536" cy="-11" r="16" fill="#04131d"/><circle cx="542" cy="-17" r="5" fill="white"/>
+    <g transform="scale(1 -1)"></g>
+    <g transform="translate(453 6)"><g class="wing">
+    <path d="M0 0Q-231.4 -206.8 -445 -188Q-439 -71.44 -307.04999999999995 -8Q-178.0 22 0 0" fill="#80e3d5" stroke="#fff9ea" stroke-width="4"/>
+    <g stroke="#164654" stroke-width="2" opacity=".55"><path d="M0 0L-333.75 -47.0"/><path d="M0 0L-347.09999999999997 -63.92"/><path d="M0 0L-360.45 -80.84"/><path d="M0 0L-373.8 -97.76"/><path d="M0 0L-387.1499999999999 -114.68000000000002"/><path d="M0 0L-400.49999999999994 -131.6"/><path d="M0 0L-413.84999999999997 -148.52"/><path d="M0 0L-427.2 -165.43999999999997"/></g></g></g>
+    </g></g></svg><div class="label">示意圖</div><div class="word" style="top:310px" data-anim="8">為了逃命</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span></div></div></section>
+<section id="sc-end" class="clip" data-start="42.46" data-duration="7.15" data-track-index="9"><div class="stage" id="in-end"><div class="polar pop" id="ep" data-anim="9"><div class="crop"><img src="assets/deck.jpg" alt="" /></div><div class="pc">Photo: Steve Taylor / CC BY 4.0</div></div><div id="e1" class="chip2" data-anim="10"><svg class="icon wing" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M10 72Q34 17 86 14Q67 66 10 72L68 30M32 63L70 49M47 50L51 27"/></svg><i>不拍翅膀，是滑翔</i></div><div id="e2" class="chip2" data-anim="11"><svg class="icon splash" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M46 65Q46 39 19 16L51 29L80 11Q57 44 56 64M10 74Q29 62 48 74T86 74M15 49L26 57M78 46L70 56"/></svg><i>尾巴拍水起飛</i></div><div id="e3" class="chip2" data-anim="12"><svg class="icon escape" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M10 76Q26 65 42 76T86 76M19 60Q35 27 78 19L64 42M78 19L53 12M11 31H24M8 45H16"/></svg><i>為了逃命</i></div><div id="src">資料：Australian Museum・Park & Choi 2010 J Exp Biol・Fish 1990 J Zool・Saro-Cortes et al. 2022｜鳥與魚的對比、鰭、尾巴、軌跡、風洞、獵食者皆為示意圖<br>照片：Wikimedia Commons，非實際販售商品</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span></div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="2.26" data-track-index="20"><span>飛魚，真的會飛嗎？</span></div>
+<div class="sub clip" data-start="2.26" data-duration="2.98" data-track-index="20"><span>其實牠不會拍翅膀，<br>牠是在「滑翔」。</span></div>
+<div class="sub clip" data-start="5.24" data-duration="6.50" data-track-index="20"><span>牠的胸鰭特別大，張開就像一對翅膀；<br>有些種類連腹鰭也很大，變成四片翅膀。</span></div>
+<div class="sub clip" data-start="11.74" data-duration="6.46" data-track-index="20"><span>起飛前，牠先衝到水面，身體出水，<br>只留尾巴在水裡，快速拍水加速。</span></div>
+<div class="sub clip" data-start="18.20" data-duration="3.54" data-track-index="20"><span>所以牠的尾鰭，下面那一片特別長。</span></div>
+<div class="sub clip" data-start="21.74" data-duration="4.10" data-track-index="20"><span>速度夠了，翅膀一張，<br>就貼著海面滑出去。</span></div>
+<div class="sub clip" data-start="25.84" data-duration="5.06" data-track-index="20"><span>快掉回水面的時候，尾巴再點水拍一拍，<br>又能再滑一段。</span></div>
+<div class="sub clip" data-start="30.90" data-duration="6.66" data-track-index="20"><span>研究人員用風洞測過，牠滑翔的效率，<br>跟老鷹這些很會滑翔的鳥差不多。</span></div>
+<div class="sub clip" data-start="37.56" data-duration="4.90" data-track-index="20"><span>牠這麼努力，<br>是為了躲開海裡追著牠的獵食者。</span></div>
+<div class="sub clip" data-start="42.46" data-duration="5.70" data-track-index="20"><span>下次看到飛魚跳出海面，<br>就知道，牠不是在飛，是在逃命。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="1.76" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="2.41" data-duration="2.48" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="5.39" data-duration="6.00" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="11.89" data-duration="5.96" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="18.35" data-duration="3.04" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="21.89" data-duration="3.60" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="25.99" data-duration="4.56" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="31.05" data-duration="6.16" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="37.71" data-duration="4.40" src="audio/c09.wav"></audio>
+<audio id="a-c10" data-start="42.61" data-duration="5.20" src="audio/c10.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to(".bubbles circle", {y:-370, x:16, duration:18, stagger:1.4, repeat:1, yoyo:true, ease:"sine.inOut"}, 0);
+tl.to(".glow", {x:145, y:-90, duration:49.61, ease:"none"}, 0);
+tl.to(".tides", {x:160, y:-100, duration:49.61, ease:"none"}, 0);
+tl.fromTo("[data-anim=\"2\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 0.12);
+tl.set("#in-ask", {autoAlpha:1}, 0.00);
+tl.to("#in-ask", {clipPath:"inset(0% 0% 100% 0%)", duration:0.28, ease:"power2.in"}, 1.98);
+tl.set("#in-ask", {opacity:0}, 2.26);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:2.26, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 3.68);
+tl.set("#in-glide", {autoAlpha:1}, 2.26);
+tl.fromTo("#in-glide", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 2.26);
+tl.to("#in-glide", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 4.96);
+tl.set("#in-glide", {opacity:0}, 5.24);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 9.89);
+tl.set("#in-fins", {autoAlpha:1}, 5.24);
+tl.fromTo("#in-fins", {clipPath:"circle(0% at 50% 44%)"}, {clipPath:"circle(80% at 50% 44%)", duration:0.52, ease:"power2.out"}, 5.24);
+tl.to("#in-fins", {clipPath:"circle(0% at 50% 44%)", duration:0.28, ease:"power2.in"}, 11.46);
+tl.set("#in-fins", {opacity:0}, 11.74);
+tl.set("#in-taxi", {autoAlpha:1}, 11.74);
+tl.fromTo("#in-taxi", {clipPath:"inset(0% 100% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 11.74);
+tl.to("#in-taxi", {clipPath:"inset(0% 100% 0% 0%)", duration:0.28, ease:"power2.in"}, 21.46);
+tl.set("#in-taxi", {opacity:0}, 21.74);
+tl.fromTo("#in-taxi .polar img", {scale:1}, {scale:1.05, duration:10.00, ease:"none"}, 11.74);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, clipPath:"inset(0% 100% 0% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.46, ease:"power3.out"}, 23.24);
+tl.set("#in-fly", {autoAlpha:1}, 21.74);
+tl.fromTo("#in-fly", {clipPath:"inset(50% 0% 50% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 21.74);
+tl.to("#in-fly", {clipPath:"inset(50% 0% 50% 0%)", duration:0.28, ease:"power2.in"}, 30.62);
+tl.set("#in-fly", {opacity:0}, 30.90);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 33.35);
+tl.set("#in-tunnel", {autoAlpha:1}, 30.90);
+tl.fromTo("#in-tunnel", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 30.90);
+tl.to("#in-tunnel", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 37.28);
+tl.set("#in-tunnel", {opacity:0}, 37.56);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 40.21);
+tl.set("#in-why", {autoAlpha:1}, 37.56);
+tl.fromTo("#in-why", {clipPath:"inset(100% 0% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 37.56);
+tl.to("#in-why", {clipPath:"inset(100% 0% 0% 0%)", duration:0.28, ease:"power2.in"}, 42.18);
+tl.set("#in-why", {opacity:0}, 42.46);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 42.88);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 44.00);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 45.88);
+tl.set("#in-end", {autoAlpha:1}, 42.46);
+tl.fromTo("#in-end", {clipPath:"inset(0% 0% 0% 100%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 42.46);
+tl.set("#in-end", {opacity:0}, 49.61);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:7.15, ease:"none"}, 42.46);
+tl.fromTo("#flap",{scaleY:1,svgOrigin:"260 386"},{scaleY:-.78,svgOrigin:"260 386",repeat:10,yoyo:true,duration:0.25,ease:"sine.inOut"},2.26+0);
+tl.fromTo("#in-fins .wing",{scaleY:.06,transformOrigin:"0px 0px"},{scaleY:1,duration:0.61,ease:"power2.out"},5.24+0.55);
+tl.fromTo("#in-fly .wing",{scaleY:.06,transformOrigin:"0px 0px"},{scaleY:1,duration:0.61,ease:"power2.out"},21.74+0.91);
+tl.fromTo("#in-why .wing",{scaleY:.06,transformOrigin:"0px 0px"},{scaleY:1,duration:0.61,ease:"power2.out"},37.56+1.87);
+tl.fromTo(".ventral",{scaleY:0,autoAlpha:0,transformOrigin:"0px 0px"},{scaleY:1,autoAlpha:1,duration:0.68,ease:"power2.out"},5.24+3.04);
+tl.fromTo("#pectoral",{autoAlpha:0},{autoAlpha:1,duration:0.38,ease:"none"},5.24+0.8);
+tl.fromTo("#pelvic",{autoAlpha:0},{autoAlpha:1,duration:0.38,ease:"none"},5.24+3.42);
+tl.fromTo("#leaf",{autoAlpha:0},{autoAlpha:1,duration:0.38,ease:"none"},18.20+0.56);
+tl.fromTo("#compare",{autoAlpha:0},{autoAlpha:1,duration:0.38,ease:"none"},30.90+2.3);
+tl.to("#in-taxi .wing",{scaleY:.1,transformOrigin:"100% 98%",duration:0,ease:"none"},11.74+0);
+tl.fromTo("#in-taxi .tail",{scaleX:1,transformOrigin:"118px 79px"},{scaleX:.51,transformOrigin:"118px 79px",repeat:77,yoyo:true,duration:0.08,ease:"none"},11.74+0);
+tl.to("#wake",{strokeDashoffset:720,duration:6.4,ease:"none"},11.74+0);
+tl.fromTo("#in-taxi .spray",{scaleY:1,transformOrigin:"0px 0px"},{scaleY:.38,repeat:49,yoyo:true,duration:0.128,ease:"none"},11.74+0);
+tl.to("#close",{scale:1.92,x:230,svgOrigin:"279 754",duration:0.56,ease:"power2.out"},18.20+0);
+tl.to("#in-taxi .lower",{fill:"#efca87",duration:0.32,ease:"none"},18.20+0.24);
+tl.to("#wake,#in-taxi .spray",{autoAlpha:0,duration:0.18,ease:"none"},18.20+0);
+tl.to("#wind",{strokeDashoffset:960,duration:6.5,ease:"none"},30.90+0);
+tl.fromTo("#hunter",{x:-390,y:80},{x:113,y:-46,duration:3.64,ease:"power1.out"},37.56+0);
+tl.fromTo("#in-fly .swimmer",{x:212.12,y:2541.18},{x:231.1470588235294,y:2494.3823529411766,duration:0.05333333333333334,ease:"none"},21.74+0.0);
+tl.to("#trail",{attr:{width:38.47},duration:0.05333333333333334,ease:"none"},21.74+0.0);
+tl.to("#in-fly .swimmer",{x:250.02941176470588,y:2449.5588235294117,duration:0.05333333333333334,ease:"none"},21.74+0.05333333333333334);
+tl.to("#trail",{attr:{width:44.89},duration:0.05333333333333334,ease:"none"},21.74+0.05333333333333334);
+tl.to("#in-fly .swimmer",{x:268.7352941176471,y:2406.7647058823527,duration:0.05333333333333334,ease:"none"},21.74+0.10666666666666667);
+tl.to("#trail",{attr:{width:51.25},duration:0.05333333333333334,ease:"none"},21.74+0.10666666666666667);
+tl.to("#in-fly .swimmer",{x:287.2941176470588,y:2365.941176470588,duration:0.05333333333333334,ease:"none"},21.74+0.16);
+tl.to("#trail",{attr:{width:57.56},duration:0.05333333333333334,ease:"none"},21.74+0.16);
+tl.to("#in-fly .swimmer",{x:305.67647058823525,y:2327.0882352941176,duration:0.05333333333333334,ease:"none"},21.74+0.21333333333333335);
+tl.to("#trail",{attr:{width:63.81},duration:0.05333333333333334,ease:"none"},21.74+0.21333333333333335);
+tl.to("#in-fly .swimmer",{x:323.88235294117646,y:2290.2647058823527,duration:0.05333333333333334,ease:"none"},21.74+0.26666666666666666);
+tl.to("#trail",{attr:{width:70.0},duration:0.05333333333333334,ease:"none"},21.74+0.26666666666666666);
+tl.to("#in-fly .swimmer",{x:341.94117647058823,y:2255.4117647058824,duration:0.05333333333333334,ease:"none"},21.74+0.32);
+tl.to("#trail",{attr:{width:76.14},duration:0.05333333333333334,ease:"none"},21.74+0.32);
+tl.to("#in-fly .swimmer",{x:359.8235294117647,y:2222.5588235294113,duration:0.05333333333333334,ease:"none"},21.74+0.37333333333333335);
+tl.to("#trail",{attr:{width:82.22},duration:0.05333333333333334,ease:"none"},21.74+0.37333333333333335);
+tl.to("#in-fly .swimmer",{x:377.55882352941177,y:2191.676470588235,duration:0.05333333333333334,ease:"none"},21.74+0.4266666666666667);
+tl.to("#trail",{attr:{width:88.25},duration:0.05333333333333334,ease:"none"},21.74+0.4266666666666667);
+tl.to("#in-fly .swimmer",{x:395.1176470588235,y:2162.7941176470586,duration:0.05333333333333334,ease:"none"},21.74+0.48);
+tl.to("#trail",{attr:{width:94.22},duration:0.05333333333333334,ease:"none"},21.74+0.48);
+tl.to("#in-fly .swimmer",{x:412.52941176470586,y:2135.9117647058824,duration:0.05333333333333334,ease:"none"},21.74+0.5333333333333333);
+tl.to("#trail",{attr:{width:100.14},duration:0.05333333333333334,ease:"none"},21.74+0.5333333333333333);
+tl.to("#in-fly .swimmer",{x:429.7647058823529,y:2111.029411764706,duration:0.05333333333333334,ease:"none"},21.74+0.5866666666666667);
+tl.to("#trail",{attr:{width:106.0},duration:0.05333333333333334,ease:"none"},21.74+0.5866666666666667);
+tl.to("#in-fly .swimmer",{x:446.85294117647055,y:2088.1176470588234,duration:0.05333333333333334,ease:"none"},21.74+0.64);
+tl.to("#trail",{attr:{width:111.81},duration:0.05333333333333334,ease:"none"},21.74+0.64);
+tl.to("#in-fly .swimmer",{x:463.7647058823529,y:2067.205882352941,duration:0.05333333333333334,ease:"none"},21.74+0.6933333333333334);
+tl.to("#trail",{attr:{width:117.56},duration:0.05333333333333334,ease:"none"},21.74+0.6933333333333334);
+tl.to("#in-fly .swimmer",{x:480.5,y:2048.2941176470586,duration:0.05333333333333334,ease:"none"},21.74+0.7466666666666667);
+tl.to("#trail",{attr:{width:123.25},duration:0.05333333333333334,ease:"none"},21.74+0.7466666666666667);
+tl.to("#in-fly .swimmer",{x:497.08823529411757,y:2031.3823529411761,duration:0.05333333333333334,ease:"none"},21.74+0.7999999999999999);
+tl.to("#trail",{attr:{width:128.89},duration:0.05333333333333334,ease:"none"},21.74+0.7999999999999999);
+tl.to("#in-fly .swimmer",{x:513.5,y:2016.4411764705883,duration:0.05333333333333334,ease:"none"},21.74+0.8533333333333334);
+tl.to("#trail",{attr:{width:134.47},duration:0.05333333333333334,ease:"none"},21.74+0.8533333333333334);
+tl.to("#in-fly .swimmer",{x:529.7647058823529,y:2003.5,duration:0.05333333333333334,ease:"none"},21.74+0.9066666666666667);
+tl.to("#trail",{attr:{width:140.0},duration:0.05333333333333334,ease:"none"},21.74+0.9066666666666667);
+tl.to("#in-fly .swimmer",{x:545.8529411764705,y:1992.5294117647059,duration:0.05333333333333334,ease:"none"},21.74+0.96);
+tl.to("#trail",{attr:{width:145.47},duration:0.05333333333333334,ease:"none"},21.74+0.96);
+tl.to("#in-fly .swimmer",{x:561.7941176470588,y:1983.5882352941176,duration:0.05333333333333334,ease:"none"},21.74+1.0133333333333334);
+tl.to("#trail",{attr:{width:150.89},duration:0.05333333333333334,ease:"none"},21.74+1.0133333333333334);
+tl.to("#in-fly .swimmer",{x:577.5588235294117,y:1976.6176470588234,duration:0.05333333333333334,ease:"none"},21.74+1.0666666666666667);
+tl.to("#trail",{attr:{width:156.25},duration:0.05333333333333334,ease:"none"},21.74+1.0666666666666667);
+tl.to("#in-fly .swimmer",{x:593.1764705882352,y:1971.6176470588234,duration:0.05333333333333334,ease:"none"},21.74+1.1199999999999999);
+tl.to("#trail",{attr:{width:161.56},duration:0.05333333333333334,ease:"none"},21.74+1.1199999999999999);
+tl.to("#in-fly .swimmer",{x:608.6176470588234,y:1968.6470588235293,duration:0.05333333333333334,ease:"none"},21.74+1.1733333333333333);
+tl.to("#trail",{attr:{width:166.81},duration:0.05333333333333334,ease:"none"},21.74+1.1733333333333333);
+tl.to("#in-fly .swimmer",{x:623.8823529411764,y:1967.6470588235293,duration:0.05333333333333334,ease:"none"},21.74+1.2266666666666668);
+tl.to("#trail",{attr:{width:172.0},duration:0.05333333333333334,ease:"none"},21.74+1.2266666666666668);
+tl.to("#in-fly .swimmer",{x:666.6176470588235,y:1967.6764705882351,duration:0.15916666666666665,ease:"none"},21.74+1.28);
+tl.to("#trail",{attr:{width:186.53},duration:0.15916666666666665,ease:"none"},21.74+1.28);
+tl.to("#in-fly .swimmer",{x:709.0,y:1967.7941176470586,duration:0.15916666666666665,ease:"none"},21.74+1.4391666666666667);
+tl.to("#trail",{attr:{width:200.94},duration:0.15916666666666665,ease:"none"},21.74+1.4391666666666667);
+tl.to("#in-fly .swimmer",{x:751.0882352941176,y:1967.9705882352941,duration:0.15916666666666665,ease:"none"},21.74+1.5983333333333334);
+tl.to("#trail",{attr:{width:215.25},duration:0.15916666666666665,ease:"none"},21.74+1.5983333333333334);
+tl.to("#in-fly .swimmer",{x:792.8235294117646,y:1968.205882352941,duration:0.15916666666666665,ease:"none"},21.74+1.7575);
+tl.to("#trail",{attr:{width:229.44},duration:0.15916666666666665,ease:"none"},21.74+1.7575);
+tl.to("#in-fly .swimmer",{x:834.2647058823529,y:1968.5294117647054,duration:0.15916666666666665,ease:"none"},21.74+1.9166666666666665);
+tl.to("#trail",{attr:{width:243.53},duration:0.15916666666666665,ease:"none"},21.74+1.9166666666666665);
+tl.to("#in-fly .swimmer",{x:875.3529411764705,y:1968.9411764705883,duration:0.15916666666666665,ease:"none"},21.74+2.075833333333333);
+tl.to("#trail",{attr:{width:257.5},duration:0.15916666666666665,ease:"none"},21.74+2.075833333333333);
+tl.to("#in-fly .swimmer",{x:916.1176470588235,y:1969.4117647058824,duration:0.15916666666666665,ease:"none"},21.74+2.235);
+tl.to("#trail",{attr:{width:271.36},duration:0.15916666666666665,ease:"none"},21.74+2.235);
+tl.to("#in-fly .swimmer",{x:956.5588235294117,y:1969.9411764705878,duration:0.15916666666666665,ease:"none"},21.74+2.3941666666666666);
+tl.to("#trail",{attr:{width:285.11},duration:0.15916666666666665,ease:"none"},21.74+2.3941666666666666);
+tl.to("#in-fly .swimmer",{x:996.6764705882352,y:1970.5294117647059,duration:0.15916666666666665,ease:"none"},21.74+2.5533333333333332);
+tl.to("#trail",{attr:{width:298.75},duration:0.15916666666666665,ease:"none"},21.74+2.5533333333333332);
+tl.to("#in-fly .swimmer",{x:1036.470588235294,y:1971.2352941176468,duration:0.15916666666666665,ease:"none"},21.74+2.7125);
+tl.to("#trail",{attr:{width:312.28},duration:0.15916666666666665,ease:"none"},21.74+2.7125);
+tl.to("#in-fly .swimmer",{x:1075.9117647058824,y:1971.9705882352941,duration:0.15916666666666665,ease:"none"},21.74+2.8716666666666666);
+tl.to("#trail",{attr:{width:325.69},duration:0.15916666666666665,ease:"none"},21.74+2.8716666666666666);
+tl.to("#in-fly .swimmer",{x:1115.0588235294117,y:1972.7941176470586,duration:0.15916666666666665,ease:"none"},21.74+3.0308333333333333);
+tl.to("#trail",{attr:{width:339.0},duration:0.15916666666666665,ease:"none"},21.74+3.0308333333333333);
+tl.to("#in-fly .swimmer",{x:1153.8529411764705,y:1973.6764705882351,duration:0.15916666666666665,ease:"none"},21.74+3.19);
+tl.to("#trail",{attr:{width:352.19},duration:0.15916666666666665,ease:"none"},21.74+3.19);
+tl.to("#in-fly .swimmer",{x:1192.3529411764705,y:1974.6470588235293,duration:0.15916666666666665,ease:"none"},21.74+3.349166666666666);
+tl.to("#trail",{attr:{width:365.28},duration:0.15916666666666665,ease:"none"},21.74+3.349166666666666);
+tl.to("#in-fly .swimmer",{x:1230.5,y:1975.6764705882351,duration:0.15916666666666665,ease:"none"},21.74+3.508333333333333);
+tl.to("#trail",{attr:{width:378.25},duration:0.15916666666666665,ease:"none"},21.74+3.508333333333333);
+tl.to("#in-fly .swimmer",{x:1268.3235294117646,y:1976.7941176470586,duration:0.15916666666666665,ease:"none"},21.74+3.6674999999999995);
+tl.to("#trail",{attr:{width:391.11},duration:0.15916666666666665,ease:"none"},21.74+3.6674999999999995);
+tl.to("#in-fly .swimmer",{x:1305.8235294117646,y:1977.9705882352941,duration:0.15916666666666665,ease:"none"},21.74+3.826666666666666);
+tl.to("#trail",{attr:{width:403.86},duration:0.15916666666666665,ease:"none"},21.74+3.826666666666666);
+tl.to("#in-fly .swimmer",{x:1343.0,y:1979.2352941176468,duration:0.15916666666666665,ease:"none"},21.74+3.985833333333333);
+tl.to("#trail",{attr:{width:416.5},duration:0.15916666666666665,ease:"none"},21.74+3.985833333333333);
+tl.to("#in-fly .swimmer",{x:1379.8529411764705,y:1980.5588235294117,duration:0.15916666666666665,ease:"none"},21.74+4.145);
+tl.to("#trail",{attr:{width:429.03},duration:0.15916666666666665,ease:"none"},21.74+4.145);
+tl.to("#in-fly .swimmer",{x:1416.3529411764705,y:1981.9411764705883,duration:0.15916666666666665,ease:"none"},21.74+4.304166666666666);
+tl.to("#trail",{attr:{width:441.44},duration:0.15916666666666665,ease:"none"},21.74+4.304166666666666);
+tl.to("#in-fly .swimmer",{x:1452.5588235294117,y:1983.4117647058824,duration:0.15916666666666665,ease:"none"},21.74+4.463333333333333);
+tl.to("#trail",{attr:{width:453.75},duration:0.15916666666666665,ease:"none"},21.74+4.463333333333333);
+tl.to("#in-fly .swimmer",{x:1488.4117647058822,y:1984.9411764705883,duration:0.15916666666666665,ease:"none"},21.74+4.6225);
+tl.to("#trail",{attr:{width:465.94},duration:0.15916666666666665,ease:"none"},21.74+4.6225);
+tl.to("#in-fly .swimmer",{x:1523.970588235294,y:1986.5588235294113,duration:0.15916666666666665,ease:"none"},21.74+4.781666666666666);
+tl.to("#trail",{attr:{width:478.03},duration:0.15916666666666665,ease:"none"},21.74+4.781666666666666);
+tl.to("#in-fly .swimmer",{x:1559.1764705882351,y:1988.2352941176468,duration:0.15916666666666665,ease:"none"},21.74+4.940833333333333);
+tl.to("#trail",{attr:{width:490.0},duration:0.15916666666666665,ease:"none"},21.74+4.940833333333333);
+tl.to("#in-fly .swimmer",{x:1573.8529411764705,y:1989.1176470588234,duration:0.05333333333333334,ease:"none"},21.74+5.1);
+tl.to("#trail",{attr:{width:494.99},duration:0.05333333333333334,ease:"none"},21.74+5.1);
+tl.to("#in-fly .swimmer",{x:1588.5,y:1990.2647058823532,duration:0.05333333333333334,ease:"none"},21.74+5.153333333333333);
+tl.to("#trail",{attr:{width:499.97},duration:0.05333333333333334,ease:"none"},21.74+5.153333333333333);
+tl.to("#in-fly .swimmer",{x:1603.1176470588234,y:1991.6764705882351,duration:0.05333333333333334,ease:"none"},21.74+5.206666666666666);
+tl.to("#trail",{attr:{width:504.94},duration:0.05333333333333334,ease:"none"},21.74+5.206666666666666);
+tl.to("#in-fly .swimmer",{x:1617.6764705882351,y:1993.3823529411761,duration:0.05333333333333334,ease:"none"},21.74+5.26);
+tl.to("#trail",{attr:{width:509.89},duration:0.05333333333333334,ease:"none"},21.74+5.26);
+tl.to("#in-fly .swimmer",{x:1632.2058823529412,y:1995.3529411764703,duration:0.05333333333333334,ease:"none"},21.74+5.313333333333333);
+tl.to("#trail",{attr:{width:514.83},duration:0.05333333333333334,ease:"none"},21.74+5.313333333333333);
+tl.to("#in-fly .swimmer",{x:1646.6764705882351,y:1997.6176470588234,duration:0.05333333333333334,ease:"none"},21.74+5.366666666666666);
+tl.to("#trail",{attr:{width:519.75},duration:0.05333333333333334,ease:"none"},21.74+5.366666666666666);
+tl.to("#in-fly .swimmer",{x:1661.1176470588234,y:2000.1470588235293,duration:0.05333333333333334,ease:"none"},21.74+5.42);
+tl.to("#trail",{attr:{width:524.66},duration:0.05333333333333334,ease:"none"},21.74+5.42);
+tl.to("#in-fly .swimmer",{x:1675.5294117647056,y:2002.9411764705883,duration:0.05333333333333334,ease:"none"},21.74+5.473333333333333);
+tl.to("#trail",{attr:{width:529.56},duration:0.05333333333333334,ease:"none"},21.74+5.473333333333333);
+tl.to("#in-fly .swimmer",{x:1689.8823529411766,y:2006.0294117647054,duration:0.05333333333333334,ease:"none"},21.74+5.526666666666666);
+tl.to("#trail",{attr:{width:534.44},duration:0.05333333333333334,ease:"none"},21.74+5.526666666666666);
+tl.to("#in-fly .swimmer",{x:1704.205882352941,y:2009.3823529411766,duration:0.05333333333333334,ease:"none"},21.74+5.58);
+tl.to("#trail",{attr:{width:539.31},duration:0.05333333333333334,ease:"none"},21.74+5.58);
+tl.to("#in-fly .swimmer",{x:1718.470588235294,y:2012.9999999999995,duration:0.05333333333333334,ease:"none"},21.74+5.633333333333333);
+tl.to("#trail",{attr:{width:544.16},duration:0.05333333333333334,ease:"none"},21.74+5.633333333333333);
+tl.to("#in-fly .swimmer",{x:1732.705882352941,y:2016.911764705882,duration:0.05333333333333334,ease:"none"},21.74+5.6866666666666665);
+tl.to("#trail",{attr:{width:549.0},duration:0.05333333333333334,ease:"none"},21.74+5.6866666666666665);
+tl.to("#in-fly .swimmer",{x:1746.9117647058824,y:2021.0882352941176,duration:0.05333333333333334,ease:"none"},21.74+5.739999999999999);
+tl.to("#trail",{attr:{width:553.83},duration:0.05333333333333334,ease:"none"},21.74+5.739999999999999);
+tl.to("#in-fly .swimmer",{x:1761.0588235294117,y:2025.5588235294117,duration:0.05333333333333334,ease:"none"},21.74+5.793333333333333);
+tl.to("#trail",{attr:{width:558.64},duration:0.05333333333333334,ease:"none"},21.74+5.793333333333333);
+tl.to("#in-fly .swimmer",{x:1775.1764705882354,y:2030.2941176470586,duration:0.05333333333333334,ease:"none"},21.74+5.846666666666667);
+tl.to("#trail",{attr:{width:563.44},duration:0.05333333333333334,ease:"none"},21.74+5.846666666666667);
+tl.to("#in-fly .swimmer",{x:1789.235294117647,y:2035.2941176470586,duration:0.05333333333333334,ease:"none"},21.74+5.8999999999999995);
+tl.to("#trail",{attr:{width:568.22},duration:0.05333333333333334,ease:"none"},21.74+5.8999999999999995);
+tl.to("#in-fly .swimmer",{x:1803.264705882353,y:2040.5882352941176,duration:0.05333333333333334,ease:"none"},21.74+5.953333333333333);
+tl.to("#trail",{attr:{width:572.99},duration:0.05333333333333334,ease:"none"},21.74+5.953333333333333);
+tl.to("#in-fly .swimmer",{x:1817.264705882353,y:2046.1470588235293,duration:0.05333333333333334,ease:"none"},21.74+6.006666666666666);
+tl.to("#trail",{attr:{width:577.75},duration:0.05333333333333334,ease:"none"},21.74+6.006666666666666);
+tl.to("#in-fly .swimmer",{x:1831.205882352941,y:2051.9705882352937,duration:0.05333333333333334,ease:"none"},21.74+6.06);
+tl.to("#trail",{attr:{width:582.49},duration:0.05333333333333334,ease:"none"},21.74+6.06);
+tl.to("#in-fly .swimmer",{x:1845.1176470588234,y:2058.0882352941176,duration:0.05333333333333334,ease:"none"},21.74+6.113333333333333);
+tl.to("#trail",{attr:{width:587.22},duration:0.05333333333333334,ease:"none"},21.74+6.113333333333333);
+tl.to("#in-fly .swimmer",{x:1859.0,y:2064.4705882352937,duration:0.05333333333333334,ease:"none"},21.74+6.166666666666666);
+tl.to("#trail",{attr:{width:591.94},duration:0.05333333333333334,ease:"none"},21.74+6.166666666666666);
+tl.to("#in-fly .swimmer",{x:1872.8235294117646,y:2071.1470588235293,duration:0.05333333333333334,ease:"none"},21.74+6.22);
+tl.to("#trail",{attr:{width:596.64},duration:0.05333333333333334,ease:"none"},21.74+6.22);
+tl.to("#in-fly .swimmer",{x:1886.6176470588234,y:2078.0882352941176,duration:0.05333333333333334,ease:"none"},21.74+6.273333333333333);
+tl.to("#trail",{attr:{width:601.33},duration:0.05333333333333334,ease:"none"},21.74+6.273333333333333);
+tl.to("#in-fly .swimmer",{x:1900.3529411764705,y:2085.2941176470586,duration:0.05333333333333334,ease:"none"},21.74+6.326666666666666);
+tl.to("#trail",{attr:{width:606.0},duration:0.05333333333333334,ease:"none"},21.74+6.326666666666666);
+tl.to("#in-fly .swimmer",{x:1909.205882352941,y:2076.176470588235,duration:0.028333333333333335,ease:"none"},21.74+6.38);
+tl.to("#trail",{attr:{width:609.01},duration:0.028333333333333335,ease:"none"},21.74+6.38);
+tl.to("#in-fly .swimmer",{x:1918.0882352941173,y:2067.441176470588,duration:0.028333333333333335,ease:"none"},21.74+6.408333333333333);
+tl.to("#trail",{attr:{width:612.03},duration:0.028333333333333335,ease:"none"},21.74+6.408333333333333);
+tl.to("#in-fly .swimmer",{x:1927.0588235294117,y:2059.0882352941176,duration:0.028333333333333335,ease:"none"},21.74+6.4366666666666665);
+tl.to("#trail",{attr:{width:615.08},duration:0.028333333333333335,ease:"none"},21.74+6.4366666666666665);
+tl.to("#in-fly .swimmer",{x:1936.0588235294115,y:2051.1470588235293,duration:0.028333333333333335,ease:"none"},21.74+6.465);
+tl.to("#trail",{attr:{width:618.14},duration:0.028333333333333335,ease:"none"},21.74+6.465);
+tl.to("#in-fly .swimmer",{x:1945.1176470588234,y:2043.5882352941176,duration:0.028333333333333335,ease:"none"},21.74+6.493333333333333);
+tl.to("#trail",{attr:{width:621.22},duration:0.028333333333333335,ease:"none"},21.74+6.493333333333333);
+tl.to("#in-fly .swimmer",{x:1954.205882352941,y:2036.411764705882,duration:0.028333333333333335,ease:"none"},21.74+6.5216666666666665);
+tl.to("#trail",{attr:{width:624.31},duration:0.028333333333333335,ease:"none"},21.74+6.5216666666666665);
+tl.to("#in-fly .swimmer",{x:1963.3823529411761,y:2029.6176470588234,duration:0.028333333333333335,ease:"none"},21.74+6.55);
+tl.to("#trail",{attr:{width:627.43},duration:0.028333333333333335,ease:"none"},21.74+6.55);
+tl.to("#in-fly .swimmer",{x:1972.5882352941173,y:2023.205882352941,duration:0.028333333333333335,ease:"none"},21.74+6.578333333333333);
+tl.to("#trail",{attr:{width:630.56},duration:0.028333333333333335,ease:"none"},21.74+6.578333333333333);
+tl.to("#in-fly .swimmer",{x:1981.8235294117646,y:2017.1764705882351,duration:0.028333333333333335,ease:"none"},21.74+6.6066666666666665);
+tl.to("#trail",{attr:{width:633.7},duration:0.028333333333333335,ease:"none"},21.74+6.6066666666666665);
+tl.to("#in-fly .swimmer",{x:1991.1470588235293,y:2011.5588235294113,duration:0.028333333333333335,ease:"none"},21.74+6.635);
+tl.to("#trail",{attr:{width:636.87},duration:0.028333333333333335,ease:"none"},21.74+6.635);
+tl.to("#in-fly .swimmer",{x:2000.4999999999998,y:2006.3235294117644,duration:0.028333333333333335,ease:"none"},21.74+6.663333333333333);
+tl.to("#trail",{attr:{width:640.05},duration:0.028333333333333335,ease:"none"},21.74+6.663333333333333);
+tl.to("#in-fly .swimmer",{x:2009.9117647058822,y:2001.4705882352941,duration:0.028333333333333335,ease:"none"},21.74+6.691666666666666);
+tl.to("#trail",{attr:{width:643.25},duration:0.028333333333333335,ease:"none"},21.74+6.691666666666666);
+tl.to("#in-fly .swimmer",{x:2019.3823529411764,y:1997.0,duration:0.028333333333333335,ease:"none"},21.74+6.72);
+tl.to("#trail",{attr:{width:646.47},duration:0.028333333333333335,ease:"none"},21.74+6.72);
+tl.to("#in-fly .swimmer",{x:2028.8823529411766,y:1992.9411764705883,duration:0.028333333333333335,ease:"none"},21.74+6.748333333333333);
+tl.to("#trail",{attr:{width:649.7},duration:0.028333333333333335,ease:"none"},21.74+6.748333333333333);
+tl.to("#in-fly .swimmer",{x:2038.4411764705883,y:1989.2352941176468,duration:0.028333333333333335,ease:"none"},21.74+6.776666666666666);
+tl.to("#trail",{attr:{width:652.95},duration:0.028333333333333335,ease:"none"},21.74+6.776666666666666);
+tl.to("#in-fly .swimmer",{x:2048.0588235294117,y:1985.9411764705883,duration:0.028333333333333335,ease:"none"},21.74+6.805);
+tl.to("#trail",{attr:{width:656.22},duration:0.028333333333333335,ease:"none"},21.74+6.805);
+tl.to("#in-fly .swimmer",{x:2057.735294117647,y:1983.0294117647059,duration:0.028333333333333335,ease:"none"},21.74+6.833333333333333);
+tl.to("#trail",{attr:{width:659.51},duration:0.028333333333333335,ease:"none"},21.74+6.833333333333333);
+tl.to("#in-fly .swimmer",{x:2067.441176470588,y:1980.5294117647059,duration:0.028333333333333335,ease:"none"},21.74+6.861666666666666);
+tl.to("#trail",{attr:{width:662.81},duration:0.028333333333333335,ease:"none"},21.74+6.861666666666666);
+tl.to("#in-fly .swimmer",{x:2077.205882352941,y:1978.3823529411761,duration:0.028333333333333335,ease:"none"},21.74+6.89);
+tl.to("#trail",{attr:{width:666.13},duration:0.028333333333333335,ease:"none"},21.74+6.89);
+tl.to("#in-fly .swimmer",{x:2087.029411764706,y:1976.6470588235293,duration:0.028333333333333335,ease:"none"},21.74+6.918333333333333);
+tl.to("#trail",{attr:{width:669.47},duration:0.028333333333333335,ease:"none"},21.74+6.918333333333333);
+tl.to("#in-fly .swimmer",{x:2096.9117647058824,y:1975.2647058823527,duration:0.028333333333333335,ease:"none"},21.74+6.946666666666666);
+tl.to("#trail",{attr:{width:672.83},duration:0.028333333333333335,ease:"none"},21.74+6.946666666666666);
+tl.to("#in-fly .swimmer",{x:2106.823529411765,y:1974.2941176470586,duration:0.028333333333333335,ease:"none"},21.74+6.975);
+tl.to("#trail",{attr:{width:676.2},duration:0.028333333333333335,ease:"none"},21.74+6.975);
+tl.to("#in-fly .swimmer",{x:2116.7941176470586,y:1973.7352941176468,duration:0.028333333333333335,ease:"none"},21.74+7.003333333333333);
+tl.to("#trail",{attr:{width:679.59},duration:0.028333333333333335,ease:"none"},21.74+7.003333333333333);
+tl.to("#in-fly .swimmer",{x:2126.823529411765,y:1973.5294117647059,duration:0.028333333333333335,ease:"none"},21.74+7.031666666666666);
+tl.to("#trail",{attr:{width:683.0},duration:0.028333333333333335,ease:"none"},21.74+7.031666666666666);
+tl.to("#in-fly .swimmer",{x:2143.2058823529414,y:1973.5588235294117,duration:0.08666666666666667,ease:"none"},21.74+7.06);
+tl.to("#trail",{attr:{width:688.57},duration:0.08666666666666667,ease:"none"},21.74+7.06);
+tl.to("#in-fly .swimmer",{x:2159.470588235294,y:1973.705882352941,duration:0.08666666666666667,ease:"none"},21.74+7.1466666666666665);
+tl.to("#trail",{attr:{width:694.1},duration:0.08666666666666667,ease:"none"},21.74+7.1466666666666665);
+tl.to("#in-fly .swimmer",{x:2175.6176470588234,y:1973.8823529411761,duration:0.08666666666666667,ease:"none"},21.74+7.2333333333333325);
+tl.to("#trail",{attr:{width:699.59},duration:0.08666666666666667,ease:"none"},21.74+7.2333333333333325);
+tl.to("#in-fly .swimmer",{x:2191.705882352941,y:1974.1764705882351,duration:0.08666666666666667,ease:"none"},21.74+7.319999999999999);
+tl.to("#trail",{attr:{width:705.06},duration:0.08666666666666667,ease:"none"},21.74+7.319999999999999);
+tl.to("#in-fly .swimmer",{x:2207.6470588235293,y:1974.5588235294117,duration:0.08666666666666667,ease:"none"},21.74+7.406666666666666);
+tl.to("#trail",{attr:{width:710.48},duration:0.08666666666666667,ease:"none"},21.74+7.406666666666666);
+tl.to("#in-fly .swimmer",{x:2223.529411764706,y:1975.0,duration:0.08666666666666667,ease:"none"},21.74+7.493333333333333);
+tl.to("#trail",{attr:{width:715.88},duration:0.08666666666666667,ease:"none"},21.74+7.493333333333333);
+tl.to("#in-fly .swimmer",{x:2239.2647058823527,y:1975.5294117647054,duration:0.08666666666666667,ease:"none"},21.74+7.58);
+tl.to("#trail",{attr:{width:721.23},duration:0.08666666666666667,ease:"none"},21.74+7.58);
+tl.to("#in-fly .swimmer",{x:2254.941176470588,y:1976.1470588235293,duration:0.08666666666666667,ease:"none"},21.74+7.666666666666666);
+tl.to("#trail",{attr:{width:726.56},duration:0.08666666666666667,ease:"none"},21.74+7.666666666666666);
+tl.to("#in-fly .swimmer",{x:2270.470588235294,y:1976.8235294117644,duration:0.08666666666666667,ease:"none"},21.74+7.753333333333333);
+tl.to("#trail",{attr:{width:731.84},duration:0.08666666666666667,ease:"none"},21.74+7.753333333333333);
+tl.to("#in-fly .swimmer",{x:2285.9411764705883,y:1977.6176470588234,duration:0.08666666666666667,ease:"none"},21.74+7.84);
+tl.to("#trail",{attr:{width:737.1},duration:0.08666666666666667,ease:"none"},21.74+7.84);
+tl.to("#in-fly .swimmer",{x:2301.294117647059,y:1978.4705882352937,duration:0.08666666666666667,ease:"none"},21.74+7.926666666666666);
+tl.to("#trail",{attr:{width:742.32},duration:0.08666666666666667,ease:"none"},21.74+7.926666666666666);
+tl.to("#in-fly .swimmer",{x:2316.529411764706,y:1979.411764705882,duration:0.08666666666666667,ease:"none"},21.74+8.013333333333334);
+tl.to("#trail",{attr:{width:747.5},duration:0.08666666666666667,ease:"none"},21.74+8.013333333333334);
+tl.to("#in-fly .swimmer",{x:2331.676470588235,y:1980.4411764705883,duration:0.08666666666666667,ease:"none"},21.74+8.1);
+tl.to("#trail",{attr:{width:752.65},duration:0.08666666666666667,ease:"none"},21.74+8.1);
+tl.to("#in-fly .swimmer",{x:2346.705882352941,y:1981.5294117647059,duration:0.08666666666666667,ease:"none"},21.74+8.186666666666666);
+tl.to("#trail",{attr:{width:757.76},duration:0.08666666666666667,ease:"none"},21.74+8.186666666666666);
+tl.to("#in-fly .swimmer",{x:2361.6470588235293,y:1982.705882352941,duration:0.08666666666666667,ease:"none"},21.74+8.273333333333333);
+tl.to("#trail",{attr:{width:762.84},duration:0.08666666666666667,ease:"none"},21.74+8.273333333333333);
+tl.to("#in-fly .swimmer",{x:2376.5,y:1983.9999999999995,duration:0.08666666666666667,ease:"none"},21.74+8.36);
+tl.to("#trail",{attr:{width:767.89},duration:0.08666666666666667,ease:"none"},21.74+8.36);
+tl.to("#in-fly .swimmer",{x:2391.235294117647,y:1985.3235294117644,duration:0.08666666666666667,ease:"none"},21.74+8.446666666666665);
+tl.to("#trail",{attr:{width:772.9},duration:0.08666666666666667,ease:"none"},21.74+8.446666666666665);
+tl.to("#in-fly .swimmer",{x:2405.882352941176,y:1986.7647058823527,duration:0.08666666666666667,ease:"none"},21.74+8.533333333333333);
+tl.to("#trail",{attr:{width:777.88},duration:0.08666666666666667,ease:"none"},21.74+8.533333333333333);
+tl.to("#in-fly .swimmer",{x:2420.4117647058824,y:1988.2647058823527,duration:0.08666666666666667,ease:"none"},21.74+8.62);
+tl.to("#trail",{attr:{width:782.82},duration:0.08666666666666667,ease:"none"},21.74+8.62);
+tl.to("#in-fly .swimmer",{x:2434.8235294117644,y:1989.8823529411761,duration:0.08666666666666667,ease:"none"},21.74+8.706666666666667);
+tl.to("#trail",{attr:{width:787.72},duration:0.08666666666666667,ease:"none"},21.74+8.706666666666667);
+tl.to("#in-fly .swimmer",{x:2449.1470588235293,y:1991.5294117647059,duration:0.08666666666666667,ease:"none"},21.74+8.793333333333333);
+tl.to("#trail",{attr:{width:792.59},duration:0.08666666666666667,ease:"none"},21.74+8.793333333333333);
+tl.to("#in-fly .swimmer",{x:2463.382352941176,y:1993.2941176470586,duration:0.08666666666666667,ease:"none"},21.74+8.879999999999999);
+tl.to("#trail",{attr:{width:797.43},duration:0.08666666666666667,ease:"none"},21.74+8.879999999999999);
+tl.to("#in-fly .swimmer",{x:2477.5,y:1995.1470588235293,duration:0.08666666666666667,ease:"none"},21.74+8.966666666666667);
+tl.to("#trail",{attr:{width:802.23},duration:0.08666666666666667,ease:"none"},21.74+8.966666666666667);
+tl.to("#in-fly .swimmer",{x:2491.529411764706,y:1997.0588235294117,duration:0.08666666666666667,ease:"none"},21.74+9.053333333333333);
+tl.to("#trail",{attr:{width:807.0},duration:0.08666666666666667,ease:"none"},21.74+9.053333333333333);
+tl.fromTo("#in-fly .tail",{scaleX:1,transformOrigin:"118px 79px"},{scaleX:.67,repeat:3,yoyo:true,duration:0.076,ease:"none"},25.84+2.28);
+tl.fromTo("#in-why .swimmer",{x:350,y:1660},{x:1189,y:1100,duration:1.94,ease:"none"},37.56+0);
+tl.to("#in-why .swimmer",{x:1525,y:737,duration:2.54,ease:"power2.out"},37.56+1.94);
+tl.fromTo("#in-fly .spray",{autoAlpha:0,scale:.1,transformOrigin:"0px 0px"},{autoAlpha:1,scale:1,duration:0.18,ease:"none"},25.84+2.28);
+tl.to("#in-fly .spray",{autoAlpha:0,y:34,duration:0.46,ease:"none"},25.84+2.46);
+tl.fromTo("#in-why .spray",{autoAlpha:0,scale:.1,transformOrigin:"0px 0px"},{autoAlpha:1,scale:1,duration:0.18,ease:"none"},37.56+1.89);
+tl.to("#in-why .spray",{autoAlpha:0,y:34,duration:0.46,ease:"none"},37.56+2.07);
+window.__timelines["species12"] = tl;
+</script>
+</body>
+</html>

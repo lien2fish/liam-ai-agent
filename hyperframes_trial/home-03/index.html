@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>阿嬤的魔法冰箱</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root {
+  --bg-top:#091a29; --bg-bottom:#040e18; --card:rgba(16,40,60,.82); --ink:#eef4f9; --dim:#8098ac; --line:#2f5c78;
+  --gold:#d6a85c; --seal:#e0644a; --teal:#7abee2; --red:#ef6a3e;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .glow { position:absolute; left:0; right:0; top:0; height:1100px;
+  background:radial-gradient(60% 55% at 50% 30%, rgba(122,190,226,.13), rgba(122,190,226,0) 70%); }
+#bg .vignette { position:absolute; inset:0; background:radial-gradient(75% 60% at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); }
+.abs { position:absolute; }
+.card { position:absolute; background:var(--card); border:2px solid var(--line); border-radius:22px; box-shadow:var(--shadow); }
+.kraft { position:absolute; left:80px; top:200px; background:rgba(214,168,92,.12); color:var(--gold); border:2px solid var(--gold);
+  font-size:40px; padding:12px 30px; border-radius:10px; white-space:nowrap; letter-spacing:.06em; z-index:3; }
+.seal { position:absolute; color:var(--seal); border:8px solid var(--seal); border-radius:16px; padding:4px 24px;
+  font-size:84px; font-weight:900; letter-spacing:.12em; outline:3px solid var(--seal); outline-offset:7px; white-space:nowrap;
+  background:rgba(4,14,24,.75); z-index:4; }
+.polar { position:absolute; background:#0a1018; padding:0 0 46px; border:4px solid rgba(122,190,226,.85); border-radius:24px; overflow:hidden;
+  box-shadow:0 0 32px rgba(122,190,226,.35), var(--shadow); }
+.polar img { display:block; object-fit:cover; }
+.polar .pc { position:absolute; left:0; right:0; bottom:10px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; white-space:nowrap; overflow:hidden; }
+.polar .note { position:absolute; right:20px; top:20px; background:rgba(4,14,24,.75); color:var(--ink); font-size:24px; padding:4px 14px; border-radius:6px; }
+.chip { position:absolute; left:90px; width:900px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:50px; padding:22px 30px 22px 100px; box-shadow:var(--shadow); white-space:nowrap; }
+.chip .ck { position:absolute; left:28px; top:24px; width:52px; height:52px; border-radius:50%; background:var(--teal);
+  color:var(--bg-bottom); font-size:34px; display:flex; align-items:center; justify-content:center; }
+.chip.no .ck { background:#4d6475; color:var(--ink); } .chip.no s { color:var(--dim); }
+#head { position:absolute; left:0; right:0; top:100px; text-align:center; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#foot { position:absolute; left:0; right:0; top:1830px; text-align:center; font-size:40px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1440px; bottom:auto; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.82); border:1px solid var(--line); border-radius:12px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+
+/* 開場 */
+#ap { left:150px; top:190px; } #ap img { width:780px; height:585px; }
+#qc { left:80px; top:930px; width:920px; height:360px; padding:56px 40px; text-align:center; }
+#qc .q1 { font-size:58px; color:var(--gold); } #qc .q2 { font-size:88px; font-weight:900; margin-top:24px; white-space:nowrap; }
+#qc .q2 i { font-style:normal; color:var(--teal); }
+
+/* USDA */
+#us { left:80px; top:240px; width:920px; height:1080px; text-align:center; }
+#us .src { font-size:44px; color:var(--dim); margin-top:60px; }
+#us .k { font-size:52px; margin-top:40px; } #us .t { font-size:150px; font-weight:900; color:var(--teal); line-height:1.1; margin-top:10px; }
+.qrow { position:absolute; left:60px; width:800px; height:150px; border-radius:18px; background:rgba(122,190,226,.08); font-size:66px; font-weight:900; line-height:150px; }
+#q1 { top:600px; } #q2 { top:790px; }
+#q1 i { font-style:normal; color:#8fd19b; } #q2 i { font-style:normal; color:var(--seal); }
+
+/* 細菌睡著 */
+#sl { left:80px; top:240px; width:920px; height:1080px; }
+#sl .cap { position:absolute; left:0; right:0; top:60px; text-align:center; font-size:60px; font-weight:900; white-space:nowrap; }
+#sl .cap i { font-style:normal; color:var(--teal); }
+#box { position:absolute; left:160px; top:200px; width:600px; height:440px; border-radius:24px; border:4px solid var(--teal); background:rgba(122,190,226,.10); }
+.bug { position:absolute; width:56px; height:56px; border-radius:50%; background:radial-gradient(circle at 40% 36%,#b6e07a,#5f9a2c); }
+#zz { position:absolute; left:640px; top:150px; font-size:64px; color:var(--dim); font-weight:900; }
+#wk { position:absolute; left:0; right:0; top:760px; text-align:center; font-size:62px; font-weight:900; white-space:nowrap; }
+#wk i { font-style:normal; color:var(--seal); }
+
+/* 品質 */
+#qp { left:150px; top:190px; } #qp img { width:780px; height:585px; }
+#qa { top:880px; } #qb { top:1010px; } #qd { top:1140px; }
+.chip.no .ck { background:var(--seal); color:var(--ink); }
+
+/* 開門 */
+#dr { left:80px; top:240px; width:920px; height:1080px; }
+#dr .cap { position:absolute; left:0; right:0; top:60px; text-align:center; font-size:58px; font-weight:900; }
+#door { position:absolute; left:140px; top:190px; width:300px; height:520px; border-radius:18px; border:4px solid var(--line); background:rgba(122,190,226,.12); transform-origin:0% 50%; }
+#door b { position:absolute; right:22px; top:220px; width:16px; height:90px; border-radius:8px; background:var(--dim); }
+#therm { position:absolute; left:600px; top:190px; width:110px; height:520px; border-radius:55px; border:4px solid var(--line); overflow:hidden; background:rgba(4,14,24,.6); }
+#tf { position:absolute; left:0; right:0; bottom:0; height:100%; background:linear-gradient(0deg,var(--teal),var(--seal)); transform-origin:50% 100%; }
+#tl1 { position:absolute; left:740px; top:640px; font-size:40px; color:var(--teal); white-space:nowrap; }
+#drt { position:absolute; left:0; right:0; top:780px; text-align:center; font-size:58px; font-weight:900; white-space:nowrap; }
+#drt i { font-style:normal; color:var(--seal); }
+
+/* 建議 */
+#tp { left:80px; top:400px; width:920px; padding:56px 40px; text-align:center; }
+#tp .h { font-size:76px; font-weight:900; white-space:nowrap; } #tp .h i { font-style:normal; color:var(--gold); }
+#ta { top:760px; } #tb { top:900px; }
+
+/* 結尾 */
+#ep { left:150px; top:190px; } #ep img { width:780px; height:585px; }
+#ew { left:80px; top:900px; width:920px; padding:40px 40px; text-align:center; }
+#ew .a { font-size:52px; color:var(--ink); line-height:1.5; } #ew .b { font-size:84px; font-weight:900; margin-top:20px; white-space:nowrap; color:var(--seal); }
+#src { left:30px; right:30px; top:1700px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="home03" data-start="0" data-duration="55.21" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="55.21" data-track-index="0"><div class="glow"></div><div class="vignette"></div></div>
+<div class="clip" data-start="0" data-duration="55.21" data-track-index="1"><div id="head">海鮮家庭日常知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="9.32" data-track-index="2"><div class="clip" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><img src="assets/freezer.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: Shixart1985 / CC BY 2.0</div></div>
+<div class="card pop" id="qc" data-anim="2"><div class="q1">阿嬤的魔法冰箱</div><div class="q2 pop" data-anim="3">冷凍<i>永遠不會壞</i>？</div></div></div></section>
+<section id="sc-usda" class="clip" data-start="9.32" data-duration="8.26" data-track-index="3"><div class="clip" id="in-usda">
+<div class="card pop" id="us" data-anim="4">
+ <div class="src">美國農業部（USDA）</div>
+ <div class="k">一直維持在</div><div class="t">−18°C 以下</div>
+ <div class="qrow pop" id="q1" data-anim="5">安全 → <i>沒問題</i></div>
+ <div class="qrow pop" id="q2" data-anim="6">品質 → <i>會變差</i></div>
+</div></div></section>
+<section id="sc-sleep" class="clip" data-start="17.58" data-duration="6.74" data-track-index="4"><div class="clip" id="in-sleep">
+<div class="card pop" id="sl" data-anim="7">
+ <div class="cap">冷凍＝讓細菌<i>休眠</i>，不是殺光</div>
+ <div id="box"><div class="bug" style="left:70px; top:80px"></div><div class="bug" style="left:220px; top:140px"></div><div class="bug" style="left:390px; top:70px"></div><div class="bug" style="left:480px; top:230px"></div><div class="bug" style="left:120px; top:300px"></div><div class="bug" style="left:300px; top:330px"></div><div class="bug" style="left:450px; top:340px"></div></div><div id="zz">Zzz</div>
+ <div id="wk">一解凍 → <i>可能又開始活動</i></div>
+</div></div></section>
+<section id="sc-quality" class="clip" data-start="24.32" data-duration="9.70" data-track-index="5"><div class="clip" id="in-quality"><div class="polar pop" id="qp" data-anim="8"><img src="assets/burn.jpg" alt="" /><div class="note">凍燒示意（肉品）</div><div class="pc">Photo: RolloM / Public domain</div></div>
+<div class="chip no pop" id="qa" data-anim="9"><div class="ck">!</div>表面凍燒、乾掉</div>
+<div class="chip no pop" id="qb" data-anim="10"><div class="ck">!</div>油脂多的魚：油耗味</div>
+<div class="chip no pop" id="qd" data-anim="11"><div class="ck">✕</div>有異味就丟掉</div></div></section>
+<section id="sc-door" class="clip" data-start="34.02" data-duration="6.74" data-track-index="6"><div class="clip" id="in-door">
+<div class="card pop" id="dr" data-anim="12">
+ <div class="cap">家裡冰箱常常開門</div>
+ <div id="door"><b></b></div>
+ <div id="therm"><div id="tf"></div></div><div id="tl1">−18°C</div>
+ <div id="drt">溫度<i>可能回升</i></div>
+</div></div></section>
+<section id="sc-tip" class="clip" data-start="40.76" data-duration="6.26" data-track-index="7"><div class="clip" id="in-tip">
+<div class="card pop" id="tp" data-anim="13"><div class="h">冷凍不是<i>保險箱</i></div></div>
+<div class="chip pop" id="ta" data-anim="14"><div class="ck">✓</div>趁新鮮就凍</div>
+<div class="chip pop" id="tb" data-anim="15"><div class="ck">✓</div>早點吃完最好吃</div></div></section>
+<section id="sc-end" class="clip" data-start="47.02" data-duration="8.19" data-track-index="8"><div class="clip" id="in-end"><div class="polar pop" id="ep" data-anim="16"><img src="assets/freezer.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: Shixart1985 / CC BY 2.0</div></div>
+<div class="card pop" id="ew" data-anim="17"><div class="a">冰很久、保存狀況不清楚、有怪味</div><div class="b pop" data-anim="18">→ 別冒險吃</div></div>
+<div class="abs" id="src">資料：USDA FSIS・衛生福利部（冷凍食品 −18°C 以下）<br>照片：Wikimedia Commons，非實際販售商品</div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="6.10" data-track-index="20"><span>阿嬤的冷凍庫，好像一台魔法冰箱，魚冰了很久都捨不得丟。</span></div>
+<div class="sub clip" data-start="6.10" data-duration="3.22" data-track-index="20"><span>冷凍，真的永遠不會壞嗎？</span></div>
+<div class="sub clip" data-start="9.32" data-duration="8.26" data-track-index="20"><span>跟你講，美國農業部說：食物如果一直維持在零下十八度以下，安全沒問題，會變差的是品質。</span></div>
+<div class="sub clip" data-start="17.58" data-duration="6.74" data-track-index="20"><span>但冷凍只是讓細菌休眠，並沒有把牠們殺光；一解凍，牠們可能又開始活動。</span></div>
+<div class="sub clip" data-start="24.32" data-duration="9.70" data-track-index="20"><span>而且放久了，口感跟味道可能變差：表面凍燒、乾掉，油脂多的魚還可能有油耗味；有異味就丟掉。</span></div>
+<div class="sub clip" data-start="34.02" data-duration="6.74" data-track-index="20"><span>還有，家裡冰箱常常開門，溫度可能回升，不一定守得住零下十八度。</span></div>
+<div class="sub clip" data-start="40.76" data-duration="6.26" data-track-index="20"><span>所以冷凍不是保險箱：魚買回來趁新鮮就凍，早點吃完最好吃。</span></div>
+<div class="sub clip" data-start="47.02" data-duration="6.74" data-track-index="20"><span>阿嬤冰箱裡冰了很久的魚，保存狀況不清楚、或者有怪味，就別冒險吃了。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="5.60" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="6.25" data-duration="2.72" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="9.47" data-duration="7.76" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="17.73" data-duration="6.24" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="24.47" data-duration="9.20" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="34.17" data-duration="6.24" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="40.91" data-duration="5.76" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="47.17" data-duration="6.24" src="audio/c08.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 6.10);
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 9.07);
+tl.set("#in-ask", {opacity:0}, 9.32);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:9.32, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 9.32);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 13.92);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 15.12);
+tl.to("#in-usda", {opacity:0, duration:0.25, ease:"power1.in"}, 17.33);
+tl.set("#in-usda", {opacity:0}, 17.58);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 17.58);
+tl.to("#in-sleep", {opacity:0, duration:0.25, ease:"power1.in"}, 24.07);
+tl.set("#in-sleep", {opacity:0}, 24.32);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 24.32);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 26.32);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 28.32);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 30.52);
+tl.to("#in-quality", {opacity:0, duration:0.25, ease:"power1.in"}, 33.77);
+tl.set("#in-quality", {opacity:0}, 34.02);
+tl.fromTo("#in-quality .polar img", {scale:1}, {scale:1.05, duration:9.70, ease:"none"}, 24.32);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 34.02);
+tl.to("#in-door", {opacity:0, duration:0.25, ease:"power1.in"}, 40.51);
+tl.set("#in-door", {opacity:0}, 40.76);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 40.76);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 42.96);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 44.36);
+tl.to("#in-tip", {opacity:0, duration:0.25, ease:"power1.in"}, 46.77);
+tl.set("#in-tip", {opacity:0}, 47.02);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 47.02);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 47.32);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 50.42);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:8.19, ease:"none"}, 47.02);
+tl.set("#wk", {autoAlpha:0}, 17.58);
+tl.fromTo("#zz", {autoAlpha:0, y:20}, {autoAlpha:1, y:-10, duration:0.8, repeat:2, yoyo:true}, 17.58+0.8);
+tl.to("#box", {borderColor:"#ef6a3e", backgroundColor:"rgba(239,106,62,.10)", duration:0.4}, 17.58+3.8);
+tl.to("#zz", {autoAlpha:0, duration:0.2}, 17.58+3.8);
+tl.to(".bug", {x:(i)=>[34,-28,22,-38,30,-18,26][i], y:(i)=>[-20,24,-26,16,-12,28,-22][i], duration:0.35, repeat:5, yoyo:true, ease:"sine.inOut", stagger:0.05}, 17.58+4.0);
+tl.fromTo("#wk", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5}, 17.58+4.0);
+tl.set("#drt", {autoAlpha:0}, 34.02);
+tl.fromTo("#door", {rotationY:0}, {rotationY:-55, duration:0.5, repeat:3, yoyo:true, ease:"power1.inOut"}, 34.02+1.0);
+tl.fromTo("#tf", {scaleY:0.15}, {scaleY:0.6, duration:2.2, ease:"power1.in"}, 34.02+1.2);
+tl.fromTo("#drt", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5}, 34.02+2.6);
+window.__timelines["home03"] = tl;
+</script>
+</body>
+</html>

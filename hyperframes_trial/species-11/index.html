@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>花枝骨是浮力艙</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root {
+  --bg-top:#091a29; --bg-bottom:#040e18; --card:rgba(16,40,60,.82); --ink:#eef4f9; --dim:#8098ac; --line:#2f5c78;
+  --gold:#d6a85c; --seal:#e0644a; --teal:#7abee2; --red:#ef6a3e;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .glow { position:absolute; left:0; right:0; top:0; height:1100px;
+  background:radial-gradient(60% 55% at 50% 30%, rgba(122,190,226,.13), rgba(122,190,226,0) 70%); }
+#bg .vignette { position:absolute; inset:0; background:radial-gradient(75% 60% at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); }
+.abs { position:absolute; }
+.card { position:absolute; background:var(--card); border:2px solid var(--line); border-radius:22px; box-shadow:var(--shadow); }
+.kraft { position:absolute; left:80px; top:200px; background:rgba(214,168,92,.12); color:var(--gold); border:2px solid var(--gold);
+  font-size:40px; padding:12px 30px; border-radius:10px; white-space:nowrap; letter-spacing:.06em; z-index:3; }
+.seal { position:absolute; color:var(--seal); border:8px solid var(--seal); border-radius:16px; padding:4px 24px;
+  font-size:84px; font-weight:900; letter-spacing:.12em; outline:3px solid var(--seal); outline-offset:7px; white-space:nowrap;
+  background:rgba(4,14,24,.75); z-index:4; }
+.polar { position:absolute; background:#0a1018; padding:0 0 46px; border:4px solid rgba(122,190,226,.85); border-radius:24px; overflow:hidden;
+  box-shadow:0 0 32px rgba(122,190,226,.35), var(--shadow); }
+.polar img { display:block; object-fit:cover; }
+.polar .pc { position:absolute; left:0; right:0; bottom:10px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; white-space:nowrap; overflow:hidden; }
+.polar .note { position:absolute; right:20px; top:20px; background:rgba(4,14,24,.75); color:var(--ink); font-size:24px; padding:4px 14px; border-radius:6px; }
+.chip { position:absolute; left:90px; width:900px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:50px; padding:22px 30px 22px 100px; box-shadow:var(--shadow); white-space:nowrap; }
+.chip .ck { position:absolute; left:28px; top:24px; width:52px; height:52px; border-radius:50%; background:var(--teal);
+  color:var(--bg-bottom); font-size:34px; display:flex; align-items:center; justify-content:center; }
+.chip.no .ck { background:#4d6475; color:var(--ink); } .chip.no s { color:var(--dim); }
+#head { position:absolute; left:0; right:0; top:100px; text-align:center; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#foot { position:absolute; left:0; right:0; top:1830px; text-align:center; font-size:40px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1440px; bottom:auto; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.82); border:1px solid var(--line); border-radius:12px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+
+/* 開場 */
+#ap { left:130px; top:190px; } #ap img { width:820px; height:615px; }
+#qc { left:80px; top:960px; width:920px; padding:46px 40px; text-align:center; }
+#qc .q2 { font-size:80px; font-weight:900; white-space:nowrap; } #qc .q2 i { font-style:normal; color:var(--gold); }
+#qc .q3 { font-size:60px; margin-top:16px; white-space:nowrap; color:var(--dim); }
+
+/* 浮力艙 */
+#lp { left:130px; top:190px; } #lp img { width:820px; height:615px; }
+#tk { left:180px; top:980px; }
+
+/* 斷層掃描 */
+#cp { left:130px; top:190px; } #cp img { width:820px; height:615px; }
+#pc { left:80px; top:930px; width:920px; padding:40px; text-align:center; }
+#pc .p1 { font-size:46px; color:var(--dim); } #pc .p2 { font-size:96px; font-weight:900; white-space:nowrap; margin-top:10px; }
+#pc .p2 i { font-style:normal; color:var(--gold); }
+
+/* 抽水 */
+#pm { left:80px; top:230px; width:920px; height:1120px; }
+#pm svg { position:absolute; left:60px; top:90px; width:800px; height:640px; }
+#pm .pt { position:absolute; left:0; right:0; top:30px; text-align:center; font-size:40px; color:var(--dim); }
+.pl { position:absolute; top:790px; width:400px; text-align:center; font-size:56px; font-weight:900; white-space:nowrap; }
+#pl1 { left:30px; color:var(--teal); } #pl2 { right:30px; color:var(--gold); }
+.pl small { display:block; font-size:36px; color:var(--dim); font-weight:600; margin-top:10px; }
+#pm .glab { top:auto; bottom:24px; }
+
+/* 日夜 */
+#bp { left:130px; top:190px; } #bp img { width:820px; height:615px; }
+.dn { position:absolute; left:80px; width:920px; padding:28px 40px; font-size:56px; font-weight:900; white-space:nowrap; }
+#d1 { top:930px; } #d2 { top:1090px; } #d1 i { font-style:normal; color:var(--gold); } #d2 i { font-style:normal; color:var(--teal); }
+
+/* 水壓 */
+#dp { left:80px; top:230px; width:920px; height:1120px; }
+#dp svg { position:absolute; left:40px; top:40px; width:840px; height:900px; }
+#dp .seal { left:0; right:0; margin:auto; width:max-content; top:960px; font-size:64px; }
+.cmp { position:absolute; top:960px; width:420px; text-align:center; font-size:44px; font-weight:900; white-space:nowrap; }
+#cm1 { left:20px; color:var(--teal); } #cm2 { right:20px; color:var(--gold); }
+.cmp small { display:block; font-size:32px; color:var(--dim); font-weight:600; margin-top:8px; }
+
+/* 結尾 */
+#ep { left:130px; top:190px; } #ep img { width:820px; height:615px; }
+.chip2 { position:absolute; left:140px; width:800px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:58px; font-weight:900; padding:20px 30px; text-align:center; box-shadow:var(--shadow); white-space:nowrap; }
+#e1 { top:900px; } #e2 { top:1040px; } #e3 { top:1180px; }
+#e1 i { font-style:normal; color:var(--gold); } #e2 i { font-style:normal; color:var(--teal); } #e3 i { font-style:normal; color:var(--seal); }
+.vph { width:820px; height:615px; background:#000; }
+.vclip { position:absolute; left:134px; top:194px; width:820px; height:615px; object-fit:cover; border-radius:20px 20px 0 0; }
+.vnote { position:absolute; inset:auto; right:146px; top:214px; background:rgba(4,14,24,.75); color:var(--ink); font-size:24px; padding:4px 14px; border-radius:6px; }
+#src { left:30px; right:30px; top:1700px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species11" data-start="0" data-duration="49.03" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="49.03" data-track-index="0"><div class="glow"></div><div class="vignette"></div></div>
+<div class="clip" data-start="0" data-duration="49.03" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="5.86" data-track-index="2"><div class="clip" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><img src="assets/bone.jpg" alt="" /><div class="note">花枝骨（同屬的歐洲烏賊）</div><div class="pc">Photo: Ryan Hodnett / CC BY-SA 4.0</div></div>
+<div class="card pop" id="qc" data-anim="2"><div class="q2">這塊<i>白色硬骨</i></div><div class="q3">是做什麼用的？</div></div></div></section>
+<section id="sc-tank" class="clip" data-start="5.86" data-duration="3.46" data-track-index="3"><div class="clip" id="in-tank"><div class="polar pop" id="lp" data-anim="3"><div class="vph"></div><div class="pc">Video: prilfish (Silke Baron) / CC BY 2.0</div></div>
+<div class="seal stamp" id="tk" data-anim="4">浮力艙</div></div></section>
+<video class="clip vclip" id="v-tank" src="assets/vfloat.mp4" muted data-volume="0" data-start="5.86" data-duration="3.46" data-track-index="13"></video><div class="clip vnote" id="vn-tank" data-start="5.86" data-duration="3.46" data-track-index="31">烏賊・實拍</div>
+<section id="sc-ct" class="clip" data-start="9.32" data-duration="4.42" data-track-index="4"><div class="clip" id="in-ct"><div class="polar pop" id="cp" data-anim="5"><img src="assets/ct.jpg" alt="" /><div class="note">花枝骨的顯微斷層掃描</div><div class="pc">Photo: SecretDisc / CC BY-SA 3.0</div></div>
+<div class="card pop" id="pc" data-anim="6"><div class="p1">一層一層的小隔間</div><div class="p2 pop" data-anim="7"><i>九成以上</i>是空的</div></div></div></section>
+<section id="sc-pump" class="clip" data-start="13.74" data-duration="10.60" data-track-index="5"><div class="clip" id="in-pump">
+<div class="card pop" id="pm" data-anim="8">
+ <div class="pt">把水抽進、抽出小隔間</div>
+<svg viewBox="0 0 800 640">
+ <g class="ta"><rect x="60" y="140.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="193.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="140.0" data-h="76.0" /><line x1="130.0" y1="140.0" x2="130.0" y2="216.0" stroke="#e9e2d2" stroke-width="5" /><line x1="200.0" y1="140.0" x2="200.0" y2="216.0" stroke="#e9e2d2" stroke-width="5" /><line x1="270.0" y1="140.0" x2="270.0" y2="216.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="140.0" width="280" height="8" fill="#f1eadb" /><rect x="60" y="216.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="269.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="216.0" data-h="76.0" /><line x1="130.0" y1="216.0" x2="130.0" y2="292.0" stroke="#e9e2d2" stroke-width="5" /><line x1="200.0" y1="216.0" x2="200.0" y2="292.0" stroke="#e9e2d2" stroke-width="5" /><line x1="270.0" y1="216.0" x2="270.0" y2="292.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="216.0" width="280" height="8" fill="#f1eadb" /><rect x="60" y="292.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="345.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="292.0" data-h="76.0" /><line x1="130.0" y1="292.0" x2="130.0" y2="368.0" stroke="#e9e2d2" stroke-width="5" /><line x1="200.0" y1="292.0" x2="200.0" y2="368.0" stroke="#e9e2d2" stroke-width="5" /><line x1="270.0" y1="292.0" x2="270.0" y2="368.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="292.0" width="280" height="8" fill="#f1eadb" /><rect x="60" y="368.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="421.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="368.0" data-h="76.0" /><line x1="130.0" y1="368.0" x2="130.0" y2="444.0" stroke="#e9e2d2" stroke-width="5" /><line x1="200.0" y1="368.0" x2="200.0" y2="444.0" stroke="#e9e2d2" stroke-width="5" /><line x1="270.0" y1="368.0" x2="270.0" y2="444.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="368.0" width="280" height="8" fill="#f1eadb" /><rect x="60" y="444.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="497.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="444.0" data-h="76.0" /><line x1="130.0" y1="444.0" x2="130.0" y2="520.0" stroke="#e9e2d2" stroke-width="5" /><line x1="200.0" y1="444.0" x2="200.0" y2="520.0" stroke="#e9e2d2" stroke-width="5" /><line x1="270.0" y1="444.0" x2="270.0" y2="520.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="444.0" width="280" height="8" fill="#f1eadb" /><rect x="60" y="512.0" width="280" height="8" fill="#f1eadb" /><rect x="60" y="140" width="280" height="380" fill="none" stroke="#f1eadb" stroke-width="6" rx="8" /></g>
+ <g class="tb"><rect x="460" y="140.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="193.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="140.0" data-h="76.0" /><line x1="530.0" y1="140.0" x2="530.0" y2="216.0" stroke="#e9e2d2" stroke-width="5" /><line x1="600.0" y1="140.0" x2="600.0" y2="216.0" stroke="#e9e2d2" stroke-width="5" /><line x1="670.0" y1="140.0" x2="670.0" y2="216.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="140.0" width="280" height="8" fill="#f1eadb" /><rect x="460" y="216.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="269.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="216.0" data-h="76.0" /><line x1="530.0" y1="216.0" x2="530.0" y2="292.0" stroke="#e9e2d2" stroke-width="5" /><line x1="600.0" y1="216.0" x2="600.0" y2="292.0" stroke="#e9e2d2" stroke-width="5" /><line x1="670.0" y1="216.0" x2="670.0" y2="292.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="216.0" width="280" height="8" fill="#f1eadb" /><rect x="460" y="292.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="345.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="292.0" data-h="76.0" /><line x1="530.0" y1="292.0" x2="530.0" y2="368.0" stroke="#e9e2d2" stroke-width="5" /><line x1="600.0" y1="292.0" x2="600.0" y2="368.0" stroke="#e9e2d2" stroke-width="5" /><line x1="670.0" y1="292.0" x2="670.0" y2="368.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="292.0" width="280" height="8" fill="#f1eadb" /><rect x="460" y="368.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="421.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="368.0" data-h="76.0" /><line x1="530.0" y1="368.0" x2="530.0" y2="444.0" stroke="#e9e2d2" stroke-width="5" /><line x1="600.0" y1="368.0" x2="600.0" y2="444.0" stroke="#e9e2d2" stroke-width="5" /><line x1="670.0" y1="368.0" x2="670.0" y2="444.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="368.0" width="280" height="8" fill="#f1eadb" /><rect x="460" y="444.0" width="280" height="76.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="497.2" width="280" height="22.8" fill="#3d8bff" opacity=".75" data-y0="444.0" data-h="76.0" /><line x1="530.0" y1="444.0" x2="530.0" y2="520.0" stroke="#e9e2d2" stroke-width="5" /><line x1="600.0" y1="444.0" x2="600.0" y2="520.0" stroke="#e9e2d2" stroke-width="5" /><line x1="670.0" y1="444.0" x2="670.0" y2="520.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="444.0" width="280" height="8" fill="#f1eadb" /><rect x="460" y="512.0" width="280" height="8" fill="#f1eadb" /><rect x="460" y="140" width="280" height="380" fill="none" stroke="#f1eadb" stroke-width="6" rx="8" /></g>
+ <g class="ar-up" fill="#7abee2" opacity="0"><path d="M200,20 L250,100 L215,100 L215,125 L185,125 L185,100 L150,100 Z" /></g>
+ <g class="ar-dn" fill="#d6a85c" opacity="0"><rect x="585" y="15" width="30" height="35" /><path d="M550,50 L650,50 L600,125 Z" /></g>
+ <text x="200" y="625" fill="#eef4f9" font-size="30" text-anchor="middle">氣體</text>
+ <text x="600" y="625" fill="#eef4f9" font-size="30" text-anchor="middle">水</text>
+</svg>
+ <div class="pl pop" id="pl1" data-anim="9">氣多 → 變輕<small>往上浮</small></div>
+ <div class="pl pop" id="pl2" data-anim="10">水多 → 變重<small>往下沉</small></div>
+ <div class="glab">示意圖</div>
+</div></div></section>
+<section id="sc-day" class="clip" data-start="24.34" data-duration="6.46" data-track-index="6"><div class="clip" id="in-day"><div class="polar pop" id="bp" data-anim="11"><div class="vph"></div><div class="pc">Video: Sgerbic / CC BY-SA 4.0</div></div>
+<div class="card dn pop" id="d1" data-anim="12">白天：多半待在<i>海底沙地</i></div>
+<div class="card dn pop" id="d2" data-anim="13">晚上：<i>游上來</i>找東西吃</div></div></section>
+<video class="clip vclip" id="v-day" src="assets/vsand.mp4" muted data-volume="0" data-start="24.34" data-duration="6.46" data-track-index="16"></video><div class="clip vnote" id="vn-day" data-start="24.34" data-duration="6.46" data-track-index="34">歐洲烏賊停在沙地・水族館實拍</div>
+<section id="sc-depth" class="clip" data-start="30.80" data-duration="10.60" data-track-index="7"><div class="clip" id="in-depth">
+<div class="card pop" id="dp" data-anim="14">
+<svg viewBox="0 0 840 900">
+ <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f5f86" /><stop offset="1" stop-color="#03101c" /></linearGradient></defs>
+ <g class="dsea"><rect x="0" y="0" width="840" height="900" rx="18" fill="url(#sea)" />
+  <g fill="none" stroke="#7abee2" stroke-width="6" stroke-linecap="round" opacity=".7" class="press">
+   <path d="M330,560 L380,600" /><path d="M510,560 L460,600" /><path d="M330,780 L380,740" /><path d="M510,780 L460,740" />
+   <path d="M290,670 L355,670" /><path d="M550,670 L485,670" />
+  </g>
+  <g class="dbone"><g class="db"><rect x="370" y="600.0" width="100" height="35.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="370" y="624.5" width="100" height="10.5" fill="#3d8bff" opacity=".75" data-y0="600.0" data-h="35.0" /><line x1="403.3" y1="600.0" x2="403.3" y2="635.0" stroke="#e9e2d2" stroke-width="5" /><line x1="436.7" y1="600.0" x2="436.7" y2="635.0" stroke="#e9e2d2" stroke-width="5" /><rect x="370" y="600.0" width="100" height="6" fill="#f1eadb" /><rect x="370" y="635.0" width="100" height="35.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="370" y="659.5" width="100" height="10.5" fill="#3d8bff" opacity=".75" data-y0="635.0" data-h="35.0" /><line x1="403.3" y1="635.0" x2="403.3" y2="670.0" stroke="#e9e2d2" stroke-width="5" /><line x1="436.7" y1="635.0" x2="436.7" y2="670.0" stroke="#e9e2d2" stroke-width="5" /><rect x="370" y="635.0" width="100" height="6" fill="#f1eadb" /><rect x="370" y="670.0" width="100" height="35.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="370" y="694.5" width="100" height="10.5" fill="#3d8bff" opacity=".75" data-y0="670.0" data-h="35.0" /><line x1="403.3" y1="670.0" x2="403.3" y2="705.0" stroke="#e9e2d2" stroke-width="5" /><line x1="436.7" y1="670.0" x2="436.7" y2="705.0" stroke="#e9e2d2" stroke-width="5" /><rect x="370" y="670.0" width="100" height="6" fill="#f1eadb" /><rect x="370" y="705.0" width="100" height="35.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="370" y="729.5" width="100" height="10.5" fill="#3d8bff" opacity=".75" data-y0="705.0" data-h="35.0" /><line x1="403.3" y1="705.0" x2="403.3" y2="740.0" stroke="#e9e2d2" stroke-width="5" /><line x1="436.7" y1="705.0" x2="436.7" y2="740.0" stroke="#e9e2d2" stroke-width="5" /><rect x="370" y="705.0" width="100" height="6" fill="#f1eadb" /><rect x="370" y="734.0" width="100" height="6" fill="#f1eadb" /><rect x="370" y="600" width="100" height="140" fill="none" stroke="#f1eadb" stroke-width="6" rx="8" /></g></g>
+  <g class="crack" stroke="#ef6a3e" stroke-width="8" fill="none" stroke-linecap="round" opacity="0">
+   <path d="M380,610 L410,650 L395,690 L430,735" /><path d="M465,615 L440,660 L455,700" />
+  </g>
+ </g>
+ <g class="cmpg" opacity="0">
+  <rect x="0" y="0" width="840" height="900" rx="18" fill="#0b1c2b" />
+  <g class="sh"><rect x="60" y="200.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="278.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="200.0" data-h="112.0" /><line x1="166.7" y1="200.0" x2="166.7" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><line x1="273.3" y1="200.0" x2="273.3" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="200.0" width="320" height="6" fill="#f1eadb" /><rect x="60" y="312.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="390.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="312.0" data-h="112.0" /><line x1="166.7" y1="312.0" x2="166.7" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><line x1="273.3" y1="312.0" x2="273.3" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="312.0" width="320" height="6" fill="#f1eadb" /><rect x="60" y="424.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="502.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="424.0" data-h="112.0" /><line x1="166.7" y1="424.0" x2="166.7" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><line x1="273.3" y1="424.0" x2="273.3" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="424.0" width="320" height="6" fill="#f1eadb" /><rect x="60" y="536.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="614.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="536.0" data-h="112.0" /><line x1="166.7" y1="536.0" x2="166.7" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><line x1="273.3" y1="536.0" x2="273.3" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="536.0" width="320" height="6" fill="#f1eadb" /><rect x="60" y="648.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="60" y="726.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="648.0" data-h="112.0" /><line x1="166.7" y1="648.0" x2="166.7" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><line x1="273.3" y1="648.0" x2="273.3" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><rect x="60" y="648.0" width="320" height="6" fill="#f1eadb" /><rect x="60" y="754.0" width="320" height="6" fill="#f1eadb" /><rect x="60" y="200" width="320" height="560" fill="none" stroke="#f1eadb" stroke-width="6" rx="8" /></g>
+  <g class="dpb"><rect x="460" y="200.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="278.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="200.0" data-h="112.0" /><line x1="505.7" y1="200.0" x2="505.7" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><line x1="551.4" y1="200.0" x2="551.4" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><line x1="597.1" y1="200.0" x2="597.1" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><line x1="642.9" y1="200.0" x2="642.9" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><line x1="688.6" y1="200.0" x2="688.6" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><line x1="734.3" y1="200.0" x2="734.3" y2="312.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="200.0" width="320" height="18" fill="#f1eadb" /><rect x="460" y="312.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="390.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="312.0" data-h="112.0" /><line x1="505.7" y1="312.0" x2="505.7" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><line x1="551.4" y1="312.0" x2="551.4" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><line x1="597.1" y1="312.0" x2="597.1" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><line x1="642.9" y1="312.0" x2="642.9" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><line x1="688.6" y1="312.0" x2="688.6" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><line x1="734.3" y1="312.0" x2="734.3" y2="424.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="312.0" width="320" height="18" fill="#f1eadb" /><rect x="460" y="424.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="502.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="424.0" data-h="112.0" /><line x1="505.7" y1="424.0" x2="505.7" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><line x1="551.4" y1="424.0" x2="551.4" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><line x1="597.1" y1="424.0" x2="597.1" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><line x1="642.9" y1="424.0" x2="642.9" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><line x1="688.6" y1="424.0" x2="688.6" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><line x1="734.3" y1="424.0" x2="734.3" y2="536.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="424.0" width="320" height="18" fill="#f1eadb" /><rect x="460" y="536.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="614.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="536.0" data-h="112.0" /><line x1="505.7" y1="536.0" x2="505.7" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><line x1="551.4" y1="536.0" x2="551.4" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><line x1="597.1" y1="536.0" x2="597.1" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><line x1="642.9" y1="536.0" x2="642.9" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><line x1="688.6" y1="536.0" x2="688.6" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><line x1="734.3" y1="536.0" x2="734.3" y2="648.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="536.0" width="320" height="18" fill="#f1eadb" /><rect x="460" y="648.0" width="320" height="112.0" fill="rgba(200,225,240,.10)" /><rect class="w" x="460" y="726.4" width="320" height="33.6" fill="#3d8bff" opacity=".75" data-y0="648.0" data-h="112.0" /><line x1="505.7" y1="648.0" x2="505.7" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><line x1="551.4" y1="648.0" x2="551.4" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><line x1="597.1" y1="648.0" x2="597.1" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><line x1="642.9" y1="648.0" x2="642.9" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><line x1="688.6" y1="648.0" x2="688.6" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><line x1="734.3" y1="648.0" x2="734.3" y2="760.0" stroke="#e9e2d2" stroke-width="5" /><rect x="460" y="648.0" width="320" height="18" fill="#f1eadb" /><rect x="460" y="742.0" width="320" height="18" fill="#f1eadb" /><rect x="460" y="200" width="320" height="560" fill="none" stroke="#f1eadb" stroke-width="6" rx="8" /></g>
+ </g>
+</svg>
+ <div class="seal stamp" id="dps" data-anim="15">太深會壓壞</div>
+ <div class="cmp pop" id="cm1" data-anim="16">住淺海<small>隔板薄・柱子疏</small></div>
+ <div class="cmp pop" id="cm2" data-anim="17">住深海<small>隔板厚・柱子密</small></div>
+ <div class="glab">示意圖</div>
+</div></div></section>
+<section id="sc-end" class="clip" data-start="41.40" data-duration="7.63" data-track-index="8"><div class="clip" id="in-end"><div class="polar pop" id="ep" data-anim="18"><div class="vph"></div><div class="pc">Video: southoz / CC BY 2.0</div></div>
+<div class="chip2 pop" id="e1" data-anim="19">花枝骨 ＝ <i>浮力艙</i></div>
+<div class="chip2 pop" id="e2" data-anim="20">抽水<i>調輕重</i></div>
+<div class="chip2 pop" id="e3" data-anim="21">潛太深<i>會壓壞</i></div>
+<div class="abs" id="src">資料：Denton &amp; Gilpin-Brown 1961・Sherrard 2000 Biol Bull・Yang et al. 2020 PNAS・Otjacques et al. 2020・Scatà et al. 2017｜隔間、水位與水壓為示意圖<br>照片與影片：Wikimedia Commons，非實際販售商品</div></div></section>
+<video class="clip vclip" id="v-end" src="assets/vswim.mp4" muted data-volume="0" data-start="41.40" data-duration="7.63" data-track-index="18"></video><div class="clip vnote" id="vn-end" data-start="41.40" data-duration="7.63" data-track-index="36">大烏賊 Sepia apama・實拍</div>
+<div class="sub clip" data-start="0.00" data-duration="5.86" data-track-index="20"><span>切花枝的時候，裡面那塊<br>白白硬硬的骨頭，是做什麼用的？</span></div>
+<div class="sub clip" data-start="5.86" data-duration="3.46" data-track-index="20"><span>它叫花枝骨，<br>其實是一個浮力艙。</span></div>
+<div class="sub clip" data-start="9.32" data-duration="4.42" data-track-index="20"><span>裡面是一層一層的小隔間，<br>九成以上都是空的。</span></div>
+<div class="sub clip" data-start="13.74" data-duration="6.10" data-track-index="20"><span>花枝會把水抽進、抽出小隔間，<br>調整裡面的氣體有多少。</span></div>
+<div class="sub clip" data-start="19.84" data-duration="4.50" data-track-index="20"><span>氣多就變輕，往上浮；<br>水多就變重，往下沉。</span></div>
+<div class="sub clip" data-start="24.34" data-duration="6.46" data-track-index="20"><span>白天多半待在海底沙地上，<br>晚上才游上來找東西吃。</span></div>
+<div class="sub clip" data-start="30.80" data-duration="5.22" data-track-index="20"><span>不過這個浮力艙怕壓，<br>潛太深，隔間會被水壓壓壞。</span></div>
+<div class="sub clip" data-start="36.02" data-duration="5.38" data-track-index="20"><span>所以越深海的花枝，<br>骨頭的隔板越厚、柱子越密。</span></div>
+<div class="sub clip" data-start="41.40" data-duration="6.18" data-track-index="20"><span>下次看到那塊骨頭，<br>就知道牠靠它在海裡浮浮沉沉。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="5.36" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="6.01" data-duration="2.96" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="9.47" data-duration="3.92" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="13.89" data-duration="5.60" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="19.99" data-duration="4.00" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="24.49" data-duration="5.96" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="30.95" data-duration="4.72" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="36.17" data-duration="4.88" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="41.55" data-duration="5.68" src="audio/c09.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("[data-anim=\"2\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 2.20);
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 5.61);
+tl.set("#in-ask", {opacity:0}, 5.86);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:5.86, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 5.86);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, scale:1.7}, {autoAlpha:1, scale:1, duration:0.35, ease:"power3.in"}, 6.86);
+tl.set("#v-tank, #vn-tank", {autoAlpha:0}, 0);
+tl.fromTo("#v-tank, #vn-tank", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 5.86);
+tl.to("#v-tank, #vn-tank", {opacity:0, duration:0.25, ease:"power1.in"}, 9.07);
+tl.set("#v-tank, #vn-tank", {opacity:0}, 9.32);
+tl.to("#in-tank", {opacity:0, duration:0.25, ease:"power1.in"}, 9.07);
+tl.set("#in-tank", {opacity:0}, 9.32);
+tl.fromTo("#in-tank .polar img", {scale:1}, {scale:1.05, duration:3.46, ease:"none"}, 5.86);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 9.32);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 9.72);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 11.32);
+tl.to("#in-ct", {opacity:0, duration:0.25, ease:"power1.in"}, 13.49);
+tl.set("#in-ct", {opacity:0}, 13.74);
+tl.fromTo("#in-ct .polar img", {scale:1}, {scale:1.05, duration:4.42, ease:"none"}, 9.32);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 13.74);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 20.04);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 21.64);
+tl.to("#in-pump", {opacity:0, duration:0.25, ease:"power1.in"}, 24.09);
+tl.set("#in-pump", {opacity:0}, 24.34);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 24.34);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 24.64);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 27.14);
+tl.set("#v-day, #vn-day", {autoAlpha:0}, 0);
+tl.fromTo("#v-day, #vn-day", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 24.34);
+tl.to("#v-day, #vn-day", {opacity:0, duration:0.25, ease:"power1.in"}, 30.55);
+tl.set("#v-day, #vn-day", {opacity:0}, 30.80);
+tl.to("#in-day", {opacity:0, duration:0.25, ease:"power1.in"}, 30.55);
+tl.set("#in-day", {opacity:0}, 30.80);
+tl.fromTo("#in-day .polar img", {scale:1}, {scale:1.05, duration:6.46, ease:"none"}, 24.34);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 30.80);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, scale:1.7}, {autoAlpha:1, scale:1, duration:0.35, ease:"power3.in"}, 33.40);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 36.62);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 37.62);
+tl.to("#in-depth", {opacity:0, duration:0.25, ease:"power1.in"}, 41.15);
+tl.set("#in-depth", {opacity:0}, 41.40);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 41.40);
+tl.fromTo("[data-anim=\"19\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 43.00);
+tl.fromTo("[data-anim=\"20\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 44.00);
+tl.fromTo("[data-anim=\"21\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 45.00);
+tl.set("#v-end, #vn-end", {autoAlpha:0}, 0);
+tl.fromTo("#v-end, #vn-end", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 41.40);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:7.63, ease:"none"}, 41.40);
+const W = (f, o) => Object.assign({attr:{y:(i,e)=>+e.dataset.y0 + e.dataset.h*(1-f), height:(i,e)=>e.dataset.h*f}}, o);
+tl.to("#pm .w", W(.85, {duration:1.1, repeat:3, yoyo:true, ease:"sine.inOut"}), 13.74+0.6);
+tl.to("#pm .ta .w", W(.12, {duration:0.8}), 19.84+0.1);
+tl.to("#pm .ar-up", {opacity:1, duration:0.4}, 19.84+0.3);
+tl.to("#pm .ta, #pm .ar-up", {y:-40, duration:1.2, ease:"sine.out"}, 19.84+0.5);
+tl.to("#pm .tb .w", W(.92, {duration:0.8}), 19.84+1.6);
+tl.to("#pm .ar-dn", {opacity:1, duration:0.4}, 19.84+1.8);
+tl.to("#pm .tb, #pm .ar-dn", {y:40, duration:1.2, ease:"sine.in"}, 19.84+2.0);
+tl.set("#dp .dbone", {y:-420}, 0);
+tl.set("#dp .press", {y:-420, opacity:0}, 0);
+tl.to("#dp .dbone", {y:0, duration:1.8, ease:"power1.in"}, 30.80+0.3);
+tl.to("#dp .press", {y:0, opacity:.8, duration:1.8, ease:"power1.in"}, 30.80+0.3);
+tl.to("#dp .crack", {opacity:1, duration:0.2}, 30.80+2.3);
+tl.to("#dp .dsea, #dps", {opacity:0, duration:0.3}, 36.02-0.1);
+tl.to("#dp .cmpg", {opacity:1, duration:0.4}, 36.02+0.1);
+window.__timelines["species11"] = tl;
+</script>
+</body>
+</html>

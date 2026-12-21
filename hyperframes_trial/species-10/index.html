@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>章魚三顆心藍色血</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root {
+  --bg-top:#091a29; --bg-bottom:#040e18; --card:rgba(16,40,60,.82); --ink:#eef4f9; --dim:#8098ac; --line:#2f5c78;
+  --gold:#d6a85c; --seal:#e0644a; --teal:#7abee2; --red:#ef6a3e;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .glow { position:absolute; left:0; right:0; top:0; height:1100px;
+  background:radial-gradient(60% 55% at 50% 30%, rgba(122,190,226,.13), rgba(122,190,226,0) 70%); }
+#bg .vignette { position:absolute; inset:0; background:radial-gradient(75% 60% at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); }
+.abs { position:absolute; }
+.card { position:absolute; background:var(--card); border:2px solid var(--line); border-radius:22px; box-shadow:var(--shadow); }
+.kraft { position:absolute; left:80px; top:200px; background:rgba(214,168,92,.12); color:var(--gold); border:2px solid var(--gold);
+  font-size:40px; padding:12px 30px; border-radius:10px; white-space:nowrap; letter-spacing:.06em; z-index:3; }
+.seal { position:absolute; color:var(--seal); border:8px solid var(--seal); border-radius:16px; padding:4px 24px;
+  font-size:84px; font-weight:900; letter-spacing:.12em; outline:3px solid var(--seal); outline-offset:7px; white-space:nowrap;
+  background:rgba(4,14,24,.75); z-index:4; }
+.polar { position:absolute; background:#0a1018; padding:0 0 46px; border:4px solid rgba(122,190,226,.85); border-radius:24px; overflow:hidden;
+  box-shadow:0 0 32px rgba(122,190,226,.35), var(--shadow); }
+.polar img { display:block; object-fit:cover; }
+.polar .pc { position:absolute; left:0; right:0; bottom:10px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; white-space:nowrap; overflow:hidden; }
+.polar .note { position:absolute; right:20px; top:20px; background:rgba(4,14,24,.75); color:var(--ink); font-size:24px; padding:4px 14px; border-radius:6px; }
+.chip { position:absolute; left:90px; width:900px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:50px; padding:22px 30px 22px 100px; box-shadow:var(--shadow); white-space:nowrap; }
+.chip .ck { position:absolute; left:28px; top:24px; width:52px; height:52px; border-radius:50%; background:var(--teal);
+  color:var(--bg-bottom); font-size:34px; display:flex; align-items:center; justify-content:center; }
+.chip.no .ck { background:#4d6475; color:var(--ink); } .chip.no s { color:var(--dim); }
+#head { position:absolute; left:0; right:0; top:100px; text-align:center; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#foot { position:absolute; left:0; right:0; top:1830px; text-align:center; font-size:40px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1440px; bottom:auto; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.82); border:1px solid var(--line); border-radius:12px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+
+/* 開場 */
+#ap { left:130px; top:190px; } #ap img { width:820px; height:615px; }
+#qc { left:80px; top:960px; width:920px; padding:46px 40px; text-align:center; }
+#qc .q2 { font-size:88px; font-weight:900; white-space:nowrap; } #qc .q2 i { font-style:normal; color:var(--seal); }
+#qc .q3 { font-size:88px; font-weight:900; white-space:nowrap; margin-top:10px; } #qc .q3 i { font-style:normal; color:#5aa8ff; }
+
+/* 三顆心 */
+#hc { left:80px; top:220px; width:920px; height:1140px; }
+#hc svg { position:absolute; left:40px; top:60px; width:840px; height:1000px; }
+.hl { position:absolute; font-size:40px; font-weight:900; background:rgba(4,14,24,.85); padding:6px 18px; border-radius:10px; white-space:nowrap; }
+#hl1 { left:40px; top:690px; color:#ff8a8a; } #hl2 { right:40px; top:690px; color:#ff8a8a; }
+#hl3 { left:0; right:0; margin:auto; width:280px; text-align:center; top:880px; color:var(--gold); }
+.glab { position:absolute; right:30px; top:20px; font-size:30px; color:var(--dim); }
+
+/* 藍色的血 */
+#bl { left:80px; top:260px; width:920px; height:1060px; text-align:center; }
+.vial { position:absolute; top:120px; width:300px; }
+.vial .tube { width:150px; height:420px; margin:0 auto; border:6px solid #cfe3f2; border-top:none; border-radius:0 0 75px 75px; position:relative; overflow:hidden; }
+.vial .liq { position:absolute; left:0; right:0; bottom:0; height:78%; }
+.vial .vt { font-size:48px; font-weight:900; margin-top:24px; } .vial .vs { font-size:36px; color:var(--dim); margin-top:10px; }
+#v1 { left:90px; } #v1 .liq { background:linear-gradient(180deg,#b3202a,#7a1018); }
+#v2 { right:90px; } #v2 .liq { background:linear-gradient(180deg,#3d8bff,#1d4fb8); }
+#cu { position:absolute; left:0; right:0; top:800px; font-size:56px; font-weight:900; white-space:nowrap; }
+#cu i { font-style:normal; color:#d98b4a; } #cu b { color:#5aa8ff; }
+#cun { position:absolute; left:0; right:0; top:900px; font-size:38px; color:var(--dim); }
+
+/* 神經細胞 */
+#nb { left:80px; top:240px; width:920px; height:1100px; text-align:center; }
+#nb .k1 { position:absolute; left:0; right:0; top:60px; font-size:44px; color:var(--dim); }
+#nb .k2 { position:absolute; left:0; right:0; top:130px; font-size:150px; font-weight:900; color:var(--gold); white-space:nowrap; }
+#nb .k2 small { font-size:60px; color:var(--ink); }
+#nb .k3 { position:absolute; left:0; right:0; top:330px; font-size:50px; white-space:nowrap; }
+#nb svg { position:absolute; left:110px; top:430px; width:700px; height:560px; }
+#nb .k4 { position:absolute; left:0; right:0; top:990px; font-size:52px; font-weight:900; white-space:nowrap; }
+#nb .k4 i { font-style:normal; color:var(--teal); }
+
+/* 玻璃罐 */
+#jr { left:80px; top:240px; width:920px; height:1100px; text-align:center; }
+#jr svg { position:absolute; left:160px; top:120px; width:600px; height:760px; }
+#jr .jt { position:absolute; left:0; right:0; top:40px; font-size:44px; color:var(--dim); }
+#jr .jb { position:absolute; left:0; right:0; top:930px; font-size:58px; font-weight:900; white-space:nowrap; }
+#jr .jb i { font-style:normal; color:var(--gold); }
+
+/* 椰子殼 */
+#sp { left:130px; top:190px; } #sp img { width:820px; height:615px; }
+#cc { left:80px; top:930px; width:920px; padding:40px 40px; text-align:center; }
+#cc .c1 { font-size:58px; font-weight:900; white-space:nowrap; } #cc .c1 i { font-style:normal; color:var(--gold); }
+#cc .c2 { font-size:36px; color:var(--dim); margin-top:18px; }
+
+/* 結尾 */
+#ep { left:130px; top:190px; } #ep img { width:820px; height:615px; }
+.chip2 { position:absolute; left:140px; width:800px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:58px; font-weight:900; padding:20px 30px; text-align:center; box-shadow:var(--shadow); white-space:nowrap; }
+#e1 { top:900px; } #e2 { top:1040px; } #e3 { top:1180px; }
+#e1 i { font-style:normal; color:var(--seal); } #e2 i { font-style:normal; color:#5aa8ff; } #e3 i { font-style:normal; color:var(--gold); }
+#src { left:30px; right:30px; top:1700px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species10" data-start="0" data-duration="53.31" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="53.31" data-track-index="0"><div class="glow"></div><div class="vignette"></div></div>
+<div class="clip" data-start="0" data-duration="53.31" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="3.46" data-track-index="2"><div class="clip" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><img src="assets/common.jpg" alt="" /><div class="note">真蛸（常見的章魚）</div><div class="pc">Photo: albert kok / CC BY-SA 3.0</div></div>
+<div class="card pop" id="qc" data-anim="2"><div class="q2"><i>3</i> 顆心臟</div><div class="q3 pop" data-anim="3">血是<i>藍色</i>的</div></div></div></section>
+<section id="sc-hearts" class="clip" data-start="3.46" data-duration="10.20" data-track-index="3"><div class="clip" id="in-hearts">
+<div class="card pop" id="hc" data-anim="4">
+<svg viewBox="0 0 840 1000">
+ <ellipse cx="420" cy="420" rx="330" ry="400" fill="rgba(214,150,120,.16)" stroke="#c9967a" stroke-width="5" />
+ <g fill="#7f6a8f" opacity=".85">
+  <path d="M150,330 C110,420 120,560 170,640 C200,560 205,420 190,330 Z" />
+  <path d="M690,330 C730,420 720,560 670,640 C640,560 635,420 650,330 Z" />
+ </g>
+ <text x="170" y="300" fill="#cbb7d9" font-size="34" text-anchor="middle">鰓</text>
+ <text x="670" y="300" fill="#cbb7d9" font-size="34" text-anchor="middle">鰓</text>
+ <g class="flow-g" stroke="#5aa8ff" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="18 22" opacity="0">
+  <path d="M250,560 C230,500 210,440 190,400" /><path d="M590,560 C610,500 630,440 650,400" />
+ </g>
+ <g class="flow-b" stroke="#5aa8ff" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="20 22" opacity="0">
+  <path d="M420,700 L420,930" /><path d="M420,700 C330,780 260,850 200,930" /><path d="M420,700 C510,780 580,850 640,930" />
+  <path d="M420,640 L420,120" />
+ </g>
+ <g class="h-br" fill="#ff6b6b">
+  <path transform="translate(255,600) scale(1.05)" d="M0,-14 C-10,-30 -38,-24 -38,-2 C-38,18 -14,32 0,46 C14,32 38,18 38,-2 C38,-24 10,-30 0,-14 Z" />
+  <path transform="translate(585,600) scale(1.05)" d="M0,-14 C-10,-30 -38,-24 -38,-2 C-38,18 -14,32 0,46 C14,32 38,18 38,-2 C38,-24 10,-30 0,-14 Z" />
+ </g>
+ <g class="h-main" fill="#e2414f"><path transform="translate(420,640) scale(1.9)" d="M0,-14 C-10,-30 -38,-24 -38,-2 C-38,18 -14,32 0,46 C14,32 38,18 38,-2 C38,-24 10,-30 0,-14 Z" /></g>
+</svg>
+ <div class="hl pop" id="hl1" data-anim="5">鰓心臟</div><div class="hl pop" id="hl2" data-anim="6">鰓心臟</div>
+ <div class="hl pop" id="hl3" data-anim="7">主心臟</div>
+ <div class="glab">示意圖</div>
+</div></div></section>
+<section id="sc-blood" class="clip" data-start="13.66" data-duration="7.14" data-track-index="4"><div class="clip" id="in-blood">
+<div class="card pop" id="bl" data-anim="8">
+ <div class="vial" id="v1"><div class="tube"><div class="liq"></div></div><div class="vt">人</div><div class="vs">血紅素</div></div>
+ <div class="vial pop" id="v2" data-anim="9"><div class="tube"><div class="liq"></div></div><div class="vt">章魚</div><div class="vs">血藍蛋白・含銅</div></div>
+ <div id="cu" class="pop" data-anim="10">帶氧氣的是<i>銅</i> → 血呈<b>藍色</b></div>
+ <div id="cun" class="pop" data-anim="11">示意，非實際血液照片</div>
+</div></div></section>
+<section id="sc-brain" class="clip" data-start="20.80" data-duration="11.88" data-track-index="5"><div class="clip" id="in-brain">
+<div class="card pop" id="nb" data-anim="12">
+ <div class="k1">章魚的神經細胞</div>
+ <div class="k2 pop" data-anim="13">約 5 億<small> 個</small></div>
+ <div class="k3 pop" data-anim="14">數量跟<b>狗</b>差不多</div>
+<svg viewBox="0 0 700 560">
+ <ellipse cx="350" cy="150" rx="150" ry="130" fill="#6d5a50" />
+ <circle class="brain" cx="350" cy="180" r="46" fill="#d6a85c" opacity=".9" />
+ <g class="arms" stroke="#7abee2" stroke-width="30" stroke-linecap="round" fill="none" opacity=".35">
+  <path d="M260,250 C180,330 90,360 30,470" /><path d="M285,265 C240,370 190,440 150,540" />
+  <path d="M320,275 C305,380 290,460 280,550" /><path d="M345,280 C345,390 345,470 345,555" />
+  <path d="M370,278 C390,380 405,460 420,550" /><path d="M400,270 C450,370 500,440 545,540" />
+  <path d="M430,255 C510,330 600,360 665,470" /><path d="M250,230 C170,270 90,270 20,330" />
+ </g>
+</svg>
+ <div class="k4 pop" data-anim="15">約 <i>2/3</i> 在八隻腳上</div>
+</div></div></section>
+<section id="sc-jar" class="clip" data-start="32.68" data-duration="5.62" data-track-index="6"><div class="clip" id="in-jar">
+<div class="card pop" id="jr" data-anim="16">
+ <div class="jt">實驗：玻璃罐＋塞子＋螃蟹</div>
+<svg viewBox="0 0 600 760">
+ <rect x="110" y="190" width="380" height="520" rx="60" fill="rgba(170,215,240,.12)" stroke="#cfe3f2" stroke-width="8" />
+ <rect x="170" y="140" width="260" height="70" rx="14" fill="none" stroke="#cfe3f2" stroke-width="8" />
+ <g class="plug"><rect x="185" y="70" width="230" height="110" rx="20" fill="#b07a4c" /></g>
+ <g transform="translate(300,560)">
+  <ellipse cx="0" cy="0" rx="110" ry="70" fill="#e0644a" />
+  <circle cx="-38" cy="-70" r="12" fill="#1d1d1d" /><circle cx="38" cy="-70" r="12" fill="#1d1d1d" />
+  <path d="M-110,-10 C-170,-60 -190,-110 -150,-140" stroke="#e0644a" stroke-width="22" fill="none" stroke-linecap="round" />
+  <path d="M110,-10 C170,-60 190,-110 150,-140" stroke="#e0644a" stroke-width="22" fill="none" stroke-linecap="round" />
+ </g>
+ <g class="tent" stroke="#c9967a" stroke-width="28" fill="none" stroke-linecap="round" opacity="0">
+  <path d="M300,-40 C300,60 300,200 300,420" /><path d="M250,-40 C230,80 220,250 240,420" />
+ </g>
+</svg>
+ <div class="jb pop" data-anim="17">自己<i>拔掉塞子</i>抓螃蟹</div>
+</div></div></section>
+<section id="sc-shell" class="clip" data-start="38.30" data-duration="6.66" data-track-index="7"><div class="clip" id="in-shell"><div class="polar pop" id="sp" data-anim="18"><img src="assets/shell.jpg" alt="" /><div class="note">椰子章魚・這張躲在貝殼裡</div><div class="pc">Photo: Rickard Zerpe / CC BY-SA 2.0</div></div>
+<div class="card pop" id="cc" data-anim="19"><div class="c1">把<i>半個椰子殼</i>抱著走</div><div class="c2">要躲的時候就鑽進去・研究者稱為工具使用</div></div></div></section>
+<section id="sc-end" class="clip" data-start="44.96" data-duration="8.35" data-track-index="8"><div class="clip" id="in-end"><div class="polar pop" id="ep" data-anim="20"><img src="assets/common.jpg" alt="" /><div class="pc">Photo: albert kok / CC BY-SA 3.0</div></div>
+<div class="chip2 pop" id="e1" data-anim="21"><i>三顆</i>心</div>
+<div class="chip2 pop" id="e2" data-anim="22"><i>藍色</i>的血</div>
+<div class="chip2 pop" id="e3" data-anim="23">很會<i>動腦</i></div>
+<div class="abs" id="src">資料：Oellermann et al. 2015・Kato et al. 2020・Fiorito et al. 1990・Finn et al. 2009 Current Biology・OIST｜心臟與罐子為示意圖<br>照片：Wikimedia Commons，非實際販售商品</div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="3.46" data-track-index="20"><span>章魚有三顆心臟，<br>而且血是藍色的。</span></div>
+<div class="sub clip" data-start="3.46" data-duration="6.50" data-track-index="20"><span>其中兩顆，長在兩邊的鰓旁邊，<br>專門把血打進鰓裡，吸飽氧氣。</span></div>
+<div class="sub clip" data-start="9.96" data-duration="3.70" data-track-index="20"><span>第三顆是主心臟，<br>再把血送到全身。</span></div>
+<div class="sub clip" data-start="13.66" data-duration="7.14" data-track-index="20"><span>牠的血是藍的，因為帶氧氣的，<br>是一種含銅的蛋白質，叫「血藍蛋白」。</span></div>
+<div class="sub clip" data-start="20.80" data-duration="6.02" data-track-index="20"><span>章魚也很會動腦。牠大約有<br>五億個神經細胞，數量跟狗差不多。</span></div>
+<div class="sub clip" data-start="26.82" data-duration="5.86" data-track-index="20"><span>而且大約三分之二，不在腦袋裡，<br>是分布在八隻腳上。</span></div>
+<div class="sub clip" data-start="32.68" data-duration="5.62" data-track-index="20"><span>實驗裡，章魚會把玻璃罐的塞子拔掉，<br>抓裡面的螃蟹。</span></div>
+<div class="sub clip" data-start="38.30" data-duration="6.66" data-track-index="20"><span>還有一種椰子章魚，會拿半個椰子殼，<br>抱著到處走，要躲的時候就鑽進去。</span></div>
+<div class="sub clip" data-start="44.96" data-duration="6.90" data-track-index="20"><span>下次在漁港看到章魚，就知道牠不簡單：<br>三顆心、藍色的血，還很會動腦。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="2.96" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="3.61" data-duration="6.00" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="10.11" data-duration="3.20" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="13.81" data-duration="6.64" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="20.95" data-duration="5.52" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="26.97" data-duration="5.36" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="32.83" data-duration="5.12" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="38.45" data-duration="6.16" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="45.11" data-duration="6.40" src="audio/c09.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 1.60);
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 3.21);
+tl.set("#in-ask", {opacity:0}, 3.46);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:3.46, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 3.46);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 4.46);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 4.46);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 10.26);
+tl.to("#in-hearts", {opacity:0, duration:0.25, ease:"power1.in"}, 13.41);
+tl.set("#in-hearts", {opacity:0}, 13.66);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 13.66);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 14.26);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 16.66);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 17.26);
+tl.to("#in-blood", {opacity:0, duration:0.25, ease:"power1.in"}, 20.55);
+tl.set("#in-blood", {opacity:0}, 20.80);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 20.80);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 22.40);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 24.20);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 27.22);
+tl.to("#in-brain", {opacity:0, duration:0.25, ease:"power1.in"}, 32.43);
+tl.set("#in-brain", {opacity:0}, 32.68);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 32.68);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 35.08);
+tl.to("#in-jar", {opacity:0, duration:0.25, ease:"power1.in"}, 38.05);
+tl.set("#in-jar", {opacity:0}, 38.30);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 38.30);
+tl.fromTo("[data-anim=\"19\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 38.90);
+tl.to("#in-shell", {opacity:0, duration:0.25, ease:"power1.in"}, 44.71);
+tl.set("#in-shell", {opacity:0}, 44.96);
+tl.fromTo("#in-shell .polar img", {scale:1}, {scale:1.05, duration:6.66, ease:"none"}, 38.30);
+tl.fromTo("[data-anim=\"20\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 44.96);
+tl.fromTo("[data-anim=\"21\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 47.36);
+tl.fromTo("[data-anim=\"22\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 48.36);
+tl.fromTo("[data-anim=\"23\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 49.26);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:8.35, ease:"none"}, 44.96);
+tl.to("#hc .flow-g", {opacity:1, duration:0.4}, 3.46+1.8);
+tl.fromTo("#hc .flow-g path", {strokeDashoffset:0}, {strokeDashoffset:-160, duration:3, ease:"none"}, 3.46+1.8);
+tl.fromTo("#hc .h-br path", {scale:1.05}, {scale:1.25, duration:0.3, repeat:9, yoyo:true, ease:"sine.inOut", transformOrigin:"50% 50%"}, 3.46+0.6);
+tl.fromTo("#hc .h-main path", {scale:1.9}, {scale:2.25, duration:0.32, repeat:7, yoyo:true, ease:"sine.inOut", transformOrigin:"50% 50%"}, 9.96+0.2);
+tl.to("#hc .flow-b", {opacity:1, duration:0.4}, 9.96+1.0);
+tl.fromTo("#hc .flow-b path", {strokeDashoffset:0}, {strokeDashoffset:-200, duration:2.5, ease:"none"}, 9.96+1.0);
+tl.to("#nb .arms", {opacity:1, duration:0.8}, 26.82+0.4);
+tl.to("#nb .brain", {opacity:.35, duration:0.8}, 26.82+0.8);
+tl.to("#jr .tent", {opacity:1, duration:0.5}, 32.68+1.7);
+tl.to("#jr .plug", {y:-120, x:150, rotation:35, duration:0.6, ease:"power2.out", transformOrigin:"50% 50%"}, 32.68+1.0);
+window.__timelines["species10"] = tl;
+</script>
+</body>
+</html>

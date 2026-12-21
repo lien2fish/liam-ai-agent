@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>蝦頭變黑不一定壞</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root {
+  --bg-top:#091a29; --bg-bottom:#040e18; --card:rgba(16,40,60,.82); --ink:#eef4f9; --dim:#8098ac; --line:#2f5c78;
+  --gold:#d6a85c; --seal:#e0644a; --teal:#7abee2; --red:#ef6a3e;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .glow { position:absolute; left:0; right:0; top:0; height:1100px;
+  background:radial-gradient(60% 55% at 50% 30%, rgba(122,190,226,.13), rgba(122,190,226,0) 70%); }
+#bg .vignette { position:absolute; inset:0; background:radial-gradient(75% 60% at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); }
+.abs { position:absolute; }
+.card { position:absolute; background:var(--card); border:2px solid var(--line); border-radius:22px; box-shadow:var(--shadow); }
+.kraft { position:absolute; left:80px; top:200px; background:rgba(214,168,92,.12); color:var(--gold); border:2px solid var(--gold);
+  font-size:40px; padding:12px 30px; border-radius:10px; white-space:nowrap; letter-spacing:.06em; z-index:3; }
+.seal { position:absolute; color:var(--seal); border:8px solid var(--seal); border-radius:16px; padding:4px 24px;
+  font-size:84px; font-weight:900; letter-spacing:.12em; outline:3px solid var(--seal); outline-offset:7px; white-space:nowrap;
+  background:rgba(4,14,24,.75); z-index:4; }
+.polar { position:absolute; background:#0a1018; padding:0 0 46px; border:4px solid rgba(122,190,226,.85); border-radius:24px; overflow:hidden;
+  box-shadow:0 0 32px rgba(122,190,226,.35), var(--shadow); }
+.polar img { display:block; object-fit:cover; }
+.polar .pc { position:absolute; left:0; right:0; bottom:10px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; white-space:nowrap; overflow:hidden; }
+.polar .note { position:absolute; right:20px; top:20px; background:rgba(4,14,24,.75); color:var(--ink); font-size:24px; padding:4px 14px; border-radius:6px; }
+.chip { position:absolute; left:90px; width:900px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:50px; padding:22px 30px 22px 100px; box-shadow:var(--shadow); white-space:nowrap; }
+.chip .ck { position:absolute; left:28px; top:24px; width:52px; height:52px; border-radius:50%; background:var(--teal);
+  color:var(--bg-bottom); font-size:34px; display:flex; align-items:center; justify-content:center; }
+.chip.no .ck { background:#4d6475; color:var(--ink); } .chip.no s { color:var(--dim); }
+#head { position:absolute; left:0; right:0; top:100px; text-align:center; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#foot { position:absolute; left:0; right:0; top:1830px; text-align:center; font-size:40px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1440px; bottom:auto; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.82); border:1px solid var(--line); border-radius:12px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+
+/* 照片＋問句 */
+#ap { left:150px; top:190px; } #ap img { width:780px; height:585px; }
+#qc { left:80px; top:930px; width:920px; padding:56px 40px; text-align:center; }
+#qc .q1 { font-size:56px; color:var(--dim); } #qc .q2 { font-size:92px; font-weight:900; margin-top:24px; white-space:nowrap; }
+#qc .q2 i { font-style:normal; color:var(--gold); }
+
+/* 黑變 */
+#nm { left:80px; top:330px; width:920px; height:900px; text-align:center; }
+#nm .who { position:absolute; left:0; right:0; top:90px; font-size:46px; color:var(--dim); }
+#nseal { left:290px; top:250px; font-size:120px; }
+#nm .ok { position:absolute; left:0; right:0; top:560px; font-size:76px; font-weight:900; }
+#nm .ok i { font-style:normal; color:#8fd19b; }
+#nm .ok2 { position:absolute; left:0; right:0; top:690px; font-size:50px; color:var(--dim); }
+
+/* 示意蝦 */
+.shr { position:absolute; left:80px; width:920px; height:560px; }
+.shr svg { position:absolute; left:20px; top:40px; width:880px; height:490px; }
+#s1 { top:260px; } #s2 { top:300px; }
+.glab { position:absolute; right:40px; top:26px; font-size:34px; color:var(--gold); }
+#eq { left:80px; top:900px; width:920px; padding:40px 30px; text-align:center; white-space:nowrap; }
+.tok { display:inline-block; font-size:54px; font-weight:900; padding:10px 22px; border-radius:14px; background:rgba(122,190,226,.12); margin:0 6px; }
+.op { display:inline-block; font-size:54px; color:var(--dim); margin:0 4px; }
+#tk3 { background:#2a2420; color:#e9d3bd; border:2px solid #6b5444; }
+#eqn { margin-top:26px; font-size:40px; color:var(--dim); }
+.pin { position:absolute; font-size:42px; font-weight:900; color:var(--gold); background:rgba(4,14,24,.8); padding:6px 18px; border-radius:10px; white-space:nowrap; }
+#p1 { left:220px; top:880px; } #p2 { left:430px; top:880px; } #p3 { left:720px; top:880px; }
+#wn { left:0; right:0; top:1030px; text-align:center; font-size:46px; color:var(--dim); }
+
+/* 不是壞掉 */
+#wt { left:0; right:0; top:400px; text-align:center; font-size:64px; font-weight:900; white-space:nowrap; }
+#w1 { top:600px; } #w2 { top:760px; } #w3 { top:920px; }
+.chip.warn .ck { background:var(--gold); }
+
+/* 怎麼看新鮮 */
+#ck { left:80px; top:260px; width:920px; height:1080px; }
+#ckt { position:absolute; left:0; right:0; top:50px; text-align:center; font-size:46px; color:var(--teal); }
+#ckx { position:absolute; left:0; right:0; top:130px; text-align:center; font-size:72px; font-weight:900; white-space:nowrap; }
+#ckx s { color:var(--dim); }
+.row { position:absolute; left:40px; width:840px; height:220px; border-radius:18px; background:rgba(122,190,226,.08); padding:30px 36px; }
+#ra { top:300px; } #rb { top:560px; } #rc { top:820px; background:rgba(239,106,62,.12); }
+.row .t { font-size:44px; color:var(--dim); } .row .r { font-size:62px; font-weight:900; margin-top:20px; white-space:nowrap; }
+#ra .r i, #rb .r i { font-style:normal; color:#8fd19b; } #rc .r i { font-style:normal; color:var(--red); }
+
+/* 結尾 */
+#ep { left:150px; top:190px; } #ep img { width:780px; height:585px; }
+#ew { left:80px; top:930px; width:920px; padding:46px 40px; text-align:center; font-size:60px; font-weight:900; line-height:1.5; }
+#ew i { font-style:normal; color:var(--gold); } #ew b { color:var(--teal); }
+#src { left:30px; right:30px; top:1720px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="home04" data-start="0" data-duration="48.19" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="48.19" data-track-index="0"><div class="glow"></div><div class="vignette"></div></div>
+<div class="clip" data-start="0" data-duration="48.19" data-track-index="1"><div id="head">海鮮家庭日常知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="3.94" data-track-index="2"><div class="clip" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><img src="assets/whole.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: ふうけ / CC BY-SA 3.0</div></div>
+<div class="card pop" id="qc" data-anim="2"><div class="q1">買回來的蝦，頭黑黑的</div><div class="q2">還能<i>吃</i>嗎？</div></div></div></section>
+<section id="sc-name" class="clip" data-start="3.94" data-duration="4.50" data-track-index="3"><div class="clip" id="in-name">
+<div class="card pop" id="nm" data-anim="3">
+ <div class="who">農業部水產試驗所：</div>
+ <div class="seal pop stamp" id="nseal" data-anim="4">黑變</div>
+ <div class="ok pop" data-anim="5"><i>自然現象</i></div>
+ <div class="ok2 pop" data-anim="6">可以吃</div>
+</div></div></section>
+<section id="sc-why" class="clip" data-start="8.44" data-duration="6.74" data-track-index="4"><div class="clip" id="in-why">
+<div class="card pop shr" id="s1" data-anim="7">
+<svg viewBox="0 0 880 490">
+ <path d="M150,230 C80,170 40,150 10,140" stroke="#c9967a" stroke-width="4" fill="none" />
+ <path d="M150,240 C90,230 50,250 14,270" stroke="#c9967a" stroke-width="4" fill="none" />
+ <g stroke="#c9967a" stroke-width="6" stroke-linecap="round">
+  <line x1="260" y1="300" x2="240" y2="370" /><line x1="320" y1="270" x2="310" y2="345" />
+  <line x1="390" y1="250" x2="390" y2="325" /><line x1="460" y1="245" x2="470" y2="320" /><line x1="530" y1="255" x2="550" y2="325" />
+ </g>
+ <g class="blk blk-leg" stroke="#2a1d16" stroke-width="7" stroke-linecap="round" opacity="0">
+  <line x1="260" y1="300" x2="240" y2="370" /><line x1="320" y1="270" x2="310" y2="345" />
+  <line x1="390" y1="250" x2="390" y2="325" /><line x1="460" y1="245" x2="470" y2="320" /><line x1="530" y1="255" x2="550" y2="325" />
+ </g>
+ <path d="M210,250 C360,120 600,130 690,330" stroke="#e8bfa3" stroke-width="128" stroke-linecap="round" fill="none" />
+ <path d="M210,250 C360,120 600,130 690,330" stroke="#d9a383" stroke-width="128" stroke-dasharray="3 62" stroke-dashoffset="-90" fill="none" />
+ <ellipse cx="200" cy="248" rx="135" ry="82" fill="#e8bfa3" transform="rotate(-20 200 248)" />
+ <ellipse class="blk blk-head" cx="200" cy="248" rx="135" ry="82" fill="#2a1d16" opacity="0" transform="rotate(-20 200 248)" />
+ <path d="M95,215 L18,168 L100,245 Z" fill="#d9a383" />
+ <path d="M150,300 C200,270 260,250 310,200" stroke="#d9a383" stroke-width="4" fill="none" />
+ <circle cx="118" cy="228" r="15" fill="#1d1d1d" />
+ <g fill="#d9a383"><ellipse cx="672" cy="400" rx="24" ry="62" transform="rotate(30 672 400)" /><ellipse cx="712" cy="408" rx="24" ry="64" /><ellipse cx="752" cy="396" rx="24" ry="62" transform="rotate(-30 752 396)" /></g>
+ <g class="blk blk-tail" fill="#2a1d16" opacity="0"><ellipse cx="672" cy="400" rx="24" ry="62" transform="rotate(30 672 400)" /><ellipse cx="712" cy="408" rx="24" ry="64" /><ellipse cx="752" cy="396" rx="24" ry="62" transform="rotate(-30 752 396)" /></g>
+</svg>
+<div class="note glab">示意</div>
+</div>
+<div class="card pop" id="eq" data-anim="8">
+ <span class="tok" id="tk1">蝦本身的酵素</span><span class="op">＋</span><span class="tok pop" id="tk2" data-anim="9">空氣</span>
+ <div id="eqr" class="pop" data-anim="10"><span class="op">→</span><span class="tok" id="tk3">黑色素</span></div>
+ <div id="eqn" class="pop" data-anim="11">蝦死掉以後，慢慢發生</div>
+</div></div></section>
+<section id="sc-where" class="clip" data-start="15.18" data-duration="4.26" data-track-index="5"><div class="clip" id="in-where">
+<div class="card pop shr" id="s2" data-anim="12">
+<svg viewBox="0 0 880 490">
+ <path d="M150,230 C80,170 40,150 10,140" stroke="#c9967a" stroke-width="4" fill="none" />
+ <path d="M150,240 C90,230 50,250 14,270" stroke="#c9967a" stroke-width="4" fill="none" />
+ <g stroke="#c9967a" stroke-width="6" stroke-linecap="round">
+  <line x1="260" y1="300" x2="240" y2="370" /><line x1="320" y1="270" x2="310" y2="345" />
+  <line x1="390" y1="250" x2="390" y2="325" /><line x1="460" y1="245" x2="470" y2="320" /><line x1="530" y1="255" x2="550" y2="325" />
+ </g>
+ <g class="blk blk-leg" stroke="#2a1d16" stroke-width="7" stroke-linecap="round" opacity="0">
+  <line x1="260" y1="300" x2="240" y2="370" /><line x1="320" y1="270" x2="310" y2="345" />
+  <line x1="390" y1="250" x2="390" y2="325" /><line x1="460" y1="245" x2="470" y2="320" /><line x1="530" y1="255" x2="550" y2="325" />
+ </g>
+ <path d="M210,250 C360,120 600,130 690,330" stroke="#e8bfa3" stroke-width="128" stroke-linecap="round" fill="none" />
+ <path d="M210,250 C360,120 600,130 690,330" stroke="#d9a383" stroke-width="128" stroke-dasharray="3 62" stroke-dashoffset="-90" fill="none" />
+ <ellipse cx="200" cy="248" rx="135" ry="82" fill="#e8bfa3" transform="rotate(-20 200 248)" />
+ <ellipse class="blk blk-head" cx="200" cy="248" rx="135" ry="82" fill="#2a1d16" opacity="0" transform="rotate(-20 200 248)" />
+ <path d="M95,215 L18,168 L100,245 Z" fill="#d9a383" />
+ <path d="M150,300 C200,270 260,250 310,200" stroke="#d9a383" stroke-width="4" fill="none" />
+ <circle cx="118" cy="228" r="15" fill="#1d1d1d" />
+ <g fill="#d9a383"><ellipse cx="672" cy="400" rx="24" ry="62" transform="rotate(30 672 400)" /><ellipse cx="712" cy="408" rx="24" ry="64" /><ellipse cx="752" cy="396" rx="24" ry="62" transform="rotate(-30 752 396)" /></g>
+ <g class="blk blk-tail" fill="#2a1d16" opacity="0"><ellipse cx="672" cy="400" rx="24" ry="62" transform="rotate(30 672 400)" /><ellipse cx="712" cy="408" rx="24" ry="64" /><ellipse cx="752" cy="396" rx="24" ry="62" transform="rotate(-30 752 396)" /></g>
+</svg>
+<div class="note glab">示意</div>
+</div>
+<div class="pin pop" id="p1" data-anim="13">↑ 蝦頭</div>
+<div class="pin pop" id="p2" data-anim="14">↑ 腳</div>
+<div class="pin pop" id="p3" data-anim="15">↑ 蝦尾</div>
+<div class="abs pop" id="wn" data-anim="16">最常先黑在這些地方</div></div></section>
+<section id="sc-harm" class="clip" data-start="19.44" data-duration="5.14" data-track-index="6"><div class="clip" id="in-harm">
+<div class="abs pop" id="wt" data-anim="17">變黑，跟壞掉是兩回事</div>
+<div class="chip pop" id="w1" data-anim="18"><span class="ck">✓</span>不是細菌造成的</div>
+<div class="chip pop" id="w2" data-anim="19"><span class="ck">✓</span>對人沒有害處</div>
+<div class="chip warn pop" id="w3" data-anim="20"><span class="ck">!</span>只是賣相差一點</div></div></section>
+<section id="sc-check" class="clip" data-start="24.58" data-duration="17.66" data-track-index="7"><div class="clip" id="in-check">
+<div class="card pop" id="ck" data-anim="21">
+ <div id="ckt">那新不新鮮，看什麼？</div>
+ <div id="ckx" class="pop" data-anim="22">光看<s>顏色</s>不準</div>
+ <div class="row pop" id="ra" data-anim="23"><div class="t">聞</div><div class="r">新鮮的蝦，<i>幾乎沒味道</i></div></div>
+ <div class="row pop" id="rb" data-anim="24"><div class="t">摸</div><div class="r">肉要<i>有彈性</i></div></div>
+ <div class="row pop" id="rc" data-anim="25"><div class="t">酸味、刺鼻的怪味</div><div class="r">→ <i>不要吃</i></div></div>
+</div></div></section>
+<section id="sc-end" class="clip" data-start="42.24" data-duration="5.95" data-track-index="8"><div class="clip" id="in-end"><div class="polar pop" id="ep" data-anim="26"><img src="assets/peeled.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: Texas Sea Grant / CC BY 2.0</div></div>
+<div class="card pop" id="ew" data-anim="27">蝦頭黑黑的，<i>先別丟</i><br><b>聞一下</b>再說</div>
+<div class="abs" id="src">資料：農業部水產試驗所・LSU AgCenter／Louisiana Sea Grant・U.S. FDA｜蝦子動畫為示意<br>照片：Wikimedia Commons，非實際販售商品</div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="3.94" data-track-index="20"><span>買回來的蝦，頭黑黑的，<br>你是不是就不敢吃了？</span></div>
+<div class="sub clip" data-start="3.94" data-duration="4.50" data-track-index="20"><span>跟你講，水產試驗所說，<br>這叫做「黑變」，是自然現象。</span></div>
+<div class="sub clip" data-start="8.44" data-duration="6.74" data-track-index="20"><span>蝦子死掉以後，身體裡本來就有的酵素，<br>遇到空氣，會慢慢做出黑色的色素。</span></div>
+<div class="sub clip" data-start="15.18" data-duration="4.26" data-track-index="20"><span>所以最常先黑在<br>蝦頭、蝦尾，還有腳的地方。</span></div>
+<div class="sub clip" data-start="19.44" data-duration="5.14" data-track-index="20"><span>這種變黑不是細菌造成的，<br>對人沒有害處，只是賣相差一點。</span></div>
+<div class="sub clip" data-start="24.58" data-duration="6.82" data-track-index="20"><span>那蝦新不新鮮，要看什麼？<br>美國食品藥物管理局也說，光看顏色不準。</span></div>
+<div class="sub clip" data-start="31.40" data-duration="6.10" data-track-index="20"><span>要聞：新鮮的蝦幾乎沒什麼味道；<br>也可以摸摸看，肉要有彈性。</span></div>
+<div class="sub clip" data-start="37.50" data-duration="4.74" data-track-index="20"><span>聞到酸味，或是刺鼻的怪味，<br>就不要吃了。</span></div>
+<div class="sub clip" data-start="42.24" data-duration="4.50" data-track-index="20"><span>下次看到蝦頭黑黑的，<br>先別急著丟，聞一下再說。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="3.44" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="4.09" data-duration="4.00" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="8.59" data-duration="6.24" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="15.33" data-duration="3.76" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="19.59" data-duration="4.64" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="24.73" data-duration="6.32" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="31.55" data-duration="5.60" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="37.65" data-duration="4.24" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="42.39" data-duration="4.00" src="audio/c09.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 3.69);
+tl.set("#in-ask", {opacity:0}, 3.94);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:3.94, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 3.94);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, scale:1.7}, {autoAlpha:1, scale:1, duration:0.35, ease:"power3.in"}, 5.84);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 6.74);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 6.74);
+tl.to("#in-name", {opacity:0, duration:0.25, ease:"power1.in"}, 8.19);
+tl.set("#in-name", {opacity:0}, 8.44);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 8.44);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 9.24);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 11.04);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 12.44);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 13.04);
+tl.to("#in-why", {opacity:0, duration:0.25, ease:"power1.in"}, 14.93);
+tl.set("#in-why", {opacity:0}, 15.18);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 15.18);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 16.48);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 17.78);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 17.18);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 15.58);
+tl.to("#in-where", {opacity:0, duration:0.25, ease:"power1.in"}, 19.19);
+tl.set("#in-where", {opacity:0}, 19.44);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 19.44);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 20.04);
+tl.fromTo("[data-anim=\"19\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 21.54);
+tl.fromTo("[data-anim=\"20\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 22.74);
+tl.to("#in-harm", {opacity:0, duration:0.25, ease:"power1.in"}, 24.33);
+tl.set("#in-harm", {opacity:0}, 24.58);
+tl.fromTo("[data-anim=\"21\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 24.58);
+tl.fromTo("[data-anim=\"22\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 27.58);
+tl.fromTo("[data-anim=\"23\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 31.60);
+tl.fromTo("[data-anim=\"24\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 34.60);
+tl.fromTo("[data-anim=\"25\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 37.70);
+tl.to("#in-check", {opacity:0, duration:0.25, ease:"power1.in"}, 41.99);
+tl.set("#in-check", {opacity:0}, 42.24);
+tl.fromTo("[data-anim=\"26\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 42.24);
+tl.fromTo("[data-anim=\"27\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 43.44);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:5.95, ease:"none"}, 42.24);
+tl.to("#s1 .blk-head", {opacity:0.55, duration:2.4, ease:"sine.inOut"}, 8.44+3.6);
+tl.to("#s2 .blk-head", {opacity:0.7, duration:1.0}, 15.18+1.1);
+tl.to("#s2 .blk-tail", {opacity:0.75, duration:1.0}, 15.18+1.8);
+tl.to("#s2 .blk-leg", {opacity:0.85, duration:1.0}, 15.18+2.4);
+window.__timelines["home04"] = tl;
+</script>
+</body>
+</html>

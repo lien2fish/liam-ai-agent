@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>海魚的腥味從哪來</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root {
+  --bg-top:#091a29; --bg-bottom:#040e18; --card:rgba(16,40,60,.82); --ink:#eef4f9; --dim:#8098ac; --line:#2f5c78;
+  --gold:#d6a85c; --seal:#e0644a; --teal:#7abee2; --red:#ef6a3e;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:var(--bg-bottom); }
+body { font-family:"PingFang TC",sans-serif; font-weight:600; color:var(--ink); -webkit-font-smoothing:antialiased; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+.clip { position:absolute; inset:0; }
+#bg { background:linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%); }
+#bg .glow { position:absolute; left:0; right:0; top:0; height:1100px;
+  background:radial-gradient(60% 55% at 50% 30%, rgba(122,190,226,.13), rgba(122,190,226,0) 70%); }
+#bg .vignette { position:absolute; inset:0; background:radial-gradient(75% 60% at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); }
+.abs { position:absolute; }
+.card { position:absolute; background:var(--card); border:2px solid var(--line); border-radius:22px; box-shadow:var(--shadow); }
+.kraft { position:absolute; left:80px; top:200px; background:rgba(214,168,92,.12); color:var(--gold); border:2px solid var(--gold);
+  font-size:40px; padding:12px 30px; border-radius:10px; white-space:nowrap; letter-spacing:.06em; z-index:3; }
+.seal { position:absolute; color:var(--seal); border:8px solid var(--seal); border-radius:16px; padding:4px 24px;
+  font-size:84px; font-weight:900; letter-spacing:.12em; outline:3px solid var(--seal); outline-offset:7px; white-space:nowrap;
+  background:rgba(4,14,24,.75); z-index:4; }
+.polar { position:absolute; background:#0a1018; padding:0 0 46px; border:4px solid rgba(122,190,226,.85); border-radius:24px; overflow:hidden;
+  box-shadow:0 0 32px rgba(122,190,226,.35), var(--shadow); }
+.polar img { display:block; object-fit:cover; }
+.polar .pc { position:absolute; left:0; right:0; bottom:10px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; white-space:nowrap; overflow:hidden; }
+.polar .note { position:absolute; right:20px; top:20px; background:rgba(4,14,24,.75); color:var(--ink); font-size:24px; padding:4px 14px; border-radius:6px; }
+.chip { position:absolute; left:90px; width:900px; background:var(--card); border:2px solid var(--line); border-radius:16px;
+  font-size:50px; padding:22px 30px 22px 100px; box-shadow:var(--shadow); white-space:nowrap; }
+.chip .ck { position:absolute; left:28px; top:24px; width:52px; height:52px; border-radius:50%; background:var(--teal);
+  color:var(--bg-bottom); font-size:34px; display:flex; align-items:center; justify-content:center; }
+.chip.no .ck { background:#4d6475; color:var(--ink); } .chip.no s { color:var(--dim); }
+#head { position:absolute; left:0; right:0; top:100px; text-align:center; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#foot { position:absolute; left:0; right:0; top:1830px; text-align:center; font-size:40px; color:var(--dim); letter-spacing:.14em; }
+.sub { position:absolute; left:50px; right:50px; top:1440px; bottom:auto; display:flex; justify-content:center; align-items:flex-start; }
+.sub span { background:rgba(4,14,24,.82); border:1px solid var(--line); border-radius:12px; padding:16px 28px; font-size:46px; line-height:1.4;
+  text-align:center; color:var(--ink); }
+
+/* 開場 */
+#ap { left:150px; top:190px; } #ap img { width:780px; height:585px; }
+#qc { left:80px; top:930px; width:920px; height:360px; padding:56px 40px; text-align:center; }
+#qc .q1 { font-size:56px; color:var(--dim); } #qc .q2 { font-size:88px; font-weight:900; margin-top:24px; white-space:nowrap; }
+#qc .q2 i { font-style:normal; color:var(--gold); }
+
+/* TMAO */
+#tp { left:150px; top:190px; } #tp img { width:780px; height:585px; }
+#tc { left:80px; top:930px; width:920px; height:380px; padding:50px 40px; text-align:center; }
+#tc .h1 { font-size:52px; color:var(--dim); }
+#tc .big { font-size:100px; font-weight:900; margin-top:22px; white-space:nowrap; color:var(--teal); }
+#tc .en { font-size:40px; color:var(--dim); margin-top:10px; letter-spacing:.1em; }
+
+/* 轉換 */
+#cv { left:80px; top:220px; width:920px; height:1100px; }
+.mol { position:absolute; left:160px; width:600px; padding:34px 20px; border-radius:20px; text-align:center; font-size:68px; font-weight:900; white-space:nowrap; }
+#m1 { top:90px; background:rgba(122,190,226,.14); border:3px solid var(--teal); color:var(--teal); }
+#m2 { top:560px; background:rgba(239,106,62,.14); border:3px solid var(--red); color:var(--red); }
+.mol small { display:block; font-size:34px; font-weight:600; color:var(--dim); margin-top:6px; letter-spacing:.1em; }
+#bug { position:absolute; left:0; right:0; top:330px; text-align:center; font-size:52px; color:var(--gold); }
+#bug b { display:block; font-size:90px; color:var(--dim); line-height:1; }
+.wave { position:absolute; left:440px; top:600px; width:40px; height:150px; border-left:8px solid var(--red); border-radius:50%; opacity:0; }
+#w1 { left:775px; } #w2 { left:815px; } #w3 { left:855px; }
+#ft { position:absolute; left:0; right:0; top:900px; text-align:center; font-size:60px; font-weight:900; white-space:nowrap; }
+#ft i { font-style:normal; color:var(--red); }
+
+/* 放久 */
+#tm { left:80px; top:260px; width:920px; height:1000px; }
+#tm .cap { position:absolute; left:0; right:0; top:70px; text-align:center; font-size:56px; font-weight:900; }
+#tm .cap i { font-style:normal; color:var(--gold); }
+#meter { position:absolute; left:380px; top:200px; width:160px; height:560px; border:4px solid var(--line); border-radius:80px; overflow:hidden; background:rgba(4,14,24,.6); }
+#fill { position:absolute; left:0; right:0; bottom:0; height:100%; background:linear-gradient(0deg, var(--red), var(--gold)); transform-origin:50% 100%; }
+#ml { position:absolute; left:0; right:0; top:790px; text-align:center; font-size:48px; color:var(--dim); }
+#mt { position:absolute; left:0; right:0; top:870px; text-align:center; font-size:58px; font-weight:900; color:var(--red); white-space:nowrap; }
+
+/* 海魚 vs 淡水魚 */
+.fc { position:absolute; top:220px; width:450px; height:1080px; padding:30px 25px; text-align:center; }
+#fs { left:60px; } #fw { left:570px; }
+.fc .ph { width:400px; height:300px; border-radius:16px; overflow:hidden; border:3px solid rgba(122,190,226,.7); }
+.fc .ph img { width:400px; height:300px; object-fit:cover; display:block; }
+.fc .nm { font-size:64px; font-weight:900; margin-top:28px; }
+.fc .cr { font-size:18px; color:var(--dim); font-weight:400; margin-top:8px; white-space:nowrap; overflow:hidden; }
+.fc .bw { position:relative; margin:40px auto 0; width:140px; height:380px; border-bottom:4px solid var(--line); }
+.fc .bar { position:absolute; left:0; right:0; bottom:0; background:var(--teal); border-radius:12px 12px 0 0; transform-origin:50% 100%; }
+#bs { height:360px; } #bw2 { height:30px; background:#4d6475; }
+.fc .bl { font-size:42px; margin-top:22px; color:var(--dim); white-space:nowrap; }
+.fc .bl i { font-style:normal; color:var(--teal); }
+#fhd { left:80px; top:140px; }
+
+/* FDA */
+#dp { left:150px; top:190px; } #dp img { width:780px; height:585px; }
+#dk { left:80px; top:830px; }
+#ok { top:920px; } #x1 { top:1040px; } #x2 { top:1160px; } #x3 { top:1280px; }
+.chip.no .ck { background:var(--seal); color:var(--ink); }
+
+/* 結尾 */
+#ep { left:150px; top:190px; } #ep img { width:780px; height:585px; }
+#ew { left:80px; top:900px; width:920px; padding:40px 40px; text-align:center; }
+#ew .a { font-size:62px; font-weight:900; white-space:nowrap; } #ew .a i { font-style:normal; color:var(--red); }
+#ew .b { font-size:54px; font-weight:900; margin-top:26px; white-space:nowrap; color:var(--gold); }
+#src { left:30px; right:30px; top:1700px; text-align:center; font-size:21px; color:var(--dim); font-weight:400; line-height:1.5; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species06" data-start="0" data-duration="49.05" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="49.05" data-track-index="0"><div class="glow"></div><div class="vignette"></div></div>
+<div class="clip" data-start="0" data-duration="49.05" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="4.74" data-track-index="2"><div class="clip" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><img src="assets/ice.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: Bernard Spragg. NZ from Christchurch, New Zealand / CC0</div></div>
+<div class="card pop" id="qc" data-anim="2"><div class="q1">很新鮮的海魚</div><div class="q2">其實沒什麼<i>腥味</i>？</div></div></div></section>
+<section id="sc-tmao" class="clip" data-start="4.74" data-duration="5.38" data-track-index="3"><div class="clip" id="in-tmao"><div class="polar pop" id="tp" data-anim="3"><img src="assets/sardine.jpg" alt="" /><div class="note">海魚・示意</div><div class="pc">Photo: QueenCityCebu / CC BY-SA 4.0</div></div>
+<div class="card pop" id="tc" data-anim="4"><div class="h1">海魚的肉裡本來就有</div><div class="big">氧化三甲胺</div><div class="en">TMAO</div></div></div></section>
+<section id="sc-convert" class="clip" data-start="10.12" data-duration="11.16" data-track-index="4"><div class="clip" id="in-convert">
+<div class="card pop" id="cv" data-anim="5">
+ <div class="mol" id="m1">氧化三甲胺<small>TMAO</small></div>
+ <div id="bug"><b>↓</b>魚死後，細菌把它轉換</div>
+ <div class="mol" id="m2">三甲胺<small>TMA</small></div>
+ <div class="wave" id="w1"></div><div class="wave" id="w2"></div><div class="wave" id="w3"></div>
+ <div id="ft">三甲胺＝典型的<i>魚腥味</i>來源</div>
+</div></div></section>
+<section id="sc-time" class="clip" data-start="21.28" data-duration="4.90" data-track-index="5"><div class="clip" id="in-time">
+<div class="card pop" id="tm" data-anim="6">
+ <div class="cap">放久了・<i>沒冰好</i></div>
+ <div id="meter"><div id="fill"></div></div>
+ <div id="ml">腥味</div>
+ <div id="mt">可能變得更重</div>
+</div></div></section>
+<section id="sc-fresh" class="clip" data-start="26.18" data-duration="6.42" data-track-index="6"><div class="clip" id="in-fresh">
+<div class="card pop fc" id="fs" data-anim="7"><div class="ph"><img src="assets/sardine.jpg" alt="" /></div><div class="nm">海魚</div><div class="cr">Photo: QueenCityCebu / CC BY-SA 4.0</div>
+ <div class="bw"><div class="bar" id="bs"></div></div><div class="bl">氧化三甲胺 <i>多</i></div></div>
+<div class="card pop fc" id="fw" data-anim="8"><div class="ph"><img src="assets/carp.jpg" alt="" /></div><div class="nm">淡水魚</div><div class="cr">Photo: USFWS Mountain Prairie / Public domain</div>
+ <div class="bw"><div class="bar" id="bw2"></div></div><div class="bl">通常<i>很少</i></div></div></div></section>
+<section id="sc-fda" class="clip" data-start="32.60" data-duration="8.02" data-track-index="7"><div class="clip" id="in-fda"><div class="polar pop" id="dp" data-anim="9"><img src="assets/counter.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: Martin Michlmayr / CC BY-SA 4.0</div></div>
+<div class="kraft pop" id="dk" data-anim="10">美國 FDA 挑魚建議・聞起來</div>
+<div class="chip pop" id="ok" data-anim="11"><div class="ck">✓</div>清淡、溫和</div>
+<div class="chip no pop" id="x1" data-anim="12"><div class="ck">✕</div>魚腥味</div>
+<div class="chip no pop" id="x2" data-anim="13"><div class="ck">✕</div>酸味</div>
+<div class="chip no pop" id="x3" data-anim="14"><div class="ck">✕</div>阿摩尼亞味</div></div></section>
+<section id="sc-end" class="clip" data-start="40.62" data-duration="8.43" data-track-index="8"><div class="clip" id="in-end"><div class="polar pop" id="ep" data-anim="15"><img src="assets/market.jpg" alt="" /><div class="note">示意照片</div><div class="pc">Photo: Dudva / CC BY-SA 4.0</div></div>
+<div class="card pop" id="ew" data-anim="16"><div class="a">很腥 → <i>不夠新鮮的警訊</i></div><div class="b pop" data-anim="17">不腥 ≠ 一定安全</div></div>
+<div class="abs" id="src">資料：FAO Fisheries Technical Paper 348・U.S. FDA・American Society for Nutrition<br>照片：Wikimedia Commons，非實際販售商品</div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="4.74" data-track-index="20"><span>你有沒有發現，很新鮮的海魚，其實聞起來沒什麼腥味？</span></div>
+<div class="sub clip" data-start="4.74" data-duration="5.38" data-track-index="20"><span>跟你講，海魚的肉裡，本來就有一種東西，叫做氧化三甲胺。</span></div>
+<div class="sub clip" data-start="10.12" data-duration="6.50" data-track-index="20"><span>魚死了以後，細菌會慢慢把它，變成另一種東西，叫做三甲胺。</span></div>
+<div class="sub clip" data-start="16.62" data-duration="4.66" data-track-index="20"><span>我們聞到那股魚腥味，三甲胺就是很典型的來源。</span></div>
+<div class="sub clip" data-start="21.28" data-duration="4.90" data-track-index="20"><span>所以魚放久了、沒冰好，腥味可能就會變得更重。</span></div>
+<div class="sub clip" data-start="26.18" data-duration="6.42" data-track-index="20"><span>淡水魚的肉裡，通常很少有氧化三甲胺，所以那股腥味往往比較淡。</span></div>
+<div class="sub clip" data-start="32.60" data-duration="8.02" data-track-index="20"><span>美國食品藥物管理局教大家挑魚：要聞起來清淡，不該有魚腥、酸味或阿摩尼亞味。</span></div>
+<div class="sub clip" data-start="40.62" data-duration="6.98" data-track-index="20"><span>所以很重的魚腥味，通常是不夠新鮮的警訊；但不腥，也不代表一定安全。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="4.24" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="4.89" data-duration="4.88" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="10.27" data-duration="6.00" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="16.77" data-duration="4.16" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="21.43" data-duration="4.40" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="26.33" data-duration="5.92" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="32.75" data-duration="7.52" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="40.77" data-duration="6.48" src="audio/c08.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to("#in-ask", {opacity:0, duration:0.25, ease:"power1.in"}, 4.49);
+tl.set("#in-ask", {opacity:0}, 4.74);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:4.74, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 4.74);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 5.74);
+tl.to("#in-tmao", {opacity:0, duration:0.25, ease:"power1.in"}, 9.87);
+tl.set("#in-tmao", {opacity:0}, 10.12);
+tl.fromTo("#in-tmao .polar img", {scale:1}, {scale:1.05, duration:5.38, ease:"none"}, 4.74);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 10.12);
+tl.to("#in-convert", {opacity:0, duration:0.25, ease:"power1.in"}, 21.03);
+tl.set("#in-convert", {opacity:0}, 21.28);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 21.28);
+tl.to("#in-time", {opacity:0, duration:0.25, ease:"power1.in"}, 25.93);
+tl.set("#in-time", {opacity:0}, 26.18);
+tl.fromTo("[data-anim=\"7\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 26.18);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 26.78);
+tl.to("#in-fresh", {opacity:0, duration:0.25, ease:"power1.in"}, 32.35);
+tl.set("#in-fresh", {opacity:0}, 32.60);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 32.60);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 32.60);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 34.80);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 36.20);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 37.00);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 37.80);
+tl.to("#in-fda", {opacity:0, duration:0.25, ease:"power1.in"}, 40.37);
+tl.set("#in-fda", {opacity:0}, 40.62);
+tl.fromTo("#in-fda .polar img", {scale:1}, {scale:1.05, duration:8.02, ease:"none"}, 32.60);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 40.62);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 41.02);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5, ease:"power2.out"}, 44.22);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:8.43, ease:"none"}, 40.62);
+tl.set("#m2, #ft, .wave", {autoAlpha:0}, 10.12);
+tl.fromTo("#bug", {autoAlpha:0, y:-20}, {autoAlpha:1, y:0, duration:0.5}, 10.12+1.6);
+tl.fromTo("#m2", {autoAlpha:0, scale:0.8}, {autoAlpha:1, scale:1, duration:0.5, ease:"back.out(2)"}, 10.12+3.6);
+tl.to("#m1", {opacity:0.45, duration:0.5}, 10.12+3.6);
+tl.fromTo(".wave", {autoAlpha:0, x:-20}, {autoAlpha:1, x:20, duration:0.8, stagger:0.2, repeat:3, yoyo:true}, 16.62+0.2);
+tl.fromTo("#ft", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5}, 16.62+1.4);
+tl.set("#mt", {autoAlpha:0}, 21.28);
+tl.fromTo("#fill", {scaleY:0.12}, {scaleY:0.85, duration:2.6, ease:"power1.in"}, 21.28+0.6);
+tl.fromTo("#mt", {autoAlpha:0, y:30}, {autoAlpha:1, y:0, duration:0.5}, 21.28+2.6);
+tl.fromTo("#bs, #bw2", {scaleY:0}, {scaleY:1, duration:0.9, ease:"power2.out"}, 26.18+2.4);
+window.__timelines["species06"] = tl;
+</script>
+</body>
+</html>

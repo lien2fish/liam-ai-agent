@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>鯖魚不新鮮為什麼像過敏</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root { --ink:#fff9ea; --muted:#bad1d4; --gold:#efca87; --ice:#80e3d5; --warn:#ff9278; --rule:#49727a; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body,#root { width:1080px; height:1920px; overflow:hidden; background:#04131d; }
+body { font:600 48px/1.3 "PingFang TC",sans-serif; color:var(--ink); }
+#root { position:relative; }
+.clip,.stage { position:absolute; inset:0; }
+#in-ask { clip-path:inset(0% 0% 0% 0%); }
+.stage>* ,#head,#foot,.vnote { position:absolute; }
+#bg { background:linear-gradient(153deg,#123941,#061d2a 46%,#04131d 78%); }
+.glow { position:absolute; inset:-160px; background:radial-gradient(ellipse 52% 35% at 30% 28%,#24707488,transparent),linear-gradient(117deg,transparent 26%,#89e3db0d 30%,transparent 32%,#89e3db0a 36%,transparent 43%); }
+.tides { position:absolute; top:810px; left:-200px; width:1500px; }
+#head,#foot,.sub,#src { text-align:center; }
+#head,#foot { width:100%; }
+#head { top:100px; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#head:before,#head:after { content:""; display:inline-block; width:112px; height:2px; background:#efca8780; vertical-align:middle; margin:0 36px; }
+#foot { top:1830px; font-size:40px; color:var(--muted); letter-spacing:.14em; }
+.sub { inset:1440px 50px auto; display:flex; justify-content:center; }
+.sub span { padding:16px 24px; font-size:46px; line-height:1.4; background:#04131d; border-top:2px solid var(--rule); }
+i { font-style:normal; color:var(--gold); }
+.polar { border-top:3px solid var(--gold); }
+.crop { overflow:hidden; }
+.stage, .vclip, .vnote, #hp, #cp { opacity:0; visibility:hidden; }
+#in-ask { opacity:1; visibility:visible; }
+.crop img { width:100%; height:100%; display:block; object-fit:cover; }
+.pc { text-align:center; font-size:26px; line-height:52px; font-weight:500; color:var(--muted); }
+.note,.vnote { position:absolute; inset:24px 24px auto auto; background:#04131dec; padding:8px 18px; font-size:28px; }
+#ap { top:209px; width:1080px; }
+#ap .crop { height:740px; border-radius:0 0 240px 0; }
+#qc { left:80px; top:1040px; font-size:64px; letter-spacing:.04em; }
+.q3 { font-size:146px; margin-top:32px; line-height:1.15; }
+#nx,#tx { width:100%; text-align:center; }
+#nx { top:923px; font-size:106px; color:var(--muted); }
+.strike { position:absolute; left:216px; right:216px; top:49%; height:10px; background:var(--warn); transform-origin:left; }
+#tx { top:1120px; font-size:148px; color:var(--warn); letter-spacing:.04em; }
+.lens { width:904px; height:904px; left:88px; top:254px; border:2px solid #efca8755; border-radius:50%; background:radial-gradient(circle,#051926 45%,transparent 72%); outline:2px dashed #80e3d533; outline-offset:30px; }
+#cv { inset:245px 68px auto; }
+.pt { font-size:54px; }
+#cv .slice { overflow:visible; display:block; width:944px; margin-top:114px; }
+.cvl { margin-top:16px; font-size:66px; text-align:center; }
+.cvl i,#e1 i { color:var(--warn); }
+.glab { position:absolute; right:0; top:98px; color:var(--muted); font-size:32px; border-bottom:2px solid var(--rule); }
+#h1 { top:208px; width:100%; text-align:center; }
+.a { font-size:100px; letter-spacing:.08em; }
+.b { color:var(--muted); font-size:46px; }
+#hp { left:84px; top:444px; width:912px; }
+#hp .crop { height:560px; }
+#v-hide { inset:447px auto auto 84px; width:912px; height:560px; }
+#vn-hide { top:468px; right:104px; }
+.vclip { object-fit:cover; }
+
+.icon { width:96px; height:96px; flex:none; color:var(--ice); }
+.senses { top:1088px; left:84px; width:912px; display:flex; gap:12px; }
+.test { width:219px; text-align:center; padding:24px 0; background:#102e38; border-top:3px solid var(--rule); font-size:41px; }
+.test .icon { display:block; margin:0 auto 8px; color:var(--gold); }
+.test small { display:block; font-size:36px; color:var(--muted); }
+#tm { top:244px; left:74px; color:var(--muted); }
+#tm b { display:block; font-size:87px; color:var(--gold); }
+.dial { top:222px; right:52px; width:252px; }
+#in-sym { background:radial-gradient(ellipse at 24% 41%,#9f4d363d,transparent 55%); }
+#in-cold { background:radial-gradient(ellipse at 32% 46%,#267bcc45,transparent 62%); }
+.figure { top:480px; left:60px; width:380px; }
+.sy { left:464px; font-size:64px; border-bottom:2px solid var(--rule); width:536px; padding-bottom:18px; }
+#y1 { top:522px; } #y2 { top:682px; } #y3 { top:842px; }
+#ys { left:84px; top:1010px; font-size:60px; color:var(--muted); }
+#yw { left:84px; top:1160px; width:912px; padding:36px 0; font-size:72px; text-align:center; background:#852f27; border-left:10px solid var(--warn); }
+#cp { top:228px; left:405px; width:615px; border-color:var(--ice); }
+#cp .crop { height:644px; }
+#v-cold { inset:231px auto auto 405px; width:615px; height:644px; border-radius:0 0 0 164px; }
+#vn-cold { top:252px; right:80px; }
+#k0 { left:64px; top:270px; font-size:40px; }
+#k0 i { display:block; width:300px; text-align:center; font-size:216px; line-height:1.12; }
+#k0 i,#e3 i { color:var(--ice); }
+
+.chip { left:84px; width:928px; display:flex; align-items:center; gap:36px; font-size:57px; height:140px; }
+.chip .icon { background:#0b2e3d; border:2px solid #508d91; border-radius:50%; padding:10px; }
+.chip:not(#k3):after { content:""; position:absolute; left:47px; top:118px; height:44px; border-left:2px solid var(--ice); }
+#k1 { top:938px; } #k2 { top:1078px; } #k3 { top:1218px; }
+.fish { left:76px; top:324px; width:928px; }
+.alarm .icon { width:100%; height:auto; color:var(--warn); }
+.alarm { top:668px; left:429px; width:222px; }
+.sample { position:absolute; left:200px; top:70px; width:272px; }
+.bubbles { position:absolute; inset:0; width:100%; }
+.chapters { position:absolute; top:1390px; left:336px; width:408px; display:flex; gap:12px; }
+.chapters span { height:5px; flex:1; background:#45636b; border-radius:4px; }
+.chapters:before,.chapters:after { content:""; position:absolute; top:-11px; width:226px; height:28px; opacity:.18; background:repeat-x center / 28px 28px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M16 0Q4 7 14 14T12 28' fill='none' stroke='%2380e3d5' stroke-width='4'/%3E%3C/svg%3E"); }
+.chapters:before { right:440px; }
+.chapters:after { left:440px; }
+.chapters span.done { background:var(--gold); }
+
+#ep { top:219px; width:900px; left:90px; border:0; }
+#ep .crop { height:556px; border-radius:450px 450px 0 0 / 260px 260px 0 0; border-bottom:3px solid var(--gold); }
+#ep .note { inset:auto 16px 70px auto; }
+.chip2 { left:90px; width:900px; font-size:68px; display:flex; align-items:center; gap:32px; border-bottom:2px solid var(--rule); padding-bottom:26px; }
+.chip2 i { margin-left:auto; }
+#e1 { top:889px; } #e2 { top:1032px; } #e3 { top:1211px; }
+#e3 i { margin:0 auto 0 0; }
+#src { left:24px; right:24px; top:1700px; font-size:25px; color:var(--muted); font-weight:500; line-height:1.55; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="home05" data-start="0" data-duration="63.31" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="63.31" data-track-index="0"><div class="glow"></div><svg class="tides" viewBox="0 0 1500 620" fill="none"><path d="M0 120 C500 620 940 -210 1500 210" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 140 C500 611 940 -196 1500 232" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 160 C500 602 940 -182 1500 254" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 180 C500 593 940 -168 1500 276" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 200 C500 584 940 -154 1500 298" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 220 C500 575 940 -140 1500 320" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 240 C500 566 940 -126 1500 342" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 260 C500 557 940 -112 1500 364" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 280 C500 548 940 -98 1500 386" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 300 C500 539 940 -84 1500 408" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 320 C500 530 940 -70 1500 430" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 340 C500 521 940 -56 1500 452" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><circle cx="0" cy="0" r="2" fill="#80e3d5" opacity=".23"/><circle cx="137" cy="91" r="3" fill="#80e3d5" opacity=".23"/><circle cx="274" cy="182" r="4" fill="#80e3d5" opacity=".23"/><circle cx="411" cy="273" r="2" fill="#80e3d5" opacity=".23"/><circle cx="548" cy="364" r="3" fill="#80e3d5" opacity=".23"/><circle cx="685" cy="455" r="4" fill="#80e3d5" opacity=".23"/><circle cx="822" cy="546" r="2" fill="#80e3d5" opacity=".23"/><circle cx="959" cy="27" r="3" fill="#80e3d5" opacity=".23"/><circle cx="1096" cy="118" r="4" fill="#80e3d5" opacity=".23"/><circle cx="1233" cy="209" r="2" fill="#80e3d5" opacity=".23"/><circle cx="1370" cy="300" r="3" fill="#80e3d5" opacity=".23"/><circle cx="7" cy="391" r="4" fill="#80e3d5" opacity=".23"/><circle cx="144" cy="482" r="2" fill="#80e3d5" opacity=".23"/><circle cx="281" cy="573" r="3" fill="#80e3d5" opacity=".23"/><circle cx="418" cy="54" r="4" fill="#80e3d5" opacity=".23"/><circle cx="555" cy="145" r="2" fill="#80e3d5" opacity=".23"/><circle cx="692" cy="236" r="3" fill="#80e3d5" opacity=".23"/><circle cx="829" cy="327" r="4" fill="#80e3d5" opacity=".23"/></svg><svg class="bubbles" viewBox="0 0 1080 1920" fill="none" stroke="#80e3d5" stroke-width="2" opacity=".22"><circle cx="47" cy="760" r="9"/><circle cx="63" cy="802" r="4"/><circle cx="1012" cy="524" r="7"/><circle cx="1030" cy="960" r="11"/><circle cx="995" cy="1010" r="4"/><circle cx="51" cy="1328" r="6"/><circle cx="760" cy="1210" r="5"/><circle cx="321" cy="688" r="6"/></svg></div>
+<div class="clip" data-start="0" data-duration="63.31" data-track-index="1"><div id="head">海鮮家庭日常知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="5.94" data-track-index="2"><div class="stage" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><div class="crop"><img src="assets/mack.jpg" alt="" /></div><div class="note">鯖魚</div><div class="pc">Photo: Brian Gratwicke / CC BY 2.0</div></div>
+<div class="card pop" id="qc" data-anim="2"><div class="q2">臉紅・皮膚癢・起疹子</div><div class="q3 pop" data-anim="3">對魚<i>過敏</i>？</div></div><div class="chapters"><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-tox" class="clip" data-start="5.94" data-duration="3.70" data-track-index="3"><div class="stage" id="in-tox">
+<div class="lens"></div>
+<svg class="fish" viewBox="0 0 944 400" fill="none" stroke="#efca87" stroke-width="4" stroke-linejoin="round">
+ <defs><clipPath id="back-fish"><path d="M25 210Q192 34 522 87Q655 109 774 177L919 98L858 206L919 312L774 230Q385 439 25 210Z"/></clipPath>
+ <linearGradient id="skin-fish" x2="0" y2="1"><stop stop-color="#408b8c"/><stop offset=".52" stop-color="#245767"/><stop offset="1" stop-color="#b1d6c8"/></linearGradient></defs>
+ <path d="M303 99L412 20L464 94M535 293L663 342L615 260" fill="#245767"/>
+ <path d="M25 210Q192 34 522 87Q655 109 774 177L919 98L858 206L919 312L774 230Q385 439 25 210Z" fill="url(#skin-fish)"/>
+ <g clip-path="url(#back-fish)" stroke="#04131d" stroke-width="14" opacity=".36"><path d="M187 62q-38 38 0 74t-7 72"/><path d="M225 62q-38 38 0 74t-7 72"/><path d="M263 62q-38 38 0 74t-7 72"/><path d="M301 62q-38 38 0 74t-7 72"/><path d="M339 62q-38 38 0 74t-7 72"/><path d="M377 62q-38 38 0 74t-7 72"/><path d="M415 62q-38 38 0 74t-7 72"/><path d="M453 62q-38 38 0 74t-7 72"/><path d="M491 62q-38 38 0 74t-7 72"/><path d="M529 62q-38 38 0 74t-7 72"/><path d="M567 62q-38 38 0 74t-7 72"/><path d="M605 62q-38 38 0 74t-7 72"/><path d="M643 62q-38 38 0 74t-7 72"/><path d="M681 62q-38 38 0 74t-7 72"/><path d="M719 62q-38 38 0 74t-7 72"/><path d="M757 62q-38 38 0 74t-7 72"/></g>
+ <path d="M25 210L95 222M180 127Q237 210 164 273M209 207Q441 165 781 204" stroke="#fff9ea" opacity=".7"/>
+ <path d="M211 212Q286 199 358 241Q277 245 211 212Z" fill="#154052"/>
+ <circle cx="120" cy="182" r="20" fill="#04131d"/><circle cx="114" cy="176" r="5" fill="#fff9ea"/>
+ 
+</svg><div class="alarm stamp" data-anim="4"><svg class="icon alert" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M42 14Q48 5 54 14L89 76Q93 84 82 84H14Q3 84 7 76Z" fill="#182932"/><path d="M48 34V56M48 69V70" stroke-width="7"/></svg></div>
+<div class="card pop" id="nx" data-anim="5">對魚過敏？<div class="strike"></div></div>
+<div class="seal stamp" id="tx" data-anim="6">組織胺中毒</div><div class="chapters"><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-conv" class="clip" data-start="9.64" data-duration="9.32" data-track-index="4"><div class="stage" id="in-conv">
+<div class="card pop" id="cv" data-anim="7">
+ <div class="pt">鯖魚的肉裡，本來就有很多組胺酸</div>
+<svg class="sample" viewBox="0 0 944 400" fill="none" stroke="#efca87" stroke-width="4" stroke-linejoin="round">
+ <defs><clipPath id="back-sample"><path d="M25 210Q192 34 522 87Q655 109 774 177L919 98L858 206L919 312L774 230Q385 439 25 210Z"/></clipPath>
+ <linearGradient id="skin-sample" x2="0" y2="1"><stop stop-color="#408b8c"/><stop offset=".52" stop-color="#245767"/><stop offset="1" stop-color="#b1d6c8"/></linearGradient></defs>
+ <path d="M303 99L412 20L464 94M535 293L663 342L615 260" fill="#245767"/>
+ <path d="M25 210Q192 34 522 87Q655 109 774 177L919 98L858 206L919 312L774 230Q385 439 25 210Z" fill="url(#skin-sample)"/>
+ <g clip-path="url(#back-sample)" stroke="#04131d" stroke-width="14" opacity=".36"><path d="M187 62q-38 38 0 74t-7 72"/><path d="M225 62q-38 38 0 74t-7 72"/><path d="M263 62q-38 38 0 74t-7 72"/><path d="M301 62q-38 38 0 74t-7 72"/><path d="M339 62q-38 38 0 74t-7 72"/><path d="M377 62q-38 38 0 74t-7 72"/><path d="M415 62q-38 38 0 74t-7 72"/><path d="M453 62q-38 38 0 74t-7 72"/><path d="M491 62q-38 38 0 74t-7 72"/><path d="M529 62q-38 38 0 74t-7 72"/><path d="M567 62q-38 38 0 74t-7 72"/><path d="M605 62q-38 38 0 74t-7 72"/><path d="M643 62q-38 38 0 74t-7 72"/><path d="M681 62q-38 38 0 74t-7 72"/><path d="M719 62q-38 38 0 74t-7 72"/><path d="M757 62q-38 38 0 74t-7 72"/></g>
+ <path d="M25 210L95 222M180 127Q237 210 164 273M209 207Q441 165 781 204" stroke="#fff9ea" opacity=".7"/>
+ <path d="M211 212Q286 199 358 241Q277 245 211 212Z" fill="#154052"/>
+ <circle cx="120" cy="182" r="20" fill="#04131d"/><circle cx="114" cy="176" r="5" fill="#fff9ea"/>
+ <ellipse cx="523" cy="202" rx="53" ry="106" stroke-width="10"/>
+</svg>
+<svg class="slice" viewBox="0 0 840 700">
+ <path d="M298 -29L359 129M326 -29L635 108" fill="none" stroke="#efca87" stroke-width="2" stroke-dasharray="6 7"/>
+ <defs>
+  <radialGradient id="tissue"><stop stop-color="#884c47"/><stop offset="1" stop-color="#422937"/></radialGradient>
+  <radialGradient id="acid" cx=".32" cy=".27" r=".78"><stop stop-color="#f7ffdf"/><stop offset=".45" stop-color="#80e3d5"/><stop offset="1" stop-color="#278d86"/></radialGradient>
+  <radialGradient id="amine" cx=".32" cy=".27" r=".78"><stop stop-color="#ffdfbf"/><stop offset=".45" stop-color="#ff9278"/><stop offset="1" stop-color="#d74138"/></radialGradient>
+  <clipPath id="slice"><ellipse cx="520" cy="338" rx="306" ry="247"/></clipPath>
+ </defs>
+ <ellipse cx="520" cy="338" rx="306" ry="247" fill="url(#tissue)" stroke="#e4ad90" stroke-width="4"/>
+ <g clip-path="url(#slice)" fill="none" stroke="#fac3a6" stroke-opacity=".19" stroke-width="9">
+<path d="M180 60 Q64 260 208 335 Q100 460 230 620"/><path d="M265 60 Q149 260 293 335 Q185 460 315 620"/><path d="M350 60 Q234 260 378 335 Q270 460 400 620"/><path d="M435 60 Q319 260 463 335 Q355 460 485 620"/><path d="M520 60 Q404 260 548 335 Q440 460 570 620"/><path d="M605 60 Q489 260 633 335 Q525 460 655 620"/><path d="M690 60 Q574 260 718 335 Q610 460 740 620"/><path d="M775 60 Q659 260 803 335 Q695 460 825 620"/><path d="M860 60 Q744 260 888 335 Q780 460 910 620"/>
+ </g>
+ <rect x="72" y="84" width="56" height="446" rx="28" fill="#102330" stroke="#bad1d4" stroke-width="4"/>
+ <circle cx="100" cy="525" r="46" fill="#ff9278" stroke="#fff9ea" stroke-width="4"/>
+ <rect class="hg" x="89" y="400" width="22" height="110" rx="11" fill="#ff9278"/>
+<path d="M140 120h16" stroke="#bad1d4" stroke-width="3"/><path d="M140 160h30" stroke="#bad1d4" stroke-width="3"/><path d="M140 200h16" stroke="#bad1d4" stroke-width="3"/><path d="M140 240h30" stroke="#bad1d4" stroke-width="3"/><path d="M140 280h16" stroke="#bad1d4" stroke-width="3"/><path d="M140 320h30" stroke="#bad1d4" stroke-width="3"/><path d="M140 360h16" stroke="#bad1d4" stroke-width="3"/><path d="M140 400h30" stroke="#bad1d4" stroke-width="3"/><path d="M140 440h16" stroke="#bad1d4" stroke-width="3"/><path d="M140 480h30" stroke="#bad1d4" stroke-width="3"/>
+ <text class="room" opacity="0" x="100" y="58" text-anchor="middle" fill="#efca87" font-size="36">常溫</text><text x="100" y="652" fill="#fff9ea" font-size="34" text-anchor="middle">溫度</text>
+<circle cx="336" cy="183" r="19" fill="url(#acid)"/><circle class="r" cx="336" cy="183" r="20" fill="url(#amine)" opacity="0"/><circle cx="420" cy="182" r="19" fill="url(#acid)"/><circle class="r" cx="420" cy="182" r="20" fill="url(#amine)" opacity="0"/><circle cx="504" cy="181" r="19" fill="url(#acid)"/><circle class="r" cx="504" cy="181" r="20" fill="url(#amine)" opacity="0"/><circle cx="588" cy="180" r="19" fill="url(#acid)"/><circle class="r" cx="588" cy="180" r="20" fill="url(#amine)" opacity="0"/><circle cx="672" cy="179" r="19" fill="url(#acid)"/><circle class="r" cx="672" cy="179" r="20" fill="url(#amine)" opacity="0"/><circle cx="276" cy="266" r="19" fill="url(#acid)"/><circle class="r" cx="276" cy="266" r="20" fill="url(#amine)" opacity="0"/><circle cx="360" cy="265" r="19" fill="url(#acid)"/><circle class="r" cx="360" cy="265" r="20" fill="url(#amine)" opacity="0"/><circle cx="444" cy="264" r="19" fill="url(#acid)"/><circle class="r" cx="444" cy="264" r="20" fill="url(#amine)" opacity="0"/><circle cx="528" cy="263" r="19" fill="url(#acid)"/><circle class="r" cx="528" cy="263" r="20" fill="url(#amine)" opacity="0"/><circle cx="612" cy="262" r="19" fill="url(#acid)"/><circle class="r" cx="612" cy="262" r="20" fill="url(#amine)" opacity="0"/><circle cx="696" cy="261" r="19" fill="url(#acid)"/><circle class="r" cx="696" cy="261" r="20" fill="url(#amine)" opacity="0"/><circle cx="780" cy="260" r="19" fill="url(#acid)"/><circle class="r" cx="780" cy="260" r="20" fill="url(#amine)" opacity="0"/><circle cx="252" cy="348" r="19" fill="url(#acid)"/><circle class="r" cx="252" cy="348" r="20" fill="url(#amine)" opacity="0"/><circle cx="336" cy="347" r="19" fill="url(#acid)"/><circle class="r" cx="336" cy="347" r="20" fill="url(#amine)" opacity="0"/><circle cx="420" cy="346" r="19" fill="url(#acid)"/><circle class="r" cx="420" cy="346" r="20" fill="url(#amine)" opacity="0"/><circle cx="504" cy="345" r="19" fill="url(#acid)"/><circle class="r" cx="504" cy="345" r="20" fill="url(#amine)" opacity="0"/><circle cx="588" cy="344" r="19" fill="url(#acid)"/><circle class="r" cx="588" cy="344" r="20" fill="url(#amine)" opacity="0"/><circle cx="672" cy="343" r="19" fill="url(#acid)"/><circle class="r" cx="672" cy="343" r="20" fill="url(#amine)" opacity="0"/><circle cx="756" cy="342" r="19" fill="url(#acid)"/><circle class="r" cx="756" cy="342" r="20" fill="url(#amine)" opacity="0"/><circle cx="276" cy="430" r="19" fill="url(#acid)"/><circle class="r" cx="276" cy="430" r="20" fill="url(#amine)" opacity="0"/><circle cx="360" cy="429" r="19" fill="url(#acid)"/><circle class="r" cx="360" cy="429" r="20" fill="url(#amine)" opacity="0"/><circle cx="444" cy="428" r="19" fill="url(#acid)"/><circle class="r" cx="444" cy="428" r="20" fill="url(#amine)" opacity="0"/><circle cx="528" cy="427" r="19" fill="url(#acid)"/><circle class="r" cx="528" cy="427" r="20" fill="url(#amine)" opacity="0"/><circle cx="612" cy="426" r="19" fill="url(#acid)"/><circle class="r" cx="612" cy="426" r="20" fill="url(#amine)" opacity="0"/><circle cx="696" cy="425" r="19" fill="url(#acid)"/><circle class="r" cx="696" cy="425" r="20" fill="url(#amine)" opacity="0"/><circle cx="780" cy="424" r="19" fill="url(#acid)"/><circle class="r" cx="780" cy="424" r="20" fill="url(#amine)" opacity="0"/><circle cx="336" cy="511" r="19" fill="url(#acid)"/><circle class="r" cx="336" cy="511" r="20" fill="url(#amine)" opacity="0"/><circle cx="420" cy="510" r="19" fill="url(#acid)"/><circle class="r" cx="420" cy="510" r="20" fill="url(#amine)" opacity="0"/><circle cx="504" cy="509" r="19" fill="url(#acid)"/><circle class="r" cx="504" cy="509" r="20" fill="url(#amine)" opacity="0"/><circle cx="588" cy="508" r="19" fill="url(#acid)"/><circle class="r" cx="588" cy="508" r="20" fill="url(#amine)" opacity="0"/><circle cx="672" cy="507" r="19" fill="url(#acid)"/><circle class="r" cx="672" cy="507" r="20" fill="url(#amine)" opacity="0"/><g transform="translate(355 217) rotate(15)"><g class="micro" opacity="0"><rect x="-25" y="-12" width="50" height="24" rx="12" fill="#d4baff" stroke="#fff" stroke-width="2"/><path d="M-12 0h16 M25 0q8 -12 16 0t16 0" stroke="#9571c6" stroke-width="4" fill="none"/></g></g><g transform="translate(555 298) rotate(-25)"><g class="micro" opacity="0"><rect x="-25" y="-12" width="50" height="24" rx="12" fill="#d4baff" stroke="#fff" stroke-width="2"/><path d="M-12 0h16 M25 0q8 -12 16 0t16 0" stroke="#9571c6" stroke-width="4" fill="none"/></g></g><g transform="translate(465 380) rotate(15)"><g class="micro" opacity="0"><rect x="-25" y="-12" width="50" height="24" rx="12" fill="#d4baff" stroke="#fff" stroke-width="2"/><path d="M-12 0h16 M25 0q8 -12 16 0t16 0" stroke="#9571c6" stroke-width="4" fill="none"/></g></g><g transform="translate(674 218) rotate(-12)"><g class="micro" opacity="0"><rect x="-25" y="-12" width="50" height="24" rx="12" fill="#d4baff" stroke="#fff" stroke-width="2"/><path d="M-12 0h16 M25 0q8 -12 16 0t16 0" stroke="#9571c6" stroke-width="4" fill="none"/></g></g><g transform="translate(370 462) rotate(-20)"><g class="micro" opacity="0"><rect x="-25" y="-12" width="50" height="24" rx="12" fill="#d4baff" stroke="#fff" stroke-width="2"/><path d="M-12 0h16 M25 0q8 -12 16 0t16 0" stroke="#9571c6" stroke-width="4" fill="none"/></g></g><g transform="translate(620 462) rotate(20)"><g class="micro" opacity="0"><rect x="-25" y="-12" width="50" height="24" rx="12" fill="#d4baff" stroke="#fff" stroke-width="2"/><path d="M-12 0h16 M25 0q8 -12 16 0t16 0" stroke="#9571c6" stroke-width="4" fill="none"/></g></g>
+ <g fill="#fff9ea" font-size="34">
+ <circle cx="258" cy="640" r="18" fill="url(#acid)"/><text x="290" y="652">組胺酸</text>
+ <circle cx="474" cy="640" r="18" fill="url(#amine)"/><text x="506" y="652">組織胺</text>
+ <ellipse cx="690" cy="640" rx="23" ry="12" fill="#d4baff"/><text x="726" y="652">細菌</text>
+ </g>
+</svg>
+ <div class="cvl pop" data-anim="8">常溫放太久 → <i>組織胺</i>變多</div>
+ <div class="glab">示意圖</div>
+</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-hide" class="clip" data-start="18.96" data-duration="11.16" data-track-index="5"><div class="stage" id="in-hide"><div class="polar pop" id="hp" data-anim="9"><div class="crop"></div><div class="pc">Video: U.S. Navy / Grant Gorzocoski / Public domain</div></div>
+<div class="card pop" id="h1" data-anim="10"><div class="a"><i>無色・無味</i></div><div class="b">看起來、聞起來都可能很正常</div></div>
+<div class="senses"><div class="test pop" data-anim="11"><svg class="icon eye" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M9 48Q48 -4 87 48Q48 100 9 48Z"/><circle cx="48" cy="48" r="14"/><circle cx="79" cy="77" r="16" fill="#10232d" stroke="#ff9278"/><path d="M73 71L85 83M85 71L73 83" stroke="#ff9278"/></svg>看<small>分不出</small></div><div class="test pop" data-anim="12"><svg class="icon nose" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M49 10Q47 34 30 52Q18 68 42 69Q51 80 61 66Q78 65 69 49M43 64Q49 60 54 65M10 35Q19 30 26 37M9 49H19"/><circle cx="79" cy="77" r="16" fill="#10232d" stroke="#ff9278"/><path d="M73 71L85 83M85 71L73 83" stroke="#ff9278"/></svg>聞<small>分不出</small></div><div class="test pop" data-anim="13"><svg class="icon pot" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M17 32H79V49Q79 59 69 59H27Q17 59 17 49ZM8 38H17M79 38H88M13 23H83M38 23V14H58V23M48 65Q65 81 50 88Q30 89 39 71L44 77Z"/><circle cx="79" cy="77" r="16" fill="#10232d" stroke="#ff9278"/><path d="M73 71L85 83M85 71L73 83" stroke="#ff9278"/></svg>煮熟<small>去不掉</small></div><div class="test pop" data-anim="14"><svg class="icon ice" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M48 8V88M36 16L48 27L60 16M36 80L48 69L60 80M13 28L83 68M14 42L30 38L26 22M70 74L66 58L82 54M13 68L83 28M14 54L30 58L26 74M70 22L66 38L82 42"/><circle cx="79" cy="77" r="16" fill="#10232d" stroke="#ff9278"/><path d="M73 71L85 83M85 71L73 83" stroke="#ff9278"/></svg>冷凍<small>也去不掉</small></div></div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span></div></div></section>
+<video class="clip vclip" src="assets/vbox.mp4" muted data-volume="0" id="v-hide" data-start="21.26" data-duration="8.86" data-track-index="15"></video>
+<div class="clip vnote" id="vn-hide" data-start="21.26" data-duration="8.86" data-track-index="33">日本佐世保魚市・實拍（放慢）</div>
+<section id="sc-sym" class="clip" data-start="30.12" data-duration="14.04" data-track-index="6"><div class="stage" id="in-sym">
+<svg class="figure" viewBox="0 0 380 500" fill="none" stroke="#efca87" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M26 480L34 321Q34 276 87 259L145 239V198H235V239L293 259Q346 276 346 321L354 480M94 480V340M286 480V340" fill="#19353e"/>
+ <path d="M106 105Q98 17 190 17Q282 17 274 105L266 158Q248 220 190 224Q132 220 114 158Z" fill="#25424a"/>
+ <path d="M107 101Q152 100 180 57Q209 88 274 96M143 122H160M220 122H237M190 127L182 149H193M170 182Q190 169 210 182M145 239Q190 284 235 239"/>
+ <g id="flush" fill="#ff9278" stroke="none"><ellipse cx="145" cy="151" rx="21" ry="13"/><ellipse cx="235" cy="151" rx="21" ry="13"/></g>
+ <g id="rash" fill="#ff9278" stroke="none"><circle cx="84" cy="293" r="8"/><circle cx="107" cy="310" r="6"/><circle cx="69" cy="318" r="6"/><circle cx="115" cy="282" r="5"/><circle cx="81" cy="341" r="8"/></g>
+ <g id="gut" stroke="#ff9278"><path fill="#813e36" d="M178 318V349Q178 372 203 351C263 302 284 418 209 425Q165 411 154 450H132Q133 400 168 392Q152 369 157 318Z"/><path d="M116 360L102 378L120 381L107 401M272 349L286 363L274 371L289 383"/></g>
+</svg>
+<svg class="dial" viewBox="0 0 340 340" fill="none" stroke="#efca87"><circle cx="170" cy="170" r="150" stroke-width="20" stroke-dasharray="3 12.708"/><path id="minute" d="M170 170V55" stroke-width="7"/><path id="hour" d="M170 170L239 206" stroke-width="10"/><circle cx="170" cy="170" r="10" fill="#efca87"/></svg>
+<div class="card pop" id="tm" data-anim="15">吃下去<b>幾分鐘～幾小時</b></div>
+<div class="card sy pop" id="y1" data-anim="16">臉紅・皮膚癢</div>
+<div class="card sy pop" id="y2" data-anim="17">起蕁麻疹</div>
+<div class="card sy pop" id="y3" data-anim="18">想吐・拉肚子</div>
+<div class="seal stamp" id="ys" data-anim="19">跟過敏體質無關</div>
+<div class="card pop" id="yw" data-anim="20">呼吸困難 → 馬上就醫</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span></div></div></section>
+<section id="sc-cold" class="clip" data-start="44.16" data-duration="12.80" data-track-index="7"><div class="stage" id="in-cold"><div class="polar pop" id="cp" data-anim="21"><div class="crop"></div><div class="pc">Video: Anna Frodesiak / CC0</div></div>
+<div class="card pop" id="k0" data-anim="22">關鍵只有一個：<i>低溫</i></div>
+<div class="chip sm pop" id="k1" data-anim="23"><svg class="icon bag" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M19 30H77L84 83H12ZM34 40V24A14 14 0 0 1 62 24V40M35 59L45 69L63 50"/></svg>買回家 → 盡快煮</div>
+<div class="chip sm pop" id="k2" data-anim="24"><svg class="icon ice" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M48 8V88M36 16L48 27L60 16M36 80L48 69L60 80M13 28L83 68M14 42L30 38L26 22M70 74L66 58L82 54M13 68L83 28M14 54L30 58L26 74M70 22L66 38L82 42"/></svg>來不及 → 冷藏或冷凍</div>
+<div class="chip sm pop" id="k3" data-anim="25"><svg class="icon fridge" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="20" y="8" width="56" height="78" rx="7"/><path d="M20 39H76M32 21V29M32 50V64M29 86V90M67 86V90"/></svg>解凍放冷藏室・不反覆退冰</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span></div></div></section>
+<video class="clip vclip" src="assets/vice.mp4" muted data-volume="0" id="v-cold" data-start="45.06" data-duration="11.90" data-track-index="17"></video>
+<div class="clip vnote" id="vn-cold" data-start="45.06" data-duration="11.90" data-track-index="35">漁市碎冰機・實拍</div>
+<section id="sc-end" class="clip" data-start="56.96" data-duration="6.35" data-track-index="8"><div class="stage" id="in-end"><div class="polar pop" id="ep" data-anim="26"><div class="crop"><img src="assets/onice.jpg" alt="" /></div><div class="note">鯖魚鋪冰</div><div class="pc">Photo: Sungmin Yun / CC BY-SA 2.0</div></div>
+<div class="chip2 pop" id="e1" data-anim="27"><svg class="icon pot" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M17 32H79V49Q79 59 69 59H27Q17 59 17 49ZM8 38H17M79 38H88M13 23H83M38 23V14H58V23M48 65Q65 81 50 88Q30 89 39 71L44 77Z"/></svg>組織胺<i>煮不掉</i></div>
+<div class="chip2 pop" id="e2" data-anim="28"><svg class="icon eye" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M9 48Q48 -4 87 48Q48 100 9 48Z"/><circle cx="48" cy="48" r="14"/></svg>看、聞<i>都分不出</i></div>
+<div class="chip2 pop" id="e3" data-anim="29"><svg class="icon ice" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M48 8V88M36 16L48 27L60 16M36 80L48 69L60 80M13 28L83 68M14 42L30 38L26 22M70 74L66 58L82 54M13 68L83 28M14 54L30 58L26 74M70 22L66 38L82 42"/></svg><i>一直冰著</i>最重要</div>
+<div class="abs" id="src">資料：衛福部食藥署・農業部・U.S. FDA・Queensland Health｜組胺酸轉換過程為示意圖<br>照片與影片：Wikimedia Commons，非實際販售商品</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span></div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="5.94" data-track-index="20"><span>吃完鯖魚，臉紅、皮膚癢、起疹子，<br>你是不是以為自己對魚過敏？</span></div>
+<div class="sub clip" data-start="5.94" data-duration="3.70" data-track-index="20"><span>其實很可能不是過敏，<br>是「組織胺中毒」。</span></div>
+<div class="sub clip" data-start="9.64" data-duration="3.46" data-track-index="20"><span>鯖魚的肉裡，本來就有很多「組胺酸」。</span></div>
+<div class="sub clip" data-start="13.10" data-duration="5.86" data-track-index="20"><span>魚在常溫下放太久，細菌就會<br>把組胺酸，變成大量的組織胺。</span></div>
+<div class="sub clip" data-start="18.96" data-duration="7.22" data-track-index="20"><span>麻煩的是，組織胺沒有顏色、也沒有味道，<br>魚看起來、聞起來都可能很正常。</span></div>
+<div class="sub clip" data-start="26.18" data-duration="3.94" data-track-index="20"><span>而且一旦產生，<br>煮熟、冷凍都去不掉。</span></div>
+<div class="sub clip" data-start="30.12" data-duration="7.78" data-track-index="20"><span>吃下去幾分鐘到幾個小時，<br>就可能臉紅、皮膚癢、起蕁麻疹，<br>甚至想吐、拉肚子。</span></div>
+<div class="sub clip" data-start="37.90" data-duration="6.26" data-track-index="20"><span>這跟你是不是過敏體質無關。<br>如果呼吸困難，要馬上就醫。</span></div>
+<div class="sub clip" data-start="44.16" data-duration="6.38" data-track-index="20"><span>所以關鍵只有一個：低溫。<br>買回家盡快煮，來不及煮就冷藏或冷凍。</span></div>
+<div class="sub clip" data-start="50.54" data-duration="6.42" data-track-index="20"><span>解凍放冷藏室慢慢退冰，<br>不要退了冰又冰回去。</span></div>
+<div class="sub clip" data-start="56.96" data-duration="4.90" data-track-index="20"><span>下次吃鯖魚記得，重點不是煮多熟，<br>是有沒有一直冰著。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="5.44" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="6.09" data-duration="3.20" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="9.79" data-duration="2.96" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="13.25" data-duration="5.36" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="19.11" data-duration="6.72" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="26.33" data-duration="3.44" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="30.27" data-duration="7.28" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="38.05" data-duration="5.76" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="44.31" data-duration="5.88" src="audio/c09.wav"></audio>
+<audio id="a-c10" data-start="50.69" data-duration="5.92" src="audio/c10.wav"></audio>
+<audio id="a-c11" data-start="57.11" data-duration="4.40" src="audio/c11.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to(".bubbles circle", {y:-370, x:16, duration:18, stagger:1.4, repeat:1, yoyo:true, ease:"sine.inOut"}, 0);
+tl.to(".glow", {x:145, y:-90, duration:63.31, ease:"none"}, 0);
+tl.to(".tides", {x:160, y:-100, duration:63.31, ease:"none"}, 0);
+tl.fromTo(".lens", {scale:.76}, {scale:1, duration:1.1, ease:"power2.out"}, 5.94);
+tl.fromTo("[data-anim=\"2\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 0.40);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 2.60);
+tl.set("#in-ask", {autoAlpha:1}, 0.00);
+tl.to("#in-ask", {clipPath:"inset(0% 0% 100% 0%)", duration:0.28, ease:"power2.in"}, 5.66);
+tl.set("#in-ask", {opacity:0}, 5.94);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:5.94, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 7.24);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 7.54);
+tl.set("#in-tox", {autoAlpha:1}, 5.94);
+tl.fromTo("#in-tox", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 5.94);
+tl.to("#in-tox", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 9.36);
+tl.set("#in-tox", {opacity:0}, 9.64);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 14.50);
+tl.set("#in-conv", {autoAlpha:1}, 9.64);
+tl.fromTo("#in-conv", {clipPath:"circle(0% at 50% 44%)"}, {clipPath:"circle(80% at 50% 44%)", duration:0.52, ease:"power2.out"}, 9.64);
+tl.to("#in-conv", {clipPath:"circle(0% at 50% 44%)", duration:0.28, ease:"power2.in"}, 18.68);
+tl.set("#in-conv", {opacity:0}, 18.96);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 19.56);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 20.06);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 27.38);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 28.18);
+tl.set("#in-hide", {autoAlpha:1}, 18.96);
+tl.fromTo("#in-hide", {clipPath:"inset(0% 100% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 18.96);
+tl.fromTo("#v-hide, #vn-hide, #hp", {autoAlpha:1, clipPath:"inset(0% 100% 0% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.55, immediateRender:false, ease:"power2.out"}, 21.26);
+tl.to("#in-hide, #v-hide, #vn-hide", {clipPath:"inset(0% 100% 0% 0%)", duration:0.28, ease:"power2.in"}, 29.84);
+tl.set("#in-hide, #v-hide, #vn-hide", {opacity:0}, 30.12);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, clipPath:"inset(0% 100% 0% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.46, ease:"power3.out"}, 32.12);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, clipPath:"inset(0% 100% 0% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.46, ease:"power3.out"}, 33.12);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, clipPath:"inset(0% 100% 0% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.46, ease:"power3.out"}, 34.32);
+tl.fromTo("[data-anim=\"19\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 38.30);
+tl.fromTo("[data-anim=\"20\"]", {autoAlpha:0, clipPath:"inset(0% 100% 0% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.46, ease:"power3.out"}, 40.30);
+tl.set("#in-sym", {autoAlpha:1}, 30.12);
+tl.fromTo("#in-sym", {clipPath:"inset(50% 0% 50% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 30.12);
+tl.to("#in-sym", {clipPath:"inset(50% 0% 50% 0%)", duration:0.28, ease:"power2.in"}, 43.88);
+tl.set("#in-sym", {opacity:0}, 44.16);
+tl.fromTo("[data-anim=\"23\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 46.56);
+tl.fromTo("[data-anim=\"24\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 48.16);
+tl.fromTo("[data-anim=\"25\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 50.84);
+tl.set("#in-cold", {autoAlpha:1}, 44.16);
+tl.fromTo("#in-cold", {clipPath:"inset(100% 0% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 44.16);
+tl.fromTo("#v-cold, #vn-cold, #cp", {autoAlpha:1, clipPath:"inset(100% 0% 0% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.55, immediateRender:false, ease:"power2.out"}, 45.06);
+tl.to("#in-cold, #v-cold, #vn-cold", {clipPath:"inset(100% 0% 0% 0%)", duration:0.28, ease:"power2.in"}, 56.68);
+tl.set("#in-cold, #v-cold, #vn-cold", {opacity:0}, 56.96);
+tl.fromTo("[data-anim=\"27\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 57.96);
+tl.fromTo("[data-anim=\"28\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 58.76);
+tl.fromTo("[data-anim=\"29\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 59.76);
+tl.set("#in-end", {autoAlpha:1}, 56.96);
+tl.fromTo("#in-end", {clipPath:"inset(0% 0% 0% 100%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 56.96);
+tl.set("#in-end", {opacity:0}, 63.31);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:6.35, ease:"none"}, 56.96);
+tl.to("#minute", {svgOrigin:"170 170", rotation:720, duration:13, ease:"none"}, 30.12);
+tl.to("#hour", {svgOrigin:"170 170", rotation:60, duration:13, ease:"none"}, 30.12);
+tl.from("#flush", {opacity:0, duration:.45}, 30.12+2);
+tl.from("#rash circle", {opacity:0, duration:.25, stagger:.07}, 30.12+3);
+tl.from("#gut", {opacity:0, duration:.45}, 30.12+4.2);
+tl.to(".room", {opacity:1, duration:.35}, 13.10+.5);
+tl.to(".micro", {x:6, y:-5, duration:.7, stagger:.08, repeat:4, yoyo:true, ease:"sine.inOut"}, 13.10+.8);
+tl.set("#nx .strike", {scaleX:0}, 0);
+tl.to("#nx .strike", {scaleX:1, duration:0.4, ease:"power2.out"}, 5.94+0.6);
+tl.to("#nx", {opacity:.8, duration:0.3}, 5.94+1.2);
+tl.to("#cv .hg", {attr:{y:110, height:400}, duration:1.4, ease:"power1.inOut"}, 13.10+0.1);
+tl.to("#cv .micro", {opacity:1, duration:0.3, stagger:0.1}, 13.10+0.8);
+tl.to("#cv .r", {opacity:1, duration:0.25, stagger:0.06}, 13.10+1.5);
+window.__timelines["home05"] = tl;
+</script>
+</body>
+</html>

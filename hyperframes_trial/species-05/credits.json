@@ -1,0 +1,20 @@
+{
+ "live": {
+  "file": "Colours of European common squid.ogv",
+  "artist": "Randel Kreitsberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colours_of_European_common_squid.ogv"
+ },
+ "spots": {
+  "file": "Chromatophores.jpg",
+  "artist": "Minette",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chromatophores.jpg"
+ },
+ "bigfin": {
+  "file": "Bigfin reef squid (11760).jpg",
+  "artist": "Rhododendrites",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(11760).jpg"
+ }
+}
