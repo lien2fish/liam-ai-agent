@@ -25,6 +25,7 @@ SLOTS = [(1, 0, 50), (5, 0, 50)]  # 週一、週五；金錢怪物是週日／�
 TRIAL_LIMIT = 6  # 試跑支數，做滿就停下來等 Lien 看成果
 TIMEOUT = 3 * 3600
 MONEY_LOCK = Path.home() / "Library/Logs/moneymonster/lock"
+MONEY_WAIT = 5 * 3600
 
 PROMPT = (
     "你現在是本機排程啟動的無人值守工作，沒有人在電腦前，不要提問。"
@@ -141,8 +142,14 @@ def run():
     if alive(lock):
         log("上一輪還在跑，這輪跳過")
         return
+    waited = 0
+    while alive(MONEY_LOCK) and waited < MONEY_WAIT:  # 12-21 撞期被跳過：改成等金錢怪物做完再開工
+        if waited == 0:
+            log(f"金錢怪物 Short 正在做，最多等 {MONEY_WAIT // 3600} 小時")
+        subprocess.run(["caffeinate", "-i", "sleep", "300"])
+        waited += 300
     for why, busy in [
-        ("金錢怪物 Short 正在做", alive(MONEY_LOCK)),
+        (f"金錢怪物 Short 等了 {MONEY_WAIT // 3600} 小時還沒做完", alive(MONEY_LOCK)),
         (
             "電腦正在渲染別的影片",
             bool(
