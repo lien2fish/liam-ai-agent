@@ -20,11 +20,11 @@ from config import DB, BRAND_PREFIXES, CUSTOMER_DB, CUSTOMER_NAME_FIELD
 # 本機 Numbers 檔路徑
 NUMBERS_FILES = {
     "seafood": Path(
-        "/Users/lien/Desktop/鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.numbers"
+        "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.numbers"
     ),
-    "wine": Path("/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers"),
+    "wine": Path("/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers"),
     "tea": Path(
-        "/Users/lien/Desktop/鉅鑫管理顧問/鑫茶坊/鑫茶坊品項＆客戶紀錄單.numbers"
+        "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫茶坊/鑫茶坊品項＆客戶紀錄單.numbers"
     ),
 }
 SALES_SHEET = {

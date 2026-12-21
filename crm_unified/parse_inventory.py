@@ -12,12 +12,12 @@ import sys
 import openpyxl
 
 SRC = (
-    "/Users/lien/Desktop/鉅鑫管理顧問/20260728流動資產管理─鑫酒藏、鑫海產、鑫茶坊.xlsx"
+    "/Users/lien/Desktop/02_鉅鑫管理顧問/20260728流動資產管理─鑫酒藏、鑫海產、鑫茶坊.xlsx"
 )
 
 TAEL_TO_CATTY = {"1斤": 1.0, "4兩": 0.25, "2兩": 0.125}
 
-WINE_SRC = "/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏庫存 2026.07.02.xlsx"
+WINE_SRC = "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏庫存 2026.07.02.xlsx"
 
 WINE_HEADERS = [
     "分類",

@@ -2,7 +2,7 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 Image.MAX_IMAGE_PIXELS=None
-DIR="/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
+DIR="/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
 ZHF="/System/Library/Fonts/STHeiti Medium.ttc"
 WHITE=(255,255,255); DK=(26,40,30); DGREEN=(6,104,44)
 boxfont=ImageFont.truetype(ZHF,72,index=0)

@@ -142,7 +142,7 @@ SEAFOOD_UNITS = {
 }
 
 # 含進價，放本機不進公開 repo
-BUNDLES_SRC = "/Users/lien/Desktop/鉅鑫管理顧問/鑫海產組合商品.json"
+BUNDLES_SRC = "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫海產組合商品.json"
 SEAFOOD_BUNDLES = json.load(open(BUNDLES_SRC))["items"]
 
 

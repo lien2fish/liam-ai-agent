@@ -540,7 +540,7 @@ ws_ship.sheet_properties.tabColor = "1A6B3A"
 ws_dash.sheet_properties.tabColor = "0A2342"
 
 # ── 儲存 ────────────────────────────────────────────────────────────────────
-output_path = "/Users/lien/Desktop/鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.xlsx"
+output_path = "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.xlsx"
 wb.save(output_path)
 print(f"✅ 已儲存：{output_path}")
 print(f"   客戶名單：{len(CUSTOMERS)} 筆預填")

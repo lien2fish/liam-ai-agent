@@ -9,8 +9,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from notion_api import post
 from config import DB
 
-WINE_FILE = "/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers"
-SEAFOOD_FILE = "/Users/lien/Desktop/鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.numbers"
+WINE_FILE = "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers"
+SEAFOOD_FILE = "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.numbers"
 
 
 def run_applescript_file(script):

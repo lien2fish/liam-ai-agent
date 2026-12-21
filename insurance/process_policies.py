@@ -12,7 +12,7 @@ from policy_data import RAW_ROWS, COLUMNS
 
 WORKSPACE = Path(__file__).resolve().parent.parent
 OUT_JSON = WORKSPACE / "insurance" / "active_policies.json"
-NUMBERS_DIR = Path("/Users/lien/Desktop/鉅鑫管理顧問/磊山保經/產險資料")
+NUMBERS_DIR = Path("/Users/lien/Desktop/02_鉅鑫管理顧問/磊山保經/產險資料")
 NUMBERS_PATH = NUMBERS_DIR / "有效產險清單_整理版.numbers"
 
 MASKED_PREFIX = "XX"

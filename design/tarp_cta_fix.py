@@ -2,7 +2,7 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 Image.MAX_IMAGE_PIXELS=None
-DIR="/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
+DIR="/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
 F=f"{DIR}/外牆防水布_主牆25m5_扶輪捐贈版.png"
 ZHF="/System/Library/Fonts/STHeiti Medium.ttc"
 WHITE=(255,255,255)

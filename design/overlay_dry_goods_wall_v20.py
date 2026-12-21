@@ -17,8 +17,8 @@ from cellphoto import cell_photo, contain_photo
 
 BASE_W = 3148  # 母檔寬度，S 由此回推
 OUT_W = int(os.environ.get("WALL_W", BASE_W))
-DESK = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
-PHOTOS = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/志工照片"
+DESK = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
+PHOTOS = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/志工照片"
 SRC = DESK + "/dry_goods_wall_v9_clean_base.png"
 OUT = DESK + "/dry_goods_wall_v20_志工照片版" + (f"_{OUT_W}px" if OUT_W != BASE_W else "") + ".png"  # fmt: skip
 NAMEFONT = "/System/Library/Fonts/STHeiti Medium.ttc"

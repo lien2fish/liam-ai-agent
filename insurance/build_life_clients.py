@@ -10,7 +10,7 @@ import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment
 
 SRC = "/Users/lien/Desktop/20260701_連傳正_客戶清單.xlsx"
-OUTDIR = "/Users/lien/Desktop/鉅鑫管理顧問/磊山保經/客戶名單"
+OUTDIR = "/Users/lien/Desktop/02_鉅鑫管理顧問/磊山保經/客戶名單"
 STAMP = "20260701"
 COLS = [
     "保險年齡狀態",

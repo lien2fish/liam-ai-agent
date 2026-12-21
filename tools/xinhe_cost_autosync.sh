@@ -3,7 +3,7 @@
 # 由 Claude Code 的 SessionEnd hook 在背景呼叫（2026-12-09 Lien 選自動同步）；主檔沒變就什麼都不做。
 # 失敗跳 macOS 通知並寫 log，不重試；手動補跑：/usr/bin/python3 tools/xinhe_cost_sync.py --apply
 set -u
-SRC="$HOME/Desktop/炘和管理顧問/00_共用與開業準備/商品與供應商主檔.xlsx"
+SRC="$HOME/Desktop/01_炘和管理顧問/00_共用與開業準備/商品與供應商主檔.xlsx"
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
 STATE="$HOME/Library/Application Support/xinhe/cost_sync.sha256"
 LOG="$HOME/Library/Logs/xinhe_cost_sync.log"

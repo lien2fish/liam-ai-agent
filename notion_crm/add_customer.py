@@ -12,9 +12,9 @@ from config import DB, BRAND_PREFIXES, CUSTOMER_DB, CUSTOMER_NAME_FIELD
 
 NUMBERS_FILES = {
     "seafood": Path(
-        "/Users/lien/Desktop/鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.numbers"
+        "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫海產/鑫海產品項＆客戶紀錄單.numbers"
     ),
-    "wine": Path("/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers"),
+    "wine": Path("/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers"),
 }
 CUSTOMER_SHEET = {
     "seafood": "👥 客戶名單",

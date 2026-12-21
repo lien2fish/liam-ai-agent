@@ -345,8 +345,9 @@ def cmd_list():
     for i in items:
         at = datetime.fromisoformat(i["at"])
         extra = i.get("permalink") or i.get("note") or ""
+        dest = f"@{i['acct']}" if i.get("acct") else ("連老闆+FB" if i.get("fb") else "連老闆")
         print(
-            f"{i['id']}  {at:%m-%d (%a) %H:%M}  {i['status']:<10} {i['video']}  {extra}"
+            f"{i['id']}  {at:%m-%d (%a) %H:%M}  {i['status']:<10} {dest + ' ' * (15 - sum(2 if ord(c) > 0x2E80 else 1 for c in dest))} {i['video']}  {extra}"
         )
 
 

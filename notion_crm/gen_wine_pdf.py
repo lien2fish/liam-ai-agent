@@ -107,7 +107,7 @@ def build():
     customer = ORDER["客戶姓名"].split()[0]
     product = ORDER["items"][0]["品名"].split()[0]
     date_str = ORDER["出貨日期"].replace(" ", "").replace("/", "")
-    archive = f"/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/{date_str[:4]}年出貨單"
+    archive = f"/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/{date_str[:4]}年出貨單"
     os.makedirs(archive, exist_ok=True)
     filename = f"出貨單_{customer}_{product}_{date_str}.pdf"
     output = f"/Users/lien/Desktop/{filename}"

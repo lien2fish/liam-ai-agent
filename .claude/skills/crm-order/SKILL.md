@@ -42,7 +42,7 @@ description: 三品牌 CRM 與訂單建檔：全品牌統一 Notion 總表、鑫
 | `販售類型` | 經常性／節慶限定 | 🐟 鑫海產品項表、🐟 鑫海產銷售、🧾 全品牌銷售紀錄 |
 | `檔期` | `2026中秋`、`2027春節`…（經常性留空） | 同上 |
 
-- **品項**：節慶組合寫在 `~/Desktop/鉅鑫管理顧問/鑫海產組合商品.json`（跟流動資產 xlsx 放一起，
+- **品項**：節慶組合寫在 `~/Desktop/02_鉅鑫管理顧問/鑫海產組合商品.json`（跟流動資產 xlsx 放一起，
   **含進價所以不進版控**；不寫進 xlsx，否則同步會封存）。過季就從 JSON 刪掉，下次 `sync_inventory.py` 自動封存。
 - **訂單**：`add_order.py` 一律填「經常性」。**節慶單要手動改成節慶限定＋檔期**
   （Notion 兩個銷售 DB 都要改；Numbers 沒有這欄，寫進備註「節慶限定｜檔期」）。
@@ -59,8 +59,8 @@ description: 三品牌 CRM 與訂單建檔：全品牌統一 Notion 總表、鑫
 ### 檔案位置
 | 檔案 | 路徑 |
 |------|------|
-| Numbers | `/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers` |
-| Excel | `/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.xlsx` |
+| Numbers | `/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.numbers` |
+| Excel | `/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/鑫酒藏販售清單.xlsx` |
 
 ### Notion DB ID
 - 鑫酒藏客戶名單：`374f4149-a6aa-816f-ab2c-fcaad143f5b4`
@@ -80,7 +80,7 @@ description: 三品牌 CRM 與訂單建檔：全品牌統一 Notion 總表、鑫
 ### 核心資訊
 | 項目 | 說明 |
 |------|------|
-| 名片照片來源 | `/Users/lien/Desktop/鉅鑫管理顧問/名片資料`（手機拍照後AirDrop/iCloud同步） |
+| 名片照片來源 | `/Users/lien/Desktop/02_鉅鑫管理顧問/名片資料`（手機拍照後AirDrop/iCloud同步） |
 | Notion：扶輪社名片名單 | `38af4149-a6aa-8136-a515-e9d8a468a3bb`（姓名/扶輪社名稱/扶輪職位/公司商號/職稱/聯絡電話/Email/地址/備註/取得日期） |
 | Notion：公司行號名片名單 | `38af4149-a6aa-81b8-87e9-c94d4dd8d809`（姓名/公司商號/職稱/聯絡電話/Email/地址/統編/備註/取得日期） |
 | 與既有名單關係 | 完全獨立於鑫海產/鑫酒藏/磊山保經客戶名單，都建在CRM主頁面（`358f4149-a6aa-8088-9e6d-f5361d05cd12`）下 |

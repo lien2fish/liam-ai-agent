@@ -73,7 +73,21 @@ def main(video, style="light", gap=GAP):
             text=True,
         ).stdout
     )
-    bed = {
+    if style in ("uke", "lofi"):  # 創業紀錄系列專用，跟甜點頻道區隔
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import startup_bgm
+
+        r = subprocess.run(
+            ["ffmpeg", "-i", master, "-af", "silencedetect=noise=-40dB:d=0.6", "-f", "null", "-"],
+            capture_output=True, text=True,
+        ).stderr
+        st = [float(l.split("silence_start: ")[1]) for l in r.splitlines() if "silence_start" in l]
+        en = [float(l.split("silence_end: ")[1].split()[0]) for l in r.splitlines() if "silence_end" in l]
+        gaps = list(zip(st, en + [dur] * (len(st) - len(en))))
+        bed = startup_bgm.gen(style, dur, tempfile.mktemp(suffix=".wav"), gaps)
+    else:
+        bed = None
+    bed = bed or {
         "lively": dl.gen_lively_bgm,
         "halftime": dl.gen_halftime_bgm,
         "happy": dl.gen_happy_bgm,

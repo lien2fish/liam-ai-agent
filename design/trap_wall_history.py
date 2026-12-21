@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 Image.MAX_IMAGE_PIXELS = None
 
 OUT_DIR = (
-    "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/三角牆_歷史發展"
+    "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/三角牆_歷史發展"
 )
 ZHF = "/System/Library/Fonts/STHeiti Medium.ttc"
 ZHF_L = "/System/Library/Fonts/STHeiti Light.ttc"

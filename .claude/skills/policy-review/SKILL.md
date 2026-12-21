@@ -7,7 +7,7 @@ description: 保單體檢／保單整理——客戶紙本保單＋批註單＋�
 
 程式在 `tools/policy_review/`：`render.py`（產出）、`check.py`（檢查）、`products.py`＋`products.json`（條款庫）、`to_pdf.js`、`standards.json`，欄位說明在 `README.md`。
 
-⛔ **客戶資料只放 `~/Desktop/鉅鑫管理顧問/磊山保經/保單體檢表/<客戶>/`**：照片、`policies.json`、HTML、PDF 都不進任何 repo，也不放雲端、不發布 artifact。這份 skill 與記憶不寫客戶姓名、保單號碼、金額。
+⛔ **客戶資料只放 `~/Desktop/02_鉅鑫管理顧問/磊山保經/保單體檢表/<客戶>/`**：照片、`policies.json`、HTML、PDF 都不進任何 repo，也不放雲端、不發布 artifact。這份 skill 與記憶不寫客戶姓名、保單號碼、金額。
 ⛔ 交給客戶的只有 **PDF**（Lien 12-03 定：「放網站暫時不用」）。要改成網頁連結先問。
 
 ## 流程

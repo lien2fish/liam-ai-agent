@@ -22,7 +22,7 @@ description: 磊山保經業務系統：產險保單到期提醒、壽險客戶�
 |------|------|
 | 來源 | `/Users/lien/Desktop/20260701_連傳正_客戶清單.xlsx`（磊山保經416筆），篩選**保單類型含「壽」＝180位**（壽103/壽產65/壽團7/壽產團5）|
 | 建置腳本 | `insurance/build_life_clients.py`（擷取→本機xlsx+numbers→建Notion DB+匯入，一次性）|
-| 本機檔 | `/Users/lien/Desktop/鉅鑫管理顧問/磊山保經/客戶名單/壽險客戶名單_20260701.xlsx`＋`.numbers`（**保留完整欄位含身分證**）|
+| 本機檔 | `/Users/lien/Desktop/02_鉅鑫管理顧問/磊山保經/客戶名單/壽險客戶名單_20260701.xlsx`＋`.numbers`（**保留完整欄位含身分證**）|
 | Notion DB | 「🛡️ 壽險客戶名單（固定拜訪）」`390f4149-a6aa-81bf-98e1-c3bffc0caad2`（建在CRM主頁下，**不含身分證**）|
 | 拜訪欄位 | 拜訪週期(select:每季/每半年/每年，**預設每半年**)、上次拜訪日、下次拜訪日、拜訪狀態(待拜訪/已完成/暫緩)、拜訪備註 |
 | 提醒腳本 | `insurance/visit_reminder.py`：讀Notion→下次拜訪日＝上次+週期月數→本週(7天內)到期則Email；上次拜訪日空＝待首次安排；順便PATCH回Notion下次拜訪日 |

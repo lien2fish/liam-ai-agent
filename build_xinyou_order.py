@@ -23,7 +23,7 @@ def _bank_account():
             return p.read_text(encoding="utf-8").strip()
     return "（請洽業務）"
 
-OUTPUT = "/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/鑫酒藏品項＆客戶紀錄單.xlsx"
+OUTPUT = "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/鑫酒藏品項＆客戶紀錄單.xlsx"
 
 # ── 商品目錄 ────────────────────────────────────────────────
 PRODUCTS = [

@@ -21,7 +21,7 @@ from PIL import Image, ImageCms, ImageDraw, ImageFilter, ImageFont
 
 Image.MAX_IMAGE_PIXELS = None
 
-BASE = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出"
+BASE = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出"
 OUT_DIR = f"{BASE}/二樓面外大logo"
 SRC_TIF = f"{OUT_DIR}/大Logo牆_345x290cm.tif"
 SRC_PNG = f"{OUT_DIR}/惜食台灣_logo_10000px_白底.png"

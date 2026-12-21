@@ -17,7 +17,7 @@ from pathlib import Path
 
 import openpyxl
 
-SRC = Path.home() / "Desktop/炘和管理顧問/00_共用與開業準備/商品與供應商主檔.xlsx"
+SRC = Path.home() / "Desktop/01_炘和管理顧問/00_共用與開業準備/商品與供應商主檔.xlsx"
 WORKER_DIR = Path(__file__).resolve().parent.parent / "line_assistant"
 
 if SRC.with_suffix(".numbers").exists():

@@ -11,7 +11,7 @@ import os
 import qrcode
 from PIL import Image, ImageDraw, ImageFont
 
-DESK = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
+DESK = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
 SRC = DESK + "/dry_goods_wall_v9_clean_base.png"
 OUT = DESK + "/dry_goods_wall_v21_clean_base_300x120.png"
 FONT = "/System/Library/Fonts/ヒラギノ角ゴシック W7.ttc"

@@ -10,7 +10,7 @@ WALL_W 要與 overlay_dry_goods_wall_v21.py 產出時同值：3150=27dpi(太低)
 import os, zlib
 from PIL import Image, ImageCms, ImageEnhance
 
-DESK = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
+DESK = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
 WALL_W = int(os.environ.get("WALL_W", 8504))
 SUF = f"_{WALL_W}px" if WALL_W != 3150 else ""
 SRC = DESK + f"/dry_goods_wall_v21_志工照片版_300x120{SUF}.png"

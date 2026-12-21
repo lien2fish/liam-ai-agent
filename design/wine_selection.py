@@ -4,7 +4,7 @@
     python3 design/wine_selection.py intro      # 只產客戶介紹
     python3 design/wine_selection.py menu       # 只產餐桌酒單
 
-輸出：~/Desktop/聚食釜_精選酒款/（同名檔案先搬進 _備份/ 再覆蓋）
+輸出：~/Desktop/06_Liam作品/酒單與海報/聚食釜_精選酒款/（同名檔案先搬進 _備份/ 再覆蓋）
 價格：config/jushifu_wine_prices.json（進貨價＋售價，不進版控，repo 是公開的）
 """
 
@@ -18,7 +18,7 @@ from datetime import datetime
 import fitz
 from playwright.sync_api import sync_playwright
 
-OUT_DIR = os.path.expanduser("~/Desktop/聚食釜_精選酒款")
+OUT_DIR = os.path.expanduser("~/Desktop/06_Liam作品/酒單與海報/聚食釜_精選酒款")
 CHROMIUM = os.path.expanduser(
     "~/Library/Caches/ms-playwright/chromium_headless_shell-1243/"
     "chrome-headless-shell-mac-arm64/chrome-headless-shell"

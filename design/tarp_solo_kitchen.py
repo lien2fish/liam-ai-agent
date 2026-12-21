@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 Image.MAX_IMAGE_PIXELS = None
 
-BASE = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出"
+BASE = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出"
 DIR = f"{BASE}/外牆防水布"
 LOGO = f"{BASE}/二樓面外大logo/惜食台灣_logo_HQ.png"
 ZHF = "/System/Library/Fonts/STHeiti Medium.ttc"

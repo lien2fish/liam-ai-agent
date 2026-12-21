@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """在 v8 上移除數字：廚師1-4→廚師、志工格移除編號徽章（同色表頭覆蓋，無縫）"""
 from PIL import Image, ImageDraw, ImageFont
-DESK="/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
+DESK="/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
 SRC=DESK+"/dry_goods_wall_v8_final.png"; OUT=DESK+"/dry_goods_wall_v9_final.png"
 FONT="/System/Library/Fonts/ヒラギノ角ゴシック W7.ttc"
 GREEN=(108,168,74); AMBER=(255,201,113); WHITE=(255,255,255)

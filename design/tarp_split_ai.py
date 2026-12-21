@@ -6,7 +6,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
 
 Image.MAX_IMAGE_PIXELS = None
-DIR = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
+DIR = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
 OUT = f"{DIR}/分面_印刷ai檔"
 TMP = f"{OUT}/_tmp_cmyk_jpg"
 os.makedirs(OUT, exist_ok=True)

@@ -3,7 +3,7 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-DESK="/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
+DESK="/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
 SRC=os.path.join(DESK,"dry_goods_wall_v5_final.png")
 OUT=os.path.join(DESK,"dry_goods_wall_v7_final.png")
 FONT="/System/Library/Fonts/ヒラギノ角ゴシック W7.ttc"

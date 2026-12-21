@@ -5,7 +5,7 @@ from PIL import Image
 from enlarge_text import apply_ops
 
 Image.MAX_IMAGE_PIXELS = None
-DIR = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
+DIR = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/外牆防水布"
 
 MB = [0, 3698, 6998, 10298, 13598, 16898, 20698]
 SB = [0, 3598, 7598, 10448, 14450]

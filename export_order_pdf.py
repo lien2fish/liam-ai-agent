@@ -8,7 +8,7 @@ import openpyxl
 import subprocess
 import os
 
-TEMPLATE  = "/Users/lien/Desktop/鉅鑫管理顧問/鑫酒藏/鑫酒藏品項＆客戶紀錄單.xlsx"
+TEMPLATE  = "/Users/lien/Desktop/02_鉅鑫管理顧問/鑫酒藏/鑫酒藏品項＆客戶紀錄單.xlsx"
 TEMP_XLSX = "/tmp/鑫酒藏出貨單_填寫版.xlsx"
 PDF_OUT   = "/Users/lien/Desktop/鑫酒藏出貨單_肪煎商行_20260430.pdf"
 

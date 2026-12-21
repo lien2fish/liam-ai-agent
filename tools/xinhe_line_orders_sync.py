@@ -34,9 +34,9 @@ SALES_DB = re.search(r'XINHE_SALES_DB\s*=\s*"([0-9a-f]+)"', WRANGLER).group(1)
 YEAR = date.today().year
 BOOK = (
     Path.home()
-    / f"Desktop/炘和管理顧問/01_個人帳務_目前使用/{YEAR}/個人帳務_{YEAR}.xlsx"
+    / f"Desktop/01_炘和管理顧問/01_個人帳務_目前使用/{YEAR}/個人帳務_{YEAR}.xlsx"
 )
-BACKUP_DIR = Path.home() / "Desktop/炘和管理顧問/_備份_LINE同步"
+BACKUP_DIR = Path.home() / "Desktop/01_炘和管理顧問/_備份_LINE同步"
 SHEET = "個人銷售"
 # Notion 收款方式 → 帳務表收款帳戶（選項名稱不同）
 PAY_MAP = {

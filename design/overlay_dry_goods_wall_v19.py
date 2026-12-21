@@ -9,8 +9,8 @@ sys.path.insert(0, SP)
 from cellphoto import cell_photo
 
 DESIGN = os.path.dirname(os.path.abspath(__file__))
-DESK = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
-PHOTOS = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/志工照片"
+DESK = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/一樓乾貨牆-志工名單（可拆換）"
+PHOTOS = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/志工照片"
 SRC = DESK + "/dry_goods_wall_v9_nobanner.png"
 OUT = DESK + "/dry_goods_wall_v19_志工照片版.png"
 NAMEFONT = "/System/Library/Fonts/STHeiti Medium.ttc"

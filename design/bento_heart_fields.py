@@ -15,7 +15,7 @@ import zlib
 import numpy as np
 from PIL import Image, ImageCms, ImageDraw, ImageFilter, ImageFont
 
-BASE = "/Users/lien/Desktop/鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/惜食便當捐款卡（已完成）"
+BASE = "/Users/lien/Desktop/02_鉅鑫管理顧問/鉅鑫專案/惜食廚房/惜食廚房輸出/惜食便當捐款卡（已完成）"
 SRC = os.path.join(BASE, "惜食便當捐款卡_印刷40cm.png")
 FONT = "/System/Library/Fonts/STHeiti Medium.ttc"
 ICC = "/System/Library/ColorSync/Profiles/Generic CMYK Profile.icc"
