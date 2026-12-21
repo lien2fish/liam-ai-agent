@@ -146,6 +146,7 @@ Lien 說「做金錢怪物」時照這份做完整流程（每週兩次；2026-1
 - **配音前先試唸**（12-21 起）：`taskpolicy -b python3 finance_shorts/vo_lint.py <集> --test`——破音字（銀行／行為、還款／還是、成長／長期…）和 `~/聲音素材/tts/錯音紀錄.json` 的詞逐一單獨試唸回聽，🔴 就先改那句 `say`（換同音字或改寫）再配音。通過的用法記進 `發音已驗證.json`，下一集自動跳過。`fix_vo.py` 開頭會自動跑這步，沒過就停
 - 配音先跑 `python3 finance_shorts/tts.py <集>`，再跑 `python3 finance_shorts/check_vo.py <集>`（整集 large-v3 回聽，**逐句比對數字**）。
   check_vo **比對的是 `say`（實際唸的字）不是字幕，而且聲調也要一樣**（12-21 改；以前拿字幕比、又不比聲調，誤報一堆、「實施→試施」這種反而全漏）。
+  **第二道聽寫（12-21 加）**：check_vo 最後會再請 Paraformer、Breeze ASR 25 各聽一次（`vo_jury.py`，裝在 `~/聲音素材/asr2/.venv`，結果快取在 `<集>/audio/_jury.json`）。**兩個都聽到別的音、Whisper 卻沒報**的位置列 ⚠️，並剪成 `<集>/audio/_抽聽.mp3`＋`_抽聽_對照表.txt`。這是 Whisper 照語意把錯字寫回正確字的漏洞（tw-08／09 實測 10 處有 4 處真錯：稅、類似、跟著、抵稅），**約六成是誤報，所以只抽聽、不擋關**；上傳前要聽一次，唸錯的記錯音紀錄再改 say。`--no-jury` 可跳過。
 - **錯音回填**（12-21 起）：Lien、觀眾或審查抓到成品裡的錯音，一律 `python3 finance_shorts/vo_lint.py miss <詞> <聽成> <集>` 記下來，之後每集都會重測這個詞；找到有效的替代字再寫進 `~/聲音素材/tts/發音替代表.json`（要實測，見 voice-clone skill），並在錯音紀錄填「解法」
   🔴 確定唸錯 → 改那句的 `say` 重跑 tts（只會重產改過的句子；`say` 不變只想重抽一次，才刪 `<集>/audio/l<句>.mp3`），再 `check_vo.py <集> <句>` 驗；
   ⚠️ 小數點待確認多半是 Whisper 寫法不穩，`say` 裡有寫「點」就可以放行。

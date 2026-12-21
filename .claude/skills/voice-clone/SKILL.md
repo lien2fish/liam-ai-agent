@@ -218,6 +218,7 @@ description: 用 Lien 的克隆聲音產生旁白（Qwen3-TTS 本機跑，不上
 
 | 破音字唸錯（還款唸成 hai2）、聲調錯 | 比聲調；拼音先繁轉簡再算（pypinyin 詞庫是簡體，繁體直接算會把「還款」判成 hai2），財經常用詞補在 `vo_lint.py` 的 `load_phrases_dict` |
 | 重抽到過關，挑到的可能是剛好騙過 Whisper 的版本 | 配音**前**先跑 `vo_lint.py <集> --test`：破音字與錯音紀錄的詞，用最短的短句單獨試唸（上下文少，Whisper 比較難靠語意猜回正確的字），錯了先改 say |
+| Whisper 照語意把唸錯的字寫回正確的字（稅→序、類似→瑞士，Whisper 都寫對） | check_vo 最後跑 `vo_jury.py`：Paraformer＋Breeze 兩個都聽錯、Whisper 沒報的列 ⚠️ 並剪 `<集>/audio/_抽聽.mp3`，人工聽。單一模型的意見不採：Paraformer 不認得台灣用詞（青安→氫胺、保險→寶典）|
 
 `finance_shorts/fix_vo.py <集>` 會自動跑「試唸（vo_lint）→ 產生 → 驗收 → 沒過的重抽」最多 5 輪；試唸沒過就停，先改 say。
 
