@@ -9,7 +9,8 @@
   2. check_say 把「數字對不上」歸成可忽略（Whisper 常把中文數字轉成阿拉伯數字），
      等於數字從來沒被驗過。這裡把原文的每個數字換算後，逐一確認聽寫結果裡有出現
 
-發音判斷沿用 check_say 的拼音比對（同音異字不算錯）。
+發音判斷沿用 check_say 的拼音比對（同音異字不算錯），但聲調要一樣（12-21 起）。
+比對對象是 say（實際唸的字），不是字幕。
 有錯回傳 exit 1。
 """
 
@@ -37,6 +38,8 @@ CN = {
     "八": 8,
     "九": 9,
 }
+# 12-21 tw-08 實測：主計總處被寫成「主計總署」8 次
+WHISPER_HABIT = {"主計總署": "主計總處"}
 UNIT = {"十": 10, "百": 100, "千": 1000, "萬": 10000, "億": 100000000}
 
 
@@ -180,11 +183,11 @@ def main():
     import mlx_whisper
     from pypinyin import lazy_pinyin, Style
 
-    py = lambda s: "".join(
-        c
-        for c in "".join(lazy_pinyin(s, style=Style.TONE3, errors=lambda x: list(x)))
-        if not c.isdigit()
-    )
+    from vo_lint import toned as _toned  # 繁轉簡＋財經破音字補表，兩支共用
+
+    py = lambda s: "".join(c for c in "".join(_toned(s)) if not c.isdigit())
+    # 整句一起轉拼音（破音字要靠前後文判斷），再逐字對位；輕聲不比
+    toned = lambda s: [p for c, p in zip(s, _toned(s)) if c not in PUNCT]
     clean = lambda s: "".join(c for c in s if c not in PUNCT)
     bad = 0
     for i, line in enumerate(ep["lines"], 1):
@@ -206,9 +209,18 @@ def main():
         # 數字要用保留標點的原文抓：拿掉標點後「百分之四，一年」會黏成「四一」被當成一個數
         raw = listen()
         heard = clean(raw)
-        ref = clean(line["text"])
+        # 跟實際餵給 TTS 的 say 比，不是跟字幕比：say 常改寫字幕（12-21 tw-09 88 句有 84 句不同），
+        # 拿字幕比會一直誤報，真的唸錯反而被淹掉。替代表（線場、夜霧…）是 say.py 之後才套，同音不影響比對
+        ref = clean(line.get("say", line["text"]))
         # Whisper 習慣把日期寫成「日」，唸的是「號」不算錯
-        heard_cmp, ref = heard.replace("日", "號"), ref.replace("日", "號")
+        # 只換日期裡的「日」：日圓聽成號圓不能放行（Codex 12-21 審查）
+        date = lambda x: re.sub(r"(?<=[0-9零〇一二兩三四五六七八九十])日", "號", x)
+        heard_cmp, ref = date(heard), date(ref)
+        # Whisper 自己的習慣寫法（不存在的機關名），不是唸錯
+        for a, b in WHISPER_HABIT.items():
+            heard_cmp = heard_cmp.replace(a, b)
+        tr = toned(line.get("say", line["text"]))
+        th = toned(raw)
         problems, warns = [], []
 
         want = numbers(line["text"]) - {"1"}
@@ -238,17 +250,65 @@ def main():
         sm = SequenceMatcher(None, ref, heard_cmp, autojunk=False)
         for tag, i1, i2, j1, j2 in sm.get_opcodes():
             s_, g_ = ref[i1:i2], heard_cmp[j1:j2]
+            # say 寫國字數字、Whisper 寫阿拉伯數字（代一千↔貸1000），數字上面已逐一比對，這裡比字時拿掉
+            if tag == "replace":
+                s_ = re.sub(r"百分之|[零〇一二兩三四五六七八九十百千萬億點]", "", s_)
+                g_ = re.sub(r"[0-9.%,]", "", g_)
+                if not s_ and not g_:
+                    continue
+            # 拿掉數字後字的位置會跑掉，聲調比對要逐字對位，只在沒拿掉東西時做
+            aligned = s_ == ref[i1:i2] and g_ == heard_cmp[j1:j2]
             if tag == "insert" and sum("一" <= c <= "鿿" for c in g_) >= 4:
                 problems.append(f"多出原文沒有的聲音「{g_[:20]}」")
                 continue
             if tag == "equal" or not any("一" <= c <= "鿿" for c in s_):
                 continue
             if not g_ or not any("一" <= c <= "鿿" for c in g_):
+                # 以前直接略過；漏唸是真的瑕疵，但 Whisper 也常自己漏字，先列 ⚠️ 給人抽聽
+                # 國字數字被寫成阿拉伯數字不算，數字由上面另外逐一比對
+                rest = re.sub(r"[零〇一二兩三四五六七八九十百千萬億點]", "", s_)
+                if sum("一" <= c <= "鿿" for c in rest) >= 2:
+                    warns.append(f"「{s_}」沒聽到（漏唸或 Whisper 漏寫）")
                 continue
             if len(s_) >= 4 and len(g_) <= len(s_) // 2:
+                warns.append(f"「{s_}」只聽到「{g_}」")
                 continue
             ps, pg = py(s_), py(g_)
-            if ps == pg or SequenceMatcher(None, ps, pg).ratio() >= 0.78:
+            if aligned and len(tr) == len(ref) and len(th) == len(heard_cmp):
+                # 用整句算出的拼音（有前後文），單字拿出來算會把「銀航→銀行」的行判成 xing
+                ps = "".join(x.rstrip("012345") for x in tr[i1:i2])
+                pg = "".join(x.rstrip("012345") for x in th[j1:j2])
+            if ps == pg and len(s_) == len(g_) and aligned:
+                if len(tr) != len(ref) or len(th) != len(heard_cmp):
+                    continue
+                # 拼音一樣但聲調不同＝多半是破音字或聲調唸錯（實施→試施），以前拿掉聲調比，全部漏掉
+                off = [
+                    (s_[k], tr[i1 + k], th[j1 + k])
+                    for k in range(len(s_))
+                    if tr[i1 + k][-1:].isdigit()
+                    and th[j1 + k][-1:].isdigit()
+                    and tr[i1 + k] != th[j1 + k]
+                    # 三聲連讀：三聲字後面接三聲，本來就唸成二聲（只有→直有），不算錯
+                    and not (
+                        tr[i1 + k][-1] == "3"
+                        and th[j1 + k][-1] == "2"
+                        and i1 + k + 1 < len(tr)
+                        and tr[i1 + k + 1][-1:] == "3"
+                    )
+                ]
+                if off:
+                    problems.append(
+                        f"「{s_}」聽成「{g_}」聲調不同（"
+                        + "、".join(f"{c} {a}→{b}" for c, a, b in off)
+                        + "）"
+                    )
+                continue
+            if len(s_) <= 2:
+                # 一兩個字的差異不用相似度放行（漲→場 0.80 會被吞掉）；只容許台灣口音的平翹舌、前後鼻音（聲→申、薪→興）
+                flat = lambda x: re.sub(r"([zcs])h", r"\1", x).replace("ng", "n")
+                if flat(ps) == flat(pg):
+                    continue
+            elif ps == pg or SequenceMatcher(None, ps, pg).ratio() >= 0.78:
                 continue
             problems.append(f"「{s_}」聽成「{g_}」")
 

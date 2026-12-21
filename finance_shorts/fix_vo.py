@@ -3,6 +3,7 @@
 
     python3 finance_shorts/fix_vo.py uk-01            # 先整集驗，再只重抽沒過的
     python3 finance_shorts/fix_vo.py uk-01 --rounds 5
+    python3 finance_shorts/fix_vo.py uk-01 --skip-lint   # 跳過配音前試唸（已經跑過 vo_lint 時）
 
 克隆聲音每次產生的結果會浮動（同一個詞這次對、下次錯），
 所以「唸錯」先重抽；重抽幾輪都不過的，才是要改 say 的詞。
@@ -30,6 +31,13 @@ def main():
     rounds = (
         int(sys.argv[sys.argv.index("--rounds") + 1]) if "--rounds" in sys.argv else 5
     )
+    # 12-21：配音前先試唸破音字和錯音紀錄裡的詞，錯了先改 say，不靠事後重抽碰運氣
+    # （重抽到 Whisper 過關，挑到的可能只是剛好騙過它的版本）
+    if "--skip-lint" not in sys.argv:
+        lint = subprocess.run([sys.executable, str(ROOT / "vo_lint.py"), eid, "--test"])
+        if lint.returncode:
+            print("\n⛔ 試唸沒過：先改上面那些句子的 say，再重跑 fix_vo", flush=True)
+            return 2
     subprocess.run([sys.executable, str(ROOT / "tts.py"), eid], check=True)
     bad = check(eid, [])
     for n in range(1, rounds + 1):
