@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>鮭魚為什麼是橘紅色</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root { --ink:#fff9ea; --muted:#bad1d4; --gold:#efca87; --ice:#80e3d5; --warn:#ff9278; --rule:#49727a; --salmon:#f08a5d; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body,#root { width:1080px; height:1920px; overflow:hidden; background:#04131d; }
+body { font:600 48px/1.3 "PingFang TC",sans-serif; color:var(--ink); }
+#root { position:relative; }
+.clip,.stage { position:absolute; inset:0; }
+#in-ask { clip-path:inset(0% 0% 0% 0%); }
+.stage>* ,#head,#foot,.vnote { position:absolute; }
+#bg { background:linear-gradient(153deg,#123941,#061d2a 46%,#04131d 78%); }
+.glow { position:absolute; inset:-160px; background:radial-gradient(ellipse 52% 35% at 30% 28%,#24707488,transparent),linear-gradient(117deg,transparent 26%,#89e3db0d 30%,transparent 32%,#89e3db0a 36%,transparent 43%); }
+.tides { position:absolute; top:810px; left:-200px; width:1500px; }
+#head,#foot,.sub,#src { text-align:center; }
+#head,#foot { width:100%; }
+#head { top:100px; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#head:before,#head:after { content:""; display:inline-block; width:112px; height:2px; background:#efca8780; vertical-align:middle; margin:0 36px; }
+#foot { top:1830px; font-size:40px; color:var(--muted); letter-spacing:.14em; }
+.sub { inset:1440px 50px auto; display:flex; justify-content:center; }
+.sub span { padding:16px 24px; font-size:46px; line-height:1.4; background:#04131d; border-top:2px solid var(--rule); }
+i { font-style:normal; color:var(--gold); }
+.polar { border-top:3px solid var(--gold); }
+.crop { overflow:hidden; }
+.stage, .vclip, .vnote, #wp, #fp { opacity:0; visibility:hidden; }
+#in-ask { opacity:1; visibility:visible; }
+.crop img { width:100%; height:100%; display:block; object-fit:cover; }
+.pc { text-align:center; font-size:26px; line-height:52px; font-weight:500; color:var(--muted); }
+.note,.vnote { position:absolute; inset:24px 24px auto auto; background:#04131dec; padding:8px 18px; font-size:28px; }
+#ap { top:209px; width:1080px; }
+#ap .crop { height:740px; border-radius:0 0 240px 0; }
+#ap img { object-position:50% 60%; }
+#tp { top:202px; left:100px; width:880px; }
+#tp .crop { height:488px; border-radius:0 0 120px 0; }
+#tp img { object-position:50% 40%; }
+#mp { top:202px; left:100px; width:880px; }
+#mp .crop { height:488px; border-radius:0 120px 0 0; }
+#mp img { object-position:60% 55%; }
+#wp,#fp { left:84px; top:228px; width:912px; }
+#wp .crop,#fp .crop { height:600px; background:#000; }
+#v-cant,#v-farm { inset:231px auto auto 84px; width:912px; height:600px; }
+#v-farm { border-radius:0 0 0 164px; }
+#vn-cant,#vn-farm { top:252px; right:104px; }
+.vclip { object-fit:cover; }
+.nos { width:100%; top:960px; display:flex; justify-content:center; align-items:center; gap:30px; font-size:88px; }
+.nos .icon { width:150px; height:150px; }
+#feed { top:960px; font-size:72px; color:var(--ink); }
+#feed .icon { color:var(--gold); width:130px; height:130px; }
+#feed i { color:var(--salmon); }
+.art { top:210px; width:100%; }
+.art text { fill:var(--ink); font-size:54px; text-anchor:middle; }
+.art .gold { fill:var(--gold); }
+.art .mint { fill:var(--ice); }
+.art .sal { fill:var(--salmon); }
+.label { left:78px; top:216px; font-size:32px; color:var(--muted); }
+.word { width:100%; text-align:center; font-size:96px; color:var(--gold); }
+.small { font-size:56px; color:var(--muted); }
+.q3 { top:1010px; text-align:left; padding-left:82px; line-height:1.12; }
+.q3 b { display:block; color:var(--ink); font-size:112px; }
+.icon { width:96px; height:96px; flex:none; color:var(--ice); }
+.bubbles { position:absolute; inset:0; width:100%; }
+.chapters { position:absolute; top:1390px; left:336px; width:408px; display:flex; gap:12px; }
+.chapters span { height:5px; flex:1; background:#45636b; border-radius:4px; }
+.chapters:before,.chapters:after { content:""; position:absolute; top:-11px; width:226px; height:28px; opacity:.18; background:repeat-x center / 28px 28px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M0 14Q7 5 14 14T28 14' fill='none' stroke='%2380e3d5' stroke-width='4'/%3E%3C/svg%3E"); }
+.chapters:before { right:440px; }
+.chapters:after { left:440px; }
+.chapters span.done { background:var(--gold); }
+.tiles { top:850px; left:84px; width:912px; display:flex; gap:24px; }
+.tile { flex:1; text-align:center; padding:26px 0; background:#102e38; border-top:3px solid var(--salmon); font-size:60px; }
+.tile .icon { display:block; margin:0 auto 10px; width:120px; height:120px; color:var(--salmon); }
+
+#ep { top:219px; width:900px; left:90px; border:0; }
+#ep .crop { height:556px; border-radius:450px 450px 0 0 / 260px 260px 0 0; border-bottom:3px solid var(--gold); }
+#ep img { object-position:50% 55%; }
+.chip2 { left:90px; width:900px; font-size:64px; display:flex; align-items:center; gap:32px; border-bottom:2px solid var(--rule); padding-bottom:26px; }
+.chip2 i { margin-left:auto; }
+#e1 { top:889px; } #e2 { top:1032px; } #e3 { top:1211px; }
+#e3 i { margin:0 auto 0 0; }
+#src { left:24px; right:24px; top:1700px; font-size:25px; color:var(--muted); font-weight:500; line-height:1.55; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species14" data-start="0" data-duration="48.29" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="48.29" data-track-index="0"><div class="glow"></div><svg class="tides" viewBox="0 0 1500 620" fill="none"><path d="M0 120 C500 620 940 -210 1500 210" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 140 C500 611 940 -196 1500 232" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 160 C500 602 940 -182 1500 254" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 180 C500 593 940 -168 1500 276" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 200 C500 584 940 -154 1500 298" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 220 C500 575 940 -140 1500 320" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 240 C500 566 940 -126 1500 342" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 260 C500 557 940 -112 1500 364" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 280 C500 548 940 -98 1500 386" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 300 C500 539 940 -84 1500 408" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 320 C500 530 940 -70 1500 430" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 340 C500 521 940 -56 1500 452" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><circle cx="0" cy="0" r="2" fill="#80e3d5" opacity=".23"/><circle cx="137" cy="91" r="3" fill="#80e3d5" opacity=".23"/><circle cx="274" cy="182" r="4" fill="#80e3d5" opacity=".23"/><circle cx="411" cy="273" r="2" fill="#80e3d5" opacity=".23"/><circle cx="548" cy="364" r="3" fill="#80e3d5" opacity=".23"/><circle cx="685" cy="455" r="4" fill="#80e3d5" opacity=".23"/><circle cx="822" cy="546" r="2" fill="#80e3d5" opacity=".23"/><circle cx="959" cy="27" r="3" fill="#80e3d5" opacity=".23"/><circle cx="1096" cy="118" r="4" fill="#80e3d5" opacity=".23"/><circle cx="1233" cy="209" r="2" fill="#80e3d5" opacity=".23"/><circle cx="1370" cy="300" r="3" fill="#80e3d5" opacity=".23"/><circle cx="7" cy="391" r="4" fill="#80e3d5" opacity=".23"/><circle cx="144" cy="482" r="2" fill="#80e3d5" opacity=".23"/><circle cx="281" cy="573" r="3" fill="#80e3d5" opacity=".23"/><circle cx="418" cy="54" r="4" fill="#80e3d5" opacity=".23"/><circle cx="555" cy="145" r="2" fill="#80e3d5" opacity=".23"/><circle cx="692" cy="236" r="3" fill="#80e3d5" opacity=".23"/><circle cx="829" cy="327" r="4" fill="#80e3d5" opacity=".23"/></svg><svg class="bubbles" viewBox="0 0 1080 1920" fill="none" stroke="#80e3d5" stroke-width="2" opacity=".22"><circle cx="47" cy="760" r="9"/><circle cx="63" cy="802" r="4"/><circle cx="1012" cy="524" r="7"/><circle cx="1030" cy="960" r="11"/><circle cx="995" cy="1010" r="4"/><circle cx="51" cy="1328" r="6"/><circle cx="760" cy="1210" r="5"/><circle cx="321" cy="688" r="6"/></svg></div>
+<div class="clip" data-start="0" data-duration="48.29" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="3.14" data-track-index="2"><div class="stage" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><div class="crop"><img src="assets/fillet.jpg" alt="" /></div><div class="pc">Photo: NjoyHarmony / CC0</div></div><div class="word q3" data-anim="2">鮭魚的肉，<b>為什麼是橘紅色？</b></div><div class="chapters"><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-pig" class="clip" data-start="3.14" data-duration="5.78" data-track-index="3"><div class="stage" id="in-pig"><div class="polar pop" id="tp" data-anim="3"><div class="crop"><img src="assets/steaks.jpg" alt="" /></div><div class="pc">Photo: FULVIO_TOGNON / CC0</div></div><div class="word small" style="top:830px" data-anim="4">吃進去的一種色素</div><div class="word" style="top:930px;font-size:170px;color:var(--salmon)" data-anim="5">蝦紅素</div><div class="chapters"><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-mol" class="clip" data-start="8.92" data-duration="3.70" data-track-index="4"><div class="stage" id="in-mol"><svg class="art" viewBox="0 0 1080 1140"><path id="r1" d="M305.9 565.0L228.0 610.0L150.1 565.0L150.1 475.0L228.0 430.0L305.9 475.0Z" fill="none" stroke="#f08a5d" stroke-width="10" stroke-linejoin="round" stroke-dasharray="700" stroke-dashoffset="700"/>
+        <path id="ch" d="M318 520L352 505L386 535L420 505L454 535L488 505L522 535L556 505L590 535L624 505L658 535L692 505L726 535L760 505L762 520" fill="none" stroke="#f08a5d" stroke-width="10" stroke-linejoin="round" stroke-dasharray="700" stroke-dashoffset="700"/>
+        <path id="r2" d="M929.9 565.0L852.0 610.0L774.1 565.0L774.1 475.0L852.0 430.0L929.9 475.0Z" fill="none" stroke="#f08a5d" stroke-width="10" stroke-linejoin="round" stroke-dasharray="700" stroke-dashoffset="700"/>
+        <text x="540" y="300" class="sal" style="font-size:110px">蝦紅素</text></svg><div class="label">示意圖</div><div class="word" style="top:1000px;font-size:92px" data-anim="6">天然的紅色色素</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-cant" class="clip" data-start="12.62" data-duration="3.14" data-track-index="5"><div class="stage" id="in-cant"><div class="polar pop" id="wp" data-anim="7"><div class="crop"></div><div class="pc">Video: USFWS NCTC / Public domain</div></div><div class="word nos" style="color:var(--warn)" data-anim="8"><svg class="icon drop" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M48 10C48 10 20 44 20 62A28 28 0 0 0 76 62C76 44 48 10 48 10Z"/><path d="M36 62A12 12 0 0 0 48 74"/><circle cx="79" cy="77" r="16" fill="#10232d" stroke="#ff9278"/><path d="M73 71L85 83M85 71L73 83" stroke="#ff9278"/></svg>做不出這種色素</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<video class="clip vclip" src="assets/vwild.mp4" muted data-volume="0" id="v-cant" data-start="12.62" data-duration="3.14" data-track-index="15"></video>
+<div class="clip vnote" id="vn-cant" data-start="12.62" data-duration="3.14" data-track-index="33">野生紅鮭・實拍</div>
+<section id="sc-chain" class="clip" data-start="15.76" data-duration="9.00" data-track-index="6"><div class="stage" id="in-chain"><svg class="art" viewBox="0 0 1080 1140"><g id="algae"><g class="cell"><circle cx="280" cy="190" r="34" fill="#3f8f5a" fill-opacity=".75" stroke="#9fe0a4" stroke-width="3"/><circle class="red" cx="283" cy="188" r="15" fill="#e0533c"/></g><g class="cell"><circle cx="360" cy="140" r="26" fill="#3f8f5a" fill-opacity=".75" stroke="#9fe0a4" stroke-width="3"/><circle class="red" cx="363" cy="138" r="12" fill="#e0533c"/></g><g class="cell"><circle cx="440" cy="196" r="40" fill="#3f8f5a" fill-opacity=".75" stroke="#9fe0a4" stroke-width="3"/><circle class="red" cx="443" cy="194" r="18" fill="#e0533c"/></g><g class="cell"><circle cx="540" cy="150" r="30" fill="#3f8f5a" fill-opacity=".75" stroke="#9fe0a4" stroke-width="3"/><circle class="red" cx="543" cy="148" r="14" fill="#e0533c"/></g><g class="cell"><circle cx="630" cy="200" r="36" fill="#3f8f5a" fill-opacity=".75" stroke="#9fe0a4" stroke-width="3"/><circle class="red" cx="633" cy="198" r="16" fill="#e0533c"/></g><g class="cell"><circle cx="720" cy="146" r="28" fill="#3f8f5a" fill-opacity=".75" stroke="#9fe0a4" stroke-width="3"/><circle class="red" cx="723" cy="144" r="13" fill="#e0533c"/></g><g class="cell"><circle cx="800" cy="196" r="32" fill="#3f8f5a" fill-opacity=".75" stroke="#9fe0a4" stroke-width="3"/><circle class="red" cx="803" cy="194" r="14" fill="#e0533c"/></g><text x="540" y="300" class="mint">微小的藻類</text></g>
+        <path class="ar1" d="M540 330V450M516 424L540 450L564 424" stroke="#efca87" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/>
+        <g id="kr"><g transform="translate(330 560) scale(1.15)">
+    <path fill="#bfe3e8" fill-opacity=".35" stroke="#fff9ea" stroke-width="3" d="M-40 -20L0 -10L-30 2L0 8L-42 22L-26 0Z"/>
+    <path fill="#bfe3e8" fill-opacity=".35" stroke="#fff9ea" stroke-width="4" d="M0 -10Q90 -24 190 -22Q260 -36 304 -12Q308 8 266 16L190 18Q90 16 0 8Z"/>
+    <path d="M20 -16.0V10.0" stroke="#80e3d5" stroke-width="2" opacity=".7"/><path d="M50 -15.6V9.8" stroke="#80e3d5" stroke-width="2" opacity=".7"/><path d="M80 -15.2V9.6" stroke="#80e3d5" stroke-width="2" opacity=".7"/><path d="M110 -14.8V9.4" stroke="#80e3d5" stroke-width="2" opacity=".7"/><path d="M140 -14.4V9.2" stroke="#80e3d5" stroke-width="2" opacity=".7"/><path d="M170 -14.0V9.0" stroke="#80e3d5" stroke-width="2" opacity=".7"/><path d="M196 14l-6 34" stroke="#bad1d4" stroke-width="3"/><path d="M212 14l-5 34" stroke="#bad1d4" stroke-width="3"/><path d="M228 14l-4 34" stroke="#bad1d4" stroke-width="3"/><path d="M244 14l-3 34" stroke="#bad1d4" stroke-width="3"/><path d="M260 14l-2 34" stroke="#bad1d4" stroke-width="3"/><path d="M276 14l-1 34" stroke="#bad1d4" stroke-width="3"/><path d="M292 14l0 34" stroke="#bad1d4" stroke-width="3"/>
+    <ellipse cx="236" cy="-2" rx="30" ry="12" fill="#7ec46b" opacity=".85"/>
+    <g class="kdot"><circle cx="40" cy="-4" r="6" fill="#e0533c"/><circle cx="74" cy="2" r="6" fill="#e0533c"/><circle cx="108" cy="-4" r="6" fill="#e0533c"/><circle cx="142" cy="2" r="6" fill="#e0533c"/><circle cx="176" cy="-4" r="6" fill="#e0533c"/><circle cx="210" cy="2" r="6" fill="#e0533c"/></g>
+    <path fill="none" stroke="#bad1d4" stroke-width="3" d="M300 -14Q360 -60 440 -50M304 -8Q370 -20 430 0"/>
+    <circle cx="300" cy="-4" r="14" fill="#04131d" stroke="#fff9ea" stroke-width="3"/>
+    </g><text x="540" y="680" class="mint">磷蝦</text></g>
+        <path class="ar2" d="M540 710V820M516 794L540 820L564 794" stroke="#efca87" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/>
+        <g id="sa"><g transform="translate(250 960) scale(0.95)">
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="4" d="M250 -78L292 -122L336 -74Z"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="3" d="M462 -44Q480 -66 500 -38Z"/>
+    <path fill="#d5e3e6" stroke="#fff9ea" stroke-width="4" d="M0 0Q40 -52 160 -72Q330 -88 470 -46Q520 -30 560 -14L626 -64Q608 0 626 64L560 14Q520 30 470 44Q330 84 160 70Q40 56 0 0Z"/>
+    <path fill="#7f9aa4" opacity=".55" d="M30 -26Q120 -66 300 -74Q440 -70 540 -24Q420 -46 300 -46Q150 -44 30 -26Z"/>
+    <circle cx="90" cy="-50" r="4" fill="#26414a"/><circle cx="136" cy="-41" r="4" fill="#26414a"/><circle cx="182" cy="-32" r="4" fill="#26414a"/><circle cx="228" cy="-50" r="4" fill="#26414a"/><circle cx="274" cy="-41" r="4" fill="#26414a"/><circle cx="320" cy="-32" r="4" fill="#26414a"/><circle cx="366" cy="-50" r="4" fill="#26414a"/><circle cx="412" cy="-41" r="4" fill="#26414a"/>
+    <path fill="#e9ddd2" d="M170 -28Q320 -48 450 -16Q330 46 170 34Q150 4 170 -28Z"/>
+    <path id="flesh" fill="#f08a5d" opacity="0" d="M170 -28Q320 -48 450 -16Q330 46 170 34Q150 4 170 -28Z"/>
+    <path fill="none" stroke="#fff9ea" stroke-width="3" opacity=".6" d="M200 -24Q230 6 210 30M260 -32Q292 2 266 36M320 -34Q352 2 326 34M380 -28Q410 0 388 28"/>
+    <path fill="none" stroke="#49727a" stroke-width="4" d="M96 -48Q120 0 96 48"/>
+    <path fill="#bad1d4" stroke="#fff9ea" stroke-width="3" d="M120 30L178 62L172 30Z"/>
+    <path fill="none" stroke="#205263" stroke-width="4" d="M2 2L34 10"/>
+    <circle cx="52" cy="-16" r="12" fill="#fff9ea"/><circle cx="52" cy="-16" r="6" fill="#04131d"/>
+    </g><text x="540" y="1110" class="sal">魚肉</text></g></svg><div class="label">示意圖</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-farm" class="clip" data-start="24.76" data-duration="5.06" data-track-index="7"><div class="stage" id="in-farm"><div class="polar pop" id="fp" data-anim="9"><div class="crop"></div><div class="pc">Video: USFWS Pacific / Public domain</div></div><div id="feed" class="word nos" data-anim="10"><svg class="icon pellet" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><circle cx="30" cy="62" r="13"/><circle cx="58" cy="64" r="13"/><circle cx="44" cy="38" r="13"/><circle cx="72" cy="38" r="10"/></svg>飼料裡會添加<i>蝦紅素</i></div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span></div></div></section>
+<video class="clip vclip" src="assets/vfarm.mp4" muted data-volume="0" id="v-farm" data-start="24.76" data-duration="5.06" data-track-index="17"></video>
+<div class="clip vnote" id="vn-farm" data-start="24.76" data-duration="5.06" data-track-index="35">鮭魚養殖水槽・實拍</div>
+<section id="sc-fda" class="clip" data-start="29.82" data-duration="7.06" data-track-index="8"><div class="stage" id="in-fda"><svg class="art" viewBox="0 0 1080 1140"><rect x="150" y="90" width="780" height="470" rx="18" fill="#0b2c38" stroke="#bad1d4" stroke-width="4"/>
+        <rect x="150" y="90" width="780" height="110" rx="18" fill="#123941"/>
+        <text x="540" y="166" class="gold" style="font-size:60px">美國食品藥物管理局</text>
+        <path d="M220 270H860M220 340H860M220 410H700" stroke="#49727a" stroke-width="10" stroke-linecap="round"/>
+        <g id="rule"><rect x="200" y="240" width="680" height="200" fill="#04131d" opacity=".85"/>
+        <text x="540" y="330" style="font-size:64px">蝦紅素可以加進</text><text x="540" y="410" class="sal" style="font-size:64px">鮭魚飼料</text></g>
+        <defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#ead8cb"/><stop offset="1" stop-color="#f06a3c"/></linearGradient>
+        <clipPath id="barclip"><rect id="barmask" x="150" y="700" width="0" height="120"/></clipPath></defs>
+        <rect x="150" y="700" width="780" height="120" rx="60" fill="none" stroke="#49727a" stroke-width="3"/>
+        <rect x="150" y="700" width="780" height="120" rx="60" fill="url(#gr)" clip-path="url(#barclip)"/>
+        <text id="redder" x="540" y="940" class="gold" style="font-size:80px">讓肉色更紅</text></svg><div class="label">示意圖</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span></div></div></section>
+<section id="sc-same" class="clip" data-start="36.88" data-duration="6.02" data-track-index="9"><div class="stage" id="in-same"><div class="polar pop" id="mp" data-anim="11"><div class="crop"><img src="assets/flamingo.jpg" alt="" /></div><div class="pc">Photo: stevestevens / CC0</div></div><div class="tiles"><div class="tile" data-anim="12"><svg class="icon shrimp" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M74 22Q90 52 66 72Q44 88 22 74L30 64Q46 74 60 62Q74 48 64 28Z"/><path d="M74 22L86 10M70 24L72 8M22 74L10 84M22 74L10 68M44 66L40 80M54 60L54 76"/></svg>蝦子</div><div class="tile" data-anim="13"><svg class="icon lobster" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M40 40H56V78H40Z"/><path d="M42 40Q26 34 24 22M54 40Q70 34 72 22"/><path d="M14 22Q22 6 32 20Q24 30 14 22ZM64 20Q74 6 82 22Q72 30 64 20Z"/><path d="M40 78L30 90M56 78L66 90M48 78V90"/></svg>龍蝦</div><div class="tile" data-anim="14"><svg class="icon bird" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M56 12Q70 10 70 24Q70 36 58 46"/><path d="M56 12L46 18L52 22"/><path d="M58 46Q82 46 84 60Q72 70 50 68Q36 64 34 52Q46 44 58 46Z"/><path d="M52 68L48 90M60 68L64 90"/></svg>紅鶴</div></div><div class="word" style="top:1180px;font-size:84px" data-anim="15">同一種色素</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span></div></div></section>
+<section id="sc-end" class="clip" data-start="42.90" data-duration="5.39" data-track-index="10"><div class="stage" id="in-end"><div class="polar pop" id="ep" data-anim="16"><div class="crop"><img src="assets/fillet.jpg" alt="" /></div><div class="pc">Photo: NjoyHarmony / CC0</div></div><div id="e1" class="chip2" data-anim="17"><svg class="icon drop" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M48 10C48 10 20 44 20 62A28 28 0 0 0 76 62C76 44 48 10 48 10Z"/><path d="M36 62A12 12 0 0 0 48 74"/></svg><i>蝦紅素</i></div><div id="e2" class="chip2" data-anim="18"><svg class="icon algae" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="36" r="16"/><circle cx="64" cy="32" r="12"/><circle cx="50" cy="66" r="18"/><circle cx="50" cy="66" r="4"/><circle cx="32" cy="36" r="3"/></svg><i>藻類做出來的</i></div><div id="e3" class="chip2" data-anim="19"><svg class="icon fish" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M10 48Q40 20 70 48Q40 76 10 48ZM70 48L88 32V64Z"/><circle cx="26" cy="44" r="3"/></svg><i>一口一口吃出來的</i></div><div id="src">資料：美國 FDA 21 CFR 73.35・UF IFAS FA192・奧斯陸大學・達爾豪斯大學・Ambati 2014｜圖解皆為示意圖<br>照片與影片：Wikimedia Commons，非實際販售商品</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span></div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="3.14" data-track-index="20"><span>鮭魚的肉，<br>為什麼是橘紅色的？</span></div>
+<div class="sub clip" data-start="3.14" data-duration="5.78" data-track-index="20"><span>這個顏色，來自牠吃進去的<br>一種色素，叫做「蝦紅素」。</span></div>
+<div class="sub clip" data-start="8.92" data-duration="3.70" data-track-index="20"><span>蝦紅素，<br>是一種天然的紅色色素。</span></div>
+<div class="sub clip" data-start="12.62" data-duration="3.14" data-track-index="20"><span>可是鮭魚自己，<br>做不出這種色素。</span></div>
+<div class="sub clip" data-start="15.76" data-duration="3.14" data-track-index="20"><span>它是由水裡<br>微小的藻類做出來的。</span></div>
+<div class="sub clip" data-start="18.90" data-duration="5.86" data-track-index="20"><span>磷蝦吃了藻類，鮭魚再吃磷蝦，<br>色素就一路傳到魚肉裡。</span></div>
+<div class="sub clip" data-start="24.76" data-duration="5.06" data-track-index="20"><span>養殖的鮭魚吃的是飼料，<br>所以飼料裡會添加蝦紅素。</span></div>
+<div class="sub clip" data-start="29.82" data-duration="7.06" data-track-index="20"><span>美國食品藥物管理局也明文規定，<br>蝦紅素可以加進鮭魚飼料，讓肉色更紅。</span></div>
+<div class="sub clip" data-start="36.88" data-duration="6.02" data-track-index="20"><span>蝦子、龍蝦的紅，連紅鶴的粉紅色，<br>也是同一種色素。</span></div>
+<div class="sub clip" data-start="42.90" data-duration="3.94" data-track-index="20"><span>所以鮭魚的橘紅色，<br>是一口一口吃出來的。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="2.64" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="3.29" data-duration="5.28" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="9.07" data-duration="3.20" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="12.77" data-duration="2.64" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="15.91" data-duration="2.64" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="19.05" data-duration="5.36" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="24.91" data-duration="4.56" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="29.97" data-duration="6.56" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="37.03" data-duration="5.52" src="audio/c09.wav"></audio>
+<audio id="a-c10" data-start="43.05" data-duration="3.44" src="audio/c10.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to(".bubbles circle", {y:-370, x:16, duration:18, stagger:1.4, repeat:1, yoyo:true, ease:"sine.inOut"}, 0);
+tl.to(".glow", {x:145, y:-90, duration:48.29, ease:"none"}, 0);
+tl.to(".tides", {x:160, y:-100, duration:48.29, ease:"none"}, 0);
+tl.fromTo("[data-anim=\"2\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 0.12);
+tl.set("#in-ask", {autoAlpha:1}, 0.00);
+tl.to("#in-ask", {clipPath:"inset(0% 0% 100% 0%)", duration:0.28, ease:"power2.in"}, 2.86);
+tl.set("#in-ask", {opacity:0}, 3.14);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:3.14, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 3.74);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 7.44);
+tl.set("#in-pig", {autoAlpha:1}, 3.14);
+tl.fromTo("#in-pig", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 3.14);
+tl.to("#in-pig", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 8.64);
+tl.set("#in-pig", {opacity:0}, 8.92);
+tl.fromTo("#in-pig .polar img", {scale:1}, {scale:1.05, duration:5.78, ease:"none"}, 3.14);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 9.92);
+tl.set("#in-mol", {autoAlpha:1}, 8.92);
+tl.fromTo("#in-mol", {clipPath:"circle(0% at 50% 44%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 8.92);
+tl.to("#in-mol", {clipPath:"circle(0% at 50% 44%)", duration:0.28, ease:"power2.in"}, 12.34);
+tl.set("#in-mol", {opacity:0}, 12.62);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 13.82);
+tl.set("#in-cant", {autoAlpha:1}, 12.62);
+tl.fromTo("#in-cant", {clipPath:"inset(50% 0% 50% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 12.62);
+tl.fromTo("#v-cant, #vn-cant, #wp", {autoAlpha:1, clipPath:"inset(50% 0% 50% 0%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.55, immediateRender:false, ease:"power2.out"}, 12.62);
+tl.to("#in-cant, #v-cant, #vn-cant", {clipPath:"inset(50% 0% 50% 0%)", duration:0.28, ease:"power2.in"}, 15.48);
+tl.set("#in-cant, #v-cant, #vn-cant", {opacity:0}, 15.76);
+tl.set("#in-chain", {autoAlpha:1}, 15.76);
+tl.fromTo("#in-chain", {clipPath:"inset(0% 100% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 15.76);
+tl.to("#in-chain", {clipPath:"inset(0% 100% 0% 0%)", duration:0.28, ease:"power2.in"}, 24.48);
+tl.set("#in-chain", {opacity:0}, 24.76);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 26.96);
+tl.set("#in-farm", {autoAlpha:1}, 24.76);
+tl.fromTo("#in-farm", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 24.76);
+tl.fromTo("#v-farm, #vn-farm, #fp", {autoAlpha:1, clipPath:"inset(0% 50% 0% 50%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.55, immediateRender:false, ease:"power2.out"}, 24.76);
+tl.to("#in-farm, #v-farm, #vn-farm", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 29.54);
+tl.set("#in-farm, #v-farm, #vn-farm", {opacity:0}, 29.82);
+tl.set("#in-fda", {autoAlpha:1}, 29.82);
+tl.fromTo("#in-fda", {clipPath:"inset(100% 0% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 29.82);
+tl.to("#in-fda", {clipPath:"inset(100% 0% 0% 0%)", duration:0.28, ease:"power2.in"}, 36.60);
+tl.set("#in-fda", {opacity:0}, 36.88);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 37.08);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 37.73);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 39.08);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 40.98);
+tl.set("#in-same", {autoAlpha:1}, 36.88);
+tl.fromTo("#in-same", {clipPath:"inset(50% 0% 50% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 36.88);
+tl.to("#in-same", {clipPath:"inset(50% 0% 50% 0%)", duration:0.28, ease:"power2.in"}, 42.62);
+tl.set("#in-same", {opacity:0}, 42.90);
+tl.fromTo("#in-same .polar img", {scale:1}, {scale:1.05, duration:6.02, ease:"none"}, 36.88);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 43.20);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 43.90);
+tl.fromTo("[data-anim=\"19\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 44.70);
+tl.set("#in-end", {autoAlpha:1}, 42.90);
+tl.fromTo("#in-end", {clipPath:"inset(0% 0% 0% 100%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 42.90);
+tl.set("#in-end", {opacity:0}, 48.29);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:5.39, ease:"none"}, 42.90);
+tl.to("#r1",{strokeDashoffset:0,duration:0.5,ease:"power1.inOut"},8.92+0.1);
+tl.to("#ch",{strokeDashoffset:0,duration:0.7,ease:"power1.inOut"},8.92+0.5);
+tl.to("#r2",{strokeDashoffset:0,duration:0.5,ease:"power1.inOut"},8.92+1.1);
+tl.fromTo("#in-chain .cell",{autoAlpha:0,scale:.4,transformOrigin:"50% 50%"},{autoAlpha:1,scale:1,transformOrigin:"50% 50%",stagger:.08,duration:0.35,ease:"back.out(2)"},15.76+0.2);
+tl.fromTo("#in-chain .red",{opacity:1},{opacity:.45,repeat:3,yoyo:true,duration:0.4,ease:"sine.inOut"},15.76+1.2);
+tl.to("#in-chain .ar1",{strokeDashoffset:0,duration:0.5,ease:"power1.inOut"},18.90+0.0);
+tl.fromTo("#kr",{autoAlpha:0},{autoAlpha:1,duration:0.4,ease:"none"},18.90+0.3);
+tl.fromTo("#in-chain .kdot circle",{autoAlpha:0},{autoAlpha:1,stagger:.06,duration:0.2,ease:"none"},18.90+0.8);
+tl.to("#in-chain .ar2",{strokeDashoffset:0,duration:0.5,ease:"power1.inOut"},18.90+1.4);
+tl.fromTo("#sa",{autoAlpha:0},{autoAlpha:1,duration:0.4,ease:"none"},18.90+1.7);
+tl.fromTo("#flesh",{opacity:0},{opacity:1,duration:0.9,ease:"power1.inOut"},18.90+3.6);
+tl.fromTo("#rule",{autoAlpha:0},{autoAlpha:1,duration:0.4,ease:"none"},29.82+2.6);
+tl.fromTo("#barmask",{attr:{width:0}},{attr:{width:780},duration:1.2,ease:"power1.inOut"},29.82+5.0);
+tl.fromTo("#redder",{autoAlpha:0},{autoAlpha:1,duration:0.4,ease:"none"},29.82+5.6);
+window.__timelines["species14"] = tl;
+</script>
+</body>
+</html>
