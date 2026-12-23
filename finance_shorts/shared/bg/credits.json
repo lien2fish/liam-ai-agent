@@ -20,7 +20,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_the_Republic_of_China_and_Bureau_of_Labor_Insurance_07.23.jpg",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "artist": "Supanut Arunoprayote",
   "page_short": "https://commons.wikimedia.org/?curid=135855805"
  },
  "ecb": {
@@ -1736,5 +1736,89 @@
   "license": "政府公開資訊",
   "license_url": "",
   "artist": "中央銀行"
+ },
+ "jm_doc_boj": {
+  "title": "日本銀行 2026-12-18「當面の金融政策運営について」",
+  "page": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "license": "官方公告（日本銀行網站著作權說明：註明出處可轉載，紅框為本頻道標註）",
+  "license_url": "https://www.boj.or.jp/about/services/chosaku.htm",
+  "artist": "日本銀行"
+ },
+ "jm_doc_mufg": {
+  "title": "三菱 UFJ 銀行 2026-12-18 短期プライムレート改定新聞稿",
+  "page": "https://www.bk.mufg.jp/news/news2026/pdf/news1218.pdf",
+  "license": "官方公告文件截圖（新聞評論引用，紅框為本頻道標註）",
+  "license_url": "",
+  "artist": "株式会社三菱UFJ銀行"
+ },
+ "jm_doc_jhf": {
+  "title": "住宅金融支援機構 住宅ローン利用者の實態調査（2026 年 6 月調査）",
+  "page": "https://www.jhf.go.jp/files/topics/4955_ext_99_8.pdf",
+  "license": "官方公告文件截圖（新聞評論引用，紅框為本頻道標註）",
+  "license_url": "",
+  "artist": "独立行政法人住宅金融支援機構"
+ },
+ "jm_doc_mlit": {
+  "title": "國土交通省 民間住宅ローンの實態に関する調査結果（2026-03-27）",
+  "page": "https://www.mlit.go.jp/report/press/content/001991056.pdf",
+  "license": "官方資料（政府標準利用規約，相容 CC BY 4.0，紅框為本頻道標註）",
+  "license_url": "https://www.mlit.go.jp/link.html",
+  "artist": "國土交通省"
+ },
+ "jm_mufg_3": {
+  "title": "File:MUFG Bank Wakayama Branch & Tanabe Branch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MUFG_Bank_Wakayama_Branch_%26_Tanabe_Branch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
+ },
+ "jm_mufg_4": {
+  "title": "File:MUFG Bank Fujiidera Branch & Tondabayashi Branch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MUFG_Bank_Fujiidera_Branch_%26_Tondabayashi_Branch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
+ },
+ "jm_mufg_9": {
+  "title": "File:MUFG Bank Tajimi Branch & Nakatsugawa Branch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MUFG_Bank_Tajimi_Branch_%26_Nakatsugawa_Branch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
+ },
+ "jm_mufg_11": {
+  "title": "File:MUFG Bank Hamamatsu Branch & Iwata Branch 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MUFG_Bank_Hamamatsu_Branch_%26_Iwata_Branch_02.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
+ },
+ "jm_mizuho_1": {
+  "title": "File:Mizuho Bank Shinjuku Branch & Mizuho Trust & Banking Shinjuku Branch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mizuho_Bank_Shinjuku_Branch_%26_Mizuho_Trust_%26_Banking_Shinjuku_Branch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
+ },
+ "jm_mizuho_3": {
+  "title": "File:Mizuho Bank Shibuya Branch & Mizuho Trust & Banking Shibuya Branch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mizuho_Bank_Shibuya_Branch_%26_Mizuho_Trust_%26_Banking_Shibuya_Branch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
+ },
+ "jm_mizuho_5": {
+  "title": "File:Mizuho Bank Sendai Branch & Mizuho Trust & Banking Sendai Branch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mizuho_Bank_Sendai_Branch_%26_Mizuho_Trust_%26_Banking_Sendai_Branch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
+ },
+ "jm_mizuho_11": {
+  "title": "File:Mizuho Bank Tamagawa Branch & Kaminoge Branch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mizuho_Bank_Tamagawa_Branch_%26_Kaminoge_Branch.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Suikotei"
  }
 }

@@ -38856,6 +38856,3048 @@
      }
     }
    ]
+  },
+  "jp-02": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "日本升息影響｜升到 1.5%，房貸族月付卻多 0 元？",
+   "caption": "資料：日本銀行決議與金融系統報告、三菱 UFJ／瑞穗／三井住友／PayPay 銀行公告與說明、國土交通省、住宅金融支援機構、中華民國中央銀行",
+   "note": "資訊整理，非投資或貸款建議｜月付為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_02",
+    "broll/jp_res_09",
+    "broll/jp_res_12",
+    "broll/jp_shop_01",
+    "broll/jp_shop_02",
+    "broll/jp_shop_05",
+    "broll/jp_shop_06",
+    "broll/jp_shop_07",
+    "broll/jp_shop_08",
+    "broll/jp_shop_10",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_jx_00",
+    "broll/tw_jx_09",
+    "broll/tw_jx_29",
+    "broll/tw_jx_30",
+    "broll/tw_jx_31",
+    "broll/tw_jx_32",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/tw_tpe_00",
+    "broll/tw_tpe_11",
+    "broll/tw_tpe_13",
+    "broll/tw_tpe_14",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_gov_05",
+    "broll/uk_gov_06",
+    "broll/uk_gov_08",
+    "broll/uk_gov_10",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_00",
+    "broll/uk_london_02",
+    "broll/uk_london_05",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/uk_london_09",
+    "broll/uk_london_10",
+    "broll/uk_london_12",
+    "broll/uk_london_13",
+    "broll/uk_london_17",
+    "broll/uk_london_19",
+    "broll/uk_london_21",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_air_22",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "jm_boj": [
+     "bg/boj",
+     "bg/jm_doc_boj",
+     "broll/jp_city_00",
+     "broll/jp_city_01",
+     "broll/jp_city_02",
+     "broll/jp_city_03",
+     "broll/jp_city_04",
+     "broll/jp_city_05"
+    ],
+    "jm_bank": [
+     "bg/jm_mufg_3",
+     "bg/jm_mufg_4",
+     "bg/jm_mufg_9",
+     "bg/jm_mufg_11",
+     "bg/jm_mizuho_1",
+     "bg/jm_mizuho_3",
+     "bg/jm_mizuho_5",
+     "bg/jm_mizuho_11",
+     "bg/jm_doc_mufg",
+     "broll/jp_city_06",
+     "broll/jp_city_07",
+     "broll/jp_city_08",
+     "broll/jp_city_09",
+     "broll/jp_city_10"
+    ],
+    "jm_data": [
+     "bg/jm_doc_mlit",
+     "bg/jm_doc_jhf"
+    ],
+    "jm_city": [
+     "broll/jp_aerial1",
+     "broll/jp_aerial2",
+     "broll/jp_aerial3",
+     "broll/jp_shop_00",
+     "broll/jp_shop_03",
+     "broll/jp_shop_04",
+     "broll/jp_shop_09",
+     "broll/jp_street1",
+     "broll/jp_street2",
+     "broll/jp_street3",
+     "broll/jp_street4",
+     "broll/ty_jp_00",
+     "broll/ty_jp_01",
+     "broll/ty_jp_02",
+     "broll/ty_jp_03",
+     "broll/ty_jp_04",
+     "broll/ty_jp_05",
+     "broll/ty_jp_07",
+     "broll/ty_jp_08",
+     "broll/ty_jp_09",
+     "broll/ty_jp_10"
+    ],
+    "jm_tw": [
+     "bg/cbc",
+     "bg/taipei",
+     "bg/taipei2",
+     "broll/tw_res_10",
+     "broll/tw_res_11",
+     "broll/tw_res_12",
+     "broll/tw_res_13",
+     "broll/tw_res_14",
+     "broll/tw_res_15",
+     "broll/tw_res_16",
+     "broll/tw_res_17",
+     "broll/tw_res_18",
+     "broll/tw_res_19",
+     "broll/tw_res_20",
+     "broll/tw_res_21",
+     "broll/tw_res_22",
+     "broll/tw_res_23",
+     "broll/tw_res_24",
+     "broll/tw_res_25",
+     "broll/tw_res_26",
+     "broll/tw_res_27",
+     "broll/tw_res_28",
+     "broll/tw_res_29"
+    ],
+    "jp_res": [
+     "broll/jm_res_1",
+     "broll/jm_res_2",
+     "broll/jm_res_3",
+     "broll/jm_res_4"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "日本央行 12 月 18 號決議升息到 1.5%；但有些日本房貸族，光是這次升息，下個月多繳 0 元。",
+     "say": "日本央行，十二月十八號，決議升息到百分之一點五；但有些日本房代族，光是這次升息，下個月，一塊錢都不用多繳。",
+     "facts": [
+      "JM07",
+      "JM10",
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "部分日本房貸族｜這次升息造成的月付增額",
+      "big": "下個月 +0 元",
+      "note": "三菱 UFJ 既有變動房貸：新利率最快 2027 年 4 月扣款反映"
+     },
+     "dim": true,
+     "pool": "jm_boj"
+    },
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "等新利率生效，月付就算沒變，裡面的利息也可能已經變多了。",
+     "say": "等新利率生效，月付就算沒變，裡面的利息，也可能已經變多了。",
+     "facts": [
+      "JM16",
+      "JM17"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "月付不變 ≠ 利息不變",
+      "tag": "這集的重點"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集看三件事：月付為什麼沒變、錢跑去哪裡，還有什麼時候才會真的痛。",
+     "say": "這一集看三件事：月付為什麼沒變、多出來那些錢，到了什麼地方，還有，什麼時候，才會真的痛。",
+     "facts": [],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "一",
+        "what": "月付為什麼沒變"
+       },
+       {
+        "date": "二",
+        "what": "錢跑去哪裡"
+       },
+       {
+        "date": "三",
+        "what": "什麼時候才會真的痛"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看日本央行，從 2024 年 3 月以來做了什麼。",
+     "say": "先看日本央行，從二零二四年三月以來，做了什麼。",
+     "facts": [
+      "JM01",
+      "JM07"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "2024 → 2026",
+      "tag": "日本央行"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "2024 年 3 月，日本結束負利率，政策利率改成大約 0 到 0.1%。",
+     "say": "二零二四年三月，日本結束負利率，政策利率，改成大約零到零點一趴。",
+     "facts": [
+      "JM01"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "結束負利率",
+      "tag": "2024 年 3 月",
+      "note": "政策利率約 0～0.1%"
+     },
+     "pool": "jm_boj"
+    },
+    {
+     "speaker": "narr",
+     "text": "之後一路往上：0.25%、0.5%、0.75%、1%、1.25%。",
+     "say": "之後一路往上：零點二五、零點五、零點七五、一、一點二五趴。",
+     "facts": [
+      "JM01",
+      "JM02",
+      "JM03",
+      "JM04",
+      "JM05",
+      "JM06",
+      "JM07"
+     ],
+     "screen": {
+      "kind": "timeline",
+      "head": "日本政策利率（%）",
+      "items": [
+       {
+        "date": "2024/3",
+        "what": "0～0.1"
+       },
+       {
+        "date": "2024/7",
+        "what": "0.25"
+       },
+       {
+        "date": "2025/1",
+        "what": "0.5"
+       },
+       {
+        "date": "2025/12",
+        "what": "0.75"
+       },
+       {
+        "date": "2026/6",
+        "what": "1.0"
+       },
+       {
+        "date": "2026/9",
+        "what": "1.25"
+       },
+       {
+        "date": "2026/12",
+        "what": "1.5",
+        "hot": true
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jm_boj"
+    },
+    {
+     "speaker": "narr",
+     "text": "12 月 18 號這次，再升 0.25 個百分點到 1.5%，12 月 21 號起適用；9 位委員，7 票贊成、2 票反對。",
+     "say": "十二月十八號這次，再升零點二五個百分點，到百分之一點五，十二月二十一號開始生效；九位委員，七票贊成、兩票反對。",
+     "facts": [
+      "JM07"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "日本央行 2026/12/18 決議",
+      "big": "1.25% → 1.5%",
+      "note": "12/21 起適用｜7 票贊成、2 票反對"
+     },
+     "dim": true,
+     "pool": "jm_boj"
+    },
+    {
+     "speaker": "narr",
+     "text": "這是 2026 年的第三次升息。",
+     "say": "這是二零二六年的，第三次升息。",
+     "facts": [
+      "JM05",
+      "JM06",
+      "JM07"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "2026 年第 3 次升息",
+      "tag": "6 月、9 月、12 月"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "下一次開會，是 2027 年 1 月 21 號、22 號，結果要等開完會才知道。",
+     "say": "下一次開會，是二零二七年一月，二十一號、二十二號，結果，要等開完會才知道。",
+     "facts": [
+      "JM08"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "下次會議 2027/1/21～22",
+      "tag": "日本央行"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "為什麼日本家庭特別在意？因為新承作的房貸，以變動利率為主。",
+     "say": "為什麼日本家庭，特別在意？因為新承作的房代，以變動利率為主。",
+     "facts": [
+      "JM21"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "國土交通省統計：2024 年度個人新承作房貸的總金額裡，變動利率占 83.5%。",
+     "say": "國土交通省統計：二零二四年度，個人新承作房代的總金額裡，變動利率，占百分之八十三點五。",
+     "facts": [
+      "JM21"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "2024 年度 個人新承作房貸金額占比",
+      "big": "變動利率 83.5%",
+      "note": "國土交通省 民間住宅ローン實態調查"
+     },
+     "dim": true,
+     "pool": "jm_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "住宅金融支援機構另一份調查，訪問 599 位貸款購屋的人，其中 66.9% 選變動型。",
+     "say": "另一份官方調查，訪問了五百九十九位，貸款購屋的人，其中百分之六十六點九，選變動型。",
+     "facts": [
+      "JM20"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "貸款購屋受訪者 選擇的利率類型",
+      "big": "變動型 66.9%",
+      "note": "住宅金融支援機構｜2025/10～2026/3 購屋、599 份回答"
+     },
+     "dim": true,
+     "pool": "jm_data"
+    },
+    {
+     "speaker": "narr",
+     "text": "前面算的是貸款金額，後面算的是受訪人數；兩份調查都顯示，變動利率占多數。",
+     "say": "前面算的，是貸款金額，後面算的，是受訪人數；兩份調查，都顯示，變動利率占多數。",
+     "facts": [
+      "JM20",
+      "JM21"
+     ],
+     "screen": {
+      "kind": "split",
+      "head": "兩份調查，口徑不同",
+      "foot": "",
+      "rows": [
+       {
+        "label": "金額占比",
+        "parts": [
+         {
+          "name": "變動",
+          "v": 83.5,
+          "show": "83.5%"
+         },
+         {
+          "name": "其他",
+          "v": 16.5,
+          "show": ""
+         }
+        ]
+       },
+       {
+        "label": "受訪人數",
+        "parts": [
+         {
+          "name": "變動",
+          "v": 66.9,
+          "show": "66.9%"
+         },
+         {
+          "name": "其他",
+          "v": 33.1,
+          "show": ""
+         }
+        ]
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "那銀行怎麼跟？三菱 UFJ 和瑞穗都宣布：2027 年 2 月 1 號起，短期最優惠貸款利率從 2.625% 調到 2.875%。",
+     "say": "那銀行，怎麼跟？三菱日聯，和瑞穗，都宣布：二零二七年二月一號起，短期最悠惠貸款利率，從百分之二點六二五，調到百分之二點八七五。",
+     "facts": [
+      "JM09",
+      "JM11"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "三菱 UFJ、瑞穗 短期最優惠貸款利率",
+      "big": "升到 2.875%",
+      "note": "原本 2.625%｜2027/2/1 起｜兩行 2026/12/18 公告"
+     },
+     "dim": true,
+     "pool": "jm_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "很多變動利率房貸，就是拿它當計算利率的基準。",
+     "say": "很多變動利率房代，就是拿它，當計算利率的基準。",
+     "facts": [
+      "JM10",
+      "JM12"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "房貸利率的計算基準",
+      "tag": "短期最優惠貸款利率"
+     },
+     "pool": "jm_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看第一件事：利率漲了，月付為什麼沒變？",
+     "say": "先看第一件事：利率漲了，月付，為什麼沒變？",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "月付為什麼沒變？",
+      "tag": "第一件事"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "關鍵是日本部分銀行房貸契約裡的兩條規則。",
+     "say": "關鍵是，日本部分銀行，房代契約裡的兩條規則。",
+     "facts": [
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一條叫「5 年規則」：每個月本金加利息繳一樣金額的變動利率房貸，在下一次重新計算前，月付通常先不變。",
+     "say": "第一條，叫「五年規則」：每個月，本金加利息，繳一樣金額的變動利率房代，在下一次重新計算前，月付，通常先不變。",
+     "facts": [
+      "JM16"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "日本部分銀行房貸的兩條規則",
+      "items": [
+       {
+        "date": "5 年規則",
+        "what": "重新計算前\n月付先不變"
+       },
+       {
+        "date": "125% 規則",
+        "what": "每次重算\n最多是前次月付的 125%"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "利率漲了，銀行改的是每個月裡面，利息和本金的比例。",
+     "say": "利率漲了，銀行改的，是每個月裡面，利息和本金的比例。",
+     "facts": [
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "改的是：利息和本金的比例",
+      "tag": "5 年規則"
+     },
+     "pool": "jm_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二條叫「125% 規則」：每次重新計算，新的月付最多是上一次月付的 1.25 倍，也就是最多增加兩成五。",
+     "say": "第二條，叫「百分之一百二十五規則」：每次重新計算，新的月付，最多是上一次月付的一點二五倍，也就是，最多增加兩成五。",
+     "facts": [
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "新月付 ≤ 前次月付 × 125%",
+      "tag": "125% 規則"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "三菱 UFJ、三井住友和瑞穗，都有適用這兩條規則的房貸；如果是本金平均攤還，就不適用。",
+     "say": "三菱日聯、三井住友和瑞穗，都有適用這兩條規則的房代；如果是，每期還一樣多本金的還法，就不適用。",
+     "facts": [
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "用一筆房貸算給你看：借 4,000 萬日圓、35 年，大約是新台幣 820 萬。",
+     "say": "用一筆房代，算給你看：借四千萬日圓、三十五年，大約是新台幣，八百二十萬。",
+     "facts": [
+      "JMS1",
+      "JMFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "試算：一筆日本房貸",
+      "big": "4,000 萬日圓",
+      "note": "35 年、每月本息繳一樣金額｜約新台幣 820 萬"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "這個金額，接近日本一份固定利率房貸調查裡，新建公寓的平均融資 4,010.5 萬日圓。",
+     "say": "這個金額，接近日本一份固定利率房代調查裡，新建公寓的平均融資，四千零一十點五萬日圓。",
+     "facts": [
+      "JM22",
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "4,010.5 萬日圓",
+      "tag": "Flat 35 新建公寓平均融資",
+      "note": "2025 年度｜住宅金融支援機構"
+     },
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "假設利率 0.75%，每個月要繳 108,314 日圓，大約新台幣 2 萬 2,200 元。",
+     "say": "假設利率，百分之零點七五，每個月要繳，十萬八千三百一十四日圓，大約新台幣，兩萬兩千兩百元。",
+     "facts": [
+      "JMS1",
+      "JMFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "假設利率 0.75% 的月付",
+      "big": "108,314 日圓",
+      "note": "本頻道試算｜4,000 萬日圓、35 年、本息平均攤還"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "再假設，繳滿 1 年之後，這筆房貸的年利率從 0.75% 升到 1%。",
+     "say": "再假設，繳滿一年之後，這筆房代的年利率，從百分之零點七五，升到百分之一。",
+     "facts": [
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "0.75% → 1%",
+      "tag": "假設：繳滿 1 年後"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "在 5 年規則下，月付還是 108,314 日圓，一塊錢都沒多。",
+     "say": "在五年規則下，月付，還是十萬八千三百一十四日圓，一塊錢都沒多。",
+     "facts": [
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "月付 108,314 日圓",
+      "tag": "5 年規則下",
+      "note": "一塊錢都沒多"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "但是裡面變了：拿第 13 期來比，沒升息，利息是 24,373 日圓；升息後，同一期利息變成 32,497。",
+     "say": "但是裡面變了：拿第十三期來比，沒升息，利息是兩萬四千三百七十三日圓；升息後，同一期利息，變成三萬兩千四百九十七。",
+     "facts": [
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "split",
+      "head": "同樣月付 108,314 日圓｜第 13 期怎麼分",
+      "foot": "本頻道試算｜同一筆剩餘本金比較",
+      "rows": [
+       {
+        "label": "沒升息 0.75%",
+        "parts": [
+         {
+          "name": "本金",
+          "v": 83941,
+          "show": "83,941"
+         },
+         {
+          "name": "利息",
+          "v": 24373,
+          "show": "24,373"
+         }
+        ]
+       },
+       {
+        "label": "升息 1%",
+        "parts": [
+         {
+          "name": "本金",
+          "v": 75817,
+          "show": "75,817"
+         },
+         {
+          "name": "利息",
+          "v": 32497,
+          "show": "32,497"
+         }
+        ]
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "還本金的部分，就從 83,941 日圓，減少到 75,817；光是這一期，就少還了大約 8,124 日圓的本金。",
+     "say": "本金的部分，就從八萬三千九百四十一日圓，減少到七萬五千八百一十七；光是這一期，繳進去的本金，就比原本，低了大約八千一百二十四日圓。",
+     "facts": [
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "split",
+      "head": "同樣月付 108,314 日圓｜第 13 期怎麼分",
+      "foot": "這一期本金少還 8,124 日圓",
+      "rows": [
+       {
+        "label": "沒升息 0.75%",
+        "parts": [
+         {
+          "name": "本金",
+          "v": 83941,
+          "show": "83,941"
+         },
+         {
+          "name": "利息",
+          "v": 24373,
+          "show": "24,373"
+         }
+        ]
+       },
+       {
+        "label": "升息 1%",
+        "parts": [
+         {
+          "name": "本金",
+          "v": 75817,
+          "show": "75,817"
+         },
+         {
+          "name": "利息",
+          "v": 32497,
+          "show": "32,497"
+         }
+        ]
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "月付沒變，是因為多出來的利息，佔掉了原本要還本金的那一塊。",
+     "say": "月付沒變，是因為多出來的利息，佔掉了，原本要還本金的那一塊。",
+     "facts": [
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "利息變多 → 本金還得少",
+      "tag": "月付沒變的原因"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二件事：那錢跑去哪裡？答案是：總利息。",
+     "say": "第二件事：那多的錢，到了什麼地方？答案是：總利息。",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "錢跑去哪裡？",
+      "tag": "第二件事"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "本金還得慢，剩下來計算利息的本金就比較多；如果利率持續比較高，整筆貸款付的利息也會增加。",
+     "say": "本金還得慢，剩下來計算利息的本金，就比較多；如果利率持續比較高，整筆代款付的利息，也會增加。",
+     "facts": [
+      "JM17"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "瑞穗的說明寫得很直接：利率上升，月付不變，但利息比例增加，總還款金額會增加。",
+     "say": "瑞穗的說明，寫得很直接：利率上升，月付不變，但利息比例增加，總還款金額，會增加。",
+     "facts": [
+      "JM17"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "總還款金額會增加",
+      "tag": "瑞穗銀行說明"
+     },
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來是情境試算，不是利率預測：假設從借款第一天開始，利率就固定不變，一樣借 4,000 萬、35 年。",
+     "say": "接下來是情境試算，不是利率預測：假設從借款第一天開始，利率就固定不變，一樣借四千萬、三十五年。",
+     "facts": [
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "情境試算，不是預測",
+      "tag": "全期利率固定不變"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "利率 0.75%，35 年利息合計大約 549 萬日圓；1%，大約 742 萬。",
+     "say": "利率百分之零點七五，三十五年利息合計，大約五百四十九萬日圓；百分之一，大約七百四十二萬。",
+     "facts": [
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "全期利率不變試算｜35 年利息合計（萬日圓）",
+      "bars": [
+       {
+        "label": "0.75%",
+        "v": 549,
+        "show": "549 萬"
+       },
+       {
+        "label": "1%",
+        "v": 742,
+        "show": "742 萬"
+       },
+       {
+        "label": "2.15%",
+        "v": 1695,
+        "show": "1,695 萬"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "利率差 0.25 個百分點，總利息就相差大約 193 萬日圓，差不多新台幣 40 萬。",
+     "say": "利率差零點二五個百分點，總利息，就相差大約一百九十三萬日圓，差不多新台幣，四十萬。",
+     "facts": [
+      "JMS1",
+      "JMFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "利率差 0.25 個百分點，總利息差",
+      "big": "約 193 萬日圓",
+      "note": "約新台幣 40 萬｜本頻道試算｜4,000 萬日圓、35 年、本息平均攤還"
+     },
+     "dim": true,
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "再做一個假設：把日本政策利率從 0.1% 到 1.5% 的差距 1.4 個百分點，拿來當房貸利率的升幅，變成 2.15% 會怎樣？",
+     "say": "再做一個假設：把日本政策利率，從零點一到一點五的差距，一點四個百分點，拿來當房代利率的升幅，變成百分之二點一五，會怎樣？",
+     "facts": [
+      "JMS1",
+      "JM01",
+      "JM07"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "0.75% + 1.4 = 2.15%",
+      "tag": "假設情境"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "如果一開始就用 2.15%，借滿 35 年，每月大約繳 135,605 日圓，比 0.75% 多 27,291，大約新台幣 5,600 元。",
+     "say": "如果一開始，就用百分之二點一五，借滿三十五年，每月大約繳十三萬五千六百零五日圓，比零點七五趴，多兩萬七千兩百九十一，大約新台幣，五千六百元。",
+     "facts": [
+      "JMS1",
+      "JMFX"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "全期 2.15% 的月付",
+      "big": "135,605 日圓",
+      "note": "未套用 5 年與 125% 規則｜比 0.75% 多 27,291"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "35 年的利息合計，大約 1,695 萬日圓，多了 1,146 萬，大約新台幣 235 萬。",
+     "say": "三十五年的利息合計，大約一千六百九十五萬日圓，多了一千一百四十六萬，大約新台幣，兩百三十五萬。",
+     "facts": [
+      "JMS1",
+      "JMFX"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "+1,146 萬日圓",
+      "tag": "35 年利息合計多",
+      "note": "約新台幣 235 萬｜本頻道試算"
+     },
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "要強調，各家銀行的利率怎麼調整，要看各自的公告和契約。",
+     "say": "要強調，各家銀行的利率，怎麼調整，要看各自的公告，和契約。",
+     "facts": [
+      "JMS1"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "還有一種情況：如果一期的利息，比整筆月付還多，就會出現「未付利息」；剛才的試算，還沒到這個程度。",
+     "say": "還有一種情況：如果一期的利息，比整筆月付還多，就會出現「未付利息」；剛才的試算，還沒到這個程度。",
+     "facts": [
+      "JM18",
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "利息 > 月付 → 未付利息",
+      "tag": "5 年規則的另一面"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "這筆錢不會消失，會往後延；瑞穗規定，到期還沒付完的，要一次付清。",
+     "say": "這筆錢，不會消失，會往後延；瑞穗規定，到期，還沒付完的，要一次付清。",
+     "facts": [
+      "JM18"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "到期要一次付清",
+      "tag": "瑞穗：未付利息"
+     },
+     "pool": "jp_aerial"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三件事：什麼時候才會真的痛？",
+     "say": "第三件事：什麼時候，才會真的痛？",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "什麼時候才會真的痛？",
+      "tag": "第三件事"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "三菱 UFJ 的公告：既有變動利率房貸，每月檢視利率的客戶，新利率從 2027 年 4 月的扣款開始反映。",
+     "say": "三菱日聯的公告：既有的變動利率房代，每月檢視利率的客戶，新利率，從二零二七年四月的扣款，開始反映。",
+     "facts": [
+      "JM10",
+      "JM09",
+      "JM07"
+     ],
+     "screen": {
+      "kind": "timeline",
+      "head": "三菱 UFJ 既有變動房貸｜新利率從哪一期扣款反映",
+      "items": [
+       {
+        "date": "2026/12/18",
+        "what": "日本央行\n決議升息"
+       },
+       {
+        "date": "2027/2/1",
+        "what": "銀行基準\n利率調升"
+       },
+       {
+        "date": "2027/4",
+        "what": "每月檢視戶\n扣款反映",
+        "hot": true
+       },
+       {
+        "date": "2027/7",
+        "what": "一年檢視兩次\n扣款反映",
+        "hot": true
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jm_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "一年檢視兩次的客戶，要到 2027 年 7 月的扣款。",
+     "say": "一年檢視兩次的客戶，要到二零二七年七月的扣款。",
+     "facts": [
+      "JM10"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "2027 年 7 月扣款",
+      "tag": "三菱 UFJ｜一年檢視兩次"
+     },
+     "pool": "jm_bank"
+    },
+    {
+     "speaker": "narr",
+     "text": "瑞穗的既有客戶，依現行規則推算，如果納入 4 月 1 號的檢視，就會反映在 2027 年 7 月的還款。",
+     "say": "瑞穗的既有客戶，依現行規則推算，如果納入四月一號的檢視，就會反映在，二零二七年七月的還款。",
+     "facts": [
+      "JM12"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "2027 年 7 月還款",
+      "tag": "瑞穗｜依現行規則推算"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "要注意，反映的是利率；如果契約有 5 年規則，而且還沒到重算日，月付通常先不動，變的是本金和利息的比例。",
+     "say": "要注意，反映的是利率；如果契約有五年規則，而且還沒到重算日，月付通常先不動，變的，是本金和利息的比例。",
+     "facts": [
+      "JM10",
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "真正的關口，是重新計算月付的那一天：新月付最多可以跳到上一次的 125%。",
+     "say": "真正的關口，是重新計算月付的那一天：新月付，最多可以跳到上一次的，百分之一百二十五。",
+     "facts": [
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "重新計算日",
+      "tag": "真正的關口",
+      "note": "新月付最多＝前次 × 125%"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "以 108,314 日圓來算，上限大約是 135,393 日圓；實際多少，還要看剩餘本金、利率和剩餘年限。",
+     "say": "以十萬八千三百一十四日圓來算，上限，大約是十三萬五千三百九十三日圓；實際多少，還要看剩餘本金、利率，和剩餘年限。",
+     "facts": [
+      "JMS1",
+      "JM16"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "重新計算時 月付上限",
+      "big": "約 135,393 日圓",
+      "note": "108,314 × 125%｜本頻道試算"
+     },
+     "dim": true,
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "不是每家銀行都有這兩條規則。PayPay 銀行就寫明：5 年規則和 125% 規則，都沒有。",
+     "say": "不是每家銀行，都有這兩條規則。佩佩銀行，就寫明：五年規則，和百分之一百二十五規則，都沒有。",
+     "facts": [
+      "JM19"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "沒有 5 年、125% 規則",
+      "tag": "PayPay 銀行"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "它的變動利率房貸，每年 4 月和 10 月檢視；如果利率有變，就分別從 7 月和隔年 1 月的還款反映。",
+     "say": "它的變動利率房代，每年四月和十月檢視；如果利率有變，就分別從七月，和隔年一月的還款反映。",
+     "facts": [
+      "JM19"
+     ],
+     "screen": {
+      "kind": "timeline",
+      "head": "PayPay 銀行 變動利率房貸",
+      "items": [
+       {
+        "date": "4 月",
+        "what": "檢視利率"
+       },
+       {
+        "date": "7 月",
+        "what": "還款反映",
+        "hot": true
+       },
+       {
+        "date": "10 月",
+        "what": "檢視利率"
+       },
+       {
+        "date": "隔年 1 月",
+        "what": "還款反映",
+        "hot": true
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "這種做法，比較不會把還款壓力留到最後一期；但碰到升息，月付也可能比較早增加。",
+     "say": "這種做法，比較不會把還款負擔，留到最後一期；但碰到升息，月付，也可能比較早增加。",
+     "facts": [
+      "JM19"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "那日本央行，怎麼看家庭的房貸壓力？",
+     "say": "那日本央行，怎麼看家庭的房代壓力？",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "日本央行 2026 年 4 月的報告指出，當時觀察到的房貸延滯率，維持在低檔。",
+     "say": "日本央行，在二零二六年四月指出，當時觀察到的，房代延遲繳款的比率，維持在低檔。",
+     "facts": [
+      "JM29"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "延滯率：低檔持平",
+      "tag": "日本央行 2026 年 4 月報告"
+     },
+     "pool": "jm_boj"
+    },
+    {
+     "speaker": "narr",
+     "text": "但這份報告，還沒有包含這次升息之後的情況。",
+     "say": "但這份報告，還沒有包含，這次升息之後的情況。",
+     "facts": [
+      "JM29"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "日本央行在 2024 年的另一份分析估計：如果景氣改善、利率也跟著上升，家庭增加的存款利息，可以抵掉部分還款負擔；但每一戶的情況都不同。",
+     "say": "日本央行，在二零二四年的另一份分析估計：如果景氣改善、利率也跟著上升，家庭增加的存款利息，可以抵掉部分還款負擔；但每一戶的情況，都不同。",
+     "facts": [
+      "JM28"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到台灣：台灣央行 12 月 17 號也決議升息半碼，重貼現率從 2% 升到 2.125%。",
+     "say": "回到台灣：台灣央行，十二月十七號，也決議升息半碼，崇貼現率，從百分之二，升到百分之二點一二五。",
+     "facts": [
+      "JM30"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "台灣央行 2026/12/17 決議",
+      "big": "2% → 2.125%",
+      "note": "重貼現率升半碼｜12/18 起"
+     },
+     "dim": true,
+     "pool": "jm_tw"
+    },
+    {
+     "speaker": "narr",
+     "text": "台灣的指數型房貸，利率是用浮動的指標利率，再加上契約約定的固定加碼。",
+     "say": "台灣的指數型房代，利率，是用浮動的指標利率，再加上，契約約定的固定加碼。",
+     "facts": [
+      "JM31"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "指標利率 ＋ 固定加碼",
+      "tag": "台灣 指數型房貸"
+     },
+     "pool": "jm_tw"
+    },
+    {
+     "speaker": "narr",
+     "text": "「5 年月付不變」，是日本部分商業銀行的房貸契約設計；台灣的房貸怎麼調整，要看各自的契約。",
+     "say": "「五年月付不變」，是日本部分商業銀行的房代契約設計；台灣的房代，怎麼調整，要看各自的契約。",
+     "facts": [
+      "JM16",
+      "JM31"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_tw"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到開頭：有些日本房貸族，2027 年 1 月不會因為這次升息多繳錢。",
+     "say": "回到開頭：有些日本房代族，二零二七年一月，不會因為這次升息，多繳錢。",
+     "facts": [
+      "JMS1",
+      "JM10"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "等新利率生效，如果還沒到重算日，每期利息可能增加，還的本金就會減少；到了重算日，才會反映到月付。",
+     "say": "等新利率生效，如果還沒到重算日，每期利息，可能增加，繳的本金，就會減少；到了重算日，才會反映到月付。",
+     "facts": [
+      "JM17",
+      "JM16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集的總結：日本央行升息到 1.5%；有 5 年規則的契約，月付先不變，利息比例變高；三菱 UFJ 既有房貸，最快 2027 年 4 月反映，重算時最多是前次月付的 125%。",
+     "say": "這一集的總結：日本央行，升息到百分之一點五；有五年規則的契約，月付先不變，利息比例變高；三菱日聯既有房代，最快二零二七年四月反映，重算時，最多是前次月付的，百分之一百二十五。",
+     "facts": [
+      "JM07",
+      "JM16",
+      "JM10"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "一",
+        "what": "日本央行\n升息到 1.5%"
+       },
+       {
+        "date": "二",
+        "what": "5 年規則：月付先不變\n利息比例變高"
+       },
+       {
+        "date": "三",
+        "what": "三菱 UFJ 最快 2027/4 反映\n重算最多是前次 125%"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "我們的看法：月付沒變，最容易讓人以為沒事；利率變動時，除了月付，也要看還剩多少本金。",
+     "say": "我們的看法：月付沒變，最容易讓人以為，沒事；利率變動時，除了月付，也要看，剩下多少本金。",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "除了月付，也要看剩多少本金",
+      "tag": "我們的看法"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來要看：2027 年 1 月 21、22 號日本央行的會議，還有 2 月 1 號三菱 UFJ 和瑞穗新的短期最優惠貸款利率上路。",
+     "say": "接下來要看：二零二七年一月，二十一、二十二號，日本央行，下一次開會，還有二月一號，三菱日聯和瑞穗，新的短期最悠惠貸款利率上路。",
+     "facts": [
+      "JM08",
+      "JM09"
+     ],
+     "screen": {
+      "kind": "timeline",
+      "head": "接下來要看",
+      "items": [
+       {
+        "date": "2027/1/21～22",
+        "what": "日本央行\n利率會議"
+       },
+       {
+        "date": "2027/2/1",
+        "what": "銀行基準利率\n調升上路",
+        "hot": true
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 21 號。",
+     "say": "內容整理到，二零二六年，十二月二十一號。",
+     "facts": [
+      "JM07",
+      "JM08"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "jm_city"
+    },
+    {
+     "speaker": "narr",
+     "text": "月付不變、總利息變多，你覺得這樣的設計，是保護還是陷阱？留言告訴我們。",
+     "say": "月付不變、總利息變多，你覺得，這樣的設計，是在保護你，還是陷阱？留言告訴我們。",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "保護？還是陷阱？",
+      "tag": "留言告訴我們"
+     },
+     "pool": "jp_res"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
+  },
+  "tw-10": {
+   "format": "slides",
+   "aspect": "16:9",
+   "tts": "clone",
+   "gap": 0.15,
+   "speed": 1.2,
+   "shot": 5.0,
+   "lang": "zh",
+   "ui": "zh",
+   "title": "勞保會破產嗎｜2031 年基金轉負，年金還領得到嗎？",
+   "caption": "資料：勞動部與勞保局精算報告摘要、勞工保險條例、勞動基金運用局、行政院與立法院預算中心、美國社會安全署受託人報告",
+   "note": "資訊整理，非投資或請領建議｜月領為本頻道試算｜資料來源見說明欄",
+   "bgm": {
+    "src": "~/liam-workspace/assets/bgm/night_music.mp3",
+    "volume": 0.12
+   },
+   "reject": [
+    "broll/bk_atm_00",
+    "broll/bk_atm_01",
+    "broll/bk_atm_02",
+    "broll/bk_atm_11",
+    "broll/bk_atm_12",
+    "broll/bk_atm_15",
+    "broll/bk_atm_16",
+    "broll/bk_eu_01",
+    "broll/bk_eu_02",
+    "broll/bk_phone_01",
+    "broll/bk_phone_02",
+    "broll/bk_phone_03",
+    "broll/bk_phone_05",
+    "broll/bk_phone_06",
+    "broll/bk_phone_14",
+    "broll/bk_phone_15",
+    "broll/bk_phone_16",
+    "broll/bk_phone_18",
+    "broll/bk_phone_19",
+    "broll/bk_server_04",
+    "broll/fr_euro_00",
+    "broll/fr_euro_03",
+    "broll/fr_euro_06",
+    "broll/fr_euro_10",
+    "broll/fr_fin_00",
+    "broll/fr_fin_01",
+    "broll/fr_fin_02",
+    "broll/fr_fuel_01",
+    "broll/fr_fuel_02",
+    "broll/fr_gj_00",
+    "broll/fr_gj_10",
+    "broll/fr_gj_11",
+    "broll/fr_gj_12",
+    "broll/fr_gj_13",
+    "broll/fr_lux_00",
+    "broll/fr_lux_01",
+    "broll/fr_lux_04",
+    "broll/fr_paris_13",
+    "broll/fr_paris_14",
+    "broll/fr_paris_24",
+    "broll/fr_paris_25",
+    "broll/fr_paris_26",
+    "broll/fr_paris_28",
+    "broll/fr_protest_01",
+    "broll/fr_protest_05",
+    "broll/fr_protest_08",
+    "broll/fr_protest_10",
+    "broll/fr_protest_12",
+    "broll/fr_protest_13",
+    "broll/fr_protest_14",
+    "broll/fr_protest_15",
+    "broll/fr_protest_19",
+    "broll/fr_protest_20",
+    "broll/gt_shop_04",
+    "broll/hk_shop_01",
+    "broll/hk_shop_03",
+    "broll/hk_shop_04",
+    "broll/hk_shop_08",
+    "broll/hk_shop_09",
+    "broll/hk_shop_12",
+    "broll/jp_city_00",
+    "broll/jp_city_02",
+    "broll/jp_city_05",
+    "broll/jp_city_09",
+    "broll/jp_city_10",
+    "broll/jp_res_00",
+    "broll/jp_res_02",
+    "broll/jp_res_09",
+    "broll/jp_res_12",
+    "broll/jp_shop_01",
+    "broll/jp_shop_02",
+    "broll/jp_shop_05",
+    "broll/jp_shop_06",
+    "broll/jp_shop_07",
+    "broll/jp_shop_08",
+    "broll/jp_shop_10",
+    "broll/kr_seoul_00",
+    "broll/kr_seoul_02",
+    "broll/mm_chip_05",
+    "broll/mm_chip_08",
+    "broll/mm_chip_09",
+    "broll/mm_chip_10",
+    "broll/mm_chip_11",
+    "broll/mm_korea_00",
+    "broll/mm_korea_01",
+    "broll/mm_laptop_00",
+    "broll/mm_laptop_01",
+    "broll/mm_laptop_02",
+    "broll/mm_laptop_03",
+    "broll/mm_laptop_04",
+    "broll/mm_laptop_05",
+    "broll/mm_laptop_06",
+    "broll/mm_phone_04",
+    "broll/mm_phone_05",
+    "broll/mm_phone_06",
+    "broll/mm_phone_07",
+    "broll/mm_phone_08",
+    "broll/mm_ram_02",
+    "broll/mm_ram_03",
+    "broll/mm_ram_05",
+    "broll/mm_server_01",
+    "broll/mm_server_02",
+    "broll/mm_server_03",
+    "broll/mm_server_04",
+    "broll/mm_server_05",
+    "broll/mm_server_06",
+    "broll/mm_server_10",
+    "broll/mm_server_11",
+    "broll/mm_server_12",
+    "broll/mm_server_13",
+    "broll/mm_server_14",
+    "broll/mm_server_16",
+    "broll/mm_server_18",
+    "broll/mm_server_19",
+    "broll/mm_store_00",
+    "broll/mm_store_01",
+    "broll/mm_store_02",
+    "broll/mm_store_03",
+    "broll/mm_store_05",
+    "broll/mm_store_06",
+    "broll/mm_store_08",
+    "broll/mm_store_09",
+    "broll/mm_store_10",
+    "broll/mm_store_22",
+    "broll/mm_store_23",
+    "broll/mm_store_24",
+    "broll/ph_city_05",
+    "broll/ph_protest_02",
+    "broll/ph_protest_03",
+    "broll/sg_shop_03",
+    "broll/sg_shop_07",
+    "broll/tw101_00",
+    "broll/tw_alley_04",
+    "broll/tw_city_00",
+    "broll/tw_city_01",
+    "broll/tw_city_02",
+    "broll/tw_city_03",
+    "broll/tw_city_04",
+    "broll/tw_city_05",
+    "broll/tw_city_06",
+    "broll/tw_city_07",
+    "broll/tw_city_11",
+    "broll/tw_city_12",
+    "broll/tw_city_13",
+    "broll/tw_jx_00",
+    "broll/tw_jx_09",
+    "broll/tw_jx_29",
+    "broll/tw_jx_30",
+    "broll/tw_jx_31",
+    "broll/tw_jx_32",
+    "broll/tw_market_04",
+    "broll/tw_market_11",
+    "broll/tw_market_12",
+    "broll/tw_market_13",
+    "broll/tw_market_14",
+    "broll/tw_market_15",
+    "broll/tw_mrt_00",
+    "broll/tw_mrt_01",
+    "broll/tw_mrt_03",
+    "broll/tw_mrt_05",
+    "broll/tw_mrt_07",
+    "broll/tw_mrt_09",
+    "broll/tw_mrt_10",
+    "broll/tw_res_00",
+    "broll/tw_res_01",
+    "broll/tw_res_02",
+    "broll/tw_res_03",
+    "broll/tw_res_04",
+    "broll/tw_res_05",
+    "broll/tw_res_06",
+    "broll/tw_res_07",
+    "broll/tw_res_08",
+    "broll/tw_res_09",
+    "broll/tw_res_10",
+    "broll/tw_res_11",
+    "broll/tw_res_12",
+    "broll/tw_res_13",
+    "broll/tw_res_14",
+    "broll/tw_res_15",
+    "broll/tw_res_16",
+    "broll/tw_res_17",
+    "broll/tw_res_18",
+    "broll/tw_res_19",
+    "broll/tw_res_20",
+    "broll/tw_stock_05",
+    "broll/tw_tm_14",
+    "broll/tw_tm_19",
+    "broll/tw_tpe_00",
+    "broll/tw_tpe_11",
+    "broll/tw_tpe_13",
+    "broll/tw_tpe_14",
+    "broll/ty_hk_02",
+    "broll/ty_jp_06",
+    "broll/ty_tw_09",
+    "broll/ty_tw_10",
+    "broll/ty_tw_11",
+    "broll/ty_tw_12",
+    "broll/ty_tw_14",
+    "broll/ty_tw_15",
+    "broll/uk_food_04",
+    "broll/uk_food_05",
+    "broll/uk_fuel_01",
+    "broll/uk_fuel_05",
+    "broll/uk_fuel_06",
+    "broll/uk_gov_05",
+    "broll/uk_gov_06",
+    "broll/uk_gov_08",
+    "broll/uk_gov_10",
+    "broll/uk_home_00",
+    "broll/uk_home_08",
+    "broll/uk_london_00",
+    "broll/uk_london_02",
+    "broll/uk_london_05",
+    "broll/uk_london_07",
+    "broll/uk_london_08",
+    "broll/uk_london_09",
+    "broll/uk_london_10",
+    "broll/uk_london_12",
+    "broll/uk_london_13",
+    "broll/uk_london_17",
+    "broll/uk_london_19",
+    "broll/uk_london_21",
+    "broll/us_air_01",
+    "broll/us_air_02",
+    "broll/us_air_06",
+    "broll/us_air_07",
+    "broll/us_air_22",
+    "broll/us_bf_11",
+    "broll/us_dc_05",
+    "broll/us_dc_11",
+    "broll/us_dc_17",
+    "broll/us_dc_21",
+    "broll/us_empty_09",
+    "broll/us_plane_00",
+    "broll/us_srv_03",
+    "broll/us_srv_05",
+    "broll/us_srv_08",
+    "broll/us_stock_01",
+    "broll/us_stock_02",
+    "broll/us_stock_03",
+    "broll/us_stock_05",
+    "broll/us_stock_10",
+    "broll/us_sv_06",
+    "broll/us_sv_07",
+    "broll/us_sv_08",
+    "broll/us_sv_09",
+    "broll/us_sv_10",
+    "broll/us_tower_01"
+   ],
+   "clip_max": 5.9,
+   "pool_extra": {
+    "lb_law": [
+     "bg/tw_ly",
+     "broll/bk_law_00",
+     "broll/bk_law_01",
+     "broll/bk_law_02",
+     "broll/bk_law_03",
+     "broll/bk_law_04",
+     "broll/mm_laptop_20",
+     "broll/mm_laptop_21",
+     "broll/mm_laptop_22",
+     "broll/mm_laptop_23",
+     "broll/mm_laptop_24"
+    ],
+    "lb_bli": [
+     "bg/lf_bli_2",
+     "bg/lf_bli_4",
+     "bg/lf_bli_5",
+     "bg/lf_bli_6",
+     "bg/lf_bli_8",
+     "bg/lf_bli_10",
+     "broll/bk_atm_10",
+     "broll/bk_atm_13",
+     "broll/bk_atm_14",
+     "broll/bk_phone_00",
+     "broll/bk_phone_04",
+     "broll/bk_phone_10",
+     "broll/bk_phone_11",
+     "broll/bk_phone_12",
+     "broll/bk_phone_13",
+     "broll/bk_phone_17",
+     "broll/mm_phone_00",
+     "broll/mm_phone_01",
+     "broll/mm_phone_02",
+     "broll/mm_phone_03"
+    ],
+    "lb_fund": [
+     "bg/lf_twse2_2",
+     "broll/tw_stock_00",
+     "broll/tw_stock_01",
+     "broll/tw_stock_02",
+     "broll/tw_stock_03",
+     "broll/tw_stock_08",
+     "broll/us_stock_00",
+     "broll/us_stock_04",
+     "broll/us_stock_06",
+     "broll/us_stock_07",
+     "broll/us_stock_08",
+     "broll/us_stock_09",
+     "broll/us_stock_11",
+     "broll/us_stock_12",
+     "broll/us_stock_13",
+     "broll/us_stock_14",
+     "broll/us_stock_15",
+     "broll/us_stock_16",
+     "broll/us_stock_17",
+     "broll/us_stock_18",
+     "broll/us_stock_19"
+    ],
+    "lb_work": [
+     "bg/lf_wk4_4",
+     "bg/lf_wk4_6",
+     "bg/lf_wk4_7",
+     "bg/lf_wk4_9",
+     "bg/lf_wk4_10",
+     "broll/tw_market_00",
+     "broll/tw_market_01",
+     "broll/tw_market_02",
+     "broll/tw_market_03",
+     "broll/tw_market_05",
+     "broll/tw_market_06",
+     "broll/tw_market_07",
+     "broll/tw_market_08",
+     "broll/tw_market_09",
+     "broll/tw_market_10",
+     "broll/tw_market_16",
+     "broll/tw_market_17",
+     "broll/tw_market_18",
+     "broll/tw_market_19",
+     "broll/tw_market_20",
+     "broll/tw_market_21",
+     "broll/tw_market_22",
+     "broll/tw_market_23",
+     "broll/tw_market_24",
+     "broll/tw_market_25",
+     "broll/tw_mrt_02",
+     "broll/tw_mrt_04",
+     "broll/tw_mrt_06",
+     "broll/tw_mrt_08",
+     "broll/tw_mrt_11",
+     "broll/tw_mrt_12",
+     "broll/tw_mrt_13"
+    ],
+    "lb_tpe": [
+     "broll/tw_alley_01",
+     "broll/tw_alley_03",
+     "broll/tw_alley_06",
+     "broll/tw_alley_07",
+     "broll/tw_alley_08",
+     "broll/tw_tpe_01",
+     "broll/tw_tpe_02",
+     "broll/tw_tpe_03",
+     "broll/tw_tpe_04",
+     "broll/tw_tpe_05",
+     "broll/tw_tpe_06",
+     "broll/tw_tpe_07",
+     "broll/tw_tpe_08",
+     "broll/tw_tpe_09",
+     "broll/tw_tpe_10",
+     "broll/tw_tpe_12",
+     "broll/tw_tpe_15",
+     "broll/tw_tpe_16",
+     "broll/tw_tpe_17",
+     "broll/tw_tpe_18",
+     "broll/tw_tpe_19",
+     "broll/tw_tpe_20"
+    ],
+    "lb_us": [
+     "broll/us_dc_06",
+     "broll/us_dc_07",
+     "broll/us_dc_08",
+     "broll/us_dc_09",
+     "broll/us_dc_10",
+     "broll/us_dc_12",
+     "broll/us_dc_13",
+     "broll/us_dc_14",
+     "broll/us_dc_15",
+     "broll/us_dc_16",
+     "broll/us_dc_18",
+     "broll/us_dc_19",
+     "broll/us_dc_20",
+     "broll/us_dc_22",
+     "broll/us_dc_23"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "narr",
+     "text": "勞保基金推估 2031 年轉負，那一年開始，退休金就領不到了嗎？",
+     "say": "勞工保險基金，推估二零三一年轉負，那一年開始，退休金，就領不到了嗎？",
+     "facts": [
+      "LB03"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞保精算報告推估｜基金累積餘額轉負",
+      "big": "2031 年",
+      "note": "精算推估，不是年金停發日"
+     },
+     "dim": true,
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "先講結論：2031 年是精算報告推估的基金轉負年份，不能直接當成年金停發日。",
+     "say": "先講結論：二零三一年，是精算推估的，基金轉負年份，不能直接，當成年金停發日。",
+     "facts": [
+      "LB03",
+      "LB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "現行勞保條例第 69 條明定：勞工保險的財務，由中央政府負最後支付責任。",
+     "say": "現行牢保條例，第六十九條明定：勞工保險的財務，由中央政府，負最後支付責任。",
+     "facts": [
+      "LB16"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞工保險條例 第 69 條｜中央政府",
+      "big": "負最後支付責任",
+      "note": "2026/1/21 修正公布"
+     },
+     "dim": true,
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "那大家常聽到的 13 兆缺口是什麼？政府編了多少預算？自己的老年年金又怎麼算？",
+     "say": "那大家常聽到的，十三兆缺口，是什麼？政府編了多少預算？自己的老年年金，又怎麼算？",
+     "facts": [
+      "LB04"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集看三件事",
+      "items": [
+       {
+        "date": "一",
+        "what": "財務缺口有多大"
+       },
+       {
+        "date": "二",
+        "what": "政府編列多少預算"
+       },
+       {
+        "date": "三",
+        "what": "老年年金怎麼算"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "金錢怪物，一睜眼就是錢的世界。",
+     "say": "金錢怪物，一爭眼，就是錢的世界。",
+     "facts": [],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看缺口。勞動部在 2025 年 1 月 21 號公布這份精算報告，用的是 2023 年底的資料。",
+     "say": "先看缺口。勞動部在二零二五年，一月二十一號，公布最新一次的精算，用的是二零二三年底的資料。",
+     "facts": [
+      "LB01",
+      "LB02"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "2025 年公布的精算報告",
+      "tag": "勞動部",
+      "note": "精算基準日 2023 年底"
+     },
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "按照報告設定的條件，勞保基金累積下來的餘額，推估會在 2031 年轉成負數。",
+     "say": "按照這份精算設定的條件，勞工保險基金累積下來的餘額，推估，會在二零三一年，轉成負數。",
+     "facts": [
+      "LB03"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "上一次、2022 年公布的報告，推估的是 2028 年；這次往後延了 3 年。",
+     "say": "上一次、二零二二年公布的精算，推估的是二零二八年；這次，往後延了三年。",
+     "facts": [
+      "LB01",
+      "LB03"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "兩次精算報告｜基金轉負的推估年份",
+      "items": [
+       {
+        "date": "2022 年公布",
+        "what": "推估 2028 年"
+       },
+       {
+        "date": "2025 年公布",
+        "what": "推估 2031 年"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "這次精算，只把政府撥補算到 2025 年；2026 年以後的撥補，沒有納入這次推估。",
+     "say": "這次精算，只把政府播補，算到二零二五年；二零二六年以後的播補，沒有納入這次推估。",
+     "facts": [
+      "LB03",
+      "LB13"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "撥補只算到 2025 年",
+      "tag": "這次精算納入的政府撥補"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "另一個年份更早：從 2017 年起，每年收進來的保費，就已經不夠支付當年的保險給付。",
+     "say": "另一個年份更早：從二零一七年起，每年收進來的保費，就已經，不夠付當年要發的錢。",
+     "facts": [
+      "LB08"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞保 當年保費收入不夠支出",
+      "big": "2017 年起",
+      "note": "勞保局 精算報告摘要"
+     },
+     "dim": true,
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "但基金還有過去累積的錢，所以當年收不夠，跟存下來的錢用完，是不一樣的事。",
+     "say": "但基金，還有過去累積的錢，所以，當年收不夠，跟存下來的錢用完，是不一樣的事。",
+     "facts": [
+      "LB08",
+      "LB03"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "不一樣的事",
+      "items": [
+       {
+        "date": "2017 年起",
+        "what": "當年保費\n不夠支出"
+       },
+       {
+        "date": "2031 年",
+        "what": "推估累積餘額\n轉負"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "缺口有多大？報告裡有一個數字，叫「未提存精算負債」。",
+     "say": "缺口有多大？精算裡，有一個數字，叫「未提存，精算負債」。",
+     "facts": [
+      "LB04"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "未提存精算負債",
+      "tag": "缺口有多大？"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "精算會估算：現在投保的人，光是已經累積的年資，將來要付多少；還有已經在領年金的人，往後要付多少。",
+     "say": "精算會估算：現在投保的人，光是已經累積的年資，將來要付多少；還有，已經在領年金的人，往後要付多少。",
+     "facts": [
+      "LBD1"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "把這些未來要付的錢，折算成今天的價值，再扣掉基金現有的錢，差額就叫未提存精算負債。",
+     "say": "把這些未來要付的錢，換算成今天的價值，再扣掉基金現有的錢，還不夠的部分，就叫未提存精算負債。",
+     "facts": [
+      "LBD1"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "未來要付的現值 − 基金資產",
+      "tag": "未提存精算負債"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "以 2023 年底為準，精算負債是 14 兆 1,027 億元，當時基金結餘是 8,729 億元。",
+     "say": "以二零二三年底為準，精算負債，是十四兆一千零二十七億元，當時，基金結餘，是八千七百二十九億元。",
+     "facts": [
+      "LB02",
+      "LB04",
+      "LB05"
+     ],
+     "screen": {
+      "kind": "split",
+      "head": "2023 年底｜勞保精算負債 14 兆 1,027 億元",
+      "foot": "基金結餘 8,729 億｜未提存 13 兆 2,298 億",
+      "rows": [
+       {
+        "label": "精算負債",
+        "parts": [
+         {
+          "name": "基金結餘",
+          "v": 8729,
+          "show": "8,729 億"
+         },
+         {
+          "name": "未提存精算負債",
+          "v": 132298,
+          "show": "13 兆 2,298 億"
+         }
+        ]
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "兩者相減，未提存精算負債是 13 兆 2,298 億元。",
+     "say": "兩者相減，未提存精算負債，是十三兆兩千兩百九十八億元。",
+     "facts": [
+      "LB02",
+      "LB04"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "未提存精算負債（2023 年底）",
+      "big": "13 兆 2,298 億",
+      "note": "長期給付責任的精算差額"
+     },
+     "dim": true,
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "這是長期給付責任的精算差額，不是今天就要一次付清的債務。",
+     "say": "這是長期給付責任的，精算差額，不是今天，就要一次付清的債務。",
+     "facts": [
+      "LBD1"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "不是今天就要付清的債務",
+      "tag": "精算差額"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "前一次以 2020 年底為準，是 10 兆 2,876 億元；兩次相差大約 2 兆 9,422 億。",
+     "say": "前一次，以二零二零年底為準，是十兆兩千八百七十六億元；兩次相差，大約兩兆九千四百二十二億。",
+     "facts": [
+      "LB02",
+      "LB04"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "未提存精算負債（兆元）",
+      "bars": [
+       {
+        "label": "2020 年底",
+        "v": 10.29,
+        "show": "10 兆 2,876 億"
+       },
+       {
+        "label": "2023 年底",
+        "v": 13.23,
+        "show": "13 兆 2,298 億"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "這些數字怎麼估出來？這次假設基金長期年報酬率 4.5%、投保薪資每年成長 1.9%、物價每年漲 1.8%。",
+     "say": "這些數字，怎麼估出來？這次假設，基金長期年報酬率，百分之四點五、投保薪資每年增加，百分之一點九、物價每年漲，百分之一點八。",
+     "facts": [
+      "LB06"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "本次精算的主要假設",
+      "items": [
+       {
+        "date": "4.5%",
+        "what": "假設年報酬率"
+       },
+       {
+        "date": "1.9%",
+        "what": "投保薪資年增"
+       },
+       {
+        "date": "1.8%",
+        "what": "物價年增"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "至於可以一次領、也可以月領的人，報告假設其中 92% 會選月領年金。",
+     "say": "至於，可以一次領、也可以月領的人，精算假設，其中百分之九十二，會選月領年金。",
+     "facts": [
+      "LB07"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "92% 選月領",
+      "tag": "精算假設",
+      "note": "限兩種資格都符合的人"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "只要假設改變，算出來的缺口和轉負年份，都有可能改變。",
+     "say": "只要假設改變，算出來的缺口，和轉負年份，都有可能改變。",
+     "facts": [
+      "LB06"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二件事：政府這幾年，編了多少預算撥補勞保基金？",
+     "say": "第二件事：政府這幾年，編了多少預算，播補牢保基金？",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "政府編列多少撥補預算？",
+      "tag": "第二件事"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "從 2020 年開始：第一年 200 億元，2021 年 220 億元，2022 年 300 億元。",
+     "say": "從二零二零年開始：第一年，兩百億元，二零二一年，兩百二十億元，二零二二年，三百億元。",
+     "facts": [
+      "LB09"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "政府編列勞保撥補（億元）",
+      "bars": [
+       {
+        "label": "2020",
+        "v": 200,
+        "show": "200"
+       },
+       {
+        "label": "2021",
+        "v": 220,
+        "show": "220"
+       },
+       {
+        "label": "2022",
+        "v": 300,
+        "show": "300"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "2023 年編列 550 億元；2024、2025 和 2026 年，每年各編列 1,300 億元。",
+     "say": "二零二三年，編列五百五十億元；二零二四、二零二五，和二零二六年，每年各編列一千三百億元。",
+     "facts": [
+      "LB09",
+      "LB10",
+      "LB11",
+      "LB13",
+      "LB14"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "政府編列勞保撥補（億元）",
+      "bars": [
+       {
+        "label": "2020",
+        "v": 200,
+        "show": "200"
+       },
+       {
+        "label": "2021",
+        "v": 220,
+        "show": "220"
+       },
+       {
+        "label": "2022",
+        "v": 300,
+        "show": "300"
+       },
+       {
+        "label": "2023",
+        "v": 550,
+        "show": "550"
+       },
+       {
+        "label": "2024",
+        "v": 1300,
+        "show": "1,300"
+       },
+       {
+        "label": "2025",
+        "v": 1300,
+        "show": "1,300"
+       },
+       {
+        "label": "2026",
+        "v": 1300,
+        "show": "1,300"
+       },
+       {
+        "label": "2027 預算案",
+        "v": 1300,
+        "show": "1,300（預算案）"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "2020 到 2026 年，7 年累計編列 5,170 億元。",
+     "say": "二零二零到二零二六年，七年累計，編列五千一百七十億元。",
+     "facts": [
+      "LB13",
+      "LB09"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "政府撥補 7 年累計編列",
+      "big": "5,170 億元",
+      "note": "2020～2026 年｜預算編列數，非實撥結算"
+     },
+     "dim": true,
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "這裡算的是預算編了多少；錢實際撥進去多少，要分開來看。",
+     "say": "這裡算的，是預算編了多少；錢實際播進去多少，要分開來看。",
+     "facts": [
+      "LB13",
+      "LB41"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "編列 ≠ 實撥",
+      "tag": "要分開看"
+     },
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "行政院 2027 年度預算案也列了 1,300 億元；如果照原案通過，8 年累計編列會到 6,470 億元。",
+     "say": "行政院，二零二七年度預算案，也列了一千三百億元；如果照原案通過，八年加起來，會到六千四百七十億元。",
+     "facts": [
+      "LB14"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "6,470 億元",
+      "tag": "2027 預算案若照原案通過",
+      "note": "8 年累計編列"
+     },
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "除了撥補，勞保基金還有另一項收入，就是基金運用的收益。",
+     "say": "除了播補，牢保基金，還有另一項收入，就是基金運用的收益。",
+     "facts": [
+      "LB17"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "2025 年底，勞保基金規模大約 1 兆 3,035 億元；全年收益 1,598 億，收益率 15.57%。",
+     "say": "二零二五年底，牢保基金，大約有一兆三千零三十五億元；全年收益，一千五百九十八億，收益率，百分之十五點五七。",
+     "facts": [
+      "LB17"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞保基金 2025 年底",
+      "big": "1 兆 3,035 億",
+      "note": "全年收益 1,598 億｜收益率 15.57%"
+     },
+     "dim": true,
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "到 2026 年 10 月底，規模大約 1 兆 6,498 億，前 10 個月收益大約 2,921 億。",
+     "say": "到二零二六年十月底，基金大約有一兆六千四百九十八億，前十個月收益，大約兩千九百二十一億。",
+     "facts": [
+      "LB18"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞保基金 2026 年 10 月底",
+      "big": "1 兆 6,498 億",
+      "note": "1～10 月收益約 2,921 億"
+     },
+     "dim": true,
+     "pool": "lb_fund"
+    },
+    {
+     "speaker": "narr",
+     "text": "還有保費。2027 年 1 月 1 號起，勞保普通事故的實收費率，從 11.5% 調到 12%。",
+     "say": "還有保費。二零二七年一月一號起，牢保普通事故的實際收的費率，從百分之十一點五，調整到百分之十二。",
+     "facts": [
+      "LB28",
+      "LB29"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "勞保費率",
+      "items": [
+       {
+        "date": "2026 年",
+        "what": "勞保 11.5%\n＋就保 1%＝12.5%"
+       },
+       {
+        "date": "2027/1/1 起",
+        "what": "勞保 12%\n＋就保 1%＝13%"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "把就業保險的 1% 一起算，合計是 13%。",
+     "say": "把就業保險的百分之一，一起算，合計是百分之十三。",
+     "facts": [
+      "LB29"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "依勞保條例第 13 條，費率到 10% 之後，原則上每兩年調高 0.5 個百分點，最高到 13%；基金夠付未來 20 年，就不調高。",
+     "say": "依牢保條例，第十三條，費率到百分之十之後，原則上每兩年，調高零點五個百分點，最高到百分之十三；基金，夠付未來二十年，就不調高。",
+     "facts": [
+      "LB30"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "法定上限 13%",
+      "tag": "勞保條例 第 13 條",
+      "note": "基金夠付未來 20 年就不調高"
+     },
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "回到最多人問的：基金如果轉負，年金會不會停？",
+     "say": "回到最多人問的：基金如果轉負，年金，會不會停？",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "基金轉負 ＝ 停發？"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "第 69 條在 2026 年 1 月 21 號修正公布，寫明財務由中央政府負最後支付責任。",
+     "say": "第六十九條，在二零二六年一月二十一號，修正公布，寫明，財務，由中央政府，負最後支付責任。",
+     "facts": [
+      "LB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "同一條也規定，中央主管機關至少每 3 年，要檢討一次勞保財務。",
+     "say": "同一條也規定，中央主管機關，至少每三年，要檢討一次牢保財務。",
+     "facts": [
+      "LB16"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "至少每 3 年檢討",
+      "tag": "第 69 條"
+     },
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "第 66 條還規定：當年保費收入不夠支付保險給付，中央政府應該撥入或補助適當的經費。",
+     "say": "第六十六條還規定：當年保費收入，不夠付要發的錢，中央政府，應該播入或補助經費。",
+     "facts": [
+      "LB15"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "應有適當經費撥入或補助",
+      "tag": "勞保條例 第 66 條"
+     },
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "實際編多少，還是要看政府財政和勞保財務狀況，每年編列。",
+     "say": "實際編多少，還是要看，政府財政和牢保財務狀況，每年編列。",
+     "facts": [
+      "LB15"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "第三件事：自己的勞保老年年金，怎麼算？",
+     "say": "第三件事：自己的牢保老年年金，怎麼算？",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "老年年金怎麼算？",
+      "tag": "第三件事"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "先看一般勞工：勞保年資合計滿 15 年、達到法定請領年齡，而且離職退保，就能申請老年年金。",
+     "say": "先看一般勞工：牢保年資合計，滿十五年、達到法定請領年齡，而且，離職退保，就能申請老年年金。",
+     "facts": [
+      "LB19"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "一般勞工 老年年金三個條件",
+      "items": [
+       {
+        "date": "年資",
+        "what": "合計滿 15 年"
+       },
+       {
+        "date": "年齡",
+        "what": "法定請領年齡"
+       },
+       {
+        "date": "身分",
+        "what": "離職退保"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "法定年齡看出生年次：民國 50 年次是 64 歲，51 年次以後是 65 歲；51 年次在 2027 年滿 65 歲。",
+     "say": "法定年齡，看出生年次：民國五十年次，是六十四歲，五十一年次以後，是六十五歲；五十一年次，在二零二七年，滿六十五歲。",
+     "facts": [
+      "LB20"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "法定請領年齡",
+      "items": [
+       {
+        "date": "民國 50 年次",
+        "what": "64 歲"
+       },
+       {
+        "date": "51 年次起",
+        "what": "65 歲"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "金額有兩種算法，勞保局兩種都算，發比較高的那一種。",
+     "say": "金額有兩種算法，勞工保險局兩種都算，發比較高的那一種。",
+     "facts": [
+      "LB21"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一種：平均月投保薪資，乘上年資，再乘 0.775%，最後加 3,000 元。",
+     "say": "第一種：平均月投保薪資，乘上年資，再乘百分之零點七七五，最後加三千元。",
+     "facts": [
+      "LB21"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "× 年資 × 0.775% ＋ 3,000 元",
+      "tag": "第一式",
+      "note": "平均月投保薪資"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "第二種：平均月投保薪資，乘上年資，再乘 1.55%。",
+     "say": "第二種：平均月投保薪資，乘上年資，再乘百分之一點五五。",
+     "facts": [
+      "LB21"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "× 年資 × 1.55%",
+      "tag": "第二式",
+      "note": "平均月投保薪資"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "平均月投保薪資，是從整段勞保年資裡，挑最高的 60 個月來平均。",
+     "say": "平均月投保薪資，是從整段牢保年資裡，挑最高的六十個月，來平均。",
+     "facts": [
+      "LB22"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "最高 60 個月平均",
+      "tag": "平均月投保薪資"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來是本頻道的假設試算：平均月投保薪資 45,800 元、年資 30 年，在法定年齡請領。",
+     "say": "接下來，是本頻道的假設試算：平均月投保薪資，四萬五千八百元、年資三十年，在法定年齡請領。",
+     "facts": [
+      "LBS1"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "本頻道假設試算",
+      "tag": "平均月投保薪資 45,800 元",
+      "note": "年資 30 年｜法定年齡請領"
+     },
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "第一種大約 13,649 元，第二種是 21,297 元；取比較高的，這個例子每月 21,297 元。",
+     "say": "第一種，大約一萬三千六百四十九元，第二種，是兩萬一千兩百九十七元；選比較高的，這個例子，每月兩萬一千兩百九十七元。",
+     "facts": [
+      "LBS1"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "假設試算｜45,800 元、年資 30 年（月領）",
+      "bars": [
+       {
+        "label": "第一式",
+        "v": 13649,
+        "show": "約 13,649 元"
+       },
+       {
+        "label": "第二式",
+        "v": 21297,
+        "show": "21,297 元"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "同樣條件，年資改成 20 年，每月是 14,198 元，比 30 年少了 7,099 元。",
+     "say": "條件一樣，年資改成二十年，每月是一萬四千一百九十八元，比三十年，少了七千零九十九元。",
+     "facts": [
+      "LBS1"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "假設試算｜平均月投保薪資 45,800 元（月領）",
+      "bars": [
+       {
+        "label": "年資 20 年",
+        "v": 14198,
+        "show": "14,198 元"
+       },
+       {
+        "label": "年資 30 年",
+        "v": 21297,
+        "show": "21,297 元"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "也可以提前領：最早在法定年齡前 5 年，每提前 1 年少 4%，最多少 20%；到了法定年齡，也不會恢復。",
+     "say": "也可以提前領：最早，在法定年齡前五年，每提前一年，少百分之四，最多少百分之二十；到了法定年齡，也不會恢復。",
+     "facts": [
+      "LB23"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "每提前 1 年 −4%",
+      "tag": "提前請領｜最多 5 年",
+      "note": "最多 −20%，之後不會恢復"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "延後領則是每延後 1 年多 4%，最多多 20%；不滿 1 年的，按月數比例算。",
+     "say": "延後領，則是每延後一年，多百分之四，最多多百分之二十；不滿一年的，按月數比例算。",
+     "facts": [
+      "LB24",
+      "LB25"
+     ],
+     "screen": {
+      "kind": "broll",
+      "big": "每延後 1 年 ＋4%",
+      "tag": "延後請領",
+      "note": "最多 ＋20%"
+     },
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "把薪資和年資固定，只比請領時間：提前 5 年大約 17,038 元，延後 5 年大約 25,556 元。",
+     "say": "把薪資和年資固定，只比請領時間：提前五年，大約一萬七千零三十八元，延後五年，大約兩萬五千五百五十六元。",
+     "facts": [
+      "LBS1",
+      "LB23",
+      "LB24"
+     ],
+     "screen": {
+      "kind": "bars",
+      "head": "固定薪資與年資｜請領時間試算（月領）",
+      "bars": [
+       {
+        "label": "提前 5 年",
+        "v": 17038,
+        "show": "約 17,038"
+       },
+       {
+        "label": "法定年齡",
+        "v": 21297,
+        "show": "21,297"
+       },
+       {
+        "label": "延後 5 年",
+        "v": 25556,
+        "show": "約 25,556"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "實際統計：2025 年 12 月底，領勞保老年年金的有 201 萬 5,310 人，平均每月 19,312 元；每個人還是看自己的投保紀錄。",
+     "say": "實際統計：二零二五年十二月底，領牢保老年年金的，有兩百零一萬五千三百一十人，平均每月，一萬九千三百一十二元；每個人，還是看自己的投保紀錄。",
+     "facts": [
+      "LB26"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "勞保老年年金 2025 年 12 月底",
+      "big": "平均月領 19,312 元",
+      "note": "201 萬 5,310 人｜全體平均"
+     },
+     "dim": true,
+     "pool": "lb_bli"
+    },
+    {
+     "speaker": "narr",
+     "text": "對照一下美國：2026 年受託人報告推估，老年和遺屬保險基金的準備金，可能在 2032 年第 4 季用完；屆時收入推估還能支付預定給付總額的 78%。",
+     "say": "對照一下美國：二零二六年，受託人委員會推估，老年和遺屬保險基金的準備金，可能在二零三二年，第四季用完；到那時候的收入，推估還能支付，預定給付總額的，百分之七十八。",
+     "facts": [
+      "LB34"
+     ],
+     "screen": {
+      "kind": "stat",
+      "head": "美國 老年和遺屬保險基金｜準備金推估用罄",
+      "big": "2032 年第 4 季",
+      "note": "屆時推估可支付預定給付總額 78%"
+     },
+     "dim": true,
+     "pool": "lb_us"
+    },
+    {
+     "speaker": "narr",
+     "text": "美國和台灣制度不同，這個 78% 不能套到台灣；台灣的條例，寫的是中央政府負最後支付責任。",
+     "say": "美國和台灣制度不同，這個百分之七十八，不能套到台灣；台灣的條例，寫的是，中央政府，負最後支付責任。",
+     "facts": [
+      "LB34",
+      "LB16"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "這一集的總結：2031 年是精算推估，不是停發日；2020 到 2026 年，政府累計編列 5,170 億撥補預算；假設平均月投保薪資 45,800 元、年資 30 年，法定年齡請領，每月 21,297 元。",
+     "say": "這一集的總結：二零三一年，是精算推估，不是停發日；二零二零到二零二六年，政府累計列了，五千一百七十億，播補預算；假設平均月投保薪資，四萬五千八百元、年資三十年，法定年齡請領，每月，兩萬一千兩百九十七元。",
+     "facts": [
+      "LB03",
+      "LB13",
+      "LBS1"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "這一集的總結",
+      "items": [
+       {
+        "date": "一",
+        "what": "2031 年是精算推估\n不是停發日"
+       },
+       {
+        "date": "二",
+        "what": "2020～2026 年\n累計編列 5,170 億"
+       },
+       {
+        "date": "三",
+        "what": "假設 45,800 元、30 年\n試算月領 21,297 元"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "照現行公式，影響你每個月領多少的，主要是平均月投保薪資、年資，和開始請領的時間。",
+     "say": "照現行公式，影響你每個月領多少的，主要是，平均月投保薪資、年資，和開始請領的時間。",
+     "facts": [
+      "LB21",
+      "LB23",
+      "LB24"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "影響月領金額的三個條件",
+      "items": [
+       {
+        "date": "一",
+        "what": "平均月投保薪資"
+       },
+       {
+        "date": "二",
+        "what": "年資"
+       },
+       {
+        "date": "三",
+        "what": "請領時間"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "接下來要看：2027 年 1 月 1 號實收費率調到 12%，還有 1,300 億撥補，最後的法定預算是多少。",
+     "say": "接下來要看：二零二七年一月一號，實際收的費率，調到百分之十二，還有一千三百億播補，最後的法定預算，是多少。",
+     "facts": [
+      "LB29",
+      "LB14"
+     ],
+     "screen": {
+      "kind": "calendar",
+      "head": "接下來要看",
+      "items": [
+       {
+        "date": "2027/1/1",
+        "what": "勞保實收費率\n調到 12%"
+       },
+       {
+        "date": "2027 年度",
+        "what": "撥補 1,300 億\n以法定預算為準"
+       }
+      ]
+     },
+     "dim": true,
+     "pool": "lb_law"
+    },
+    {
+     "speaker": "narr",
+     "text": "內容整理到 2026 年 12 月 23 號。",
+     "say": "內容整理到，二零二六年，十二月二十三號。",
+     "facts": [
+      "LBS1"
+     ],
+     "screen": {
+      "kind": "broll"
+     },
+     "pool": "lb_tpe"
+    },
+    {
+     "speaker": "narr",
+     "text": "缺口、撥補，還是年金怎麼算，你最想再深入哪一個？留言告訴我們。",
+     "say": "缺口、播補，還是年金怎麼算，你最想再深入哪一個？留言告訴我們。",
+     "facts": [],
+     "screen": {
+      "kind": "broll",
+      "big": "缺口？撥補？年金怎麼算？",
+      "tag": "留言告訴我們"
+     },
+     "pool": "lb_work"
+    },
+    {
+     "speaker": "narr",
+     "text": "關注我，給你更多錢的大小事。",
+     "say": "關注我，給你更多錢的大小事。",
+     "facts": [],
+     "screen": {
+      "kind": "outro",
+      "a": "關注我",
+      "b": "給你更多錢的大小事",
+      "btn": "訂閱"
+     }
+    }
+   ]
   }
  }
 }

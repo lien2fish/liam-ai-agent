@@ -247,6 +247,116 @@ def slide(ln, n, total_pages, lang):
                 enter(f"#{sid}-cd{j}", at + 0.2),
                 enter(f"#{sid}-cw{j}", at + 0.4),
             ]
+    elif k == "split":
+        # 12-23 jp-02：同一筆錢怎麼拆（例：同樣月付，本金／利息各占多少）。每列總長一樣，區塊依數值分寬
+        rows = sc["rows"]
+        if not rows or len(rows) > (2 if sc.get("foot") else 3):
+            sys.exit(f"❌ 第{i}句 split 最多 3 列（有 foot 時 2 列），不然會壓到字幕")
+        deadline = ln["s1"] - 0.3
+        b.append(
+            f'<div class="h1" id="{sid}-h" style="top: 170px; font-size: {fit(sc["head"], 1600, 58)}px; color: var(--gold)">{esc(sc["head"])}</div>'
+        )
+        js.append(enter(f"#{sid}-h", t0))
+        colors = ["#4f8fd6", "var(--warn)", "var(--ok)", "var(--gold)"]
+        step = max(0.6, (ln["dur"] - 1.6) / len(rows))
+        gap = 210 if len(rows) <= 2 else 170
+        for j, r in enumerate(rows):
+            y = 330 + j * gap
+            vals = [float(p["v"]) for p in r["parts"]]
+            if min(vals) < 0 or sum(vals) <= 0:
+                sys.exit(f"❌ 第{i}句 split 第{j + 1}列數值要 ≥0 且總和 >0")
+            at = t0 + 0.5 + j * step
+            b.append(
+                f'<div class="bl" id="{sid}-l{j}" style="top: {y + 22}px; left: 160px; font-size: {fit(r["label"], 300, 46)}px">{esc(r["label"])}</div>'
+            )
+            js.append(enter(f"#{sid}-l{j}", at, -40, 0, 0.3))
+            x = 500
+            for m, (p, v) in enumerate(zip(r["parts"], vals)):
+                w = max(1, round(1260 * v / sum(vals)) - 6)
+                text = f'{p["name"]} {p["show"]}'.strip()
+                fs = fit(text, w - 32, 46) if w > 32 else 0
+                if fs < 28:  # 太窄就不放字，免得溢出
+                    text, fs = "", 0
+                b.append(
+                    f'<div id="{sid}-s{j}_{m}" style="position: absolute; left: {x:.0f}px; top: {y}px; width: {w}px; height: 110px; '
+                    f"border-radius: 14px; background: {colors[m % 4]}; color: #fff; font-weight: 800; white-space: nowrap; overflow: hidden; "
+                    f'font-size: {fs}px; display: flex; align-items: center; justify-content: center; transform-origin: left center">{esc(text)}</div>'
+                )
+                done = at + 0.15 + m * 0.35
+                if done + 0.5 > deadline:
+                    sys.exit(
+                        f"❌ 第{i}句 split 第{j + 1}列第{m + 1}塊來不及播完，旁白要更長或減少列數"
+                    )
+                js.append(
+                    f'tl.fromTo("#{sid}-s{j}_{m}", {{ autoAlpha: 0, scaleX: 0 }}, {{ autoAlpha: 1, scaleX: 1, duration: 0.5, ease: "power2.out" }}, {done:.3f});'
+                )
+                x += w + 6
+        if sc.get("foot"):
+            ft = t0 + 0.5 + len(rows) * step
+            if ft + 0.45 > deadline:
+                sys.exit(f"❌ 第{i}句 split 底部說明來不及播完")
+            b.append(
+                f'<div class="h1" id="{sid}-ft" style="top: {330 + len(rows) * gap - 40}px; line-height: 1.2; font-size: {fit(sc["foot"], 1500, 52)}px; color: var(--warn)">{esc(sc["foot"])}</div>'
+            )
+            js.append(enter(f"#{sid}-ft", ft, 0, 20))
+    elif k == "timeline":
+        # 12-23 jp-02：日期時間軸，節點依旁白逐個亮起（card_at 可指定每個節點秒數，要遞增）
+        items = sc["items"]
+        cnt = len(items)
+        if not cnt:
+            sys.exit(f"❌ 第{i}句 timeline 沒有節點")
+        deadline = ln["s1"] - 0.3
+        b.append(
+            f'<div class="h1" id="{sid}-h" style="top: 170px; font-size: {fit(sc["head"], 1600, 58)}px; color: var(--gold)">{esc(sc["head"])}</div>'
+        )
+        js.append(enter(f"#{sid}-h", t0))
+        xs = [960] if cnt == 1 else [260 + 1400 * j / (cnt - 1) for j in range(cnt)]
+        w = 600 if cnt == 1 else min(420, 1400 // (cnt - 1) - 20)
+        if ln.get("card_at"):
+            ats = ln["card_at"]
+            if (
+                len(ats) != cnt
+                or ats[0] < 0
+                or any(p >= q for p, q in zip(ats, ats[1:]))
+            ):
+                sys.exit(f"❌ 第{i}句 timeline 的 card_at 要跟節點一樣多、不為負、遞增")
+            ats = [t0 + a for a in ats]
+        else:
+            span = max(0.5, ln["dur"] - 2.0)
+            ats = [
+                t0 + 0.4 + (span * j / (cnt - 1) if cnt > 1 else 0) for j in range(cnt)
+            ]
+        if ats[-1] + 0.7 > deadline:
+            sys.exit(
+                f"❌ 第{i}句 timeline 最後一個節點來不及播完，旁白要更長或設 card_at"
+            )
+        if cnt > 1:
+            b.append(
+                f'<div id="{sid}-ln" style="position: absolute; left: {xs[0]:.0f}px; top: 497px; width: {xs[-1] - xs[0]:.0f}px; height: 6px; background: var(--gold); transform-origin: left center"></div>'
+            )
+            # 軸線跟著節點一段一段畫，畫到哪亮到哪
+            for j in range(cnt - 1):
+                js.append(
+                    f'tl.fromTo("#{sid}-ln", {{ scaleX: {j / (cnt - 1):.4f} }}, {{ scaleX: {(j + 1) / (cnt - 1):.4f}, duration: {max(0.2, ats[j + 1] - ats[j]):.3f}, ease: "none", immediateRender: false }}, {ats[j]:.3f});'
+                )
+            js.append(f'tl.set("#{sid}-ln", {{ scaleX: 0 }}, {t0:.3f});')
+        for j, (x, it, at) in enumerate(zip(xs, items, ats)):
+            fs = fit(it["date"], w, 56)
+            if fs < 30:
+                sys.exit(
+                    f"❌ 第{i}句 timeline 日期「{it['date']}」太長，節點太多放不下"
+                )
+            b += [
+                f'<div id="{sid}-d{j}" style="position: absolute; left: {x - 22:.0f}px; top: 478px; width: 44px; height: 44px; border-radius: 50%; '
+                f'background: {"var(--warn)" if it.get("hot") else "var(--gold)"}; border: 6px solid #0b1424"></div>',
+                f'<div class="h1" id="{sid}-t{j}" style="left: {x - w / 2:.0f}px; right: auto; width: {w}px; top: 370px; white-space: nowrap; font-size: {fs}px; color: var(--gold)">{esc(it["date"])}</div>',
+                f'<div class="h1" id="{sid}-w{j}" style="left: {x - w / 2:.0f}px; right: auto; width: {w}px; top: 560px; font-size: {min(46, min(fit(p, w, 46) for p in it["what"].split(chr(10))))}px; font-weight: 600; line-height: 1.3">{esc(it["what"])}</div>',
+            ]
+            js += [
+                f'tl.fromTo("#{sid}-d{j}", {{ autoAlpha: 0, scale: 0.3 }}, {{ autoAlpha: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }}, {at:.3f});',
+                enter(f"#{sid}-t{j}", at + 0.1, 0, -30, 0.4),
+                enter(f"#{sid}-w{j}", at + 0.25),
+            ]
     elif k == "outro":
         # 片尾：大字＋頻道名＋會彈出的訂閱按鈕與鈴鐺
         b += [
@@ -366,7 +476,9 @@ def clips_used_elsewhere(eid):
     seen = set()
     for html in ROOT.glob("*/index.html"):
         if html.parent.name != eid and published(html.parent):
-            seen |= set(re.findall(r'src="shared/(broll/[^"]+)\.mp4"', html.read_text()))
+            seen |= set(
+                re.findall(r'src="shared/(broll/[^"]+)\.mp4"', html.read_text())
+            )
     return seen
 
 
@@ -418,7 +530,9 @@ def build(eid):
             )  # 每段素材最長能用幾秒（es-01 切成 4 秒半段）
             pool = pools[ln["pool"]]
             if not pool:
-                sys.exit(f"❌ 素材池 {ln['pool']} 是空的（全被 reject／停用清單排除），第 {ln['i']} 句沒有素材可用")
+                sys.exit(
+                    f"❌ 素材池 {ln['pool']} 是空的（全被 reject／停用清單排除），第 {ln['i']} 句沒有素材可用"
+                )
             if cursor[ln["pool"]] + n > len(pool):
                 print(f"  ⚠️ 素材池 {ln['pool']} 不夠用（{len(pool)} 段），開始重複")
             ln["clips"] = [pool[(cursor[ln["pool"]] + j) % len(pool)] for j in range(n)]
@@ -430,11 +544,17 @@ def build(eid):
             used[c] = used.get(c, 0) + 1
     bad = sorted(c for c in used if c in blocked_clips())
     if bad:
-        sys.exit(f"❌ 用到全頻道停用的素材（shared/broll/blocked.json）：{'、'.join(bad)}")
+        sys.exit(
+            f"❌ 用到全頻道停用的素材（shared/broll/blocked.json）：{'、'.join(bad)}"
+        )
     reused = sorted(c for c in used if c in seen)
     if used:
-        shots = sum(k for c, k in used.items() if c.startswith("broll/"))  # 只算影片鏡頭，照片不算
-        ratio = sum(used[c] for c in reused) / max(shots, 1)  # 依鏡頭次數算（Codex 12-01）
+        shots = sum(
+            k for c, k in used.items() if c.startswith("broll/")
+        )  # 只算影片鏡頭，照片不算
+        ratio = sum(used[c] for c in reused) / max(
+            shots, 1
+        )  # 依鏡頭次數算（Codex 12-01）
         print(
             f"  素材：{len(used)} 段、{shots} 個鏡頭，其中 {len(reused)} 段是前面影片用過的（占鏡頭 {ratio:.0%}）"
         )
@@ -575,7 +695,9 @@ window.__timelines["{cid}"] = tl;
         ignore=shutil.ignore_patterns("chars", "_candidates"),
         copy_function=clone,
     )
-    shutil.copytree(REPO / "hyperframes_trial/vendor", pdir / "vendor", copy_function=clone)
+    shutil.copytree(
+        REPO / "hyperframes_trial/vendor", pdir / "vendor", copy_function=clone
+    )
     print(f"  {eid}：{len(lines)} 頁、{total:.1f} 秒")
     return pdir
 

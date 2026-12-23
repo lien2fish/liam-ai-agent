@@ -126,6 +126,7 @@ async def run(eid):
         await synth(cfg.get("say", line["text"]), cfg, out)
         meta[key] = {"sig": sig, "dur": duration(out), "text": line["text"]}
         print(f"  {eid} {key} {meta[key]['dur']:.2f}s {line['text']}")
+        meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")  # 中途當掉，重跑不用從頭配
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")
 
 

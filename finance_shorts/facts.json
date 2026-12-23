@@ -17499,6 +17499,2388 @@
           "quote": "第 18 條 第一類至第三類被保險人及其眷屬之保險費，依被保險人之投保金額及保險費率計算之"
         }
       ]
+    },
+    "JM01": {
+      "claim": "2024-03-19，結束負利率，目標改為約 0～0.1%。",
+      "tokens": [
+        "0",
+        "0.1",
+        "03",
+        "19",
+        "2024",
+        "3"
+      ],
+      "sources": [
+        {
+          "name": "日銀決議 2024-03-19",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2024/k240319a.htm",
+          "official": true,
+          "quote": "マイナス金利政策"
+        },
+        {
+          "name": "日本銀行｜議事要旨 2024-03-19會議",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2024/g240319.htm",
+          "official": true,
+          "quote": "マイナス金利政策"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM02": {
+      "claim": "2024-07-31，目標調至約 0.25%。",
+      "tokens": [
+        "0.25",
+        "07",
+        "2024",
+        "31",
+        "7"
+      ],
+      "sources": [
+        {
+          "name": "日銀決議 2024-07-31",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2024/k240731a.htm",
+          "official": true,
+          "quote": "0.25％程度"
+        },
+        {
+          "name": "日本銀行｜議事要旨 2024-07-31會議",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2024/g240731.htm",
+          "official": true,
+          "quote": "0.25％程度"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM03": {
+      "claim": "2025-01-24，目標調至約 0.5%。",
+      "tokens": [
+        "0.5",
+        "01",
+        "1",
+        "2025",
+        "24"
+      ],
+      "sources": [
+        {
+          "name": "日銀決議 2025-01-24",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2025/k250124a.htm",
+          "official": true,
+          "quote": "0.5％程度"
+        },
+        {
+          "name": "日本銀行｜議事要旨 2025-01-24會議",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2025/g250124.htm",
+          "official": true,
+          "quote": "0.5％程度"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM04": {
+      "claim": "2025-12-19，目標調至約 0.75%。",
+      "tokens": [
+        "0.75",
+        "12",
+        "19",
+        "2025"
+      ],
+      "sources": [
+        {
+          "name": "日銀決議 2025-12-19",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/state_2025/k251219a.htm",
+          "official": true,
+          "quote": "0.75％程度"
+        },
+        {
+          "name": "日本銀行｜議事要旨 2025-12-19會議",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2025/g251219.htm",
+          "official": true,
+          "quote": "0.75％程度"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM05": {
+      "claim": "2026-06-16，目標調至約 1.0%。",
+      "tokens": [
+        "06",
+        "1",
+        "1.0",
+        "16",
+        "2026",
+        "6",
+        "０",
+        "１"
+      ],
+      "sources": [
+        {
+          "name": "日銀決議 2026-06-16",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260616a.pdf#page=1",
+          "official": true,
+          "quote": "１．０％程度"
+        },
+        {
+          "name": "日本銀行｜議事要旨 2026-06-16會議",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g260616.pdf",
+          "official": true,
+          "quote": "１．０％程度"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM06": {
+      "claim": "2026-09-18，目標調至約 1.25%。",
+      "tokens": [
+        "09",
+        "1.25",
+        "18",
+        "2026",
+        "9",
+        "１",
+        "２５"
+      ],
+      "sources": [
+        {
+          "name": "日銀決議 2026-09-18",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k260918a.pdf#page=1",
+          "official": true,
+          "quote": "１．２５％程度"
+        },
+        {
+          "name": "日本銀行｜議事要旨 2026-09-18會議",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g260918.pdf#page=24",
+          "official": true,
+          "quote": "１．２５％程度"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM07": {
+      "claim": "2026-12-18，約 1.25% → 1.5%，升 0.25 個百分點，7 票贊成、2 票反對。",
+      "tokens": [
+        "0.25",
+        "1.25",
+        "1.5",
+        "12",
+        "18",
+        "2",
+        "2026",
+        "21",
+        "3",
+        "7",
+        "9",
+        "１",
+        "２",
+        "５",
+        "７"
+      ],
+      "sources": [
+        {
+          "name": "日銀 2026-12-18",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "official": true,
+          "quote": "「賛成７反対２」「無担保コールレート（オーバーナイト物）を、１．５％程度で推移するよう促す」"
+        },
+        {
+          "name": "路透 2026-12-18",
+          "url": "https://finance.yahoo.co.jp/news/detail/62f229b117620f6b8cc1d74db91834c77d73ea12",
+          "official": false,
+          "quote": "轉述：2026-12-18，約 1.25% → 1.5%，升 0.25 個百分點，7 票贊成、2 票反對。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM08": {
+      "claim": "下一次會議排定 2027-01-21、22，未預設結果。",
+      "tokens": [
+        "01",
+        "1",
+        "2027",
+        "21",
+        "22"
+      ],
+      "sources": [
+        {
+          "name": "日銀公表預定（2026-12 查閱）",
+          "url": "https://www.boj.or.jp/about/calendar",
+          "official": true,
+          "quote": "2027年1月21日（木）、22日（金）"
+        },
+        {
+          "name": "日銀年度日程（2026-12 查閱）",
+          "url": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
+          "official": true,
+          "quote": "2027年1月21日（木）、22日（金）"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM09": {
+      "claim": "三菱 UFJ 短期最優惠貸款利率於 2027-02-01 從 2.625% 升至 2.875%。",
+      "tokens": [
+        "0.25",
+        "01",
+        "02",
+        "1",
+        "2",
+        "2.625",
+        "2.875",
+        "2027",
+        "3"
+      ],
+      "sources": [
+        {
+          "name": "三菱UFJ 2026-12-18",
+          "url": "https://www.bk.mufg.jp/news/news2026/pdf/news1218.pdf#page=1",
+          "official": true,
+          "quote": "「短期プライムレートの改定」「2.625% 2.875% +0.25%」"
+        },
+        {
+          "name": "朝日系新聞 2026-12-18",
+          "url": "https://www.asahi.co.jp/webnews/pages/ann_000556308.html",
+          "official": false,
+          "quote": "轉述：三菱 UFJ 短期最優惠貸款利率於 2027-02-01 從 2.625% 升至 2.875%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM10": {
+      "claim": "三菱 UFJ 既有每月型於 2/1 檢視、3 月還款翌日起算，年兩次型於 4/1 檢視、6 月還款翌日起算，分別反映於 2027 年 4、7 月還款。",
+      "tokens": [
+        "1",
+        "2",
+        "2027",
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "sources": [
+        {
+          "name": "三菱 UFJ 銀行｜房貸公告 2026-12-18",
+          "url": "https://www.bk.mufg.jp/info/hendoukinri6.html",
+          "official": true,
+          "quote": "「2027年4月の約定返済分より反映」「2027年7月約定返済分より反映」"
+        },
+        {
+          "name": "不動産インサイト 2026-12",
+          "url": "https://www.tochieye.com/ja/news/megabank-prime-rate-hike-february-2027-2026-12/",
+          "official": false,
+          "quote": "轉述：三菱 UFJ 既有每月型於 2/1 檢視、3 月還款翌日起算，年兩次型於 4/1 檢視、6 月還款翌日起算，分別反映於 2027 年 4、7 月還款。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM11": {
+      "claim": "瑞穗短期最優惠貸款利率於 2027-02-01 從 2.625% 升至 2.875%。",
+      "tokens": [
+        "01",
+        "02",
+        "1",
+        "2",
+        "2.625",
+        "2.875",
+        "2027"
+      ],
+      "sources": [
+        {
+          "name": "瑞穗銀行｜瑞穗 2026-12-18",
+          "url": "https://www.mizuhobank.co.jp/release/pdf/20261218release_jp.pdf#page=1",
+          "official": true,
+          "quote": "「改定日：2027年2月1日（月）」「2.625%」「2.875%」"
+        },
+        {
+          "name": "朝日系新聞 2026-12-18",
+          "url": "https://www.asahi.co.jp/webnews/pages/ann_000556308.html",
+          "official": false,
+          "quote": "轉述：瑞穗短期最優惠貸款利率於 2027-02-01 從 2.625% 升至 2.875%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM12": {
+      "claim": "瑞穗既有戶依 4/1、10/1 的短最優惠利率連動長貸利率檢視，分別反映在 7 月、次年 1 月，若本次變動納入明年 4 月檢視，對應 2027 年 7 月。",
+      "tokens": [
+        "1",
+        "10",
+        "2027",
+        "4",
+        "7"
+      ],
+      "sources": [
+        {
+          "name": "瑞穗銀行｜瑞穗機制（2026-12 查閱）",
+          "url": "https://www.mizuhobank.co.jp/loan_housing/housingloancost/structure.html",
+          "official": true,
+          "quote": "金利見直し：4月・10月　金利適用日：7月・1月"
+        },
+        {
+          "name": "瑞穗銀行｜瑞穗商品概要（2026-12 查閱）",
+          "url": "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+          "official": true,
+          "quote": "金利見直し：4月・10月　金利適用日：7月・1月"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM13": {
+      "claim": "三井住友本次短期最優惠利率調幅及日期查無，既有一般半年型於 4/1、10/1 檢視，對應 7 月、次年 1 月還款。",
+      "tokens": [
+        "1",
+        "10",
+        "4",
+        "7"
+      ],
+      "sources": [
+        {
+          "name": "三井住友銀行｜三井住友手冊第13頁（2026-12 查閱）",
+          "url": "https://www.smbc.co.jp/kojin/jutaku_loan/guide/pdf/index_pdf_220401.pdf?version=251120#page=13",
+          "official": true,
+          "quote": "毎年4月1日と10月1日を基準日として利率が変動します。"
+        },
+        {
+          "name": "三井住友銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://qa.smbc.co.jp/faq/show/10674?site_domain=default",
+          "official": true,
+          "quote": "毎年4月1日と10月1日を基準日として利率が変動します。"
+        },
+        {
+          "name": "朝日系新聞 2026-12-18",
+          "url": "https://www.asahi.co.jp/webnews/pages/ann_000556308.html",
+          "official": false,
+          "quote": "轉述：三井住友本次短期最優惠利率調幅及日期查無，既有一般半年型於 4/1、10/1 檢視，對應 7 月、次年 1 月還款。"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JM14": {
+      "claim": "原住信 SBI（ドコモSMTBネット銀行）自 2027-01-01 將短期最優惠利率由 2.925% 調至 3.175%。",
+      "tokens": [
+        "01",
+        "1",
+        "2.925",
+        "2027",
+        "3.175"
+      ],
+      "sources": [
+        {
+          "name": "PayPay 銀行｜銀行公告 2026-12-18",
+          "url": "https://ex-trade.netbk.co.jp/contents/company/press/2026/1218_006797.html",
+          "official": true,
+          "quote": "「改定日：2027年1月1日（金）」「年 2.925 ％」「年 3.175 ％」"
+        },
+        {
+          "name": "理財網站（2026-12 查閱）",
+          "url": "https://okodukai-prince.hatenablog.jp/entry/2026/12/19/203125",
+          "official": false,
+          "quote": "轉述：原住信 SBI（ドコモSMTBネット銀行）自 2027-01-01 將短期最優惠利率由 2.925% 調至 3.175%。"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JM15": {
+      "claim": "該網銀舊制每年 4/1、10/1 檢視，7 月、次年 1 月還款反映，2025-12-18 起適用新規的契約每月 1 日檢視，翌月還款日次日起算，故 2027 年 1 月檢視對應 3 月還款。",
+      "tokens": [
+        "1",
+        "10",
+        "12",
+        "18",
+        "2025",
+        "2027",
+        "3",
+        "4",
+        "7"
+      ],
+      "sources": [
+        {
+          "name": "PayPay 銀行｜契約修訂 2025-09-01",
+          "url": "https://www.netbk.co.jp/contents/company/info/2025/0901_004179.html",
+          "official": true,
+          "quote": "毎月1日に金利を見直し、翌月の約定返済日の翌日から新しい金利が適用されます。"
+        },
+        {
+          "name": "PayPay 銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://help.netbk.co.jp/faq_detail.html?id=7659",
+          "official": true,
+          "quote": "毎月1日に金利を見直し、翌月の約定返済日の翌日から新しい金利が適用されます。"
+        },
+        {
+          "name": "PayPay 銀行｜舊制說明（2026-12 查閱）",
+          "url": "https://www.netbk.co.jp/contents/resources/pdf/hou_loan_risk_explanation_interest_001_07.pdf#page=2",
+          "official": true,
+          "quote": "毎月1日に金利を見直し、翌月の約定返済日の翌日から新しい金利が適用されます。"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JM16": {
+      "claim": "三菱 UFJ、三井住友、瑞穗的適用型變動利率本息均攤貸款，五年內調整本息比例，重算時新月付上限為上次的 125%，元金均等不可直接套用。",
+      "tokens": [
+        "1.25",
+        "125",
+        "2",
+        "3",
+        "5"
+      ],
+      "sources": [
+        {
+          "name": "三井住友銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://qa.smbc.co.jp/faq/show/10674?site_domain=default",
+          "official": true,
+          "quote": "「返済額のうち、元金と利息の割合だけを変更します」「新返済額は前回までの返済額の125％を限度とします」"
+        },
+        {
+          "name": "三菱 UFJ 銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://faq01.bk.mufg.jp/faq/show/6912?site_domain=default",
+          "official": true,
+          "quote": "「返済額のうち、元金と利息の割合だけを変更します」「新返済額は前回までの返済額の125％を限度とします」"
+        },
+        {
+          "name": "瑞穗銀行 房貸利率機制說明（2026-12 查閱）",
+          "url": "https://www.mizuhobank.co.jp/loan_housing/housingloancost/structure.html",
+          "official": true,
+          "quote": "「返済額のうち、元金と利息の割合だけを変更します」「新返済額は前回までの返済額の125％を限度とします」"
+        },
+        {
+          "name": "三菱UFJ公告 2026-12-18",
+          "url": "https://www.bk.mufg.jp/info/hendoukinri6.html",
+          "official": true,
+          "quote": "「返済額のうち、元金と利息の割合だけを変更します」「新返済額は前回までの返済額の125％を限度とします」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM17": {
+      "claim": "上限只管當期扣款，升息後相同月付中本金減少，其他條件相同且利率維持較高時，總利息增加。",
+      "tokens": [],
+      "sources": [
+        {
+          "name": "瑞穗銀行 房貸利率機制說明（2026-12 查閱）",
+          "url": "https://www.mizuhobank.co.jp/loan_housing/housingloancost/structure.html",
+          "official": true,
+          "quote": "金利が上昇すると返済額は変わらず利息割合が増加するため、総返済額が増加します。"
+        },
+        {
+          "name": "PayPay 銀行｜網銀風險說明（2026-12 查閱）",
+          "url": "https://www.netbk.co.jp/contents/resources/pdf/hou_loan_risk_explanation_interest_001_07.pdf#page=2",
+          "official": true,
+          "quote": "金利が上昇すると返済額は変わらず利息割合が増加するため、総返済額が増加します。"
+        },
+        {
+          "name": "三菱 UFJ 銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://faq01.bk.mufg.jp/faq/show/6912?site_domain=default",
+          "official": true,
+          "quote": "金利が上昇すると返済額は変わらず利息割合が増加するため、総返済額が増加します。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM18": {
+      "claim": "當期利息超過月付才會出現未付利息，差額後延，瑞穗規定到期仍有餘額須一次清償。",
+      "tokens": [],
+      "sources": [
+        {
+          "name": "三井住友銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://qa.smbc.co.jp/faq/show/10674?site_domain=default",
+          "official": true,
+          "quote": "「未払利息として、翌月以降に繰り延べ」「返済期間終了後も未払利息が残る場合、一括で返済いただく必要があります」"
+        },
+        {
+          "name": "瑞穗銀行 房貸利率機制說明（2026-12 查閱）",
+          "url": "https://www.mizuhobank.co.jp/loan_housing/housingloancost/structure.html",
+          "official": true,
+          "quote": "「未払利息として、翌月以降に繰り延べ」「返済期間終了後も未払利息が残る場合、一括で返済いただく必要があります」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM19": {
+      "claim": "PayPay 銀行兩項規則皆無，4/1、10/1 檢視，6 月、12 月還款翌日起適用，對應 7 月、次年 1 月扣款。",
+      "tokens": [
+        "1",
+        "10",
+        "12",
+        "125",
+        "2",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "sources": [
+        {
+          "name": "PayPay 銀行｜商品要項 2026-12-15",
+          "url": "https://www.paypay-bank.co.jp/mortgage/detail/index.html?aatc=mo2510jb04bh",
+          "official": true,
+          "quote": "「返済額5年間一定ルール」ならびに「返済額見直し125％ルール」のお取り扱いはありません。"
+        },
+        {
+          "name": "PayPay 銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://faq.paypay-bank.co.jp/faq/show/792?category_id=228&site_domain=customer",
+          "official": true,
+          "quote": "「返済額5年間一定ルール」ならびに「返済額見直し125％ルール」のお取り扱いはありません。"
+        },
+        {
+          "name": "PayPay 銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://faq.paypay-bank.co.jp/faq/show/2609?category_id=227&site_domain=customer",
+          "official": true,
+          "quote": "「返済額5年間一定ルール」ならびに「返済額見直し125％ルール」のお取り扱いはありません。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM20": {
+      "claim": "住宅金融支援機構最新利用者調查中，2025 年 10 月至 2026 年 3 月購屋借款的 599 份回答，66.9% 選變動型，並非全國存量戶比例。",
+      "tokens": [
+        "10",
+        "2",
+        "2025",
+        "2026",
+        "3",
+        "33.1",
+        "599",
+        "66.9"
+      ],
+      "sources": [
+        {
+          "name": "住宅金融支援機構｜2026年6月調查 2026-11",
+          "url": "https://www.jhf.go.jp/files/topics/4955_ext_99_8.pdf#page=1",
+          "official": true,
+          "quote": "「回答数：599 件」「変動型」が最も多く 66.9％"
+        },
+        {
+          "name": "住宅新報 2026-11-11",
+          "url": "https://www.jutaku-s.com/news/id/106742",
+          "official": false,
+          "quote": "轉述：住宅金融支援機構最新利用者調查中，2025 年 10 月至 2026 年 3 月購屋借款的 599 份回答，66.9% 選變動型，並非全國存量戶比例。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM21": {
+      "claim": "國交省令和 7 年度調查的令和 6 年度（2024 年度）個人新貸金額中，變動型占 83.5%。",
+      "tokens": [
+        "0.8",
+        "16.5",
+        "2024",
+        "6",
+        "7",
+        "83.5"
+      ],
+      "sources": [
+        {
+          "name": "國交省 2026-03-27",
+          "url": "https://www.mlit.go.jp/report/press/house02_hh_000246.html",
+          "official": true,
+          "quote": "変動金利型の割合が前年度より0.8ポイント減少したものの、最も高い（83.5％）。"
+        },
+        {
+          "name": "國土交通省｜調查摘要 2026-03-27",
+          "url": "https://www.mlit.go.jp/report/press/content/001991056.pdf#page=1",
+          "official": true,
+          "quote": "変動金利型の割合が前年度より0.8ポイント減少したものの、最も高い（83.5％）。"
+        },
+        {
+          "name": "LIMO（2026-12 查閱）",
+          "url": "https://limo.media/articles/-/137714",
+          "official": false,
+          "quote": "轉述：國交省令和 7 年度調查的令和 6 年度（2024 年度）個人新貸金額中，變動型占 83.5%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM22": {
+      "claim": "新建公寓平均融資 4,010.5 萬日圓，年收倍率 7.5 倍，平均借款年限查無。",
+      "tokens": [
+        "4,010.5",
+        "4010.5",
+        "7.5"
+      ],
+      "sources": [
+        {
+          "name": "住宅金融支援機構｜2025 年度 Flat 35 利用者調查 第22頁 2026-07-24",
+          "url": "https://www.jhf.go.jp/files/topics/4941_ext_99_1.pdf",
+          "official": true,
+          "quote": "「マンション」「4,010.5」「7.5」"
+        },
+        {
+          "name": "家づくりナビ（2026-12 查閱）",
+          "url": "https://kurashi-pro.jp/topic/loan/",
+          "official": false,
+          "quote": "轉述：新建公寓平均融資 4,010.5 萬日圓，年收倍率 7.5 倍，平均借款年限查無。"
+        },
+        {
+          "name": "住宅金融支援機構｜官方集計表 2025年度",
+          "url": "https://www.jhf.go.jp/about/research/loan/flat35/2025.html",
+          "official": true,
+          "quote": "「マンション」「4,010.5」「7.5」"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JM23": {
+      "claim": "建商預建出售住宅平均融資 3,485.6 萬日圓，年收倍率 6.9 倍，平均借款年限查無。",
+      "tokens": [
+        "3,485.6",
+        "3485.6",
+        "6.9"
+      ],
+      "sources": [
+        {
+          "name": "住宅金融支援機構｜2025 年度 Flat 35 利用者調查 第21頁 2026-07-24",
+          "url": "https://www.jhf.go.jp/files/topics/4941_ext_99_1.pdf",
+          "official": true,
+          "quote": "「建売住宅」「3,485.6」「6.9」"
+        },
+        {
+          "name": "家づくりナビ（2026-12 查閱）",
+          "url": "https://kurashi-pro.jp/topic/loan/",
+          "official": false,
+          "quote": "轉述：建商預建出售住宅平均融資 3,485.6 萬日圓，年收倍率 6.9 倍，平均借款年限查無。"
+        },
+        {
+          "name": "住宅金融支援機構｜官方集計表 2025年度",
+          "url": "https://www.jhf.go.jp/about/research/loan/flat35/2025.html",
+          "official": true,
+          "quote": "「建売住宅」「3,485.6」「6.9」"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JM24": {
+      "claim": "自地委建住宅（不含另購土地類）平均融資 3,247.9 萬日圓，年收倍率 6.9 倍，平均借款年限查無。",
+      "tokens": [
+        "3,247.9",
+        "3247.9",
+        "6.9"
+      ],
+      "sources": [
+        {
+          "name": "住宅金融支援機構｜2025 年度 Flat 35 利用者調查 第19頁 2026-07-24",
+          "url": "https://www.jhf.go.jp/files/topics/4941_ext_99_1.pdf",
+          "official": true,
+          "quote": "「注文住宅」「3,247.9」「6.9」"
+        },
+        {
+          "name": "家づくりナビ（2026-12 查閱）",
+          "url": "https://kurashi-pro.jp/topic/loan/",
+          "official": false,
+          "quote": "轉述：自地委建住宅（不含另購土地類）平均融資 3,247.9 萬日圓，年收倍率 6.9 倍，平均借款年限查無。"
+        },
+        {
+          "name": "住宅金融支援機構｜官方集計表 2025年度",
+          "url": "https://www.jhf.go.jp/about/research/loan/flat35/2025.html",
+          "official": true,
+          "quote": "「注文住宅」「3,247.9」「6.9」"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JM25": {
+      "claim": "年收倍率的分子為所需資金，融資金僅列機構收購或保證的貸款。",
+      "tokens": [],
+      "sources": [
+        {
+          "name": "住宅金融支援機構｜2025 年度 Flat 35 利用者調查 第11–12頁 2026-07-24",
+          "url": "https://www.jhf.go.jp/files/topics/4941_ext_99_1.pdf",
+          "official": true,
+          "quote": "年収倍率は、所要資金を世帯年収で除した数値"
+        },
+        {
+          "name": "家づくりナビ（2026-12 查閱）",
+          "url": "https://kurashi-pro.jp/topic/loan/",
+          "official": false,
+          "quote": "轉述：年收倍率的分子為所需資金，融資金僅列機構收購或保證的貸款。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM26": {
+      "claim": "2024 年 3 月瑞穗新貸變動型最大優惠例為年息 0.375%，僅作歷史情境，未取得當月銀行原表。",
+      "tokens": [
+        "0.375",
+        "03",
+        "2.475",
+        "2024",
+        "3"
+      ],
+      "sources": [
+        {
+          "name": "ダイヤモンド不動産研究所 2024-03欄",
+          "url": "https://diamond-fudosan.jp/articles/-/98189",
+          "official": false,
+          "quote": "轉述：2024 年 3 月瑞穗新貸變動型最大優惠例為年息 0.375%，僅作歷史情境，未取得當月銀行原表。"
+        },
+        {
+          "name": "民間比較表 2024-03",
+          "url": "https://mugysuma.com/kinri202403/",
+          "official": false,
+          "quote": "轉述：2024 年 3 月瑞穗新貸變動型最大優惠例為年息 0.375%，僅作歷史情境，未取得當月銀行原表。"
+        }
+      ],
+      "confidence": "低"
+    },
+    "JM27": {
+      "claim": "2026 年 12 月 Flat 35 貸款 21～35 年、融資成數九成以下、含新機構團信，未計點數減息的最常見年利率為 3.85%。",
+      "tokens": [
+        "12",
+        "2026",
+        "21",
+        "3.85",
+        "35",
+        "9"
+      ],
+      "sources": [
+        {
+          "name": "Flat35 2026-12",
+          "url": "https://www.flat35.com/loan/index.html",
+          "official": true,
+          "quote": "「融資率9割以下・新機構団信付」「21 年 ～ 35 年」「年 3.85 %」"
+        },
+        {
+          "name": "TBS 2026-12",
+          "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3125092?display=1",
+          "official": false,
+          "quote": "轉述：2026 年 12 月 Flat 35 貸款 21～35 年、融資成數九成以下、含新機構團信，未計點數減息的最常見年利率為 3.85%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM28": {
+      "claim": "日銀在景氣改善伴隨升息的情境中估計家計整體利息收支改善，房貸戶存款等收益可抵銷部分還款負擔，不能推論每戶都受益。",
+      "tokens": [],
+      "sources": [
+        {
+          "name": "日銀金融系統報告第25頁 2024-04-18",
+          "url": "https://www.boj.or.jp/research/brp/fsr/data/fsr240418b.pdf#page=25",
+          "official": true,
+          "quote": "預金など保有資産からの利息収入の増加が返済負担を部分的に相殺する"
+        },
+        {
+          "name": "日銀夏季刊圖9 2024年夏",
+          "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/data/nichigin78.pdf#page=29",
+          "official": true,
+          "quote": "預金など保有資産からの利息収入の増加が返済負担を部分的に相殺する"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JM29": {
+      "claim": "日銀 2026 年 4 月報告觀察到房貸延滯率低檔持平，與 2025 年 4 月報告一致，未涵蓋本次升息後的表現。",
+      "tokens": [
+        "2025",
+        "2026",
+        "4"
+      ],
+      "sources": [
+        {
+          "name": "日銀第33頁 2026-04-21",
+          "url": "https://www.boj.or.jp/research/brp/fsr/data/fsr260421b.pdf#page=33",
+          "official": true,
+          "quote": "住宅ローンの延滞率は、これまでのところ低位で横ばいの動きとなっている"
+        },
+        {
+          "name": "日銀第18頁 2025-04-23",
+          "url": "https://www.boj.or.jp/research/brp/fsr/data/fsr250423b.pdf#page=18",
+          "official": true,
+          "quote": "住宅ローンの延滞率は、これまでのところ低位で横ばいの動きとなっている"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM30": {
+      "claim": "台灣央行 2026-12-17 決議升息半碼，自 12/18 起重貼現率由 2% 升至 2.125%。",
+      "tokens": [
+        "0.125",
+        "12",
+        "17",
+        "18",
+        "2",
+        "2.125",
+        "2026"
+      ],
+      "sources": [
+        {
+          "name": "中華民國中央銀行｜台灣央行 2026-12-17",
+          "url": "https://www.cbc.gov.tw/tw/cp-302-197347-b0c83-1.html",
+          "official": true,
+          "quote": "本行重貼現率、擔保放款融通利率及短期融通利率各調升0.125個百分點"
+        },
+        {
+          "name": "中央社 2026-12-17",
+          "url": "https://www.cna.com.tw/news/afe/202612170233.aspx",
+          "official": false,
+          "quote": "轉述：台灣央行 2026-12-17 決議升息半碼，自 12/18 起重貼現率由 2% 升至 2.125%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "JM31": {
+      "claim": "台灣央行曾說明一般契約房貸多採指數型，隨指標利率浮動再加固定加碼，該歷史說明無法證明 2026 年占比。",
+      "tokens": [
+        "2026"
+      ],
+      "sources": [
+        {
+          "name": "中華民國中央銀行｜央行 2008-12-15",
+          "url": "https://www.cbc.gov.tw/tw/cp-432-33337-D9693-1.html",
+          "official": true,
+          "quote": "「多採釘住五大銀行一年期定存平均利率之「指數型房貸」」「隨著某一指標利率浮動再加客戶固定加碼」"
+        },
+        {
+          "name": "中華民國中央銀行｜央行 2008-12-02",
+          "url": "https://www.cbc.gov.tw/tw/cp-432-33212-20EB1-1.html",
+          "official": true,
+          "quote": "「多採釘住五大銀行一年期定存平均利率之「指數型房貸」」「隨著某一指標利率浮動再加客戶固定加碼」"
+        },
+        {
+          "name": "中華民國中央銀行｜央行詞彙（2026-12 查閱）",
+          "url": "https://www.cbc.gov.tw/tw/cp-317-33546-E8DE2-1.html",
+          "official": true,
+          "quote": "「多採釘住五大銀行一年期定存平均利率之「指數型房貸」」「隨著某一指標利率浮動再加客戶固定加碼」"
+        }
+      ],
+      "confidence": "中"
+    },
+    "JMS1": {
+      "claim": "本頻道試算：貸 4,000 萬日圓、35 年、本息平均攤還。0.75% 月付約 108,314 日圓、35 年利息合計約 549 萬；升 0.25 個百分點到 1.0%，月付約 112,914（多約 4,600）、利息合計約 742 萬（多約 193 萬）；假設累計升 1.4 個百分點到 2.15%，月付約 135,605（多約 2 萬 7,291）、利息合計約 1,695 萬（多約 1,146 萬）。5 年規則下：0.75% 繳滿 1 年後升到 1.0%，月付不變（多 0 日圓），當月利息約 24,373→32,497，還本金約 83,941→75,817（少約 8,124）；5 年後重新計算時月付上限 108,314×125%≈135,393；假設的 1.4 個百分點＝2024 年 3 月約 0.1% 到 2026 年 12 月 1.5%",
+      "tokens": [
+        "4,000",
+        "4000",
+        "35",
+        "0.75",
+        "108,314",
+        "549",
+        "0.25",
+        "1.0",
+        "1",
+        "112,914",
+        "4,600",
+        "742",
+        "193",
+        "1.4",
+        "2.15",
+        "135,605",
+        "27,291",
+        "2",
+        "7,291",
+        "1,695",
+        "1,146",
+        "5",
+        "24,373",
+        "32,497",
+        "83,941",
+        "75,817",
+        "8,124",
+        "0",
+        "135,393",
+        "125",
+        "2024",
+        "3",
+        "12",
+        "0.1",
+        "1.5",
+        "2.4",
+        "3.2",
+        "8.4",
+        "7.6",
+        "8,100",
+        "11",
+        "13"
+      ],
+      "sources": [
+        {
+          "name": "住宅金融支援機構 2026年1月調查：変動型利率以 0.5%〜1.0% 最多（試算取中間值 0.75%）",
+          "url": "https://www.jhf.go.jp/files/topics/4955_ext_99_2.pdf",
+          "official": true,
+          "quote": "「年0.5％超～年1.0％以下」が53.4％と最も多く"
+        },
+        {
+          "name": "住宅金融支援機構｜2025 年度 Flat 35 利用者調查 第22頁 2026-07-24",
+          "url": "https://www.jhf.go.jp/files/topics/4941_ext_99_1.pdf",
+          "official": true,
+          "quote": "「マンション」「4,010.5」「7.5」"
+        },
+        {
+          "name": "三井住友銀行 房貸常見問答（2026-12 查閱）",
+          "url": "https://qa.smbc.co.jp/faq/show/10674?site_domain=default",
+          "official": true,
+          "quote": "「返済額のうち、元金と利息の割合だけを変更します」「新返済額は前回までの返済額の125％を限度とします」"
+        },
+        {
+          "name": "日銀 2026-12-18",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "official": true,
+          "quote": "「賛成７反対２」「無担保コールレート（オーバーナイト物）を、１．５％程度で推移するよう促す」"
+        }
+      ],
+      "exception": "本頻道試算：本息平均攤還、未計手續費與團信；4,000 萬參照 Flat35 新建公寓平均融資 4,010.5 萬；1.4 個百分點是假設房貸利率跟著政策利率從 2024 年 3 月約 0.1% 升到 1.5%，實際依各銀行契約"
+    },
+    "JMFX": {
+      "claim": "本頻道試算（聯準會 H.10 2026-12-11，1 日圓≈33.06÷161.33≈0.2049 新台幣）：4,000 萬日圓≈新台幣 820 萬；月付 108,314 日圓≈2 萬 2,200 元；多 4,600 日圓≈940 元；多 2 萬 7,291 日圓≈5,600 元；193 萬日圓≈40 萬；1,146 萬日圓≈235 萬",
+      "tokens": [
+        "0.2049",
+        "4,000",
+        "4000",
+        "820",
+        "108,314",
+        "2",
+        "2,200",
+        "4,600",
+        "940",
+        "27,291",
+        "7,291",
+        "5,600",
+        "193",
+        "40",
+        "1,146",
+        "235"
+      ],
+      "sources": [
+        {
+          "name": "美國聯準會 H.10 匯率（2026-12-11：新台幣 33.06／美元、日圓 161.33／美元；2026-12-14 發布）",
+          "url": "https://www.federalreserve.gov/releases/h10/current/",
+          "official": true,
+          "quote": "JAPAN YEN Dec. 11 161.3300；TAIWAN DOLLAR Dec. 11 33.0600"
+        },
+        {
+          "name": "住宅金融支援機構｜2025 年度 Flat 35 利用者調查 第22頁 2026-07-24",
+          "url": "https://www.jhf.go.jp/files/topics/4941_ext_99_1.pdf",
+          "official": true,
+          "quote": "「マンション」「4,010.5」「7.5」"
+        }
+      ]
+    },
+    "LB01": {
+      "claim": "勞動部於 2025-01-21 公布本次查得最新的 113 年度普通事故精算報告，前次於 2022-01-14 公布。",
+      "tokens": [
+        "01",
+        "1",
+        "113",
+        "14",
+        "2022",
+        "2025",
+        "21"
+      ],
+      "sources": [
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/77917/post",
+          "official": true,
+          "quote": "「發布日期:2025-01-21」／「發布日期:2022-01-14」"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202501210090.aspx",
+          "official": false,
+          "quote": "轉述：勞動部於 2025-01-21 公布本次查得最新的 113 年度普通事故精算報告，前次於 2022-01-14 公布。"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/48096/",
+          "official": true,
+          "quote": "「發布日期:2025-01-21」／「發布日期:2022-01-14」"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202201140144.aspx",
+          "official": false,
+          "quote": "轉述：勞動部於 2025-01-21 公布本次查得最新的 113 年度普通事故精算報告，前次於 2022-01-14 公布。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB02": {
+      "claim": "前次基準日為 2020-12-31，本次為 2023-12-31，兩者都早於公布日。",
+      "tokens": [
+        "109",
+        "112",
+        "12",
+        "2020",
+        "2023",
+        "31"
+      ],
+      "sources": [
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「前次精算 109/12/31」「本次精算 112/12/31」"
+        },
+        {
+          "name": "朝陽科大論文",
+          "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/45037/1/113CYUT0218010-004.pdf#page=17",
+          "official": false,
+          "quote": "轉述：前次基準日為 2020-12-31，本次為 2023-12-31，兩者都早於公布日。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB03": {
+      "claim": "前次推估 2028 年、本次推估 2031 年基金累積餘額轉負，本次只計入至 2025 年的政府撥補。",
+      "tokens": [
+        "114",
+        "117",
+        "120",
+        "2025",
+        "2028",
+        "2031",
+        "3"
+      ],
+      "sources": [
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「基金累積餘額出現負值年度 117 年 120 年」／「納入截至114年止政府撥補金額」"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/48096/",
+          "official": true,
+          "quote": "「基金累積餘額出現負值年度 117 年 120 年」／「納入截至114年止政府撥補金額」"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/77917/post",
+          "official": true,
+          "quote": "「基金累積餘額出現負值年度 117 年 120 年」／「納入截至114年止政府撥補金額」"
+        },
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「基金累積餘額出現負值年度 117 年 120 年」／「納入截至114年止政府撥補金額」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB04": {
+      "claim": "未提存精算負債由 10 兆 2,876 億元增至 13 兆 2,298 億元，算法為精算負債扣掉基金結餘。",
+      "tokens": [
+        "10",
+        "10.29",
+        "13",
+        "13.23",
+        "132,298",
+        "132298",
+        "2",
+        "2,298",
+        "2,876",
+        "2298",
+        "2876",
+        "29,422",
+        "9,422"
+      ],
+      "sources": [
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「未提存精算負債 UAL＝AL－Fund 10 兆 2,876 億元 13 兆 2,298 億元」"
+        },
+        {
+          "name": "朝陽科大論文",
+          "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/45037/1/113CYUT0218010-004.pdf#page=17",
+          "official": false,
+          "quote": "轉述：未提存精算負債由 10 兆 2,876 億元增至 13 兆 2,298 億元，算法為精算負債扣掉基金結餘。"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202501210090.aspx",
+          "official": false,
+          "quote": "轉述：未提存精算負債由 10 兆 2,876 億元增至 13 兆 2,298 億元，算法為精算負債扣掉基金結餘。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB05": {
+      "claim": "本次精算負債為 14 兆 1,027 億元，基準日基金結餘為 8,729 億元，兩者相減才是上列缺口。",
+      "tokens": [
+        "1,027",
+        "1027",
+        "11",
+        "14",
+        "501",
+        "7,625",
+        "7625",
+        "8,729",
+        "8729"
+      ],
+      "sources": [
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「精算負債 AL 11 兆 501 億元 14 兆 1,027 億元」「勞保基金結餘 Fund 7,625 億元 8,729 億元」"
+        },
+        {
+          "name": "朝陽科大論文",
+          "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/45037/1/113CYUT0218010-004.pdf#page=17",
+          "official": false,
+          "quote": "轉述：本次精算負債為 14 兆 1,027 億元，基準日基金結餘為 8,729 億元，兩者相減才是上列缺口。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB06": {
+      "claim": "前次與本次假設依序為資產報酬率 4%、4.5%，投保薪資年增率 1.5%、1.9%，物價年增率 0.9%、1.8%。",
+      "tokens": [
+        "0.9",
+        "1.5",
+        "1.8",
+        "1.9",
+        "4",
+        "4.0",
+        "4.5"
+      ],
+      "sources": [
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「折現率/資產報酬率 4.0% 4.5%」「投保薪資增長率 1.5% 1.9%」「消費者物價指數年增率 0.9% 1.8%」"
+        },
+        {
+          "name": "TVBS",
+          "url": "https://news.tvbs.com.tw/life/2982883",
+          "official": false,
+          "quote": "轉述：前次與本次假設依序為資產報酬率 4%、4.5%，投保薪資年增率 1.5%、1.9%，物價年增率 0.9%、1.8%。"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/77917/post",
+          "official": true,
+          "quote": "「折現率/資產報酬率 4.0% 4.5%」「投保薪資增長率 1.5% 1.9%」「消費者物價指數年增率 0.9% 1.8%」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB07": {
+      "claim": "本次假設：同時具備一次請領老年給付和老年年金請領資格者，選年金的比率為 92%",
+      "tokens": [
+        "90",
+        "92"
+      ],
+      "sources": [
+        {
+          "name": "勞保局 精算報告（113 年度）第 57 頁 老年年金給付選擇比率",
+          "url": "https://www.bli.gov.tw/Files/24897#page=66",
+          "official": true,
+          "quote": "針對同時具備一次請領老年給付和老年年金之請領資格者……當老年年金給付選擇比率由92%上升至95%時"
+        },
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「老年年金給付選擇比率 90% 92%」／「老年年金給付選擇比率92％」"
+        },
+        {
+          "name": "Yahoo新聞轉載",
+          "url": "https://tw.stock.yahoo.com/news/%E6%94%BF%E5%BA%9C%E9%80%A3%E5%B9%B4%E6%92%A5%E8%A3%9C-%E5%8B%9E%E4%BF%9D%E7%A0%B4%E7%94%A2%E5%A4%A7%E9%99%90-%E5%BB%B6%E5%BE%8C%E8%87%B32031-201000336.html",
+          "official": false,
+          "quote": "轉述：本次假設老年給付選年金的比率為 92%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB08": {
+      "claim": "自 2017 年起，勞保保費收入已不足支應給付，這個年度與基金累積餘額轉負年度不同。",
+      "tokens": [
+        "106",
+        "2017"
+      ],
+      "sources": [
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「保費收入不足支出年度 106 年 106 年」／「自106年度起保費收入不敷支出」"
+        },
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「保費收入不足支出年度 106 年 106 年」／「自106年度起保費收入不敷支出」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB09": {
+      "claim": "2020、2021、2022 年依序撥補 200、220、300 億元。",
+      "tokens": [
+        "200",
+        "2020",
+        "2021",
+        "2022",
+        "220",
+        "300"
+      ],
+      "sources": [
+        {
+          "name": "行政院撥補圖表",
+          "url": "https://www.ey.gov.tw/File/1A3BEBF00EC77D7?A=C#page=2",
+          "official": true,
+          "quote": "「分別以公務預算撥補200億元、220億元、300億元」"
+        },
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「分別以公務預算撥補200億元、220億元、300億元」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/7307/9780466?from=edn_hottestlist_rank",
+          "official": false,
+          "quote": "轉述：2020、2021、2022 年依序撥補 200、220、300 億元。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB10": {
+      "claim": "2023 年公務預算 450 億元，加疫後特別預算 100 億元，合計 550 億元。",
+      "tokens": [
+        "100",
+        "112",
+        "114",
+        "2023",
+        "450",
+        "550"
+      ],
+      "sources": [
+        {
+          "name": "行政院撥補圖表",
+          "url": "https://www.ey.gov.tw/File/1A3BEBF00EC77D7?A=C#page=2",
+          "official": true,
+          "quote": "「112年｜550億」／「112至114年每年各100億元」"
+        },
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「112年｜550億」／「112至114年每年各100億元」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/7307/9780466?from=edn_hottestlist_rank",
+          "official": false,
+          "quote": "轉述：2023 年公務預算 450 億元，加疫後特別預算 100 億元，合計 550 億元。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB11": {
+      "claim": "2024、2025 年各編列 1,300 億元，每年含公務預算 1,200 億元及疫後特別預算 100 億元。",
+      "tokens": [
+        "1,200",
+        "1,300",
+        "100",
+        "113",
+        "115",
+        "1200",
+        "1300",
+        "2024",
+        "2025"
+      ],
+      "sources": [
+        {
+          "name": "行政院撥補圖表",
+          "url": "https://www.ey.gov.tw/File/1A3BEBF00EC77D7?A=C#page=2",
+          "official": true,
+          "quote": "「113年至115年連續三年，每年編列1300億。」"
+        },
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「113年至115年連續三年，每年編列1300億。」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB12": {
+      "claim": "2020 至 2025 年合計編列 3,870 億元。",
+      "tokens": [
+        "2020",
+        "2025",
+        "3,870",
+        "3870"
+      ],
+      "sources": [
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「合計編列預算撥補勞保基金共 3,870 億元」"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/77917/post",
+          "official": true,
+          "quote": "「合計編列預算撥補勞保基金共 3,870 億元」"
+        },
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「合計編列預算撥補勞保基金共 3,870 億元」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB13": {
+      "claim": "2026 年編列 1,300 億元，含公務預算 1,200 億元及韌性特別預算 100 億元，七年累計編列 5,170 億元。",
+      "tokens": [
+        "1,200",
+        "1,300",
+        "100",
+        "1200",
+        "1300",
+        "2020",
+        "2026",
+        "5,170",
+        "5170",
+        "7"
+      ],
+      "sources": [
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「包括公務預算案1,200億元及韌性特別預算100億元」／「7年總計編列 5,170億」"
+        },
+        {
+          "name": "行政院撥補圖表",
+          "url": "https://www.ey.gov.tw/File/1A3BEBF00EC77D7?A=C#page=2",
+          "official": true,
+          "quote": "「包括公務預算案1,200億元及韌性特別預算100億元」／「7年總計編列 5,170億」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB14": {
+      "claim": "2027 年行政院預算案列 1,300 億元，若按案通過，八年累計編列將達 6,470 億元。",
+      "tokens": [
+        "1,300",
+        "1300",
+        "2027",
+        "6,470",
+        "6470",
+        "8"
+      ],
+      "sources": [
+        {
+          "name": "行政院院會",
+          "url": "https://www.ey.gov.tw/Page/4EC2394BE4EE9DD0/cedadfc2-d9bb-4607-a4ea-fde2114adf82",
+          "official": true,
+          "quote": "「撥補勞保基金1,300億元」／「累計將達6,470億元」"
+        },
+        {
+          "name": "立法院預算中心第七節",
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=56766",
+          "official": true,
+          "quote": "「撥補勞保基金1,300億元」／「累計將達6,470億元」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/7307/9780466?from=edn_hottestlist_rank",
+          "official": false,
+          "quote": "轉述：2027 年行政院預算案列 1,300 億元，若按案通過，八年累計編列將達 6,470 億元。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB15": {
+      "claim": "第 66 條列政府撥補為基金來源，按財政與勞保財務狀況逐年編列，保費少於給付時另有法定要求。",
+      "tokens": [
+        "66"
+      ],
+      "sources": [
+        {
+          "name": "總統府公報",
+          "url": "https://lis.ly.gov.tw/lgcgi/ttspdf2?7838%3A45-46=#page=1",
+          "official": true,
+          "quote": "「每年編列預算撥補之」「遇當年度保險費收入少於保險給付支出之情形，中央政府應有適當經費撥入或補助。」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「每年編列預算撥補之」「遇當年度保險費收入少於保險給付支出之情形，中央政府應有適當經費撥入或補助。」"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/90288/post",
+          "official": true,
+          "quote": "「每年編列預算撥補之」「遇當年度保險費收入少於保險給付支出之情形，中央政府應有適當經費撥入或補助。」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB16": {
+      "claim": "2026-01-21 公布修正的第 69 條明定中央政府負最後支付責任，中央主管機關至少每三年檢討財務。",
+      "tokens": [
+        "01",
+        "1",
+        "2026",
+        "21",
+        "3",
+        "69"
+      ],
+      "sources": [
+        {
+          "name": "勞動部第69條",
+          "url": "https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=69&id=FL014980",
+          "official": true,
+          "quote": "「勞工保險之財務，由中央政府負最後支付責任。」「本條例中華民國一百十四年十二月三十日修正之條文施行後，中央主管機關應至少每三年檢討本保險財務。」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「勞工保險之財務，由中央政府負最後支付責任。」「本條例中華民國一百十四年十二月三十日修正之條文施行後，中央主管機關應至少每三年檢討本保險財務。」"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/90288/post",
+          "official": true,
+          "quote": "「勞工保險之財務，由中央政府負最後支付責任。」「本條例中華民國一百十四年十二月三十日修正之條文施行後，中央主管機關應至少每三年檢討本保險財務。」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB17": {
+      "claim": "2025 年底勞保基金規模 13,035.2 億元，全年收益 1,598.0 億元，收益率 15.57%。",
+      "tokens": [
+        "1",
+        "1,598",
+        "1,598.0",
+        "13,035.2",
+        "13035.2",
+        "15.57",
+        "1598",
+        "1598.0",
+        "2025",
+        "3,035"
+      ],
+      "sources": [
+        {
+          "name": "基金運用局",
+          "url": "https://www.blf.gov.tw/49200/49245/49247/198678/?cprint=pt",
+          "official": true,
+          "quote": "「勞工保險基金｜13,035.2｜1,598.0｜15.57%」"
+        },
+        {
+          "name": "基金運用局表3",
+          "url": "https://www.blf.gov.tw/media/x5wh3h4s/3-%E5%8B%9E%E5%B7%A5%E4%BF%9D%E9%9A%AA%E5%9F%BA%E9%87%91-%E6%99%AE%E9%80%9A%E4%BA%8B%E6%95%85-%E7%B6%93%E7%87%9F%E6%A6%82%E6%B3%81.pdf?mediaDL=true#page=1",
+          "official": true,
+          "quote": "「勞工保險基金｜13,035.2｜1,598.0｜15.57%」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/6710/9618438?from=edn_search_result",
+          "official": false,
+          "quote": "轉述：2025 年底勞保基金規模 13,035.2 億元，全年收益 1,598.0 億元，收益率 15.57%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB18": {
+      "claim": "2026 年 10 月底勞保基金規模約 16,498.4 億元，1 至 10 月累計收益約 2,920.8 億元，收益率 25.07%。",
+      "tokens": [
+        "1",
+        "1,649,838,861,112",
+        "10",
+        "16,498.4",
+        "16498.4",
+        "1649838861112",
+        "2,920",
+        "2,920.8",
+        "2,921",
+        "2026",
+        "25.07",
+        "292,082,950,820",
+        "2920.8",
+        "292082950820",
+        "6,498"
+      ],
+      "sources": [
+        {
+          "name": "基金運用局表3",
+          "url": "https://www.blf.gov.tw/media/x5wh3h4s/3-%E5%8B%9E%E5%B7%A5%E4%BF%9D%E9%9A%AA%E5%9F%BA%E9%87%91-%E6%99%AE%E9%80%9A%E4%BA%8B%E6%95%85-%E7%B6%93%E7%87%9F%E6%A6%82%E6%B3%81.pdf?mediaDL=true#page=1",
+          "official": true,
+          "quote": "「10月底 End of Oct.｜1,649,838,861,112｜292,082,950,820｜25.07」／「前10月收益2,920.8億元」"
+        },
+        {
+          "name": "基金運用局圖表",
+          "url": "https://www.blf.gov.tw/49487/49497/218047/",
+          "official": true,
+          "quote": "「10月底 End of Oct.｜1,649,838,861,112｜292,082,950,820｜25.07」／「前10月收益2,920.8億元」"
+        },
+        {
+          "name": "自由財經",
+          "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5659140",
+          "official": false,
+          "quote": "轉述：2026 年 10 月底勞保基金規模約 16,498.4 億元，1 至 10 月累計收益約 2,920.8 億元，收益率 25.07%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB19": {
+      "claim": "一般勞工勞保年資合計滿 15 年、達法定年齡並離職退保，可申請老年年金。",
+      "tokens": [
+        "15"
+      ],
+      "sources": [
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/71722/post",
+          "official": true,
+          "quote": "「保險年資合計滿15年，並辦理離職退保者」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「保險年資合計滿15年，並辦理離職退保者」"
+        },
+        {
+          "name": "勞保局年次表",
+          "url": "https://www.bli.gov.tw/0019821.html",
+          "official": true,
+          "quote": "「保險年資合計滿15年，並辦理離職退保者」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB20": {
+      "claim": "2026 年起法定年齡調至 65 歲，仍須對照出生年次，民國 50 年次為 64 歲，51 年次及以後為 65 歲，51 年次在 2027 年滿 65 歲。",
+      "tokens": [
+        "113",
+        "115",
+        "116",
+        "2026",
+        "2027",
+        "50",
+        "51",
+        "64",
+        "65"
+      ],
+      "sources": [
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/71722/post",
+          "official": true,
+          "quote": "「113年為64歲，115年為65歲」／「116年年滿65歲時才能領到全額的老年年金」"
+        },
+        {
+          "name": "勞保局年次表",
+          "url": "https://www.bli.gov.tw/0019821.html",
+          "official": true,
+          "quote": "「113年為64歲，115年為65歲」／「116年年滿65歲時才能領到全額的老年年金」"
+        },
+        {
+          "name": "勞保局問答",
+          "url": "https://www.bli.gov.tw/0017389.html",
+          "official": true,
+          "quote": "「113年為64歲，115年為65歲」／「116年年滿65歲時才能領到全額的老年年金」"
+        },
+        {
+          "name": "我的E政府",
+          "url": "https://www.gov.tw/News_Content_26_524819",
+          "official": true,
+          "quote": "「113年為64歲，115年為65歲」／「116年年滿65歲時才能領到全額的老年年金」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB21": {
+      "claim": "第 58-1 條兩式擇高，第一式為平均月投保薪資 × 保險年資 × 0.775% ＋ 3,000 元，第二式為平均月投保薪資 × 保險年資 × 1.55%。",
+      "tokens": [
+        "0.775",
+        "1",
+        "1.55",
+        "2",
+        "3,000",
+        "3000",
+        "58"
+      ],
+      "sources": [
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0004857.html",
+          "official": true,
+          "quote": "「依下列 2 種方式擇優發給。」／「百分之零點七七五計算，並加計新臺幣三千元」「百分之一點五五計算」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「依下列 2 種方式擇優發給。」／「百分之零點七七五計算，並加計新臺幣三千元」「百分之一點五五計算」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB22": {
+      "claim": "第 19 條規定，年金採加保期間最高 60 個月的月投保薪資平均，未滿 5 年採實際投保期間平均。",
+      "tokens": [
+        "19",
+        "5",
+        "60"
+      ],
+      "sources": [
+        {
+          "name": "勞保局條例全文",
+          "url": "https://www.bli.gov.tw/0102422.html",
+          "official": true,
+          "quote": "「按被保險人加保期間最高六十個月之月投保薪資予以平均計算」"
+        },
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0004857.html",
+          "official": true,
+          "quote": "「按被保險人加保期間最高六十個月之月投保薪資予以平均計算」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「按被保險人加保期間最高六十個月之月投保薪資予以平均計算」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB23": {
+      "claim": "第 58-2 條規定，勞保年資滿 15 年者最多提前 5 年領，每提前 1 年減 4%，最多減 20%，達法定年齡後仍維持減給比例。",
+      "tokens": [
+        "1",
+        "15",
+        "2",
+        "20",
+        "4",
+        "5",
+        "58"
+      ],
+      "sources": [
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「每提前一年，依前條規定計算之給付金額減給百分之四」／「提前請領後，減給比例不會變更」"
+        },
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0004857.html",
+          "official": true,
+          "quote": "「每提前一年，依前條規定計算之給付金額減給百分之四」／「提前請領後，減給比例不會變更」"
+        },
+        {
+          "name": "勞保局問答",
+          "url": "https://www.bli.gov.tw/0017389.html",
+          "official": true,
+          "quote": "「每提前一年，依前條規定計算之給付金額減給百分之四」／「提前請領後，減給比例不會變更」"
+        },
+        {
+          "name": "勞動部案例",
+          "url": "https://www.mol.gov.tw/media/z20b3lnr/%E5%8B%9E%E5%B7%A5%E5%BF%83%E8%81%B2.pdf?mediaDL=true#page=4",
+          "official": true,
+          "quote": "「每提前一年，依前條規定計算之給付金額減給百分之四」／「提前請領後，減給比例不會變更」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB24": {
+      "claim": "符合一般老年年金條件後延後請領，每年增給 4%，最多增給 20%。",
+      "tokens": [
+        "1",
+        "20",
+        "4"
+      ],
+      "sources": [
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「每延後1年，依計算之給付金額增給4%，最多增給20%。」"
+        },
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0004857.html",
+          "official": true,
+          "quote": "「每延後1年，依計算之給付金額增給4%，最多增給20%。」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB25": {
+      "claim": "提前或延後期間未滿整年，按實際月數比例計算。",
+      "tokens": [],
+      "sources": [
+        {
+          "name": "勞動部施行細則",
+          "url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0201.aspx?beginpos=13&id=FL014981",
+          "official": true,
+          "quote": "「前二項期間未滿一年者，依其實際月數按比例計算」"
+        },
+        {
+          "name": "勞動部案例",
+          "url": "https://www.mol.gov.tw/media/z20b3lnr/%E5%8B%9E%E5%B7%A5%E5%BF%83%E8%81%B2.pdf?mediaDL=true#page=4",
+          "official": true,
+          "quote": "「前二項期間未滿一年者，依其實際月數按比例計算」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB26": {
+      "claim": "2025 年 12 月底勞保老年年金核付 2,015,310 人，平均每月 19,312 元，這是年度統計的期末數。",
+      "tokens": [
+        "114",
+        "12",
+        "19,312",
+        "19312",
+        "2,015,310",
+        "201",
+        "2015310",
+        "2025",
+        "5,310",
+        "5310"
+      ],
+      "sources": [
+        {
+          "name": "勞保局年度統計第2頁",
+          "url": "https://www.bli.gov.tw/Files/25832#page=2",
+          "official": true,
+          "quote": "「平均給付金額 19,312」「以 114 年 12 月底老年年金核付人數統計」／「201萬5310人」"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202602250062.aspx",
+          "official": false,
+          "quote": "轉述：2025 年 12 月底勞保老年年金核付 2,015,310 人，平均每月 19,312 元，這是年度統計的期末數。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB27": {
+      "claim": "2026 年勞保月投保薪資最高為 45,800 元，已公告的 2027 年分級表仍為 45,800 元。",
+      "tokens": [
+        "11",
+        "2026",
+        "2027",
+        "43,901",
+        "43901",
+        "45,800",
+        "45800"
+      ],
+      "sources": [
+        {
+          "name": "勞保局分級表",
+          "url": "https://www.bli.gov.tw/Files/25661#page=1",
+          "official": true,
+          "quote": "「第11級｜43,901元以上｜45,800元」／「最高投保薪資仍為45,800元」"
+        },
+        {
+          "name": "勞保局分級表",
+          "url": "https://www.bli.gov.tw/Files/26684#page=1",
+          "official": true,
+          "quote": "「第11級｜43,901元以上｜45,800元」／「最高投保薪資仍為45,800元」"
+        },
+        {
+          "name": "經濟部",
+          "url": "https://startup.sme.gov.tw/home/modules/infopack/detail/?sId=155",
+          "official": false,
+          "quote": "轉述：2026 年勞保月投保薪資最高為 45,800 元，已公告的 2027 年分級表仍為 45,800 元。"
+        },
+        {
+          "name": "遠見",
+          "url": "https://www.gvm.com.tw/article/135505",
+          "official": false,
+          "quote": "轉述：2026 年勞保月投保薪資最高為 45,800 元，已公告的 2027 年分級表仍為 45,800 元。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB28": {
+      "claim": "2026 年沿用 2025 年費率，普通事故實收 11.5%，加就業保險 1% 合計 12.5%。",
+      "tokens": [
+        "1",
+        "11.5",
+        "114",
+        "12.5",
+        "2025",
+        "2026"
+      ],
+      "sources": [
+        {
+          "name": "勞保局統計提要",
+          "url": "https://www.bli.gov.tw/Files/26759#page=1",
+          "official": true,
+          "quote": "「勞工保險保險費率 11.5%。」／「自114年1月1日起為11.5%」"
+        },
+        {
+          "name": "勞保局試算說明",
+          "url": "https://www.bli.gov.tw/0014162.htm",
+          "official": true,
+          "quote": "「勞工保險保險費率 11.5%。」／「自114年1月1日起為11.5%」"
+        },
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0110278.html?ca1=2026-10-01&ca2=2026-10-31",
+          "official": true,
+          "quote": "「勞工保險保險費率 11.5%。」／「自114年1月1日起為11.5%」"
+        },
+        {
+          "name": "經濟部",
+          "url": "https://startup.sme.gov.tw/home/modules/infopack/detail/?sId=155",
+          "official": false,
+          "quote": "轉述：2026 年沿用 2025 年費率，普通事故實收 11.5%，加就業保險 1% 合計 12.5%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB29": {
+      "claim": "勞保局已公告自 2027-01-01 起調高 0.5 個百分點，含就保為 13%，扣掉就保 1% 後勞保實收 12%。",
+      "tokens": [
+        "0.5",
+        "01",
+        "1",
+        "11.5",
+        "116",
+        "12",
+        "12.5",
+        "13",
+        "2027"
+      ],
+      "sources": [
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0110278.html?ca1=2026-10-01&ca2=2026-10-31",
+          "official": true,
+          "quote": "「由現行12.5%調整為13%」「116年起將以12%計收勞工保險保險費」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5648/9830866?from=edn_hotestlist_storybottom",
+          "official": false,
+          "quote": "轉述：勞保局已公告自 2027-01-01 起調高 0.5 個百分點，含就保為 13%，扣掉就保 1% 後勞保實收 12%。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB30": {
+      "claim": "第 13 條規定從 7.5% 起，施行後第三年調高 0.5 個百分點，之後每年調高 0.5 個百分點至 10%，再每兩年調高 0.5 個百分點至 13% 上限，基金足付未來 20 年給付時不調高。",
+      "tokens": [
+        "0.5",
+        "1",
+        "10",
+        "13",
+        "20",
+        "7.5"
+      ],
+      "sources": [
+        {
+          "name": "勞保局條例全文",
+          "url": "https://www.bli.gov.tw/0102422.html",
+          "official": true,
+          "quote": "「每兩年調高百分之零點五至上限百分之十三。但保險基金餘額足以支付未來二十年保險給付時，不予調高。」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「每兩年調高百分之零點五至上限百分之十三。但保險基金餘額足以支付未來二十年保險給付時，不予調高。」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5648/9830866?from=edn_hotestlist_storybottom",
+          "official": false,
+          "quote": "轉述：第 13 條規定從 7.5% 起，施行後第三年調高 0.5 個百分點，之後每年調高 0.5 個百分點至 10%，再每兩年調高 0.5 個百分點至 13% 上限，基金足付未來 20 年給付時不調高。"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB31": {
+      "claim": "勞動部公布精算時明言勞保不會倒，現行第 69 條明定由中央政府負最後支付責任。",
+      "tokens": [
+        "69"
+      ],
+      "sources": [
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/77917/post",
+          "official": true,
+          "quote": "「勞保是國家辦的社會保險，政府負最後支付責任，勞保絕對不會倒，請勞工朋友安心。」／「只要政府在，勞保絕對不會倒。」"
+        },
+        {
+          "name": "總統府就職演說",
+          "url": "https://www.president.gov.tw/Page/700",
+          "official": true,
+          "quote": "「勞保是國家辦的社會保險，政府負最後支付責任，勞保絕對不會倒，請勞工朋友安心。」／「只要政府在，勞保絕對不會倒。」"
+        },
+        {
+          "name": "勞動部第69條",
+          "url": "https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=69&id=FL014980",
+          "official": true,
+          "quote": "「勞保是國家辦的社會保險，政府負最後支付責任，勞保絕對不會倒，請勞工朋友安心。」／「只要政府在，勞保絕對不會倒。」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB32": {
+      "claim": "美國社會安全退休給付自 2027 年 1 月起的生活成本調整幅度為 3.6%。",
+      "tokens": [
+        "1",
+        "2027",
+        "3.6"
+      ],
+      "sources": [
+        {
+          "name": "美國社會安全署",
+          "url": "https://www.ssa.gov/news/en/press/releases/2026-10-14.html",
+          "official": true,
+          "quote": "「3.6 percent cost-of-living adjustment (COLA) beginning in January 2027」"
+        },
+        {
+          "name": "美國聯邦公報",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21796.htm",
+          "official": true,
+          "quote": "「3.6 percent cost-of-living adjustment (COLA) beginning in January 2027」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB33": {
+      "claim": "美國社會安全全額退休年齡依出生日期而定，1960 年 1 月 2 日及以後出生者為 67 歲。",
+      "tokens": [
+        "1",
+        "1960",
+        "2",
+        "67"
+      ],
+      "sources": [
+        {
+          "name": "美國社會安全署",
+          "url": "https://www.ssa.gov/benefits/retirement/planner/1960.html",
+          "official": true,
+          "quote": "「your full retirement age is 67」／「1-2-1960 and later,｜67」"
+        },
+        {
+          "name": "美國鐵路退休委員會",
+          "url": "https://www.rrb.gov/Benefits/G-177/FRA",
+          "official": true,
+          "quote": "「your full retirement age is 67」／「1-2-1960 and later,｜67」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB34": {
+      "claim": "美國 2026 年受託人報告推估，老年與遺屬保險基金（OASI）準備金於 2032 年第 4 季用罄，當時持續收入可支付預定給付的 78%。",
+      "tokens": [
+        "2026",
+        "2032",
+        "2032,",
+        "4",
+        "78"
+      ],
+      "sources": [
+        {
+          "name": "美國財政部受託人摘要",
+          "url": "https://m.treasury.gov/system/files/136/2026-Message-to-the-Public.pdf#page=1",
+          "official": true,
+          "quote": "「in the fourth quarter of 2032, with 78 percent of benefits payable at that time」"
+        },
+        {
+          "name": "美國社會安全署",
+          "url": "https://www.ssa.gov/news/en/press/releases/2026-06-09.html?mod=article_inline",
+          "official": true,
+          "quote": "「in the fourth quarter of 2032, with 78 percent of benefits payable at that time」"
+        },
+        {
+          "name": "受託人報告摘要",
+          "url": "https://www.ssa.gov/oact/trsum/",
+          "official": true,
+          "quote": "「in the fourth quarter of 2032, with 78 percent of benefits payable at that time」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB35": {
+      "claim": "同報告若將 OASI 與失能保險合併試算（OASDI），則為 2034 年第 3 季，當時可支付預定給付的 83%。",
+      "tokens": [
+        "2034",
+        "3",
+        "83"
+      ],
+      "sources": [
+        {
+          "name": "美國財政部受託人摘要",
+          "url": "https://m.treasury.gov/system/files/136/2026-Message-to-the-Public.pdf#page=1",
+          "official": true,
+          "quote": "「third quarter of 2034」「83 percent of scheduled benefits」"
+        },
+        {
+          "name": "受託人報告摘要",
+          "url": "https://www.ssa.gov/oact/trsum/",
+          "official": true,
+          "quote": "「third quarter of 2034」「83 percent of scheduled benefits」"
+        },
+        {
+          "name": "美國社會安全署",
+          "url": "https://www.ssa.gov/news/en/press/releases/2026-06-09.html?mod=article_inline",
+          "official": true,
+          "quote": "「third quarter of 2034」「83 percent of scheduled benefits」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB36": {
+      "claim": "日本自 2026 年 4 月起，將在職老齡年金依薪資與老齡厚生年金合計判斷是否減發的月門檻，由 51 萬提高到 65 萬日圓。",
+      "tokens": [
+        "2026",
+        "4",
+        "51",
+        "65"
+      ],
+      "sources": [
+        {
+          "name": "日本厚生勞動省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_71570.html",
+          "official": true,
+          "quote": "「年金が減額になる基準額（賃金と老齢厚生年金の合計）が月51万円から65万円に引き上げられました。」"
+        },
+        {
+          "name": "日本年金機構",
+          "url": "https://www.nenkin.go.jp/tokusetsu/zairoukaisei.html",
+          "official": true,
+          "quote": "「年金が減額になる基準額（賃金と老齢厚生年金の合計）が月51万円から65万円に引き上げられました。」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB37": {
+      "claim": "《遠見》報導 2027 年費率調整。",
+      "tokens": [
+        "13",
+        "2027"
+      ],
+      "sources": [
+        {
+          "name": "遠見",
+          "url": "https://www.gvm.com.tw/article/135505",
+          "official": false,
+          "quote": "轉述：《遠見》報導 2027 年費率調整。"
+        },
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0110278.html?ca1=2026-10-01&ca2=2026-10-31",
+          "official": true,
+          "quote": "「2027勞保新制元旦上路！沒減薪卻少領？費率升至13%，月薪實領試算」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB38": {
+      "claim": "《經濟日報》報導勞保局公告費率。",
+      "tokens": [
+        "13",
+        "131.4",
+        "2027"
+      ],
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/5648/9830866?from=edn_hotestlist_storybottom",
+          "official": false,
+          "quote": "轉述：《經濟日報》報導勞保局公告費率。"
+        },
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0110278.html?ca1=2026-10-01&ca2=2026-10-31",
+          "official": true,
+          "quote": "「勞保局公告2027勞保費率13% 雇主全年成本增131.4億元」"
+        }
+      ],
+      "confidence": "高"
+    },
+    "LB39": {
+      "claim": "前次報導稱潛藏負債 11.05 兆元，官方表中這是扣除基金前的精算負債，未提存額應採 10 兆 2,876 億元。",
+      "tokens": [
+        "10",
+        "11",
+        "11.05",
+        "2,876",
+        "2876",
+        "501"
+      ],
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202201140144.aspx",
+          "official": false,
+          "quote": "轉述：前次報導稱潛藏負債 11.05 兆元，官方表中這是扣除基金前的精算負債，未提存額應採 10 兆 2,876 億元。"
+        },
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「潛藏負債則為新台幣11.05兆元」／「精算負債 AL 11 兆 501 億元」"
+        },
+        {
+          "name": "朝陽科大論文",
+          "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/45037/1/113CYUT0218010-004.pdf#page=17",
+          "official": false,
+          "quote": "轉述：前次報導稱潛藏負債 11.05 兆元，官方表中這是扣除基金前的精算負債，未提存額應採 10 兆 2,876 億元。"
+        }
+      ],
+      "confidence": "高，以官方為準"
+    },
+    "LB40": {
+      "claim": "朝陽科大論文表 2-3 把前次耗盡年列為 2018 年，與兩次官方文件不符，採民國 117 年即 2028 年。",
+      "tokens": [
+        "117",
+        "2",
+        "2018",
+        "2028",
+        "2031",
+        "3"
+      ],
+      "sources": [
+        {
+          "name": "朝陽科大論文",
+          "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/45037/1/113CYUT0218010-004.pdf#page=17",
+          "official": false,
+          "quote": "轉述：朝陽科大論文表 2-3 把前次耗盡年列為 2018 年，與兩次官方文件不符，採民國 117 年即 2028 年。"
+        },
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/48096/",
+          "official": true,
+          "quote": "「基金累積結餘耗盡年限｜2018 年｜2031 年」／「勞保基金累積餘額出現負值年度為117年」"
+        },
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「基金累積結餘耗盡年限｜2018 年｜2031 年」／「勞保基金累積餘額出現負值年度為117年」"
+        }
+      ],
+      "confidence": "高，以官方為準"
+    },
+    "LB41": {
+      "claim": "2026 年實撥有不同說法，勞動部 5 月稱累計撥補 5,170 億元，媒體稱上半年仍差 1 億元，未核得截至查證日的逐筆入帳結算。",
+      "tokens": [
+        "1",
+        "1,299",
+        "1299",
+        "2026",
+        "5",
+        "5,170",
+        "5170"
+      ],
+      "sources": [
+        {
+          "name": "勞動部",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/90288/post",
+          "official": true,
+          "quote": "「累計撥補5,170億元至勞保基金」／「除韌性特別預算遭立法院凍結1億元，其他1,299億元皆已撥補」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/7307/9780466?from=edn_hottestlist_rank",
+          "official": false,
+          "quote": "轉述：2026 年實撥有不同說法，勞動部 5 月稱累計撥補 5,170 億元，媒體稱上半年仍差 1 億元，未核得截至查證日的逐筆入帳結算。"
+        },
+        {
+          "name": "立法院預算中心表3",
+          "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+          "official": true,
+          "quote": "「累計撥補5,170億元至勞保基金」／「除韌性特別預算遭立法院凍結1億元，其他1,299億元皆已撥補」"
+        }
+      ],
+      "confidence": "實撥待查"
+    },
+    "LB42": {
+      "claim": "未取得 2027 年撥補的最終法定預算及執行證明，6,470 億元僅列預算案累計。",
+      "tokens": [
+        "2027",
+        "6,470",
+        "6470"
+      ],
+      "sources": [
+        {
+          "name": "立法院預算中心第七節",
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=56766",
+          "official": true,
+          "quote": "「若2027年編列預算數獲立法院三讀通過」／「累計將達6,470億元」"
+        },
+        {
+          "name": "行政院院會",
+          "url": "https://www.ey.gov.tw/Page/4EC2394BE4EE9DD0/cedadfc2-d9bb-4607-a4ea-fde2114adf82",
+          "official": true,
+          "quote": "「若2027年編列預算數獲立法院三讀通過」／「累計將達6,470億元」"
+        },
+        {
+          "name": "經濟日報",
+          "url": "https://money.udn.com/money/story/7307/9780466?from=edn_hottestlist_rank",
+          "official": false,
+          "quote": "轉述：未取得 2027 年撥補的最終法定預算及執行證明，6,470 億元僅列預算案累計。"
+        }
+      ],
+      "confidence": "預算案可核"
+    },
+    "LB43": {
+      "claim": "2026 全年尚未結束，本次查得最近一期基金數字至 10 月底，未核得 11 月同口徑報表。",
+      "tokens": [
+        "10",
+        "11",
+        "2026"
+      ],
+      "sources": [
+        {
+          "name": "基金運用局表3",
+          "url": "https://www.blf.gov.tw/media/x5wh3h4s/3-%E5%8B%9E%E5%B7%A5%E4%BF%9D%E9%9A%AA%E5%9F%BA%E9%87%91-%E6%99%AE%E9%80%9A%E4%BA%8B%E6%95%85-%E7%B6%93%E7%87%9F%E6%A6%82%E6%B3%81.pdf?mediaDL=true#page=1",
+          "official": true,
+          "quote": "「基金收益數係當年度至各月底或各年度之累計收益數」"
+        },
+        {
+          "name": "基金運用局圖表",
+          "url": "https://www.blf.gov.tw/49487/49497/218047/",
+          "official": true,
+          "quote": "「基金收益數係當年度至各月底或各年度之累計收益數」"
+        }
+      ],
+      "confidence": "僅採至10月"
+    },
+    "LB44": {
+      "claim": "2026 年 10 月老年年金為 2,139,655 件，金額 42,207,254,602 元，除以件數約 19,726 元／件，未取得第二份同月分項人數及官方平均月領，不作每人月領引用。",
+      "tokens": [
+        "10",
+        "13,006",
+        "13006",
+        "19,726",
+        "19726",
+        "2,139,655",
+        "2026",
+        "2139655",
+        "42,207,254,602",
+        "42207254602"
+      ],
+      "sources": [
+        {
+          "name": "勞保局統計提要",
+          "url": "https://www.bli.gov.tw/Files/26759#page=1",
+          "official": true,
+          "quote": "「件數（件）」「年金給付｜2,139,655｜13,006｜42,207,254,602」／綜合圖表只列「勞保年金核付人數（萬人）」"
+        },
+        {
+          "name": "勞保局綜合圖表",
+          "url": "https://www.bli.gov.tw/0100759.html",
+          "official": true,
+          "quote": "「件數（件）」「年金給付｜2,139,655｜13,006｜42,207,254,602」／綜合圖表只列「勞保年金核付人數（萬人）」"
+        },
+        {
+          "name": "勞保局年度統計第2頁",
+          "url": "https://www.bli.gov.tw/Files/25832#page=2",
+          "official": true,
+          "quote": "「件數（件）」「年金給付｜2,139,655｜13,006｜42,207,254,602」／綜合圖表只列「勞保年金核付人數（萬人）」"
+        }
+      ],
+      "confidence": "單一分項來源，待查"
+    },
+    "LBS1": {
+      "claim": "本頻道試算：平均月投保薪資 45,800 元（2026、2027 年上限）、年資 30 年：第一式 45,800×30×0.775%＋3,000≈13,649 元，第二式 45,800×30×1.55%＝21,297 元，擇高 21,297 元；年資 20 年第二式 14,198 元（少 7,099 元）；提前 5 年 21,297×80%≈17,038 元，延後 5 年 21,297×120%≈25,556 元；內容整理至 2026 年 12 月 23 日",
+      "tokens": [
+        "45,800",
+        "45800",
+        "30",
+        "0.775",
+        "3,000",
+        "13,649",
+        "1.55",
+        "21,297",
+        "20",
+        "14,198",
+        "7,099",
+        "5",
+        "80",
+        "17,038",
+        "120",
+        "25,556",
+        "2026",
+        "12",
+        "23",
+        "2027"
+      ],
+      "sources": [
+        {
+          "name": "勞保局",
+          "url": "https://www.bli.gov.tw/0004857.html",
+          "official": true,
+          "quote": "「依下列 2 種方式擇優發給。」／「百分之零點七七五計算，並加計新臺幣三千元」「百分之一點五五計算」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「依下列 2 種方式擇優發給。」／「百分之零點七七五計算，並加計新臺幣三千元」「百分之一點五五計算」"
+        },
+        {
+          "name": "勞保局條例全文",
+          "url": "https://www.bli.gov.tw/0102422.html",
+          "official": true,
+          "quote": "「按被保險人加保期間最高六十個月之月投保薪資予以平均計算」"
+        },
+        {
+          "name": "全國法規資料庫",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "official": true,
+          "quote": "「每提前一年，依前條規定計算之給付金額減給百分之四」／「提前請領後，減給比例不會變更」"
+        },
+        {
+          "name": "勞保局分級表",
+          "url": "https://www.bli.gov.tw/Files/25661#page=1",
+          "official": true,
+          "quote": "「第11級｜43,901元以上｜45,800元」／「最高投保薪資仍為45,800元」"
+        },
+        {
+          "name": "勞保局分級表",
+          "url": "https://www.bli.gov.tw/Files/26684#page=1",
+          "official": true,
+          "quote": "「第11級｜43,901元以上｜45,800元」／「最高投保薪資仍為45,800元」"
+        }
+      ],
+      "exception": "本頻道試算：以投保薪資上限、平均月投保薪資等於上限計；未含其他年金或特殊身分；提前／延後按整年計"
+    },
+    "LBD1": {
+      "claim": "精算負債＝現行參加人員過去年資產生的未來給付義務現值，加上已開始領取各項年金者的未來給付義務現值；精算負債大於基金資產的部分稱為未提存精算負債",
+      "tokens": [],
+      "sources": [
+        {
+          "name": "勞保局 勞工保險普通事故保險費率精算報告（113 年度）第 76 頁",
+          "url": "https://www.bli.gov.tw/Files/24897#page=85",
+          "official": true,
+          "quote": "現行參加人員過去服務年資按給付辦法所產生的未來給付義務現值，不再繳交保費且開始領取各項年金給付之所有未來給付義務現值，合計稱之為精算負債。當精算負債大於基金資產，稱之為未提存精算負債"
+        },
+        {
+          "name": "勞保局精算報告摘要Ⅰ–Ⅱ",
+          "url": "https://www.bli.gov.tw/Files/24897#page=2",
+          "official": true,
+          "quote": "「未提存精算負債 UAL＝AL－Fund 10 兆 2,876 億元 13 兆 2,298 億元」"
+        },
+        {
+          "name": "朝陽科大論文",
+          "url": "https://ir.lib.cyut.edu.tw/bitstream/310901800/45037/1/113CYUT0218010-004.pdf#page=17",
+          "official": false,
+          "quote": "轉述：未提存精算負債由 10 兆 2,876 億元增至 13 兆 2,298 億元，算法為精算負債扣掉基金結餘。"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202501210090.aspx",
+          "official": false,
+          "quote": "轉述：未提存精算負債由 10 兆 2,876 億元增至 13 兆 2,298 億元，算法為精算負債扣掉基金結餘。"
+        }
+      ]
     }
   },
   "rejected": {
