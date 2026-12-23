@@ -303,7 +303,7 @@ BODY = {
         <text x="540" y="330" style="font-size:64px">蝦紅素可以加進</text><text x="540" y="410" class="sal" style="font-size:64px">鮭魚飼料</text></g>
         <defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#ead8cb"/><stop offset="1" stop-color="#f06a3c"/></linearGradient>
         <clipPath id="barclip"><rect id="barmask" x="150" y="700" width="0" height="120"/></clipPath></defs>
-        <rect x="150" y="700" width="780" height="120" rx="60" fill="none" stroke="#49727a" stroke-width="3"/>
+        <rect id="barbox" x="150" y="700" width="780" height="120" rx="60" fill="none" stroke="#49727a" stroke-width="3"/>
         <rect x="150" y="700" width="780" height="120" rx="60" fill="url(#gr)" clip-path="url(#barclip)"/>
         <text id="redder" x="540" y="940" class="gold" style="font-size:80px">讓肉色更紅</text>"""
     ),
@@ -411,6 +411,7 @@ motion(
     "attr:{width:0}",
     "power1.inOut",
 )
+motion("c08", round(AT['bar'], 2), "#barbox", "autoAlpha:1", 0.2, "autoAlpha:0")
 motion("c08", round(AT['bar']+0.6, 2), "#redder", "autoAlpha:1", 0.4, "autoAlpha:0")
 
 MASKS = {

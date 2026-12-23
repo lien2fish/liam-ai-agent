@@ -40,7 +40,7 @@ VIDEOS = {
         "Salmon_hatchery_pilot_project_(55144730137).webm",
         15,
         10,
-        "eq=saturation=0.15:brightness=0.12:contrast=1.4,",
+        "eq=saturation=0.2:gamma=1.8:contrast=1.15:brightness=0.04,",
     ),
 }
 for key, (name, ss, t, fx) in VIDEOS.items():

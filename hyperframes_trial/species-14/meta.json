@@ -2,7 +2,13 @@
  "id": "species-14",
  "name": "海鮮冷知識：鮭魚為什麼是橘紅色",
  "auto": true,
- "video_id": "PSkDKJ6VBaE",
+ "replaced": {
+  "video_id": "PSkDKJ6VBaE",
+  "ig_id": "526cd8c7",
+  "cancelled": "2026-12-24T02:43",
+  "reason": "修 FDA 空框、養殖水槽調亮"
+ },
+ "video_id": "HPuOPumRAEk",
  "publish_at": "2026-12-26 18:00",
- "ig_id": "526cd8c7"
+ "ig_id": "857c0de7"
 }
