@@ -101,6 +101,8 @@
 | `meeting-minutes` | 會議錄音轉會議記錄 PDF |
 | `company-docs` | 報價單、發票、合約等正式文件（公司統編／帳戶） |
 | `xinhe-product` | Lien 丟商品圖要上**炘和**官網或做炘和 IG 貼文——查證規則、商品 JSON、兩道人工確認關卡 |
+| `xinhe-campaign` | **炘和禮盒檔期**（春節／端午／中秋）：九階段進度日誌 `tools/xinhe_campaign.py`，開工先跑 status、定價與發布是 Lien 關卡 |
+| 子代理 `xinhe-reviewer` | **炘和任何對外文案發出前**：機密外洩、事實對來源、海鮮／酒／食品／保險紅線、口吻。只審不改 |
 | `memory-extract` | Lien 說「萃取記憶」，或週報提醒有對話尚未萃取——從工作日誌挑出沒記下來的偏好與決定，**勾選後才寫入** |
 | `codex-delegate`（全域，在 `~/.claude/skills/`）| 考慮把工作交給 Codex、要不要先跟它討論、派工／審核／收尾流程，或派工紀錄滿 10 筆要檢視門檻 |
 
