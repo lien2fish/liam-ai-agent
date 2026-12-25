@@ -1,0 +1,32 @@
+{
+ "sq": {
+  "artist": "Jocelyne Martin, Luisa Metral",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Encornet_commun_(Loligo_vulgaris)_(Ifremer_00682-79368).jpg"
+ },
+ "cf": {
+  "artist": "Stickpen",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Sepiapharaonis.jpg"
+ },
+ "pen": {
+  "artist": "Naturalis Biodiversity Center",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.311280_-_Loligo_vulgaris_Lamarck,_1798_-_Loliginidae_-_Mollusc_shell.jpeg"
+ },
+ "bone": {
+  "artist": "Naturalis Biodiversity Center",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.311412_-_Sepia_pharaonis_Ehrenberg,_1831_-_Sepiidae_-_Mollusc_shell.jpeg"
+ },
+ "vsq": {
+  "artist": "Randel Kreitsberg",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colours_of_European_common_squid.ogv"
+ },
+ "vcf": {
+  "artist": "prilfish (Silke Baron)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuttlefish.ogv"
+ }
+}

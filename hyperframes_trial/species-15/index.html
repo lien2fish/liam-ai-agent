@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>透抽、小卷、花枝怎麼分</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root { --ink:#fff9ea; --muted:#bad1d4; --gold:#efca87; --ice:#80e3d5; --warn:#ff9278; --rule:#49727a; --rose:#f2b8bd; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body,#root { width:1080px; height:1920px; overflow:hidden; background:#04131d; }
+body { font:600 48px/1.3 "PingFang TC",sans-serif; color:var(--ink); }
+#root { position:relative; }
+.clip,.stage { position:absolute; inset:0; }
+#in-ask { clip-path:inset(0% 0% 0% 0%); }
+.stage>* ,#head,#foot,.vnote { position:absolute; }
+#bg { background:linear-gradient(153deg,#123941,#061d2a 46%,#04131d 78%); }
+.glow { position:absolute; inset:-160px; background:radial-gradient(ellipse 52% 35% at 30% 28%,#24707488,transparent),linear-gradient(117deg,transparent 26%,#89e3db0d 30%,transparent 32%,#89e3db0a 36%,transparent 43%); }
+.tides { position:absolute; top:810px; left:-200px; width:1500px; }
+#head,#foot,.sub,#src { text-align:center; }
+#head,#foot { width:100%; }
+#head { top:100px; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#head:before,#head:after { content:""; display:inline-block; width:112px; height:2px; background:#efca8780; vertical-align:middle; margin:0 36px; }
+#foot { top:1830px; font-size:40px; color:var(--muted); letter-spacing:.14em; }
+.sub { inset:1440px 50px auto; display:flex; justify-content:center; }
+.sub span { padding:16px 24px; font-size:46px; line-height:1.4; background:#04131d; border-top:2px solid var(--rule); }
+i { font-style:normal; color:var(--gold); }
+.polar { border-top:3px solid var(--gold); }
+.crop { overflow:hidden; position:relative; }
+.stage, .vclip, .vnote, #kp, #xp { opacity:0; visibility:hidden; }
+#in-ask { opacity:1; visibility:visible; }
+.crop img { width:100%; height:100%; display:block; object-fit:cover; }
+.pc { text-align:center; font-size:26px; line-height:52px; font-weight:500; color:var(--muted); }
+.note,.vnote { position:absolute; inset:24px 24px auto auto; background:#04131dec; padding:8px 18px; font-size:28px; }
+#ap { top:209px; width:1080px; }
+#ap .s1 { height:360px; }
+#ap .s2 { height:372px; margin-top:8px; border-radius:0 0 240px 0; }
+#ap .s1 img { object-position:50% 48%; }
+#ap .s2 img { object-position:50% 40%; }
+#pp,#bp { top:202px; left:100px; width:880px; }
+#pp .crop { height:488px; border-radius:0 0 120px 0; }
+#pp img { object-position:50% 80%; }
+#bp .crop { height:488px; border-radius:0 120px 0 0; }
+#bp img { object-position:50% 86%; }
+#kp,#xp { left:84px; top:228px; width:912px; }
+#kp .crop,#xp .crop { height:600px; background:#000; }
+#v-kin,#v-cuttle { inset:231px auto auto 84px; width:912px; height:600px; }
+#v-cuttle { border-radius:0 0 0 164px; }
+#vn-kin,#vn-cuttle { top:252px; right:104px; }
+.vclip { object-fit:cover; }
+.art { top:210px; width:100%; }
+.art text { fill:var(--ink); font-size:54px; text-anchor:middle; }
+.art .gold { fill:var(--gold); }
+.art .mint { fill:var(--ice); }
+.label { left:78px; top:216px; font-size:32px; color:var(--muted); }
+.word { width:100%; text-align:center; font-size:96px; color:var(--gold); }
+.small { font-size:56px; color:var(--muted); }
+.q3 { top:1010px; text-align:left; padding-left:82px; line-height:1.12; }
+.q3 b { display:block; color:var(--ink); font-size:120px; }
+.icon { width:96px; height:96px; flex:none; color:var(--ice); }
+.nos { width:100%; display:flex; justify-content:center; align-items:center; gap:30px; }
+.nos .icon { width:120px; height:120px; color:var(--gold); }
+.bubbles { position:absolute; inset:0; width:100%; }
+.chapters { position:absolute; top:1390px; left:336px; width:408px; display:flex; gap:12px; }
+.chapters span { height:5px; flex:1; background:#45636b; border-radius:4px; }
+.chapters:before,.chapters:after { content:""; position:absolute; top:-11px; width:226px; height:28px; opacity:.18; background:repeat-x center / 28px 28px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M0 14Q7 5 14 14T28 14' fill='none' stroke='%2380e3d5' stroke-width='4'/%3E%3C/svg%3E"); }
+.chapters:before { right:440px; }
+.chapters:after { left:440px; }
+.chapters span.done { background:var(--gold); }
+
+#ep { top:219px; width:900px; left:90px; border:0; }
+#ep .crop { height:556px; border-radius:450px 450px 0 0 / 260px 260px 0 0; border-bottom:3px solid var(--gold); }
+#ep img { object-position:50% 45%; }
+.chip2 { left:90px; width:900px; font-size:60px; display:flex; align-items:center; gap:32px; border-bottom:2px solid var(--rule); padding-bottom:26px; }
+.chip2 i { margin-left:auto; }
+#e1 { top:889px; } #e2 { top:1032px; } #e3 { top:1211px; }
+#src { left:24px; right:24px; top:1700px; font-size:25px; color:var(--muted); font-weight:500; line-height:1.55; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="species15" data-start="0" data-duration="48.38" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="48.38" data-track-index="0"><div class="glow"></div><svg class="tides" viewBox="0 0 1500 620" fill="none"><path d="M0 120 C500 620 940 -210 1500 210" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 140 C500 611 940 -196 1500 232" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 160 C500 602 940 -182 1500 254" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 180 C500 593 940 -168 1500 276" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 200 C500 584 940 -154 1500 298" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 220 C500 575 940 -140 1500 320" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 240 C500 566 940 -126 1500 342" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 260 C500 557 940 -112 1500 364" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 280 C500 548 940 -98 1500 386" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 300 C500 539 940 -84 1500 408" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 320 C500 530 940 -70 1500 430" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 340 C500 521 940 -56 1500 452" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><circle cx="0" cy="0" r="2" fill="#80e3d5" opacity=".23"/><circle cx="137" cy="91" r="3" fill="#80e3d5" opacity=".23"/><circle cx="274" cy="182" r="4" fill="#80e3d5" opacity=".23"/><circle cx="411" cy="273" r="2" fill="#80e3d5" opacity=".23"/><circle cx="548" cy="364" r="3" fill="#80e3d5" opacity=".23"/><circle cx="685" cy="455" r="4" fill="#80e3d5" opacity=".23"/><circle cx="822" cy="546" r="2" fill="#80e3d5" opacity=".23"/><circle cx="959" cy="27" r="3" fill="#80e3d5" opacity=".23"/><circle cx="1096" cy="118" r="4" fill="#80e3d5" opacity=".23"/><circle cx="1233" cy="209" r="2" fill="#80e3d5" opacity=".23"/><circle cx="1370" cy="300" r="3" fill="#80e3d5" opacity=".23"/><circle cx="7" cy="391" r="4" fill="#80e3d5" opacity=".23"/><circle cx="144" cy="482" r="2" fill="#80e3d5" opacity=".23"/><circle cx="281" cy="573" r="3" fill="#80e3d5" opacity=".23"/><circle cx="418" cy="54" r="4" fill="#80e3d5" opacity=".23"/><circle cx="555" cy="145" r="2" fill="#80e3d5" opacity=".23"/><circle cx="692" cy="236" r="3" fill="#80e3d5" opacity=".23"/><circle cx="829" cy="327" r="4" fill="#80e3d5" opacity=".23"/></svg><svg class="bubbles" viewBox="0 0 1080 1920" fill="none" stroke="#80e3d5" stroke-width="2" opacity=".22"><circle cx="47" cy="760" r="9"/><circle cx="63" cy="802" r="4"/><circle cx="1012" cy="524" r="7"/><circle cx="1030" cy="960" r="11"/><circle cx="995" cy="1010" r="4"/><circle cx="51" cy="1328" r="6"/><circle cx="760" cy="1210" r="5"/><circle cx="321" cy="688" r="6"/></svg></div>
+<div class="clip" data-start="0" data-duration="48.38" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="3.38" data-track-index="2"><div class="stage" id="in-ask"><div class="polar pop" id="ap"><div class="crop s1"><img src="assets/sq.jpg" alt="" /><div class="note">槍魷科</div></div><div class="crop s2"><img src="assets/cf.jpg" alt="" /><div class="note">烏賊科</div></div><div class="pc">Photo: Jocelyne Martin, Luisa Metral / CC BY 4.0｜Photo: Stickpen / Public domain</div></div><div class="word q3" data-anim="1">小卷、透抽、花枝，<b>到底怎麼分？</b></div><div class="chapters"><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-kin" class="clip" data-start="3.38" data-duration="5.78" data-track-index="3"><div class="stage" id="in-kin"><div class="polar pop" id="kp" data-anim="2"><div class="crop"></div><div class="pc">Video: Randel Kreitsberg / CC BY 4.0</div></div><div class="word small" style="top:900px" data-anim="3">其實是同一類</div><div class="word" style="top:990px;font-size:170px" data-anim="4">鎖管</div><div class="chapters"><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<video class="clip vclip" src="assets/vsq.mp4" muted data-volume="0" id="v-kin" data-start="3.38" data-duration="5.78" data-track-index="13"></video>
+<div class="clip vnote" id="vn-kin" data-start="3.38" data-duration="5.78" data-track-index="31">槍魷科・實拍</div>
+<section id="sc-size" class="clip" data-start="9.16" data-duration="5.46" data-track-index="4"><div class="stage" id="in-size"><svg class="art" viewBox="0 0 1080 1140"><g id="s1q" transform="translate(481.95 260) scale(0.45)">
+    <path d="M-72 -8 Q-170 -20.8 -262 -18.4" stroke="#e6c2c4" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="-266" cy="-18.4" rx="22" ry="9" fill="#e6c2c4"/><path d="M-72 8 Q-170 20.8 -262 18.4" stroke="#e6c2c4" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="-266" cy="18.4" rx="22" ry="9" fill="#e6c2c4"/><path d="M-72 -20 Q-128 -30.0 -196 -42.0" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 -12 Q-128 -18.0 -188 -25.200000000000003" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 -5 Q-128 -7.5 -181 -10.5" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 5 Q-128 7.5 -181 10.5" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 12 Q-128 18.0 -188 25.200000000000003" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 20 Q-128 30.0 -196 42.0" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <path d="M300 -38L462 -104L548 0L462 104L300 38Z" fill="#dba6ad" stroke="#fff9ea" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M0 -40C150 -46 380 -40 540 -4L550 0L540 4C380 40 150 46 0 40Z" fill="#efd3d3" stroke="#fff9ea" stroke-width="4"/>
+    <path d="M12 0L520 0" stroke="#fff9ea" stroke-width="3" opacity=".45"/>
+    <circle cx="40" cy="-25" r="4" fill="#b5505c" opacity=".7"/><circle cx="77" cy="4" r="5" fill="#b5505c" opacity=".7"/><circle cx="114" cy="-17" r="6" fill="#b5505c" opacity=".7"/><circle cx="151" cy="12" r="4" fill="#b5505c" opacity=".7"/><circle cx="188" cy="-9" r="5" fill="#b5505c" opacity=".7"/><circle cx="225" cy="20" r="6" fill="#b5505c" opacity=".7"/><circle cx="262" cy="-1" r="4" fill="#b5505c" opacity=".7"/><circle cx="299" cy="-22" r="5" fill="#b5505c" opacity=".7"/><circle cx="336" cy="7" r="6" fill="#b5505c" opacity=".7"/><circle cx="373" cy="-14" r="4" fill="#b5505c" opacity=".7"/><circle cx="410" cy="15" r="5" fill="#b5505c" opacity=".7"/><circle cx="447" cy="-6" r="6" fill="#b5505c" opacity=".7"/><circle cx="484" cy="23" r="4" fill="#b5505c" opacity=".7"/>
+    <path d="M4 -34Q-30 -42 -72 -26Q-88 0 -72 26Q-30 42 4 34Z" fill="#e6c2c4" stroke="#fff9ea" stroke-width="4"/>
+    <circle cx="-42" cy="-27" r="13" fill="#04131d"/><circle cx="-42" cy="27" r="13" fill="#04131d"/>
+    <circle cx="-38" cy="-31" r="4" fill="#fff9ea"/><circle cx="-38" cy="23" r="4" fill="#fff9ea"/>
+    </g><text x="540" y="187" class="gold s1">小卷</text><g id="s3q" transform="translate(426.48 680) scale(0.88)">
+    <path d="M-72 -8 Q-170 -20.8 -262 -18.4" stroke="#e6c2c4" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="-266" cy="-18.4" rx="22" ry="9" fill="#e6c2c4"/><path d="M-72 8 Q-170 20.8 -262 18.4" stroke="#e6c2c4" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="-266" cy="18.4" rx="22" ry="9" fill="#e6c2c4"/><path d="M-72 -20 Q-128 -30.0 -196 -42.0" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 -12 Q-128 -18.0 -188 -25.200000000000003" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 -5 Q-128 -7.5 -181 -10.5" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 5 Q-128 7.5 -181 10.5" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 12 Q-128 18.0 -188 25.200000000000003" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 20 Q-128 30.0 -196 42.0" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <path d="M300 -38L462 -104L548 0L462 104L300 38Z" fill="#dba6ad" stroke="#fff9ea" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M0 -40C150 -46 380 -40 540 -4L550 0L540 4C380 40 150 46 0 40Z" fill="#efd3d3" stroke="#fff9ea" stroke-width="4"/>
+    <path d="M12 0L520 0" stroke="#fff9ea" stroke-width="3" opacity=".45"/>
+    <circle cx="40" cy="-25" r="4" fill="#b5505c" opacity=".7"/><circle cx="77" cy="4" r="5" fill="#b5505c" opacity=".7"/><circle cx="114" cy="-17" r="6" fill="#b5505c" opacity=".7"/><circle cx="151" cy="12" r="4" fill="#b5505c" opacity=".7"/><circle cx="188" cy="-9" r="5" fill="#b5505c" opacity=".7"/><circle cx="225" cy="20" r="6" fill="#b5505c" opacity=".7"/><circle cx="262" cy="-1" r="4" fill="#b5505c" opacity=".7"/><circle cx="299" cy="-22" r="5" fill="#b5505c" opacity=".7"/><circle cx="336" cy="7" r="6" fill="#b5505c" opacity=".7"/><circle cx="373" cy="-14" r="4" fill="#b5505c" opacity=".7"/><circle cx="410" cy="15" r="5" fill="#b5505c" opacity=".7"/><circle cx="447" cy="-6" r="6" fill="#b5505c" opacity=".7"/><circle cx="484" cy="23" r="4" fill="#b5505c" opacity=".7"/>
+    <path d="M4 -34Q-30 -42 -72 -26Q-88 0 -72 26Q-30 42 4 34Z" fill="#e6c2c4" stroke="#fff9ea" stroke-width="4"/>
+    <circle cx="-42" cy="-27" r="13" fill="#04131d"/><circle cx="-42" cy="27" r="13" fill="#04131d"/>
+    <circle cx="-38" cy="-31" r="4" fill="#fff9ea"/><circle cx="-38" cy="23" r="4" fill="#fff9ea"/>
+    </g><text x="540" y="560" class="gold s3">中卷・透抽</text></svg><div class="label">示意圖</div><div class="word" style="top:1150px;font-size:88px" data-anim="5">差在大小</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-fin" class="clip" data-start="14.62" data-duration="4.14" data-track-index="5"><div class="stage" id="in-fin"><svg class="art" viewBox="0 0 1080 1140"><g id="big" transform="translate(385 330) scale(1.2)">
+    <path d="M-72 -8 Q-170 -20.8 -262 -18.4" stroke="#e6c2c4" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="-266" cy="-18.4" rx="22" ry="9" fill="#e6c2c4"/><path d="M-72 8 Q-170 20.8 -262 18.4" stroke="#e6c2c4" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="-266" cy="18.4" rx="22" ry="9" fill="#e6c2c4"/><path d="M-72 -20 Q-128 -30.0 -196 -42.0" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 -12 Q-128 -18.0 -188 -25.200000000000003" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 -5 Q-128 -7.5 -181 -10.5" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 5 Q-128 7.5 -181 10.5" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 12 Q-128 18.0 -188 25.200000000000003" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M-72 20 Q-128 30.0 -196 42.0" stroke="#e6c2c4" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <path d="M300 -38L462 -104L548 0L462 104L300 38Z" fill="#dba6ad" stroke="#fff9ea" stroke-width="4" stroke-linejoin="round"/><path id="finhl" d="M300 -38L462 -104L548 0L462 104L300 38Z" fill="#efca87" opacity="0"/>
+    <path d="M0 -40C150 -46 380 -40 540 -4L550 0L540 4C380 40 150 46 0 40Z" fill="#efd3d3" stroke="#fff9ea" stroke-width="4"/>
+    <path d="M12 0L520 0" stroke="#fff9ea" stroke-width="3" opacity=".45"/>
+    <circle cx="40" cy="-25" r="4" fill="#b5505c" opacity=".7"/><circle cx="77" cy="4" r="5" fill="#b5505c" opacity=".7"/><circle cx="114" cy="-17" r="6" fill="#b5505c" opacity=".7"/><circle cx="151" cy="12" r="4" fill="#b5505c" opacity=".7"/><circle cx="188" cy="-9" r="5" fill="#b5505c" opacity=".7"/><circle cx="225" cy="20" r="6" fill="#b5505c" opacity=".7"/><circle cx="262" cy="-1" r="4" fill="#b5505c" opacity=".7"/><circle cx="299" cy="-22" r="5" fill="#b5505c" opacity=".7"/><circle cx="336" cy="7" r="6" fill="#b5505c" opacity=".7"/><circle cx="373" cy="-14" r="4" fill="#b5505c" opacity=".7"/><circle cx="410" cy="15" r="5" fill="#b5505c" opacity=".7"/><circle cx="447" cy="-6" r="6" fill="#b5505c" opacity=".7"/><circle cx="484" cy="23" r="4" fill="#b5505c" opacity=".7"/>
+    <path d="M4 -34Q-30 -42 -72 -26Q-88 0 -72 26Q-30 42 4 34Z" fill="#e6c2c4" stroke="#fff9ea" stroke-width="4"/>
+    <circle cx="-42" cy="-27" r="13" fill="#04131d"/><circle cx="-42" cy="27" r="13" fill="#04131d"/>
+    <circle cx="-38" cy="-31" r="4" fill="#fff9ea"/><circle cx="-38" cy="23" r="4" fill="#fff9ea"/>
+    </g><g id="finlab"><path d="M939 205V120" stroke="#efca87" stroke-width="4"/><text x="939" y="100" class="gold">鰭</text></g><g id="len"><path d="M40 490H1043M64 474L40 490L64 506M1019 474L1043 490L1019 506" stroke="#80e3d5" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="540" y="570" class="mint">細細長長</text></g></svg><div class="label">示意圖</div><div class="word" style="top:1000px;font-size:84px" data-anim="6">鰭在身體的後段</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-pen" class="clip" data-start="18.77" data-duration="4.78" data-track-index="6"><div class="stage" id="in-pen"><div class="polar pop" id="pp" data-anim="7"><div class="crop"><img src="assets/pen.jpg" alt="" /></div><div class="note">槍魷科的內殼・博物館標本</div><div class="pc">Photo: Naturalis Biodiversity Center / CC0</div></div><div class="word" style="top:780px;font-size:80px" data-anim="8">半透明、軟軟的內殼</div><div class="word nos" style="top:930px;font-size:80px;color:var(--ice)" data-anim="9"><svg class="icon hand" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M30 54V22Q30 14 38 14Q46 14 46 22V46M46 40V18Q46 10 54 10Q62 10 62 18V46M62 42V26Q62 18 70 18Q78 18 78 26V58Q78 86 52 86Q34 86 24 70L12 50Q8 42 16 40Q22 38 28 46Z"/></svg>料理前可以抽掉</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-cuttle" class="clip" data-start="23.55" data-duration="8.44" data-track-index="7"><div class="stage" id="in-cuttle"><div class="polar pop" id="xp" data-anim="10"><div class="crop"></div><div class="pc">Video: prilfish (Silke Baron) / CC BY 2.0</div></div><div class="word" style="top:900px;font-size:92px" data-anim="11">花枝＝烏賊科</div><div class="word small" style="top:1030px" data-anim="12">跟鎖管不是同一類</div><div class="word" style="top:1170px;font-size:88px;color:var(--ink)" data-anim="13">比較寬、比較扁</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span></div></div></section>
+<video class="clip vclip" src="assets/vcf.mp4" muted data-volume="0" id="v-cuttle" data-start="23.55" data-duration="8.44" data-track-index="17"></video>
+<div class="clip vnote" id="vn-cuttle" data-start="23.55" data-duration="8.44" data-track-index="35">烏賊科・實拍</div>
+<section id="sc-skirt" class="clip" data-start="31.99" data-duration="3.94" data-track-index="8"><div class="stage" id="in-skirt"><svg class="art" viewBox="0 0 1080 1140"><g transform="translate(312 360) scale(1.25)">
+    <ellipse cx="290" cy="0" rx="300" ry="142" fill="#7fb7bf" stroke="#fff9ea" stroke-width="3"/>
+    <ellipse id="cfin" cx="290" cy="0" rx="300" ry="142" fill="#efca87" opacity="0"/>
+    <g id="rip" fill="none" stroke="#80e3d5" stroke-width="5" stroke-dasharray="22 18" opacity="0">
+    <path d="M10 -112Q290 -168 570 -60"/><path d="M10 112Q290 168 570 60"/></g>
+    <ellipse cx="282" cy="0" rx="282" ry="118" fill="#d7c4a0" stroke="#fff9ea" stroke-width="4"/>
+    <path d="M70 -104Q96 0 70 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M118 -104Q144 0 118 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M166 -104Q192 0 166 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M214 -104Q240 0 214 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M262 -104Q288 0 262 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M310 -104Q336 0 310 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M358 -104Q384 0 358 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M406 -104Q432 0 406 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/><path d="M454 -104Q480 0 454 104" stroke="#7d6648" stroke-width="9" fill="none" opacity=".55"/>
+    <path d="M-96 -40 Q-150 -36.0 -210 -14.0" stroke="#b59c72" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-96 -26 Q-150 -23.400000000000002 -210 -9.1" stroke="#b59c72" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-96 -12 Q-150 -10.8 -210 -4.199999999999999" stroke="#b59c72" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-96 0 Q-150 0.0 -210 0.0" stroke="#b59c72" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-96 12 Q-150 10.8 -210 4.199999999999999" stroke="#b59c72" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-96 26 Q-150 23.400000000000002 -210 9.1" stroke="#b59c72" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-96 40 Q-150 36.0 -210 14.0" stroke="#b59c72" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-40" cy="0" rx="72" ry="92" fill="#d7c4a0" stroke="#fff9ea" stroke-width="4"/>
+    <ellipse cx="-34" cy="-70" rx="22" ry="14" fill="#04131d"/><ellipse cx="-34" cy="70" rx="22" ry="14" fill="#04131d"/>
+    <circle cx="-28" cy="-73" r="5" fill="#fff9ea"/><circle cx="-28" cy="67" r="5" fill="#fff9ea"/>
+    </g></svg><div class="label">示意圖</div><div class="word" style="top:1000px;font-size:84px" data-anim="14">鰭又窄又長</div><div class="word small" style="top:1130px" data-anim="15">像裙襬，沿著身體兩邊</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span></div></div></section>
+<section id="sc-bone" class="clip" data-start="35.93" data-duration="4.26" data-track-index="9"><div class="stage" id="in-bone"><div class="polar pop" id="bp" data-anim="16"><div class="crop"><img src="assets/bone.jpg" alt="" /></div><div class="note">烏賊科的內殼・博物館標本</div><div class="pc">Photo: Naturalis Biodiversity Center / CC0</div></div><div class="word" style="top:800px;font-size:130px;color:var(--ink)" data-anim="17">白色硬殼</div><div class="word" style="top:990px;font-size:92px" data-anim="18">成分是碳酸鈣</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span></div></div></section>
+<section id="sc-end" class="clip" data-start="40.19" data-duration="8.19" data-track-index="10"><div class="stage" id="in-end"><div class="polar pop" id="ep" data-anim="19"><div class="crop"><img src="assets/cf.jpg" alt="" /></div><div class="pc">Photo: Stickpen / Public domain</div></div><div id="e1" class="chip2" data-anim="20"><svg class="icon grow" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M12 82H84"/><path d="M20 82V64H34V82M41 82V46H55V82M62 82V24H76V82"/></svg><i>小卷、透抽：差在大小</i></div><div id="e2" class="chip2" data-anim="21"><svg class="icon pen" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M14 82Q26 34 84 12Q70 64 14 82Z"/><path d="M14 82L84 12"/></svg><i>鎖管：半透明軟殼</i></div><div id="e3" class="chip2" data-anim="22"><svg class="icon bone" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="48" cy="48" rx="22" ry="38"/><path d="M36 30Q48 36 60 30M32 46Q48 53 64 46M34 62Q48 69 62 62"/></svg><i>花枝：白色硬殼</i></div><div id="src">資料：農業部水產試驗所（鎖管教材、漁業問答）・農業部農業E報・FAO Cephalopods of the World・Field Museum｜鎖管與花枝圖解皆為示意圖<br>照片與影片：Wikimedia Commons（槍魷科與烏賊科近緣種），非實際販售商品</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span></div></div></section>
+<div class="sub clip" data-start="0.00" data-duration="3.38" data-track-index="20"><span>小卷、透抽、花枝，<br>到底怎麼分？</span></div>
+<div class="sub clip" data-start="3.38" data-duration="5.78" data-track-index="20"><span>先說透抽和小卷，<br>牠們其實是同一類，都叫做鎖管。</span></div>
+<div class="sub clip" data-start="9.16" data-duration="5.46" data-track-index="20"><span>差別在大小：小的叫小卷，<br>大一點的叫中卷或透抽。</span></div>
+<div class="sub clip" data-start="14.62" data-duration="4.15" data-track-index="20"><span>鎖管的身體細細長長，<br>鰭在身體的後段。</span></div>
+<div class="sub clip" data-start="18.77" data-duration="4.78" data-track-index="20"><span>身體裡有一片半透明、軟軟的內殼，<br>料理前可以抽掉。</span></div>
+<div class="sub clip" data-start="23.55" data-duration="5.38" data-track-index="20"><span>花枝就不一樣了，牠是烏賊科，<br>跟鎖管不是同一類。</span></div>
+<div class="sub clip" data-start="28.93" data-duration="3.06" data-track-index="20"><span>花枝的身體比較寬，<br>也比較扁。</span></div>
+<div class="sub clip" data-start="31.99" data-duration="3.94" data-track-index="20"><span>鰭又窄又長，像裙襬一樣，<br>沿著身體兩邊。</span></div>
+<div class="sub clip" data-start="35.93" data-duration="4.26" data-track-index="20"><span>身體裡是一塊白色的硬殼，<br>成分是碳酸鈣。</span></div>
+<div class="sub clip" data-start="40.19" data-duration="6.74" data-track-index="20"><span>所以小卷、透抽，差在大小；<br>花枝，差在那塊白色的硬殼。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="2.88" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="3.53" data-duration="5.28" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="9.31" data-duration="4.96" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="14.77" data-duration="3.65" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="18.91" data-duration="4.28" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="23.70" data-duration="4.88" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="29.08" data-duration="2.56" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="32.14" data-duration="3.44" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="36.08" data-duration="3.76" src="audio/c09.wav"></audio>
+<audio id="a-c10" data-start="40.34" data-duration="6.24" src="audio/c10.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to(".bubbles circle", {y:-370, x:16, duration:18, stagger:1.4, repeat:1, yoyo:true, ease:"sine.inOut"}, 0);
+tl.to(".glow", {x:145, y:-90, duration:48.38, ease:"none"}, 0);
+tl.to(".tides", {x:160, y:-100, duration:48.38, ease:"none"}, 0);
+tl.fromTo("[data-anim=\"1\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 0.12);
+tl.set("#in-ask", {autoAlpha:1}, 0.00);
+tl.to("#in-ask", {clipPath:"inset(0% 0% 100% 0%)", duration:0.28, ease:"power2.in"}, 3.10);
+tl.set("#in-ask", {opacity:0}, 3.38);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:3.38, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 5.28);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 7.08);
+tl.set("#in-kin", {autoAlpha:1}, 3.38);
+tl.fromTo("#in-kin", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 3.38);
+tl.fromTo("#v-kin, #vn-kin, #kp", {autoAlpha:1, clipPath:"inset(0% 50% 0% 50%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.55, immediateRender:false, ease:"power2.out"}, 3.38);
+tl.to("#in-kin, #v-kin, #vn-kin", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 8.88);
+tl.set("#in-kin, #v-kin, #vn-kin", {opacity:0}, 9.16);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 9.36);
+tl.set("#in-size", {autoAlpha:1}, 9.16);
+tl.fromTo("#in-size", {clipPath:"inset(0% 100% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 9.16);
+tl.to("#in-size", {clipPath:"inset(0% 100% 0% 0%)", duration:0.28, ease:"power2.in"}, 14.34);
+tl.set("#in-size", {opacity:0}, 14.62);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 16.32);
+tl.set("#in-fin", {autoAlpha:1}, 14.62);
+tl.fromTo("#in-fin", {clipPath:"circle(0% at 50% 44%)"}, {clipPath:"circle(80% at 50% 44%)", duration:0.52, ease:"power2.out"}, 14.62);
+tl.to("#in-fin", {clipPath:"circle(0% at 50% 44%)", duration:0.28, ease:"power2.in"}, 18.48);
+tl.set("#in-fin", {opacity:0}, 18.77);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 19.37);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 21.37);
+tl.set("#in-pen", {autoAlpha:1}, 18.77);
+tl.fromTo("#in-pen", {clipPath:"inset(50% 0% 50% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 18.77);
+tl.to("#in-pen", {clipPath:"inset(50% 0% 50% 0%)", duration:0.28, ease:"power2.in"}, 23.27);
+tl.set("#in-pen", {opacity:0}, 23.55);
+tl.fromTo("#in-pen .polar img", {scale:1}, {scale:1.05, duration:4.78, ease:"none"}, 18.77);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 25.55);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 26.85);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 29.33);
+tl.set("#in-cuttle", {autoAlpha:1}, 23.55);
+tl.fromTo("#in-cuttle", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 23.55);
+tl.fromTo("#v-cuttle, #vn-cuttle, #xp", {autoAlpha:1, clipPath:"inset(0% 50% 0% 50%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.55, immediateRender:false, ease:"power2.out"}, 23.55);
+tl.to("#in-cuttle, #v-cuttle, #vn-cuttle", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 31.71);
+tl.set("#in-cuttle, #v-cuttle, #vn-cuttle", {opacity:0}, 31.99);
+tl.fromTo("[data-anim=\"14\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 32.29);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 33.59);
+tl.set("#in-skirt", {autoAlpha:1}, 31.99);
+tl.fromTo("#in-skirt", {clipPath:"inset(100% 0% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 31.99);
+tl.to("#in-skirt", {clipPath:"inset(100% 0% 0% 0%)", duration:0.28, ease:"power2.in"}, 35.65);
+tl.set("#in-skirt", {opacity:0}, 35.93);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 36.83);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 38.23);
+tl.set("#in-bone", {autoAlpha:1}, 35.93);
+tl.fromTo("#in-bone", {clipPath:"inset(50% 0% 50% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 35.93);
+tl.to("#in-bone", {clipPath:"inset(50% 0% 50% 0%)", duration:0.28, ease:"power2.in"}, 39.91);
+tl.set("#in-bone", {opacity:0}, 40.19);
+tl.fromTo("#in-bone .polar img", {scale:1}, {scale:1.05, duration:4.26, ease:"none"}, 35.93);
+tl.fromTo("[data-anim=\"20\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 40.59);
+tl.fromTo("[data-anim=\"21\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 42.79);
+tl.fromTo("[data-anim=\"22\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 43.79);
+tl.set("#in-end", {autoAlpha:1}, 40.19);
+tl.fromTo("#in-end", {clipPath:"inset(0% 0% 0% 100%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 40.19);
+tl.set("#in-end", {opacity:0}, 48.38);
+tl.fromTo("#in-end .polar img", {scale:1}, {scale:1.05, duration:8.19, ease:"none"}, 40.19);
+tl.fromTo("#in-size .s1",{autoAlpha:0,x:-50},{autoAlpha:1,x:0,duration:0.45,ease:"power3.out"},9.16+1.3);
+tl.fromTo("#in-size .s3",{autoAlpha:0,x:-50},{autoAlpha:1,x:0,duration:0.45,ease:"power3.out"},9.16+2.6);
+tl.fromTo("#len",{autoAlpha:0},{autoAlpha:1,duration:0.4,ease:"none"},14.62+0.3);
+tl.fromTo("#finlab",{autoAlpha:0},{autoAlpha:1,duration:0.3,ease:"none"},14.62+1.6);
+tl.fromTo("#finhl",{opacity:0},{opacity:.7,repeat:3,yoyo:true,duration:0.4,ease:"sine.inOut"},14.62+1.6);
+tl.fromTo("#cfin",{opacity:0},{opacity:.85,repeat:3,yoyo:true,duration:0.45,ease:"sine.inOut"},31.99+0.2);
+tl.fromTo("#rip",{opacity:0},{opacity:1,duration:0.4,ease:"none"},31.99+0.2);
+tl.fromTo("#rip path",{strokeDashoffset:0},{strokeDashoffset:-400,duration:3.6,ease:"none"},31.99+0.2);
+window.__timelines["species15"] = tl;
+</script>
+</body>
+</html>
