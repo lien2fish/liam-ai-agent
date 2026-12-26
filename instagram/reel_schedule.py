@@ -290,7 +290,13 @@ def cmd_add(video, caption_file, when, yes=False, no_fb=False, acct=None):
 
     pull(LOCAL_QUEUE)
     items = load(LOCAL_QUEUE)
-    clash = [i for i in items if i["status"] == "pending" and i["at"] == at.isoformat()]
+    clash = [
+        i
+        for i in items
+        if i["status"] == "pending"
+        and i["at"] == at.isoformat()
+        and i.get("acct") == acct
+    ]
     if clash:
         problems.append(f"同一時間已排了 {clash[0]['video']}（{clash[0]['id']}）")
 
