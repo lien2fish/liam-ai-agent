@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-Hant" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>透抽怎麼處理</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "PingFang TC"; src: local("PingFang TC"); }
+:root { --ink:#fff9ea; --muted:#bad1d4; --gold:#efca87; --ice:#80e3d5; --warn:#ff9278; --rule:#49727a; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body,#root { width:1080px; height:1920px; overflow:hidden; background:#04131d; }
+body { font:600 48px/1.3 "PingFang TC",sans-serif; color:var(--ink); }
+#root { position:relative; }
+.clip,.stage { position:absolute; inset:0; }
+#in-ask { clip-path:inset(0% 0% 0% 0%); }
+.stage>* ,#head,#foot,.vnote { position:absolute; }
+#bg { background:linear-gradient(153deg,#123941,#061d2a 46%,#04131d 78%); }
+.glow { position:absolute; inset:-160px; background:radial-gradient(ellipse 52% 35% at 30% 28%,#24707488,transparent),linear-gradient(117deg,transparent 26%,#89e3db0d 30%,transparent 32%,#89e3db0a 36%,transparent 43%); }
+.tides { position:absolute; top:810px; left:-200px; width:1500px; }
+#head,#foot,.sub,#src { text-align:center; }
+#head,#foot { width:100%; }
+#head { top:100px; font-size:46px; color:var(--gold); letter-spacing:.06em; }
+#head:before,#head:after { content:""; display:inline-block; width:112px; height:2px; background:#efca8780; vertical-align:middle; margin:0 36px; }
+#foot { top:1830px; font-size:40px; color:var(--muted); letter-spacing:.14em; }
+.sub { inset:1440px 50px auto; display:flex; justify-content:center; }
+.sub span { padding:16px 24px; font-size:46px; line-height:1.4; background:#04131d; border-top:2px solid var(--rule); }
+i { font-style:normal; color:var(--gold); }
+.polar { border-top:3px solid var(--gold); }
+.crop { overflow:hidden; }
+.stage, .vclip, .vnote, #ep { opacity:0; visibility:hidden; }
+#in-ask { opacity:1; visibility:visible; }
+.crop img { width:100%; height:100%; display:block; object-fit:cover; }
+.pc { text-align:center; font-size:26px; line-height:52px; font-weight:500; color:var(--muted); }
+.note,.vnote { position:absolute; inset:24px 24px auto auto; background:#04131dec; padding:8px 18px; font-size:28px; }
+#ap { top:209px; width:1080px; }
+#ap .crop { height:740px; border-radius:0 0 240px 0; }
+#ap img { object-position:50% 50%; }
+#pp { top:250px; left:60px; width:960px; }
+#pp .crop { height:470px; border-radius:0 200px 0 0; }
+#pp img { object-position:50% 50%; }
+.art { top:210px; width:100%; }
+.art text { fill:var(--ink); font-size:54px; text-anchor:middle; }
+.art .gold { fill:var(--gold); }
+.art .mint { fill:var(--ice); }
+.art .warn { fill:var(--warn); }
+.art .small { font-size:34px; }
+.art .big { font-size:96px; }
+.label { left:78px; top:216px; font-size:32px; color:var(--muted); }
+.word { width:100%; text-align:center; font-size:96px; color:var(--gold); }
+.mid { top:1190px; font-size:72px; }
+.line2 { top:1000px; font-size:64px; color:var(--ink); }
+.q3 { top:1010px; text-align:left; padding-left:82px; line-height:1.12; }
+.q3 b { display:block; color:var(--ink); font-size:126px; }
+.icon { width:80px; height:80px; flex:none; color:var(--ice); }
+.bubbles { position:absolute; inset:0; width:100%; }
+.chapters { position:absolute; top:1390px; left:316px; width:448px; display:flex; gap:12px; }
+.chapters span { height:5px; flex:1; background:#45636b; border-radius:4px; }
+.chapters:before,.chapters:after { content:""; position:absolute; top:-11px; width:206px; height:28px; opacity:.18; background:repeat-x center / 28px 28px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M0 14Q7 5 14 14T28 14' fill='none' stroke='%2380e3d5' stroke-width='4'/%3E%3C/svg%3E"); }
+.chapters:before { right:480px; }
+.chapters:after { left:480px; }
+.chapters span.done { background:var(--gold); }
+
+#ep { top:219px; width:900px; left:90px; border:0; }
+#ep .crop { height:556px; border-radius:450px 450px 0 0 / 260px 260px 0 0; border-bottom:3px solid var(--gold); }
+#v-end { inset:219px auto auto 90px; width:900px; height:556px; border-radius:450px 450px 0 0 / 260px 260px 0 0; }
+#vn-end { top:300px; right:120px; }
+.vclip { object-fit:cover; }
+.chip2 { left:90px; width:900px; font-size:54px; display:flex; align-items:center; gap:32px; border-bottom:2px solid var(--rule); padding-bottom:16px; }
+.chip2 i { margin-left:auto; }
+#e1 { top:860px; } #e2 { top:972px; } #e3 { top:1084px; } #e4 { top:1196px; }
+#e4 .icon { color:var(--gold); }
+#reach, #reachhead, #towel, #knife { opacity:0; visibility:hidden; }
+#src { left:24px; right:24px; top:1640px; font-size:25px; color:var(--muted); font-weight:500; line-height:1.45; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="home08" data-start="0" data-duration="50.39" data-fps="24" data-width="1080" data-height="1920">
+<div id="bg" class="clip" data-start="0" data-duration="50.39" data-track-index="0"><div class="glow"></div><svg class="tides" viewBox="0 0 1500 620" fill="none"><path d="M0 120 C500 620 940 -210 1500 210" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 140 C500 611 940 -196 1500 232" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 160 C500 602 940 -182 1500 254" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 180 C500 593 940 -168 1500 276" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 200 C500 584 940 -154 1500 298" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 220 C500 575 940 -140 1500 320" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 240 C500 566 940 -126 1500 342" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 260 C500 557 940 -112 1500 364" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 280 C500 548 940 -98 1500 386" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 300 C500 539 940 -84 1500 408" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 320 C500 530 940 -70 1500 430" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><path d="M0 340 C500 521 940 -56 1500 452" stroke="#80e3d5" stroke-opacity=".09" stroke-width="2"/><circle cx="0" cy="0" r="2" fill="#80e3d5" opacity=".23"/><circle cx="137" cy="91" r="3" fill="#80e3d5" opacity=".23"/><circle cx="274" cy="182" r="4" fill="#80e3d5" opacity=".23"/><circle cx="411" cy="273" r="2" fill="#80e3d5" opacity=".23"/><circle cx="548" cy="364" r="3" fill="#80e3d5" opacity=".23"/><circle cx="685" cy="455" r="4" fill="#80e3d5" opacity=".23"/><circle cx="822" cy="546" r="2" fill="#80e3d5" opacity=".23"/><circle cx="959" cy="27" r="3" fill="#80e3d5" opacity=".23"/><circle cx="1096" cy="118" r="4" fill="#80e3d5" opacity=".23"/><circle cx="1233" cy="209" r="2" fill="#80e3d5" opacity=".23"/><circle cx="1370" cy="300" r="3" fill="#80e3d5" opacity=".23"/><circle cx="7" cy="391" r="4" fill="#80e3d5" opacity=".23"/><circle cx="144" cy="482" r="2" fill="#80e3d5" opacity=".23"/><circle cx="281" cy="573" r="3" fill="#80e3d5" opacity=".23"/><circle cx="418" cy="54" r="4" fill="#80e3d5" opacity=".23"/><circle cx="555" cy="145" r="2" fill="#80e3d5" opacity=".23"/><circle cx="692" cy="236" r="3" fill="#80e3d5" opacity=".23"/><circle cx="829" cy="327" r="4" fill="#80e3d5" opacity=".23"/></svg><svg class="bubbles" viewBox="0 0 1080 1920" fill="none" stroke="#80e3d5" stroke-width="2" opacity=".22"><circle cx="47" cy="760" r="9"/><circle cx="63" cy="802" r="4"/><circle cx="1012" cy="524" r="7"/><circle cx="1030" cy="960" r="11"/><circle cx="995" cy="1010" r="4"/><circle cx="51" cy="1328" r="6"/><circle cx="760" cy="1210" r="5"/><circle cx="321" cy="688" r="6"/></svg></div>
+<div class="clip" data-start="0" data-duration="50.39" data-track-index="1"><div id="head">海鮮冷知識</div><div id="foot">連老闆 · 產地到餐桌</div></div>
+<section id="sc-ask" class="clip" data-start="0.00" data-duration="6.26" data-track-index="2"><div class="stage" id="in-ask"><div class="polar pop" id="ap" data-anim="1"><div class="crop"><img src="assets/whole.jpg" alt="" /></div><div class="pc">Photo: Jocelyne Martin, Luisa Metral (Ifremer) / CC BY 4.0</div></div><div class="word q3" data-anim="2">買回家的透抽，<b>要怎麼處理？</b></div><div class="chapters"><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-gut" class="clip" data-start="6.26" data-duration="8.84" data-track-index="3"><div class="stage" id="in-gut"><svg class="art" viewBox="0 0 1080 1140"><text x="540" y="120" class="gold big">第一步：內臟</text><g transform="translate(180 390) scale(.75)"><g id="hg"><g transform="translate(380 0)"><path d="M40 -20C140 -52 300 -42 380 -6C300 30 140 46 40 22Z" fill="#b07a63" stroke="#fff9ea" stroke-width="3" opacity=".92"/><g><path d="M62 -12C160 -30 260 -26 320 -14" stroke="#23262e" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M80 -15C170 -29 250 -26 300 -17" stroke="#9aa3ad" stroke-width="2.5" fill="none" stroke-linecap="round"/></g><path d="M-60 -12C-250.0 -35.6 -250.0 -22 -440 -40" stroke="#e8c9b8" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="-422" cy="-40" rx="30" ry="12" fill="#e8c9b8"/><path d="M-60 16C-245.0 6.800000000000001 -245.0 78 -430 60" stroke="#e8c9b8" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="-412" cy="60" rx="30" ry="12" fill="#e8c9b8"/><path d="M-60 -40C-195.0 -74.0 -195.0 -102 -330 -120" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-62 -22C-211.0 -47.6 -211.0 -42 -360 -60" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-64 -6C-222.0 -24.8 -222.0 8 -380 -10" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-64 10C-217.0 -2.0 -217.0 58 -370 40" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-62 26C-206.0 20.799999999999997 -206.0 108 -350 90" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-60 42C-190.0 43.6 -190.0 158 -320 140" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="0" rx="72" ry="76" fill="#efd8ca" stroke="#fff9ea" stroke-width="6"/><g><path d="M-92 -14L-62 0L-92 14Z" fill="#2b2320" stroke="#fff9ea" stroke-width="3" stroke-linejoin="round"/></g><g><circle cx="-6" cy="-16" r="30" fill="#2f4f57" stroke="#fff9ea" stroke-width="5"/><circle cx="-6" cy="-16" r="13" fill="#0b1a20"/><circle cx="-14" cy="-24" r="5" fill="#fff9ea"/></g></g></g><g id="mt"><g transform="translate(430 0)"><path d="M250 -84Q420 -196 546 -6Q430 -54 250 -84Z" fill="#f6eee6" fill-opacity="0.55" stroke="#fff9ea" stroke-width="5" stroke-linejoin="round"/><path d="M250 84Q420 196 546 6Q430 54 250 84Z" fill="#f6eee6" fill-opacity="0.55" stroke="#fff9ea" stroke-width="5" stroke-linejoin="round"/><path d="M0 -90C210 -100 430 -70 550 0C430 70 210 100 0 90Z" fill="#f6eee6" fill-opacity="0.55" stroke="#fff9ea" stroke-width="6" stroke-linejoin="round"/><circle cx="60" cy="-40" r="7" fill="#b4664f" opacity="0.45"/><circle cx="120" cy="30" r="6" fill="#b4664f" opacity="0.45"/><circle cx="190" cy="-55" r="8" fill="#b4664f" opacity="0.45"/><circle cx="230" cy="40" r="5" fill="#b4664f" opacity="0.45"/><circle cx="300" cy="-20" r="7" fill="#b4664f" opacity="0.45"/><circle cx="360" cy="45" r="6" fill="#b4664f" opacity="0.45"/><circle cx="420" cy="-25" r="5" fill="#b4664f" opacity="0.45"/><circle cx="100" cy="-70" r="4" fill="#b4664f" opacity="0.45"/><circle cx="270" cy="70" r="4" fill="#b4664f" opacity="0.45"/></g></g></g><path id="reach" d="M300 250C380 230 450 300 520 368" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100" fill="none" stroke="#efca87" stroke-width="12" stroke-linecap="round"/><path id="reachhead" d="M520 368l-40 -4M520 368l-6 -40" stroke="#efca87" stroke-width="12" stroke-linecap="round" fill="none"/></svg><div class="label">示意圖</div><div class="word line2" data-anim="3">把連著的地方撥開</div><div class="word mid" data-anim="4">頭和內臟一起拉出來</div><div class="chapters"><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-ink" class="clip" data-start="15.10" data-duration="6.02" data-track-index="4"><div class="stage" id="in-ink"><svg class="art" viewBox="0 0 1080 1140"><text x="540" y="120" class="gold big">內臟上的墨囊</text><g transform="translate(220 470) scale(1.6)"><path d="M40 -20C140 -52 300 -42 380 -6C300 30 140 46 40 22Z" fill="#b07a63" stroke="#fff9ea" stroke-width="3"/><g id="inkmove"><path d="M62 -12C160 -30 260 -26 320 -14" stroke="#23262e" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M80 -15C170 -29 250 -26 300 -17" stroke="#9aa3ad" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M190 -30V-96" stroke="#bad1d4" stroke-width="3"/><text x="190" y="-108" class="small" style="font-size:36px">墨囊</text></g></g></svg><div class="label">示意圖</div><div class="word line2" style="color:#ff9278" data-anim="5">弄破會染黑</div><div class="word mid" data-anim="6">輕輕分開</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-pen" class="clip" data-start="21.12" data-duration="4.74" data-track-index="5"><div class="stage" id="in-pen"><div class="polar pop" id="pp" data-anim="7"><div class="crop"><img src="assets/pen.jpg" alt="" /></div><div class="pc">Photo: Naturalis Biodiversity Center / CC0</div></div><div class="word line2" data-anim="8">第二步：抽掉軟骨</div><div class="word mid" data-anim="9">透明的軟骨</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-rinse" class="clip" data-start="25.86" data-duration="2.34" data-track-index="6"><div class="stage" id="in-rinse"><svg class="art" viewBox="0 0 1080 1140"><text x="540" y="120" class="gold big">裡面清乾淨</text><g transform="translate(460 560) rotate(90) scale(.7)"><path d="M250 -84Q420 -196 546 -6Q430 -54 250 -84Z" fill="#f6eee6" fill-opacity="1" stroke="#fff9ea" stroke-width="5" stroke-linejoin="round"/><path d="M250 84Q420 196 546 6Q430 54 250 84Z" fill="#f6eee6" fill-opacity="1" stroke="#fff9ea" stroke-width="5" stroke-linejoin="round"/><path d="M0 -90C210 -100 430 -70 550 0C430 70 210 100 0 90Z" fill="#f6eee6" fill-opacity="1" stroke="#fff9ea" stroke-width="6" stroke-linejoin="round"/><circle cx="60" cy="-40" r="7" fill="#b4664f" opacity="0.45"/><circle cx="120" cy="30" r="6" fill="#b4664f" opacity="0.45"/><circle cx="190" cy="-55" r="8" fill="#b4664f" opacity="0.45"/><circle cx="230" cy="40" r="5" fill="#b4664f" opacity="0.45"/><circle cx="300" cy="-20" r="7" fill="#b4664f" opacity="0.45"/><circle cx="360" cy="45" r="6" fill="#b4664f" opacity="0.45"/><circle cx="420" cy="-25" r="5" fill="#b4664f" opacity="0.45"/><circle cx="100" cy="-70" r="4" fill="#b4664f" opacity="0.45"/><circle cx="270" cy="70" r="4" fill="#b4664f" opacity="0.45"/></g><ellipse cx="460" cy="562" rx="60" ry="14" fill="#0b2c36" stroke="#fff9ea" stroke-width="4"/><g id="tap"><path d="M180 230H420Q460 230 460 270V300" stroke="#bad1d4" stroke-width="30" fill="none" stroke-linecap="round"/><path id="stream" d="M460 320V640" stroke="#80e3d5" stroke-width="16" stroke-dasharray="30 18" stroke-linecap="round"/><text x="290" y="340" class="mint">流水</text></g></svg><div class="label">示意圖</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span><span></span></div></div></section>
+<section id="sc-skin" class="clip" data-start="28.20" data-duration="8.76" data-track-index="7"><div class="stage" id="in-skin"><svg class="art" viewBox="0 0 1080 1140"><text x="540" y="120" class="gold big">第三步：外皮</text><defs><clipPath id="skinclip"><rect id="skinrect" x="-20" y="-120" width="600" height="240"/></clipPath></defs><g transform="translate(250 500)"><g id="finT"><path d="M250 -84Q420 -196 546 -6Q430 -54 250 -84Z" fill="#b4664f" stroke="#fff9ea" stroke-width="5" stroke-linejoin="round"/></g><g id="finB"><path d="M250 84Q420 196 546 6Q430 54 250 84Z" fill="#b4664f" stroke="#fff9ea" stroke-width="5" stroke-linejoin="round"/></g><path d="M0 -90C210 -100 430 -70 550 0C430 70 210 100 0 90Z" fill="#f6eee6" stroke="#fff9ea" stroke-width="6" stroke-linejoin="round"/><g clip-path="url(#skinclip)"><path d="M0 -90C210 -100 430 -70 550 0C430 70 210 100 0 90Z" fill="#b4664f"/><circle cx="60" cy="-40" r="7" fill="#7a3a2c" opacity="0.8"/><circle cx="120" cy="30" r="6" fill="#7a3a2c" opacity="0.8"/><circle cx="190" cy="-55" r="8" fill="#7a3a2c" opacity="0.8"/><circle cx="230" cy="40" r="5" fill="#7a3a2c" opacity="0.8"/><circle cx="300" cy="-20" r="7" fill="#7a3a2c" opacity="0.8"/><circle cx="360" cy="45" r="6" fill="#7a3a2c" opacity="0.8"/><circle cx="420" cy="-25" r="5" fill="#7a3a2c" opacity="0.8"/><circle cx="100" cy="-70" r="4" fill="#7a3a2c" opacity="0.8"/><circle cx="270" cy="70" r="4" fill="#7a3a2c" opacity="0.8"/></g><path d="M0 -90C210 -100 430 -70 550 0C430 70 210 100 0 90Z" fill="none" stroke="#fff9ea" stroke-width="6" stroke-linejoin="round"/><g transform="translate(240 0)"><g id="towel"><g transform="rotate(-8)"><rect x="-46" y="-80" width="92" height="160" rx="10" fill="#fff9ea" stroke="#bad1d4" stroke-width="4"/><path d="M-30 -50H30M-30 -20H30M-30 10H30M-30 40H30" stroke="#bad1d4" stroke-width="3"/></g></g></g></g></svg><div class="label">示意圖</div><div class="word line2" data-anim="10">先把鰭拉開，再撕皮</div><div class="word mid" style="color:#80e3d5" data-anim="11">用紙巾抓住，比較不滑</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span></div></div></section>
+<section id="sc-head" class="clip" data-start="36.96" data-duration="6.28" data-track-index="8"><div class="stage" id="in-head"><svg class="art" viewBox="0 0 1080 1140"><text x="540" y="120" class="gold big">最後：頭</text><g transform="translate(700 500) scale(1.2)"><path d="M-60 -12C-250.0 -35.6 -250.0 -22 -440 -40" stroke="#e8c9b8" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="-422" cy="-40" rx="30" ry="12" fill="#e8c9b8"/><path d="M-60 16C-245.0 6.800000000000001 -245.0 78 -430 60" stroke="#e8c9b8" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="-412" cy="60" rx="30" ry="12" fill="#e8c9b8"/><path d="M-60 -40C-195.0 -74.0 -195.0 -102 -330 -120" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-62 -22C-211.0 -47.6 -211.0 -42 -360 -60" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-64 -6C-222.0 -24.8 -222.0 8 -380 -10" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-64 10C-217.0 -2.0 -217.0 58 -370 40" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-62 26C-206.0 20.799999999999997 -206.0 108 -350 90" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M-60 42C-190.0 43.6 -190.0 158 -320 140" stroke="#e8c9b8" stroke-width="18" fill="none" stroke-linecap="round"/><circle class="sk" cx="-152.3" cy="-59.9" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-184.8" cy="-72.9" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-215.5" cy="-84.9" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-249.8" cy="-95.7" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-286.8" cy="-104.1" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-163.9" cy="-29.1" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-199.8" cy="-33.6" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-233.6" cy="-37.2" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-271.5" cy="-41.1" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-312.3" cy="-45.4" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-172.1" cy="-2.8" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-210.1" cy="-0.4" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-246.0" cy="2.8" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-286.2" cy="4.6" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-329.4" cy="3.5" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-168.7" cy="23.6" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-205.5" cy="32.9" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-240.3" cy="42.8" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-279.2" cy="50.2" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-321.0" cy="52.4" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-160.5" cy="49.9" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-195.2" cy="66.1" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-227.9" cy="82.8" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-264.5" cy="95.9" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-303.9" cy="101.3" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-148.9" cy="76.3" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-180.2" cy="99.3" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-209.8" cy="122.7" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-242.8" cy="141.5" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><circle class="sk" cx="-278.4" cy="150.2" r="5" fill="#fff9ea" stroke="#c99a86" stroke-width="2"/><ellipse cx="0" cy="0" rx="72" ry="76" fill="#efd8ca" stroke="#fff9ea" stroke-width="6"/><g id="beak"><path d="M-92 -14L-62 0L-92 14Z" fill="#2b2320" stroke="#fff9ea" stroke-width="3" stroke-linejoin="round"/></g><g id="eye"><circle cx="-6" cy="-16" r="30" fill="#2f4f57" stroke="#fff9ea" stroke-width="5"/><circle cx="-6" cy="-16" r="13" fill="#0b1a20"/><circle cx="-14" cy="-24" r="5" fill="#fff9ea"/></g><g transform="translate(-380 -150)"><g id="knife"><path d="M0 0Q60 -26 130 -100L148 -82Q84 -20 0 0Z" fill="#bad1d4" stroke="#fff9ea" stroke-width="4" stroke-linejoin="round"/><path d="M148 -92L196 -142" stroke="#49727a" stroke-width="22" stroke-linecap="round"/></g></g></g></svg><div class="label">示意圖</div><div class="word line2" data-anim="12">眼睛和硬硬的嘴拿掉</div><div class="word mid" data-anim="13">吸盤用刀刮掉</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span></div></div></section>
+<section id="sc-end" class="clip" data-start="43.24" data-duration="7.15" data-track-index="9"><div class="stage" id="in-end"><div class="polar pop" id="ep" data-anim="14"><div class="crop"></div><div class="pc">Video: Randel Kreitsberg / CC BY 4.0</div></div><div id="e1" class="chip2" data-anim="15"><svg class="icon pull" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M84 48H18"/><path d="M38 28L18 48L38 68"/></svg><i>拉內臟</i></div><div id="e2" class="chip2" data-anim="16"><svg class="icon feather" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M18 80C28 42 58 20 82 14C78 42 56 70 18 80Z"/><path d="M18 80L62 34"/></svg><i>抽軟骨</i></div><div id="e3" class="chip2" data-anim="17"><svg class="icon peel" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M14 72Q46 22 82 30"/><path d="M14 72Q42 62 60 84"/></svg><i>撕外皮</i></div><div id="e4" class="chip2" data-anim="18"><svg class="icon eye" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M8 48Q48 10 88 48Q48 86 8 48Z"/><circle cx="48" cy="48" r="13"/></svg><i>去掉眼睛和嘴</i></div><div id="src">資料：千葉縣水產課・島根縣濱田市・Boston University・Kikkoman<br>透抽與工具為示意圖｜照片／影片：Wikimedia Commons，非實際販售商品</div><div class="chapters"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span></div></div></section>
+<video class="clip vclip" src="assets/vsquid.mp4" muted data-volume="0" id="v-end" data-start="43.24" data-duration="7.15" data-track-index="19"></video>
+<div class="clip vnote" id="vn-end" data-start="43.24" data-duration="7.15" data-track-index="37">實拍：Alloteuthis subulata</div>
+<div class="sub clip" data-start="0.00" data-duration="6.26" data-track-index="20"><span>買回家的透抽，要怎麼處理？<br>內臟、軟骨，外皮要不要撕？</span></div>
+<div class="sub clip" data-start="6.26" data-duration="4.90" data-track-index="20"><span>第一步，手伸進身體裡，<br>把內臟連著的地方撥開。</span></div>
+<div class="sub clip" data-start="11.16" data-duration="3.94" data-track-index="20"><span>再抓住頭，<br>輕輕把頭和內臟一起拉出來。</span></div>
+<div class="sub clip" data-start="15.10" data-duration="6.02" data-track-index="20"><span>內臟上深色的那條是墨囊，<br>弄破會染黑，要輕輕分開。</span></div>
+<div class="sub clip" data-start="21.12" data-duration="4.74" data-track-index="20"><span>第二步，身體裡有一片<br>透明的軟骨，把它抽掉。</span></div>
+<div class="sub clip" data-start="25.86" data-duration="2.34" data-track-index="20"><span>然後把身體裡面清乾淨。</span></div>
+<div class="sub clip" data-start="28.20" data-duration="5.30" data-track-index="20"><span>第三步，外皮：<br>先把鰭拉開，再順著把皮撕下來。</span></div>
+<div class="sub clip" data-start="33.50" data-duration="3.46" data-track-index="20"><span>皮很滑，<br>用紙巾抓住比較好撕。</span></div>
+<div class="sub clip" data-start="36.96" data-duration="3.86" data-track-index="20"><span>最後是頭：<br>把眼睛和硬硬的嘴拿掉。</span></div>
+<div class="sub clip" data-start="40.82" data-duration="2.42" data-track-index="20"><span>腳上的吸盤，用刀刮掉。</span></div>
+<div class="sub clip" data-start="43.24" data-duration="5.70" data-track-index="20"><span>拉內臟、抽軟骨、撕外皮，<br>再去掉眼睛和嘴。</span></div>
+<audio id="a-c01" data-start="0.15" data-duration="5.76" src="audio/c01.wav"></audio>
+<audio id="a-c02" data-start="6.41" data-duration="4.40" src="audio/c02.wav"></audio>
+<audio id="a-c03" data-start="11.31" data-duration="3.44" src="audio/c03.wav"></audio>
+<audio id="a-c04" data-start="15.25" data-duration="5.52" src="audio/c04.wav"></audio>
+<audio id="a-c05" data-start="21.27" data-duration="4.24" src="audio/c05.wav"></audio>
+<audio id="a-c06" data-start="26.01" data-duration="1.84" src="audio/c06.wav"></audio>
+<audio id="a-c07" data-start="28.35" data-duration="4.80" src="audio/c07.wav"></audio>
+<audio id="a-c08" data-start="33.65" data-duration="2.96" src="audio/c08.wav"></audio>
+<audio id="a-c09" data-start="37.11" data-duration="3.36" src="audio/c09.wav"></audio>
+<audio id="a-c10" data-start="40.97" data-duration="1.92" src="audio/c10.wav"></audio>
+<audio id="a-c11" data-start="43.39" data-duration="5.20" src="audio/c11.wav"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.to(".bubbles circle", {y:-370, x:16, duration:18, stagger:1.4, repeat:1, yoyo:true, ease:"sine.inOut"}, 0);
+tl.to(".glow", {x:145, y:-90, duration:50.39, ease:"none"}, 0);
+tl.to(".tides", {x:160, y:-100, duration:50.39, ease:"none"}, 0);
+tl.fromTo("[data-anim=\"2\"]", {autoAlpha:0, scale:1.14}, {autoAlpha:1, scale:1, duration:0.46, ease:"power3.out"}, 0.12);
+tl.set("#in-ask", {autoAlpha:1}, 0.00);
+tl.to("#in-ask", {clipPath:"inset(0% 0% 100% 0%)", duration:0.28, ease:"power2.in"}, 5.98);
+tl.set("#in-ask", {opacity:0}, 6.26);
+tl.fromTo("#in-ask .polar img", {scale:1}, {scale:1.05, duration:6.26, ease:"none"}, 0.00);
+tl.fromTo("[data-anim=\"3\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 7.86);
+tl.fromTo("[data-anim=\"4\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 11.96);
+tl.set("#in-gut", {autoAlpha:1}, 6.26);
+tl.fromTo("#in-gut", {clipPath:"inset(0% 50% 0% 50%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 6.26);
+tl.to("#in-gut", {clipPath:"inset(0% 50% 0% 50%)", duration:0.28, ease:"power2.in"}, 14.82);
+tl.set("#in-gut", {opacity:0}, 15.10);
+tl.fromTo("[data-anim=\"5\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 17.30);
+tl.fromTo("[data-anim=\"6\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 18.70);
+tl.set("#in-ink", {autoAlpha:1}, 15.10);
+tl.fromTo("#in-ink", {clipPath:"inset(50% 0% 50% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 15.10);
+tl.to("#in-ink", {clipPath:"inset(50% 0% 50% 0%)", duration:0.28, ease:"power2.in"}, 20.84);
+tl.set("#in-ink", {opacity:0}, 21.12);
+tl.fromTo("[data-anim=\"8\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 21.42);
+tl.fromTo("[data-anim=\"9\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 23.52);
+tl.set("#in-pen", {autoAlpha:1}, 21.12);
+tl.fromTo("#in-pen", {clipPath:"circle(0% at 50% 44%)"}, {clipPath:"circle(80% at 50% 44%)", duration:0.52, ease:"power2.out"}, 21.12);
+tl.to("#in-pen", {clipPath:"circle(0% at 50% 44%)", duration:0.28, ease:"power2.in"}, 25.58);
+tl.set("#in-pen", {opacity:0}, 25.86);
+tl.fromTo("#in-pen .polar img", {scale:1}, {scale:1.05, duration:4.74, ease:"none"}, 21.12);
+tl.set("#in-rinse", {autoAlpha:1}, 25.86);
+tl.fromTo("#in-rinse", {clipPath:"inset(100% 0% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 25.86);
+tl.to("#in-rinse", {clipPath:"inset(100% 0% 0% 0%)", duration:0.28, ease:"power2.in"}, 27.92);
+tl.set("#in-rinse", {opacity:0}, 28.20);
+tl.fromTo("[data-anim=\"10\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 29.20);
+tl.fromTo("[data-anim=\"11\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 33.90);
+tl.set("#in-skin", {autoAlpha:1}, 28.20);
+tl.fromTo("#in-skin", {clipPath:"inset(0% 100% 0% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 28.20);
+tl.to("#in-skin", {clipPath:"inset(0% 100% 0% 0%)", duration:0.28, ease:"power2.in"}, 36.68);
+tl.set("#in-skin", {opacity:0}, 36.96);
+tl.fromTo("[data-anim=\"12\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 37.96);
+tl.fromTo("[data-anim=\"13\"]", {autoAlpha:0, y:44}, {autoAlpha:1, y:0, duration:0.46, ease:"power3.out"}, 41.12);
+tl.set("#in-head", {autoAlpha:1}, 36.96);
+tl.fromTo("#in-head", {clipPath:"inset(0% 0% 100% 0%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 36.96);
+tl.to("#in-head", {clipPath:"inset(0% 0% 100% 0%)", duration:0.28, ease:"power2.in"}, 42.96);
+tl.set("#in-head", {opacity:0}, 43.24);
+tl.fromTo("[data-anim=\"15\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 43.84);
+tl.fromTo("[data-anim=\"16\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 44.74);
+tl.fromTo("[data-anim=\"17\"]", {autoAlpha:0, x:68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 45.64);
+tl.fromTo("[data-anim=\"18\"]", {autoAlpha:0, x:-68}, {autoAlpha:1, x:0, duration:0.46, ease:"power3.out"}, 46.64);
+tl.set("#in-end", {autoAlpha:1}, 43.24);
+tl.fromTo("#in-end", {clipPath:"inset(0% 0% 0% 100%)"}, {clipPath:"inset(0% 0% 0% 0%)", duration:0.52, ease:"power2.out"}, 43.24);
+tl.fromTo("#v-end, #vn-end, #ep", {autoAlpha:1, clipPath:"inset(0% 0% 0% 100%)"}, {autoAlpha:1, clipPath:"inset(0% 0% 0% 0%)", duration:0.55, immediateRender:false, ease:"power2.out"}, 43.24);
+tl.set("#in-end, #v-end, #vn-end", {opacity:0}, 50.39);
+tl.fromTo("#reach",{autoAlpha:1,strokeDashoffset:100},{autoAlpha:1,strokeDashoffset:0,duration:1.0,ease:"power2.out"},6.26+0.5);
+tl.fromTo("#reachhead",{autoAlpha:0},{autoAlpha:1,duration:0.3,ease:"none"},6.26+1.4);
+tl.to("#reach, #reachhead",{autoAlpha:0,duration:0.3,ease:"none"},11.16+0.1);
+tl.to("#hg",{x:-140,duration:1.8,ease:"power1.inOut"},11.16+0.4);
+tl.to("#mt",{x:190,duration:1.8,ease:"power1.inOut"},11.16+0.4);
+tl.to("#inkmove",{y:-40,duration:1.2,ease:"power1.inOut"},15.10+3.6);
+tl.to("#stream",{strokeDashoffset:-480,duration:2.2,ease:"none"},25.86+0.0);
+tl.to("#finT",{y:-60,duration:0.8,ease:"power2.out"},28.20+0.9);
+tl.to("#finB",{y:60,duration:0.8,ease:"power2.out"},28.20+0.9);
+tl.to("#skinrect",{attr:{width:280},duration:2.4,ease:"power1.inOut"},28.20+2.2);
+tl.fromTo("#towel",{autoAlpha:0},{autoAlpha:1,duration:0.3,ease:"none"},33.50+0.1);
+tl.to("#skinrect",{attr:{width:0},duration:2.3,ease:"power1.inOut"},33.50+0.5);
+tl.to("#towel",{x:-260,duration:2.3,ease:"power1.inOut"},33.50+0.5);
+tl.to("#eye",{autoAlpha:0,y:-50,duration:0.6,ease:"power2.in"},36.96+1.2);
+tl.to("#beak",{autoAlpha:0,x:-50,duration:0.6,ease:"power2.in"},36.96+2.0);
+tl.fromTo("#knife",{autoAlpha:0},{autoAlpha:1,duration:0.3,ease:"none"},40.82+0.1);
+tl.to("#knife",{x:260,y:300,duration:1.4,ease:"none"},40.82+0.2);
+tl.to(".sk",{autoAlpha:0,stagger:0.03,duration:0.25,ease:"none"},40.82+0.3);
+window.__timelines["home08"] = tl;
+</script>
+</body>
+</html>
