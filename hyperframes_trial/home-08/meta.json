@@ -2,7 +2,16 @@
  "id": "home-08",
  "name": "海鮮冷知識：透抽怎麼處理",
  "auto": true,
- "video_id": "rNgrK2DUA1I",
- "publish_at": "2027-01-01 18:00",
- "ig_id": "113afab5"
+ "subject": [
+  "透抽"
+ ],
+ "replaced": {
+  "video_id": "rNgrK2DUA1I",
+  "ig_id": "113afab5",
+  "cancelled": "2026-12-27T23:56",
+  "reason": "與 species-15 隔兩天同主角且共用開場照片與實拍，換素材延後"
+ },
+ "video_id": "kqk8XHMT4Ls",
+ "publish_at": "2027-01-13 18:00",
+ "ig_id": "0723adea"
 }

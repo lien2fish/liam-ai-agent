@@ -37,7 +37,7 @@ body { font:600 48px/1.3 "PingFang TC",sans-serif; color:var(--ink); }
 i { font-style:normal; color:var(--gold); }
 .polar { border-top:3px solid var(--gold); }
 .crop { overflow:hidden; }
-.stage, .vclip, .vnote, #ep { opacity:0; visibility:hidden; }
+.stage, .vclip, .vnote { opacity:0; visibility:hidden; }
 #in-ask { opacity:1; visibility:visible; }
 .crop img { width:100%; height:100%; display:block; object-fit:cover; }
 .pc { text-align:center; font-size:26px; line-height:52px; font-weight:500; color:var(--muted); }
@@ -103,8 +103,8 @@ def polar(pid, key, note="", at="{first}:0"):
 
 
 # 場景 → 實拍影片（assets/<key>.mp4）與畫面上的標註
-VIDEOS = {"end": "vsquid"}
-VNOTES = {"end": "實拍：Alloteuthis subulata"}
+VIDEOS = {}
+VNOTES = {}
 
 # 等深線與微粒固定座標，跨程序取樣可重現。
 TIDES = (
@@ -357,7 +357,7 @@ BODY = {
     "ink": diagram(ink_scene())
     + '<div class="word line2" style="color:#ff9278" data-in="c04:2.2">弄破會染黑</div>'
     + '<div class="word mid" data-in="c04:3.6">輕輕分開</div>',
-    "pen": polar("pp", "pen")
+    "pen": polar("pp", "pen", "鎖管軟骨・線描圖")
     + '<div class="word line2" data-in="c05:0.3">第二步：抽掉軟骨</div>'
     + '<div class="word mid" data-in="c05:2.4">透明的軟骨</div>',
     "rinse": diagram(rinse_scene()),
@@ -367,7 +367,7 @@ BODY = {
     "head": diagram(head_scene())
     + '<div class="word line2" data-in="c09:1.0">眼睛和硬硬的嘴拿掉</div>'
     + '<div class="word mid" data-in="c10:0.3">吸盤用刀刮掉</div>',
-    "end": polar("ep", "vsquid")
+    "end": polar("ep", "stall")
     + "".join(
         f'<div id="e{i}" class="chip2" data-in="c11:{at}">{icon(name)}<i>{title}</i></div>'
         for i, (name, title, at) in enumerate(
@@ -380,7 +380,7 @@ BODY = {
             1,
         )
     )
-    + '<div id="src">資料：千葉縣水產課・島根縣濱田市・Boston University・Kikkoman<br>透抽與工具為示意圖｜照片／影片：Wikimedia Commons，非實際販售商品</div>',
+    + '<div id="src">資料：千葉縣水產課・島根縣濱田市・Boston University・Kikkoman<br>透抽與工具為示意圖｜照片：Wikimedia Commons，非實際販售商品</div>',
 }
 
 SCENES = [

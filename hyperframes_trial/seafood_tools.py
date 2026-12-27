@@ -461,6 +461,44 @@ def line(text):
     print("LINE", "已送出" if r.returncode == 0 else "失敗：" + r.stderr.strip())
 
 
+SUBJECT_GAP, ASSET_GAP = 14, 30
+
+
+def overlap_problems(name, day):
+    """同主角 14 天內、同一份 Commons 素材 30 天內，不可跟別集重複（12-27 Lien 定）。"""
+    me = json.loads((ep(name) / "meta.json").read_text())
+    subj = set(me.get("subject") or [])
+    if not subj:
+        return ["meta.json 沒寫 subject（這集的主角，例：[\"透抽\", \"小卷\"]）"]
+    mine = {
+        v["page"]
+        for v in json.loads((ep(name) / "credits.json").read_text()).values()
+        if v.get("page")
+    }
+    out = []
+    for m in sorted(HF.glob("*/meta.json")):
+        o = json.loads(m.read_text())
+        if m.parent.name == name or not o.get("publish_at") or o.get("cancelled"):
+            continue
+        gap = abs((datetime.date.fromisoformat(o["publish_at"][:10]) - day).days)
+        both = subj & set(o.get("subject") or [])
+        if both and gap < SUBJECT_GAP:
+            out.append(f"{m.parent.name}（{o['publish_at'][:10]}）主角也是 {'、'.join(both)}，要隔 {SUBJECT_GAP} 天以上")
+        cf = m.parent / "credits.json"
+        if gap < ASSET_GAP and cf.exists():
+            same = mine & {v.get("page") for v in json.loads(cf.read_text()).values()}
+            for p in same:
+                out.append(f"{m.parent.name}（{o['publish_at'][:10]}）用過同一份素材：{urllib.parse.unquote(p.rsplit('/', 1)[-1])}")
+    return out
+
+
+def cmd_check(name, day):
+    probs = overlap_problems(name, datetime.date.fromisoformat(day))
+    print("\n".join("❌ " + p for p in probs) or f"✅ {name} 排 {day}：主角與素材都沒跟別集撞")
+    if probs:
+        sys.exit(1)
+
+
 def cmd_publish(name, day):
     d = ep(name)
     meta = json.loads((d / "meta.json").read_text())
@@ -469,6 +507,9 @@ def cmd_publish(name, day):
     day = datetime.date.fromisoformat(day)
     if day in taken_dates():
         sys.exit(f"❌ {day} 已經有別的發布")
+    probs = overlap_problems(name, day)
+    if probs:
+        sys.exit("❌ 跟別集撞了：\n" + "\n".join(probs))
     final, cap = d / "renders/final.mp4", d / "發文案.md"
     title = re.search(r"\*\*標題\*\*\s*\n+\s*(.+)", cap.read_text()).group(1).strip()
     if len(title) > 30:
@@ -625,6 +666,8 @@ if __name__ == "__main__":
         cmd_suggest(a[1:])
     elif c == "slot":
         cmd_slot()
+    elif c == "check" and len(a) == 3:
+        cmd_check(a[1], a[2])
     elif c == "publish" and len(a) == 3:
         cmd_publish(a[1], a[2])
     elif c == "cancel" and len(a) == 2:
