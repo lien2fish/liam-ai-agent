@@ -132,7 +132,6 @@ python3 finance_shorts/publish.py <集> --short a --at "YYYY-MM-DD 18:55"
 
 - **發布時間＝距離現在至少 48 小時、而且那天 18:55 還沒有其他 Short 排程的第一天（2026-11-19 Lien 定 Shorts 一律 18:55；11-22 起長片也是 18:55，長片當天不算佔用）**（先用 YouTube API 列出頻道已排程的影片再決定，不要只看 `題目紀錄.md`）。Lien 要有時間回「停」
 - `publish.py` 會自己驗收並傳 LINE。回 `uploadLimitExceeded`＝今天上傳額度用完：不要重試，在題目紀錄註明「成品已完成、待上傳」，收工通知
-- **設相關影片**（12-28 起）：`/usr/bin/python3 finance_shorts/related_video.py <Short ID> <長片 ID>`，連到主題最近的已公開長片（預告 Short 連自己的長片）。長片還沒公開就把 `{"short","long","note"}` 加進 `related_queue.json`；**每一輪開工第一件事先跑 `/usr/bin/python3 finance_shorts/related_video.py --queue`**，已公開的會自動設好並移出清單，結果寫進 LINE 回報。Safari 前景分頁會被換掉，Studio 要是金錢怪物本人帳號
 - **加進播放清單**（12-27 起）：`/usr/bin/python3 finance_shorts/playlist_add.py <影片ID> <關鍵字>`，關鍵字＝退休／薪水／里長／房貸／銀行／世界（清單在 `playlists.json`），選最貼近的一個；都不像就不加，回報裡寫一句
 - **上傳只跑一次**。出現「已上傳」之後的任何錯誤都不要重跑，把 video_id 手動補進 `shorts.json`
 
