@@ -3,6 +3,7 @@
 
     python3 finance_shorts/related_video.py <Short ID> <長片 ID> [<Short ID> <長片 ID> ...]
     python3 finance_shorts/related_video.py --check <Short ID> ...
+    python3 finance_shorts/related_video.py --queue      # 處理 related_queue.json：長片已公開的才設，設好就移出清單
 
 官方 Data API 沒有這個欄位，只能走 Studio 網頁。前提：
   1. Safari 最前面的視窗目前分頁可以被換掉，且 Studio 已切到「金錢怪物」本人帳號
@@ -91,8 +92,42 @@ def link(short, long):
     return f"{'✅' if got == want else '❌'} {short} → {got}"
 
 
-if __name__ == "__main__":
-    a = sys.argv[1:]
+def safari(cmd):
+    subprocess.run(["osascript", "-e", f'tell application "Safari" to {cmd}'])
+
+
+def queue():
+    import json, pathlib
+
+    q = pathlib.Path(__file__).with_name("related_queue.json")
+    todo = json.loads(q.read_text())
+    sys.path.insert(0, str(q.parent))
+    import weekly_stats
+
+    ids = ",".join({t["long"] for t in todo})
+    public = {
+        i["id"]
+        for i in weekly_stats.get(
+            f"https://www.googleapis.com/youtube/v3/videos?part=status&id={ids}"
+        )["items"]
+        if i["status"]["privacyStatus"] == "public"
+    }
+    left, bad = [], 0
+    for t in todo:
+        if t["long"] not in public:
+            print(f"⏳ {t['short']} 等 {t['long']} 公開")
+            left.append(t)
+            continue
+        r = link(t["short"], t["long"])
+        print(r, flush=True)
+        if r.startswith("❌"):
+            bad += 1
+            left.append(t)
+    q.write_text(json.dumps(left, ensure_ascii=False, indent=1) + "\n")
+    return bad
+
+
+def main(a):
     if a and a[0] == "--check":
         for v in a[1:]:
             print(v, field(v) or "（無欄位）")
@@ -103,3 +138,14 @@ if __name__ == "__main__":
             bad += r.startswith("❌")
             print(r, flush=True)
         sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    safari("tell front window to set current tab to (make new tab)")
+    try:
+        if a and a[0] == "--queue":
+            sys.exit(1 if queue() else 0)
+        main(a)
+    finally:
+        safari("close current tab of front window")
