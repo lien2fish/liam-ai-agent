@@ -78,33 +78,38 @@
       "UgwIXOxSeoq6oBF1Eg14AaABAg"
     ],
     "KQdumeYR4iU": [
-      "Ugy0gQcJcZFV6rGByIt4AaABAg",
+      "UgyBevQumY5-Kf_grZN4AaABAg",
       "UgwBHjeUG8_lfghzVbZ4AaABAg",
-      "UgyBevQumY5-Kf_grZN4AaABAg"
+      "Ugy0gQcJcZFV6rGByIt4AaABAg"
     ],
     "2H-JSzfa5CA": [
-      "Ugw3E4QxjVdwfY9tXNB4AaABAg",
-      "Ugw01TTYm0gzBhE6UxZ4AaABAg",
-      "UgzdVQISEAF-qkraD3N4AaABAg",
       "UgzzELNRqIZIbH053_p4AaABAg",
-      "Ugz9oXTnZqqbT6DzyWR4AaABAg",
-      "UgzY9LqcLuBBnOqWH8l4AaABAg"
+      "UgzY9LqcLuBBnOqWH8l4AaABAg",
+      "Ugw3E4QxjVdwfY9tXNB4AaABAg",
+      "UgzdVQISEAF-qkraD3N4AaABAg",
+      "Ugw01TTYm0gzBhE6UxZ4AaABAg",
+      "Ugz9oXTnZqqbT6DzyWR4AaABAg"
+    ],
+    "HAq7V_5J5Mg": [
+      "UgzDgBYbpZq8gR4xPGV4AaABAg",
+      "UgzjnY2foXk4Hmd9vcp4AaABAg",
+      "Ugw3UWJDmNUT_MUD4Pt4AaABAg"
     ]
   },
   "views_snapshot": {
-    "9dwzukOslEQ": 1265,
-    "MBiqUbcf4SY": 4240,
+    "HAq7V_5J5Mg": 1193,
+    "f95kpz2x2A0": 1,
+    "9dwzukOslEQ": 1272,
+    "MBiqUbcf4SY": 4882,
     "i6Zxsk27RiU": 118,
-    "UmBzLXQf7fg": 1737,
-    "2H-JSzfa5CA": 8805,
-    "v89nfYGmI10": 69,
+    "UmBzLXQf7fg": 1770,
+    "2H-JSzfa5CA": 8920,
+    "v89nfYGmI10": 70,
     "U9Ec8cfIb6M": 90,
-    "bbs255ZFCSo": 1091,
-    "KQdumeYR4iU": 3476,
-    "obz07tmMahI": 951,
-    "1DThmN-nYPA": 44,
-    "7FVeHBf23Zk": 1774
+    "bbs255ZFCSo": 1092,
+    "KQdumeYR4iU": 3487,
+    "obz07tmMahI": 951
   },
-  "views_snapshot_date": "2026-12-27",
-  "subscribers": "243"
+  "views_snapshot_date": "2026-12-28",
+  "subscribers": "244"
 }
