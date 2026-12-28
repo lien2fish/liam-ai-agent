@@ -12,7 +12,7 @@
     python3 finance_shorts/fb_reels.py install            # 裝本機排程（每天 19:17）
     python3 finance_shorts/fb_reels.py uninstall
 """
-import datetime, json, os, plistlib, re, subprocess, sys, time, urllib.parse, urllib.request
+import datetime, json, os, plistlib, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -172,7 +172,7 @@ def upload(cfg, pt, path, text, on_id):
 
 def is_reel(path):
     w, h, dur = subprocess.run(
-        ["ffprobe", "-v", "error", "-select_streams", "v",
+        [shutil.which("ffprobe") or "/opt/homebrew/bin/ffprobe", "-v", "error", "-select_streams", "v",
          "-show_entries", "stream=width,height:format=duration",
          "-of", "default=nw=1:nk=1", str(path)],
         capture_output=True, text=True,
