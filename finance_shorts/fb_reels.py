@@ -23,7 +23,7 @@ import publish
 CFG = REPO / "config" / "moneymonster_fb.json"
 QUEUE = ROOT / "fb_queue"  # publish.py 上傳後原檔複製來這裡，檔名＝YouTube 影片 ID；YouTube 擋下載，只能用自己的原檔
 KEEP_DAYS = 30  # 放這麼久還沒發（例如 YouTube 撤掉沒公開）就丟掉
-MAX_PER_RUN = 3
+MAX_PER_RUN = 1  # 12-29 Lien：不用一次發完，一天一支拆開發
 REELS_MAX = 90  # FB Reels API 上限 90 秒
 STATE = ROOT / "fb_posted.json"
 GRAPH = "https://graph.facebook.com/v19.0"
