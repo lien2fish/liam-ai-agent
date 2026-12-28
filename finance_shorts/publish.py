@@ -452,6 +452,10 @@ def main():
                 f"❌ 不符合 Shorts 條件（{w}×{h}、{float(dur):.0f} 秒）：要直式且 ≤180 秒"
             )
     publish_at = when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # FB 同步（2026-12-28 起長片與 Shorts 全發）：YouTube 擋下載，上傳前先複製一份同版本原檔給 fb_reels.py
+    (ROOT / "fb_queue").mkdir(exist_ok=True)
+    fb_copy = ROOT / "fb_queue" / f"_pending_{os.getpid()}.part"
+    shutil.copy2(video, fb_copy)
     vid = upload(
         str(video),
         title,
@@ -464,6 +468,8 @@ def main():
     )
     print(f"⬆️ 已上傳 https://youtu.be/{vid}（若下面寫檔失敗，不要重跑，手動補這個 ID）")
     save(vid, publish_at)
+    fb_copy.rename(ROOT / "fb_queue" / f"{vid}.mp4")
+    os.utime(ROOT / "fb_queue" / f"{vid}.mp4")
     thumb = ROOT / a.ep / "thumb.jpg"
     if not a.short and thumb.exists():
         # 2026-12-21 手機驗證後可自訂縮圖；thumb.jpg 由 long_thumbs.py 產生
@@ -475,11 +481,6 @@ def main():
         print("  ✅ 縮圖")
     elif not a.short:
         print("  ⚠️ 沒有 thumb.jpg，用 YouTube 自動截圖（先跑 long_thumbs.py）")
-    if a.short:
-        # FB 試跑（2026-12-20）：YouTube 擋下載，Short 原檔留一份給 fb_reels.py，破 1,000 觀看才發、30 天沒破就丟
-        (ROOT / "fb_queue").mkdir(exist_ok=True)
-        shutil.copy2(video, ROOT / "fb_queue" / f"{vid}.mp4")
-        os.utime(ROOT / "fb_queue" / f"{vid}.mp4")
 
     ok, _ = verify(vid, title, desc, yt["tags"])
     if not ok:

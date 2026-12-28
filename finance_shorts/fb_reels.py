@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""金錢怪物 FB 粉專試跑：每天把一支 YouTube 上已破 1,000 觀看的 Shorts 發成 FB Reels，YouTube 連結放第一則留言。
+"""金錢怪物 FB 粉專同步：YouTube 公開後，長片與 Shorts 都發到 FB 粉專，YouTube 連結放主文。
 
-2026-12-20 Lien 同意試 4 週（每天最多 1 則，只發已破 1,000 觀看的 Shorts）。
+2026-12-20 Lien 同意試 4 週（原本每天最多 1 則、只發破 1,000 觀看的 Shorts）。
+2026-12-28 Lien 改「全部同步發」：每天 19:17（YouTube 18:55 公開後）把已公開、還沒發過的全部發出，
+一輪最多 MAX_PER_RUN 支（補發積壓時不洗版）。≤90 秒直式走 Reels，其餘（長片）走粉專一般影片。
 ⚠️ FB 發出去 API 刪不掉：發之前先寫狀態檔，任何錯誤不重試、推 LINE。
 
 設定（不進版控）：config/moneymonster_fb.json  {"page_id": "..."}；user token 共用 config/instagram_config.json
 用法：
     python3 finance_shorts/fb_reels.py post [--dry-run]   # 發一則（排程每天呼叫）
-    python3 finance_shorts/fb_reels.py install            # 裝本機排程（每天 20:07）
+    python3 finance_shorts/fb_reels.py install            # 裝本機排程（每天 19:17）
     python3 finance_shorts/fb_reels.py uninstall
 """
 import datetime, json, os, plistlib, re, subprocess, sys, time, urllib.parse, urllib.request
@@ -19,19 +21,20 @@ sys.path.insert(0, str(ROOT))
 import publish
 
 CFG = REPO / "config" / "moneymonster_fb.json"
-QUEUE = ROOT / "fb_queue"  # Shorts 上傳後原檔搬來這裡，檔名＝YouTube 影片 ID；YouTube 擋下載，只能用自己的原檔
-KEEP_DAYS = 30  # 超過這麼久還沒破 1,000 觀看就丟掉
+QUEUE = ROOT / "fb_queue"  # publish.py 上傳後原檔複製來這裡，檔名＝YouTube 影片 ID；YouTube 擋下載，只能用自己的原檔
+KEEP_DAYS = 30  # 放這麼久還沒發（例如 YouTube 撤掉沒公開）就丟掉
+MAX_PER_RUN = 3
+REELS_MAX = 90  # FB Reels API 上限 90 秒
 STATE = ROOT / "fb_posted.json"
 GRAPH = "https://graph.facebook.com/v19.0"
 TW = datetime.timezone(datetime.timedelta(hours=8))
-MIN_VIEWS = 1000
 TRIAL_END = datetime.date(2027, 1, 20)  # 4 週試跑，到期自動停並通知
 CHANNEL = "https://www.youtube.com/@moneymonster-world"
 LABEL = "com.lien.moneymonster.fb"
 APP = Path.home() / "Applications/MoneyMonsterFB.app"
 PLIST = Path.home() / f"Library/LaunchAgents/{LABEL}.plist"
 LOG = Path.home() / "Library/Logs/moneymonster/fb_reels.log"
-HOUR, MINUTE = 20, 7
+HOUR, MINUTE = 19, 17
 
 
 def log(msg):
@@ -57,8 +60,12 @@ def fb_get(path, **p):
 
 
 def fb_post(path, **p):
+    return fb_post_url(f"{GRAPH}/{path}", **p)
+
+
+def fb_post_url(url, **p):
     req = urllib.request.Request(
-        f"{GRAPH}/{path}", data=urllib.parse.urlencode(p).encode(), method="POST"
+        url, data=urllib.parse.urlencode(p).encode(), method="POST"
     )
     try:
         return json.load(urllib.request.urlopen(req, timeout=60))
@@ -86,9 +93,6 @@ def candidates(done):
         if not tok:
             break
     out = []
-    cutoff = (
-        datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=2)
-    ).isoformat()
     for i in range(0, len(ids), 50):
         r = yt(
             "https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,status,statistics&id="
@@ -97,14 +101,11 @@ def candidates(done):
         for v in r["items"]:
             if (
                 v["status"]["privacyStatus"] == "public"
-                and seconds(v["contentDetails"]["duration"]) <= 180
-                and int(v["statistics"].get("viewCount", 0)) >= MIN_VIEWS
                 and v["id"] not in done
-                and v["snippet"]["publishedAt"] < cutoff
                 and (QUEUE / f"{v['id']}.mp4").exists()
             ):
                 out.append(v)
-    return sorted(out, key=lambda v: -int(v["statistics"]["viewCount"]))
+    return sorted(out, key=lambda v: v["snippet"]["publishedAt"])
 
 
 def caption(v, link):
@@ -121,6 +122,8 @@ def caption(v, link):
 
 
 def link_for(v):
+    if seconds(v["contentDetails"]["duration"]) > 180:
+        return f"▶ YouTube 完整版（含章節與資料來源）：https://youtu.be/{v['id']}"
     m = re.search(r"▶ 完整版：.*\n(https://youtu\.be/\S+)", v["snippet"]["description"])
     if m:
         return f"▶ 完整版長片：{m.group(1)}"
@@ -133,11 +136,12 @@ def page_token(cfg):
     return fb_get(cfg["page_id"], fields="access_token", access_token=user)["access_token"]
 
 
-def upload(cfg, pt, path, text):
+def upload(cfg, pt, path, text, on_id):
     pid = cfg["page_id"]
     vid = fb_post(f"{pid}/video_reels", upload_phase="start", access_token=pt)[
         "video_id"
     ]
+    on_id(vid)
     size = path.stat().st_size
     req = urllib.request.Request(
         f"https://rupload.facebook.com/video-upload/v19.0/{vid}",
@@ -166,6 +170,68 @@ def upload(cfg, pt, path, text):
     raise RuntimeError("FB 處理逾時（5 分鐘）")
 
 
+def is_reel(path):
+    w, h, dur = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v",
+         "-show_entries", "stream=width,height:format=duration",
+         "-of", "default=nw=1:nk=1", str(path)],
+        capture_output=True, text=True,
+    ).stdout.split()
+    return int(h) > int(w) and float(dur) <= REELS_MAX
+
+
+def multipart(fields, chunk):
+    b = "----mm" + os.urandom(8).hex()
+    out = b""
+    for k, v in fields.items():
+        out += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    out += (
+        f'--{b}\r\nContent-Disposition: form-data; name="video_file_chunk"; filename="chunk"\r\n'
+        "Content-Type: application/octet-stream\r\n\r\n"
+    ).encode() + chunk + f"\r\n--{b}--\r\n".encode()
+    return out, f"multipart/form-data; boundary={b}"
+
+
+def upload_video(cfg, pt, path, title, text, on_id):
+    """長片（或超過 90 秒的 Short）走粉專一般影片：分段上傳。"""
+    base = f"https://graph-video.facebook.com/v19.0/{cfg['page_id']}/videos"
+    size = path.stat().st_size
+    s = fb_post_url(base, upload_phase="start", file_size=size, access_token=pt)
+    sid, vid = s["upload_session_id"], s["video_id"]
+    on_id(vid)
+    start, end = int(s["start_offset"]), int(s["end_offset"])
+    with open(path, "rb") as f:
+        while start < end:
+            f.seek(start)
+            body, ctype = multipart(
+                {"upload_phase": "transfer", "upload_session_id": sid,
+                 "start_offset": start, "access_token": pt},
+                f.read(end - start),
+            )
+            req = urllib.request.Request(base, data=body, method="POST", headers={"Content-Type": ctype})
+            try:
+                r = json.load(urllib.request.urlopen(req, timeout=300))
+            except urllib.error.HTTPError as e:
+                raise RuntimeError(f"HTTP {e.code} {e.read().decode()[:300]}")
+            nxt = int(r["start_offset"])
+            if nxt <= start:
+                raise RuntimeError(f"FB 分段上傳卡在 offset {start}")
+            start, end = nxt, int(r["end_offset"])
+    if start != size:
+        raise RuntimeError(f"FB 分段上傳結束在 {start}，檔案是 {size}")
+    fb_post_url(base, upload_phase="finish", upload_session_id=sid, title=title,
+                description=text, published="true", access_token=pt)
+    for _ in range(120):
+        time.sleep(10)
+        st = fb_get(vid, fields="status,permalink_url", access_token=pt)
+        vs = st["status"].get("video_status")
+        if vs == "error":
+            raise RuntimeError(f"FB 處理失敗：{st['status']}")
+        if vs == "ready":
+            return vid, st
+    raise RuntimeError("FB 處理逾時（20 分鐘）")
+
+
 def notify(text):
     try:
         publish.line(text)
@@ -174,6 +240,14 @@ def notify(text):
 
 
 def post(dry_run=False):
+    import fcntl
+
+    lock = open(QUEUE.parent / ".fb_reels.lock", "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        log("另一個 fb_reels 正在跑，這次跳過")
+        return
     state = json.loads(STATE.read_text()) if STATE.exists() else {"posted": []}
     today = datetime.datetime.now(TW).date()
     if today > TRIAL_END:
@@ -185,46 +259,54 @@ def post(dry_run=False):
             )
         log("試跑已到期，不發")
         return
-    for f in QUEUE.glob("*.mp4"):
-        if time.time() - f.stat().st_mtime > KEEP_DAYS * 86400:
-            subprocess.run(["trash", str(f)])
-            log(f"{f.name} 放了 {KEEP_DAYS} 天沒破 {MIN_VIEWS:,} 觀看，丟掉")
-    if any(p["date"] == str(today) for p in state["posted"]):
-        log("今天已發過")
-        return
     done = {p["yt"] for p in state["posted"]}
     cands = candidates(done)
+    ready = {v["id"] for v in cands}
+    for f in QUEUE.glob("*.mp4"):
+        if (not dry_run and f.stem not in ready
+                and time.time() - f.stat().st_mtime > KEEP_DAYS * 86400):
+            subprocess.run(["trash", str(f)])
+            log(f"{f.name} 放了 {KEEP_DAYS} 天都沒公開，丟掉")
     if not cands:
-        log("沒有新的已破 1,000 觀看 Shorts 可發")
+        log("沒有新公開的影片要發")
         return
-    v = cands[0]
-    comment = link_for(v)
-    text = caption(v, comment.split('：', 1)[1].split()[0])
-    log(
-        f"選中 {v['id']} {v['snippet']['title']}（{v['statistics']['viewCount']} 觀看）"
-    )
-    if dry_run:
-        print("\n--- 貼文 ---\n" + text + "\n--- 第一則留言 ---\n" + comment)
-        return
-    cfg = json.loads(CFG.read_text())
-    pt = page_token(cfg)
-    out = QUEUE / f"{v['id']}.mp4"
-    # 先記下「要發這支」，發到一半出錯也不會隔天重發同一支
-    state["posted"].append({"date": str(today), "yt": v["id"], "fb": None})
-    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
-    try:
-        fb_vid, st = upload(cfg, pt, out, text)
-        # 留言要 pages_manage_engagement（需 Meta App Review，12-21 實測被拒），連結先放主文
-    except Exception as e:
-        log(f"❌ {e}")
-        notify(f"🔴 金錢怪物 FB 發文失敗（{v['snippet']['title'][:20]}）：{str(e)[:150]}。不會自動重試。")
-        raise
-    subprocess.run(["trash", str(out)])
-    link = st.get("permalink_url") or ""
-    link = link if link.startswith("http") else "https://www.facebook.com" + link
-    state["posted"][-1].update({"fb": fb_vid, "url": link})
-    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
-    log(f"✅ 已發 FB：{link}")
+    if len(cands) > MAX_PER_RUN:
+        log(f"有 {len(cands)} 支待發，這輪先發最早公開的 {MAX_PER_RUN} 支")
+    cfg = None if dry_run else json.loads(CFG.read_text())
+    pt = None if dry_run else page_token(cfg)
+    for v in cands[:MAX_PER_RUN]:
+        out = QUEUE / f"{v['id']}.mp4"
+        comment = link_for(v)
+        text = caption(v, comment.split("：", 1)[1].split()[0])
+        if dry_run:
+            log(f"選中 {v['id']} {v['snippet']['title']}（{'Reels' if is_reel(out) else '一般影片'}）")
+            print("\n--- 貼文 ---\n" + text)
+            continue
+        # 先記下「要發這支」，發到一半出錯也不會下一輪重發同一支
+        state["posted"].append({"date": str(today), "yt": v["id"], "fb": None})
+        STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
+
+        def on_id(fid):
+            state["posted"][-1]["fb"] = fid
+            STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
+
+        try:
+            reel = is_reel(out)
+            log(f"選中 {v['id']} {v['snippet']['title']}（{'Reels' if reel else '一般影片'}）")
+            if reel:
+                fb_vid, st = upload(cfg, pt, out, text, on_id)
+            else:
+                fb_vid, st = upload_video(cfg, pt, out, v["snippet"]["title"], text, on_id)
+        except Exception as e:
+            log(f"❌ {e}")
+            notify(f"🔴 金錢怪物 FB 發文失敗（{v['snippet']['title'][:20]}）：{str(e)[:150]}。不會自動重試，這輪其餘的也先停。")
+            raise
+        subprocess.run(["trash", str(out)])
+        link = st.get("permalink_url") or ""
+        link = link if link.startswith("http") else "https://www.facebook.com" + link
+        state["posted"][-1].update({"fb": fb_vid, "url": link})
+        STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1))
+        log(f"✅ 已發 FB：{link}")
 
 
 def install():
@@ -249,7 +331,7 @@ def install():
     dom = f"gui/{os.getuid()}"
     subprocess.run(["launchctl", "bootout", f"{dom}/{LABEL}"], capture_output=True)
     subprocess.run(["launchctl", "bootstrap", dom, str(PLIST)], check=True)
-    print(f"✅ 已裝：每天 {HOUR:02d}:{MINUTE:02d} 發一則，試跑到 {TRIAL_END}")
+    print(f"✅ 已裝：每天 {HOUR:02d}:{MINUTE:02d} 同步已公開的影片，試跑到 {TRIAL_END}")
 
 
 def uninstall():
