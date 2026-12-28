@@ -3,7 +3,8 @@
 
 2026-12-20 Lien 同意試 4 週（原本每天最多 1 則、只發破 1,000 觀看的 Shorts）。
 2026-12-28 Lien 改「全部同步發」：每天 19:17（YouTube 18:55 公開後）把已公開、還沒發過的全部發出，
-一輪最多 MAX_PER_RUN 支（補發積壓時不洗版）。≤90 秒直式走 Reels，其餘（長片）走粉專一般影片。
+一輪最多 MAX_PER_RUN 支（安全上限）。
+2026-12-29 Lien：照 YouTube 當天公開的同步發就好，SYNC_FROM 之前公開的舊片不補發。≤90 秒直式走 Reels，其餘（長片）走粉專一般影片。
 ⚠️ FB 發出去 API 刪不掉：發之前先寫狀態檔，任何錯誤不重試、推 LINE。
 
 設定（不進版控）：config/moneymonster_fb.json  {"page_id": "..."}；user token 共用 config/instagram_config.json
@@ -23,7 +24,8 @@ import publish
 CFG = REPO / "config" / "moneymonster_fb.json"
 QUEUE = ROOT / "fb_queue"  # publish.py 上傳後原檔複製來這裡，檔名＝YouTube 影片 ID；YouTube 擋下載，只能用自己的原檔
 KEEP_DAYS = 30  # 放這麼久還沒發（例如 YouTube 撤掉沒公開）就丟掉
-MAX_PER_RUN = 1  # 12-29 Lien：不用一次發完，一天一支拆開發
+MAX_PER_RUN = 3  # 安全上限；YouTube 一天通常只公開 1～2 支
+SYNC_FROM = datetime.date(2026, 12, 29)  # 12-29 Lien：照 YouTube 當天同步，之前公開的舊片不補發
 REELS_MAX = 90  # FB Reels API 上限 90 秒
 STATE = ROOT / "fb_posted.json"
 GRAPH = "https://graph.facebook.com/v19.0"
@@ -78,6 +80,10 @@ def seconds(d):
     return sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1)))
 
 
+def tw_date(iso):
+    return datetime.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(TW).date()
+
+
 def candidates(done):
     up = yt(
         "https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true"
@@ -92,7 +98,7 @@ def candidates(done):
         tok = r.get("nextPageToken")
         if not tok:
             break
-    out = []
+    out, stale = [], set()
     for i in range(0, len(ids), 50):
         r = yt(
             "https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,status,statistics&id="
@@ -104,8 +110,11 @@ def candidates(done):
                 and v["id"] not in done
                 and (QUEUE / f"{v['id']}.mp4").exists()
             ):
-                out.append(v)
-    return sorted(out, key=lambda v: v["snippet"]["publishedAt"])
+                if tw_date(v["snippet"]["publishedAt"]) >= SYNC_FROM:
+                    out.append(v)
+                else:
+                    stale.add(v["id"])
+    return sorted(out, key=lambda v: v["snippet"]["publishedAt"]), stale
 
 
 def caption(v, link):
@@ -260,9 +269,13 @@ def post(dry_run=False):
         log("試跑已到期，不發")
         return
     done = {p["yt"] for p in state["posted"]}
-    cands = candidates(done)
+    cands, stale = candidates(done)
     ready = {v["id"] for v in cands}
     for f in QUEUE.glob("*.mp4"):
+        if not dry_run and f.stem in stale:
+            subprocess.run(["trash", str(f)])
+            log(f"{f.name} 在 {SYNC_FROM} 前就公開了，不補發，丟掉")
+            continue
         if (not dry_run and f.stem not in ready
                 and time.time() - f.stat().st_mtime > KEEP_DAYS * 86400):
             subprocess.run(["trash", str(f)])
