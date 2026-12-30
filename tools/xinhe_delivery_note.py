@@ -172,12 +172,6 @@ def copy_html(d, items, copy, show_price, blank):
         for x in (f"統編 {co['tax_id']}", f"電話 {co['phone']}", co.get("address", ""))
         if x
     )
-    gift = copy == "客戶聯" and not d.get("show_price", True) and not blank
-    sign = "" if gift else (
-        '<div class="sign"><div><span>出貨人</span></div><div><span>收貨人簽收／蓋章</span></div>'
-        '<div><span>簽收日期</span></div><div class="state"><span>到貨狀況</span>'
-        "<em>□ 完好　□ 異常（請註明）</em></div></div>"
-    )
     return f"""
 <section class="page">
   <header>
@@ -188,7 +182,6 @@ def copy_html(d, items, copy, show_price, blank):
   <table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
   <div class="sum"><div class="store">保存方式　{chips}</div><div class="cnt">{qty_total}</div>{total}</div>
   <ul class="notes">{notes}</ul>
-  {sign}
 </section>"""
 
 
@@ -226,9 +219,6 @@ th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt
 .total.sub { font-size: 9pt; color: #4a5f6e; } .total.sub span { margin-left: 3mm; }
 .total span { font-size: 8.5pt; color: #6b7f8c; margin-right: 3mm; } .total b { font-size: 13pt; font-weight: 500; color: #b5562b; }
 .notes { margin: 4mm 0 0; padding-left: 4.5mm; font-size: 8.5pt; color: #4a5f6e; line-height: 1.7; }
-.sign { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr 1fr 1.4fr; gap: 4mm; padding-top: 6mm; }
-.sign div { border-top: 1px solid #1d3a4f; padding-top: 1.5mm; height: 20mm; font-size: 8.5pt; color: #6b7f8c; }
-.sign em { display: block; font-style: normal; margin-top: 4mm; color: #1d3a4f; }
 """
 
 
