@@ -20,6 +20,7 @@ COMPANY = json.loads((ROOT / "config/xinhe_company.json").read_text())
 MASTER = Path.home() / "Desktop/01_炘和管理顧問/00_共用與開業準備/商品與供應商主檔.xlsx"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
+STORAGES = ["常溫", "冷藏", "冷凍", "活體"]
 ALL_COLS = ["#", "品名", "規格", "批次／效期", "數量", "單位", "單價", "金額", "備註"]
 STORAGE_BY_LINE = {
     "嚴選海鮮": "冷凍",
@@ -30,17 +31,17 @@ STORAGE_BY_LINE = {
 CARE = [
     (
         lambda i: i["storage"] == "冷凍",
-        "冷凍品收到後請立即放入冷凍庫（−18°C 以下）保存；解凍後請勿再次冷凍。",
+        "冷凍品收貨時請確認仍為冷凍狀態，並立即放入冷凍庫（−18°C 以下）保存；解凍後請儘速食用，不建議再次冷凍。",
     ),
     (lambda i: i["storage"] == "冷藏", "冷藏品請置於 0–7°C 冷藏，並儘早食用。"),
-    (lambda i: i["storage"] == "活體", "活體海鮮請儘快處理，處理前置於陰涼處或冷藏。"),
+    (lambda i: i["storage"] == "活體", "活體海鮮請儘快處理。"),
     (
         lambda i: i["line"] == "台灣精品茶",
         "茶葉請置於陰涼乾燥處，避免日照與異味；開封後請密封保存。",
     ),
     (
         lambda i: i["line"] == "世界名酒",
-        "酒類請置於陰涼處、避免日照。飲酒過量，有害健康；禁止酒駕。",
+        "酒類請置於陰涼處、避免日照。依法不販售予未滿十八歲者。飲酒過量，有害健康；禁止酒駕。",
     ),
 ]
 e = lambda s: html.escape(str(s if s is not None else ""))
@@ -66,6 +67,8 @@ def fill(item, master):
     i.update({k: item.get(k, "") for k in ("code", "batch", "expiry", "note")})
     i["qty"], i["price"] = item.get("qty"), item.get("price")
     i["storage"] = item.get("storage") or STORAGE_BY_LINE.get(i["line"], "常溫")
+    if i["storage"] not in STORAGES:
+        sys.exit(f"❌ {i['name']} 的 storage 只能是 {'／'.join(STORAGES)}，收到「{i['storage']}」")
     i["amount"] = (
         round(i["qty"] * i["price"])
         if i["qty"] is not None and i["price"] is not None
@@ -116,20 +119,32 @@ def copy_html(d, items, copy, show_price, blank):
     if show_price and not blank:
         amt = sum(i["amount"] or 0 for i in items)
         tag = {"含稅": "（含稅）", "未稅": "（未稅）"}.get(d.get("price_note", ""), "")
-        total = f"<div class='total'><span>合計{tag}</span><b>NT$ {amt:,}</b></div>"
-    qty_total = "" if blank else f"共 {len(items)} 項"
+        if d.get("tax_rate"):
+            tax = round(amt * d["tax_rate"])
+            total = (
+                f"<div class='total sub'><span>未稅</span>{amt:,}<span>營業稅</span>{tax:,}</div>"
+                f"<div class='total'><span>含稅合計</span><b>NT$ {amt + tax:,}</b></div>"
+            )
+        else:
+            total = f"<div class='total'><span>合計{tag}</span><b>NT$ {amt:,}</b></div>"
+    qty_total = "" if blank else f"共 {len(items)} 項" + (
+        f"・{d['packages']} 件" if d.get("packages") else ""
+    )
 
     storages = sorted(
-        {i["storage"] for i in items}, key=["常溫", "冷藏", "冷凍", "活體"].index
+        {i["storage"] for i in items}, key=STORAGES.index
     )
     chips = "".join(
         f"<span class='chip{' on' if s in storages else ''}'>{'■' if s in storages else '□'} {s}</span>"
-        for s in ["常溫", "冷藏", "冷凍", "活體"]
+        for s in STORAGES
     )
     care = [t for test, t in CARE if any(test(i) for i in items)]
     notes = "".join(
         f"<li>{e(t)}</li>"
-        for t in care + [co["receipt_note"]] + ([d["note"]] if d.get("note") else [])
+        for t in care
+        + [co["receipt_note"]]
+        + ([d["note"]] if d.get("note") else [])
+        + ([d["note_internal"]] if d.get("note_internal") and copy != "客戶聯" else [])
     )
 
     def kv(k, v):
@@ -148,6 +163,7 @@ def copy_html(d, items, copy, show_price, blank):
         kv("出貨單號", d.get("no", ""))
         + kv("出貨日期", d.get("date", ""))
         + kv("訂單編號", d.get("order", ""))
+        + kv("出貨類型", d.get("type", ""))
         + kv("配送方式", d.get("delivery", ""))
         + (kv("發票號碼", d["invoice"]) if d.get("invoice") else "")
     )
@@ -155,6 +171,12 @@ def copy_html(d, items, copy, show_price, blank):
         x
         for x in (f"統編 {co['tax_id']}", f"電話 {co['phone']}", co.get("address", ""))
         if x
+    )
+    gift = copy == "客戶聯" and not d.get("show_price", True) and not blank
+    sign = "" if gift else (
+        '<div class="sign"><div><span>出貨人</span></div><div><span>收貨人簽收／蓋章</span></div>'
+        '<div><span>簽收日期</span></div><div class="state"><span>到貨狀況</span>'
+        "<em>□ 完好　□ 異常（請註明）</em></div></div>"
     )
     return f"""
 <section class="page">
@@ -166,12 +188,7 @@ def copy_html(d, items, copy, show_price, blank):
   <table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
   <div class="sum"><div class="store">保存方式　{chips}</div><div class="cnt">{qty_total}</div>{total}</div>
   <ul class="notes">{notes}</ul>
-  <div class="sign">
-    <div><span>出貨人</span></div>
-    <div><span>收貨人簽收</span></div>
-    <div><span>簽收日期</span></div>
-    <div class="state"><span>到貨狀況</span><em>□ 完好　□ 異常（請註明）</em></div>
-  </div>
+  {sign}
 </section>"""
 
 
@@ -206,6 +223,7 @@ th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt
 .sum { display: flex; align-items: center; gap: 6mm; margin-top: 3mm; padding: 2.5mm 0; border-bottom: 2px solid #1d3a4f; }
 .store { font-size: 8.5pt; color: #6b7f8c; flex: 1; } .chip { margin-left: 3mm; color: #9aa8b1; } .chip.on { color: #1d3a4f; font-weight: 500; }
 .cnt { font-size: 8.5pt; color: #6b7f8c; }
+.total.sub { font-size: 9pt; color: #4a5f6e; } .total.sub span { margin-left: 3mm; }
 .total span { font-size: 8.5pt; color: #6b7f8c; margin-right: 3mm; } .total b { font-size: 13pt; font-weight: 500; color: #b5562b; }
 .notes { margin: 4mm 0 0; padding-left: 4.5mm; font-size: 8.5pt; color: #4a5f6e; line-height: 1.7; }
 .sign { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr 1fr 1.4fr; gap: 4mm; padding-top: 6mm; }
@@ -217,6 +235,8 @@ th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt
 def render(d, out, blank=False):
     master = load_master()
     items = [fill(i, master) for i in d.get("items", [])]
+    if any(i["line"] == "世界名酒" for i in items) and "宅配" in d.get("delivery", ""):
+        sys.exit("❌ 酒類只能面交或專人送達，不能宅配（11-01 定）。酒請另開一張面交的出貨單。")
     copies = d.get("copies") or ["客戶聯", "存根聯"]
     pages = "".join(
         copy_html(
