@@ -1,0 +1,256 @@
+#!/usr/bin/env python3
+"""炘和出貨單：一份出貨 JSON → A4 PDF（預設客戶聯＋存根聯）。
+
+  /usr/bin/python3 tools/xinhe_delivery_note.py 出貨單.json   # PDF 放在 JSON 旁邊，檔名＝出貨單號
+  /usr/bin/python3 tools/xinhe_delivery_note.py --blank 空白出貨單.pdf
+
+公司資料讀 config/xinhe_company.json（不進版控）。品項填 code 時，從商品主檔補品名、規格、單位、營業線。
+JSON 格式見 ~/Desktop/01_炘和管理顧問/00_共用與開業準備/出貨單/README.md。
+"""
+import html
+import json
+import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+COMPANY = json.loads((ROOT / "config/xinhe_company.json").read_text())
+MASTER = Path.home() / "Desktop/01_炘和管理顧問/00_共用與開業準備/商品與供應商主檔.xlsx"
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+
+ALL_COLS = ["#", "品名", "規格", "批次／效期", "數量", "單位", "單價", "金額", "備註"]
+STORAGE_BY_LINE = {
+    "嚴選海鮮": "冷凍",
+    "肉品": "冷凍",
+    "世界名酒": "常溫",
+    "台灣精品茶": "常溫",
+}
+CARE = [
+    (
+        lambda i: i["storage"] == "冷凍",
+        "冷凍品收到後請立即放入冷凍庫（−18°C 以下）保存；解凍後請勿再次冷凍。",
+    ),
+    (lambda i: i["storage"] == "冷藏", "冷藏品請置於 0–7°C 冷藏，並儘早食用。"),
+    (lambda i: i["storage"] == "活體", "活體海鮮請儘快處理，處理前置於陰涼處或冷藏。"),
+    (
+        lambda i: i["line"] == "台灣精品茶",
+        "茶葉請置於陰涼乾燥處，避免日照與異味；開封後請密封保存。",
+    ),
+    (
+        lambda i: i["line"] == "世界名酒",
+        "酒類請置於陰涼處、避免日照。飲酒過量，有害健康；禁止酒駕。",
+    ),
+]
+e = lambda s: html.escape(str(s if s is not None else ""))
+
+
+def load_master():
+    if not MASTER.exists():
+        return {}
+    from openpyxl import load_workbook
+
+    ws = load_workbook(MASTER, read_only=True, data_only=True)["商品"]
+    rows = ws.iter_rows(min_row=2, values_only=True)
+    return {
+        r[0]: {"name": r[1], "line": r[2], "spec": r[3], "unit": r[4]}
+        for r in rows
+        if r[0]
+    }
+
+
+def fill(item, master):
+    m = master.get(item.get("code"), {})
+    i = {k: item.get(k) or m.get(k) or "" for k in ("name", "line", "spec", "unit")}
+    i.update({k: item.get(k, "") for k in ("code", "batch", "expiry", "note")})
+    i["qty"], i["price"] = item.get("qty"), item.get("price")
+    i["storage"] = item.get("storage") or STORAGE_BY_LINE.get(i["line"], "常溫")
+    i["amount"] = (
+        round(i["qty"] * i["price"])
+        if i["qty"] is not None and i["price"] is not None
+        else None
+    )
+    return i
+
+
+num = lambda v: (
+    ""
+    if v is None
+    else (f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}".rstrip("0"))
+)
+
+
+def copy_html(d, items, copy, show_price, blank):
+    co = COMPANY
+    cu = d.get("customer", {})
+    logo = Path(os.path.expanduser(co["logo"]))
+    logo_svg = logo.read_text() if logo.exists() else f"<b>{e(co['name'])}</b>"
+    cols = (
+        ["#", "品名", "規格", "批次／效期", "數量", "單位"]
+        + (["單價", "金額"] if show_price else [])
+        + ["備註"]
+    )
+    cls = [f"c{ALL_COLS.index(c)}" for c in cols]
+    head = "".join(f"<th class='{k}'>{c}</th>" for k, c in zip(cls, cols))
+    body = ""
+    for n, i in enumerate(items, 1):
+        bx = "<br>".join(
+            x for x in (e(i["batch"]), e(i["expiry"] and f"效期 {i['expiry']}")) if x
+        )
+        name = e(i["name"]) + (
+            f"<div class='code'>{e(i['code'])}</div>" if i["code"] else ""
+        )
+        cells = [n, name, e(i["spec"]), bx, num(i["qty"]), e(i["unit"])]
+        cells += [num(i["price"]), num(i["amount"])] if show_price else []
+        cells += [e(i["note"])]
+        body += (
+            "<tr>"
+            + "".join(f"<td class='{k}'>{v}</td>" for k, v in zip(cls, cells))
+            + "</tr>"
+        )
+    for _ in range(max(0, (12 if blank else 3) - len(items))):
+        body += "<tr class='empty'>" + "<td></td>" * len(cols) + "</tr>"
+
+    total = ""
+    if show_price and not blank:
+        amt = sum(i["amount"] or 0 for i in items)
+        tag = {"含稅": "（含稅）", "未稅": "（未稅）"}.get(d.get("price_note", ""), "")
+        total = f"<div class='total'><span>合計{tag}</span><b>NT$ {amt:,}</b></div>"
+    qty_total = "" if blank else f"共 {len(items)} 項"
+
+    storages = sorted(
+        {i["storage"] for i in items}, key=["常溫", "冷藏", "冷凍", "活體"].index
+    )
+    chips = "".join(
+        f"<span class='chip{' on' if s in storages else ''}'>{'■' if s in storages else '□'} {s}</span>"
+        for s in ["常溫", "冷藏", "冷凍", "活體"]
+    )
+    care = [t for test, t in CARE if any(test(i) for i in items)]
+    notes = "".join(
+        f"<li>{e(t)}</li>"
+        for t in care + [co["receipt_note"]] + ([d["note"]] if d.get("note") else [])
+    )
+
+    def kv(k, v):
+        return f"<div class='kv'><span>{k}</span><b>{e(v)}</b></div>"
+
+    left = (
+        kv("客戶", cu.get("name", ""))
+        + kv("統一編號", cu.get("tax_id", ""))
+        + kv(
+            "收件人",
+            " ".join(x for x in (cu.get("contact", ""), cu.get("phone", "")) if x),
+        )
+        + kv("收件地址", cu.get("address", ""))
+    )
+    right = (
+        kv("出貨單號", d.get("no", ""))
+        + kv("出貨日期", d.get("date", ""))
+        + kv("訂單編號", d.get("order", ""))
+        + kv("配送方式", d.get("delivery", ""))
+        + (kv("發票號碼", d["invoice"]) if d.get("invoice") else "")
+    )
+    contact = "　".join(
+        x
+        for x in (f"統編 {co['tax_id']}", f"電話 {co['phone']}", co.get("address", ""))
+        if x
+    )
+    return f"""
+<section class="page">
+  <header>
+    <div class="brand"><div class="logo">{logo_svg}</div><div class="co">{e(co['name'])}<small>{e(contact)}</small></div></div>
+    <div class="title"><h1>出貨單</h1><span class="copy">{e(copy)}</span></div>
+  </header>
+  <div class="info"><div>{left}</div><div>{right}</div></div>
+  <table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
+  <div class="sum"><div class="store">保存方式　{chips}</div><div class="cnt">{qty_total}</div>{total}</div>
+  <ul class="notes">{notes}</ul>
+  <div class="sign">
+    <div><span>出貨人</span></div>
+    <div><span>收貨人簽收</span></div>
+    <div><span>簽收日期</span></div>
+    <div class="state"><span>到貨狀況</span><em>□ 完好　□ 異常（請註明）</em></div>
+  </div>
+</section>"""
+
+
+CSS = """
+@page { size: A4; margin: 13mm 14mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Source Han Sans TC', 'PingFang TC', sans-serif; color: #1d3a4f; font-size: 10pt; }
+.page { page-break-after: always; min-height: 270mm; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; }
+header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #1d3a4f; padding-bottom: 4mm; }
+.brand { display: flex; align-items: center; gap: 4mm; }
+.logo svg { height: 14mm; width: auto; display: block; }
+.co { font-size: 13pt; font-weight: 500; letter-spacing: .08em; }
+.co small { display: block; font-size: 8pt; font-weight: 400; letter-spacing: 0; color: #4a5f6e; margin-top: 1mm; }
+.title { text-align: right; }
+h1 { margin: 0; font-size: 22pt; font-weight: 500; letter-spacing: .5em; margin-right: -.5em; }
+.copy { display: inline-block; margin-top: 1.5mm; font-size: 8.5pt; color: #fff; background: #b5562b; padding: .6mm 3mm; letter-spacing: .2em; }
+.info { display: grid; grid-template-columns: 1.25fr 1fr; gap: 8mm; margin: 5mm 0 4mm; }
+.kv { display: flex; border-bottom: 1px solid #d5dde2; padding: 1.6mm 0; min-height: 7.5mm; }
+.kv span { width: 21mm; flex: none; color: #6b7f8c; font-size: 8.5pt; padding-top: .5mm; }
+.kv b { font-weight: 500; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.c4 { width: 13mm; } .c8 { padding-left: 3mm; }
+th { background: #1d3a4f; color: #fff; font-weight: 500; font-size: 8.5pt; padding: 2mm 1.5mm; text-align: left; }
+td { border-bottom: 1px solid #d5dde2; padding: 2.2mm 1.5mm; vertical-align: top; }
+tr.empty td { height: 9mm; }
+.c0 { width: 7mm; text-align: center; } .c4, .c6, .c7 { text-align: right; white-space: nowrap; }
+.c3 { font-size: 8.5pt; color: #4a5f6e; width: 27mm; } .c2 { width: 22mm; } .c5 { width: 11mm; text-align: center; }
+th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt; }
+.c6, .c7 { width: 17mm; } .c8 { width: 20mm; font-size: 8.5pt; } th.c5 { text-align: center; }
+.code { font-size: 7.5pt; color: #8a9aa5; margin-top: .5mm; }
+.sum { display: flex; align-items: center; gap: 6mm; margin-top: 3mm; padding: 2.5mm 0; border-bottom: 2px solid #1d3a4f; }
+.store { font-size: 8.5pt; color: #6b7f8c; flex: 1; } .chip { margin-left: 3mm; color: #9aa8b1; } .chip.on { color: #1d3a4f; font-weight: 500; }
+.cnt { font-size: 8.5pt; color: #6b7f8c; }
+.total span { font-size: 8.5pt; color: #6b7f8c; margin-right: 3mm; } .total b { font-size: 13pt; font-weight: 500; color: #b5562b; }
+.notes { margin: 4mm 0 0; padding-left: 4.5mm; font-size: 8.5pt; color: #4a5f6e; line-height: 1.7; }
+.sign { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr 1fr 1.4fr; gap: 4mm; padding-top: 6mm; }
+.sign div { border-top: 1px solid #1d3a4f; padding-top: 1.5mm; height: 20mm; font-size: 8.5pt; color: #6b7f8c; }
+.sign em { display: block; font-style: normal; margin-top: 4mm; color: #1d3a4f; }
+"""
+
+
+def render(d, out, blank=False):
+    master = load_master()
+    items = [fill(i, master) for i in d.get("items", [])]
+    copies = d.get("copies") or ["客戶聯", "存根聯"]
+    pages = "".join(
+        copy_html(
+            d, items, c, blank or c != "客戶聯" or d.get("show_price", True), blank
+        )
+        for c in copies
+    )
+    doc = f"<!DOCTYPE html><html lang='zh-Hant'><head><meta charset='utf-8'><style>{CSS}</style></head><body>{pages}</body></html>"
+    with tempfile.TemporaryDirectory() as t:
+        src = Path(t) / "note.html"
+        src.write_text(doc)
+        subprocess.run(
+            [
+                CHROME,
+                "--headless=new",
+                "--disable-gpu",
+                f"--user-data-dir={t}/profile",
+                "--no-pdf-header-footer",
+                f"--print-to-pdf={out}",
+                src.as_uri(),
+            ],
+            check=True,
+            capture_output=True,
+            timeout=60,
+        )
+    print(f"✅ {out}")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:2] == ["--blank"]:
+        render(
+            {"copies": ["客戶聯", "存根聯"]}, Path(sys.argv[2]).resolve(), blank=True
+        )
+    else:
+        src = Path(sys.argv[1]).resolve()
+        d = json.loads(src.read_text())
+        render(d, src.with_name(f"{d['no']}.pdf"))
