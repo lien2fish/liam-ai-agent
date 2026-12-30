@@ -217,11 +217,20 @@ def upload_video(cfg, pt, path, title, text, on_id):
                  "start_offset": start, "access_token": pt},
                 f.read(end - start),
             )
-            req = urllib.request.Request(base, data=body, method="POST", headers={"Content-Type": ctype})
-            try:
-                r = json.load(urllib.request.urlopen(req, timeout=300))
-            except urllib.error.HTTPError as e:
-                raise RuntimeError(f"HTTP {e.code} {e.read().decode()[:300]}")
+            # 12-30 勞保長片傳到一半 FB 回 503：同一段重傳是安全的（finish 之前不會公開），5xx／斷線重試 3 次
+            for attempt in range(4):
+                req = urllib.request.Request(base, data=body, method="POST", headers={"Content-Type": ctype})
+                try:
+                    r = json.load(urllib.request.urlopen(req, timeout=300))
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code < 500 or attempt == 3:
+                        raise RuntimeError(f"HTTP {e.code} {e.read().decode()[:300]}")
+                except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+                    if attempt == 3:
+                        raise RuntimeError(f"FB 分段上傳斷線：{e}")
+                log(f"分段上傳 offset {start} 失敗，{30 * (attempt + 1)} 秒後重試")
+                time.sleep(30 * (attempt + 1))
             nxt = int(r["start_offset"])
             if nxt <= start:
                 raise RuntimeError(f"FB 分段上傳卡在 offset {start}")
