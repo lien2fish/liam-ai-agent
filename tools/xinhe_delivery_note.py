@@ -121,9 +121,13 @@ def copy_html(d, items, copy, show_price, blank):
         tag = {"含稅": "（含稅）", "未稅": "（未稅）"}.get(d.get("price_note", ""), "")
         if d.get("tax_rate"):
             tax = round(amt * d["tax_rate"])
+            rate = f"{d['tax_rate'] * 100:g}%"
             total = (
-                f"<div class='total sub'><span>未稅</span>{amt:,}<span>營業稅</span>{tax:,}</div>"
-                f"<div class='total'><span>含稅合計</span><b>NT$ {amt + tax:,}</b></div>"
+                "<div class='taxbox'>"
+                f"<div><span>未稅小計</span><i>NT$ {amt:,}</i></div>"
+                f"<div><span>營業稅 {rate}</span><i>NT$ {tax:,}</i></div>"
+                f"<div class='grand'><span>含稅合計</span><b>NT$ {amt + tax:,}</b></div>"
+                "</div>"
             )
         else:
             total = f"<div class='total'><span>合計{tag}</span><b>NT$ {amt:,}</b></div>"
@@ -225,6 +229,9 @@ th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt
 .sum { display: flex; align-items: center; gap: 6mm; margin-top: 3mm; padding: 2.5mm 0; border-bottom: 2px solid #1d3a4f; }
 .store { font-size: 8.5pt; color: #6b7f8c; flex: 1; } .chip { margin-left: 3mm; color: #9aa8b1; } .chip.on { color: #1d3a4f; font-weight: 500; }
 .cnt { font-size: 8.5pt; color: #6b7f8c; }
+.taxbox { min-width: 62mm; } .taxbox div { display: flex; justify-content: space-between; align-items: baseline; padding: 0.6mm 0; font-size: 10pt; }
+.taxbox span { font-size: 9pt; color: #4a5f6e; } .taxbox i { font-style: normal; }
+.taxbox .grand { border-top: 1px solid #c9d2d9; margin-top: 1mm; padding-top: 1.5mm; } .taxbox .grand span { color: #1d3a4f; } .taxbox b { font-size: 13pt; font-weight: 500; color: #b5562b; }
 .total.sub { font-size: 9pt; color: #4a5f6e; } .total.sub span { margin-left: 3mm; }
 .total span { font-size: 8.5pt; color: #6b7f8c; margin-right: 3mm; } .total b { font-size: 13pt; font-weight: 500; color: #b5562b; }
 .bank { margin-top: 3mm; padding: 2.5mm 3mm; background: #f3f5f7; font-size: 9pt; color: #1d3a4f; } .bank span { font-size: 8.5pt; color: #6b7f8c; margin: 0 2mm 0 5mm; } .bank span:first-child { margin-left: 0; } .bank b { font-weight: 500; letter-spacing: 0.3px; }
