@@ -264,3 +264,6 @@ if __name__ == "__main__":
         src = Path(sys.argv[1]).resolve()
         d = json.loads(src.read_text())
         render(d, src.with_name(f"{d['no']}.pdf"))
+        send = src.parent / "傳客戶" / d["no"]
+        send.mkdir(parents=True, exist_ok=True)
+        render({**d, "copies": ["客戶聯"]}, send / "炘和出貨單.pdf")
