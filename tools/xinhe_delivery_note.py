@@ -266,4 +266,6 @@ if __name__ == "__main__":
         render(d, src.with_name(f"{d['no']}.pdf"))
         send = src.parent / "傳客戶" / d["no"]
         send.mkdir(parents=True, exist_ok=True)
-        render({**d, "copies": ["客戶聯"]}, send / "炘和出貨單.pdf")
+        cu = d.get("customer", {})
+        who = cu.get("short") or cu.get("name") or "客戶"
+        render({**d, "copies": ["客戶聯"]}, send / f"{who}出貨單.pdf")
