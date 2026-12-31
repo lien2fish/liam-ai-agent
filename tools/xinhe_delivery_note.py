@@ -115,20 +115,22 @@ def copy_html(d, items, copy, show_price, blank):
     for _ in range(max(0, (12 if blank else 3) - len(items))):
         body += "<tr class='empty'>" + "<td></td>" * len(cols) + "</tr>"
 
-    total = ""
+    total = foot = ""
     if show_price and not blank:
         amt = sum(i["amount"] or 0 for i in items)
         tag = {"含稅": "（含稅）", "未稅": "（未稅）"}.get(d.get("price_note", ""), "")
         if d.get("tax_rate"):
             tax = round(amt * d["tax_rate"])
             rate = f"{d['tax_rate'] * 100:g}%"
-            total = (
-                "<div class='taxbox'>"
-                f"<div><span>未稅小計</span><i>NT$ {amt:,}</i></div>"
-                f"<div><span>營業稅 {rate}</span><i>NT$ {tax:,}</i></div>"
-                f"<div class='grand'><span>含稅合計</span><b>NT$ {amt + tax:,}</b></div>"
-                "</div>"
-            )
+            lead = len(cols) - 2
+            foot = "<tfoot>" + "".join(
+                f"<tr class='{k}'><td colspan='{lead}'>{lab}</td><td class='c7'>{val}</td><td></td></tr>"
+                for k, lab, val in (
+                    ("ft", "總額", f"{amt:,}"),
+                    ("ft", f"營業稅 {rate}", f"{tax:,}"),
+                    ("ft grand", "稅後總金額", f"NT$ {amt + tax:,}"),
+                )
+            ) + "</tfoot>"
         else:
             total = f"<div class='total'><span>合計{tag}</span><b>NT$ {amt:,}</b></div>"
     qty_total = "" if blank else f"共 {len(items)} 項" + (
@@ -191,7 +193,7 @@ def copy_html(d, items, copy, show_price, blank):
     <div class="title"><h1>出貨單</h1><span class="copy">{e(copy)}</span></div>
   </header>
   <div class="info"><div>{left}</div><div>{right}</div></div>
-  <table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
+  <table><thead><tr>{head}</tr></thead><tbody>{body}</tbody>{foot}</table>
   <div class="sum"><div class="store">保存方式　{chips}</div><div class="cnt">{qty_total}</div>{total}</div>
   {bank}
   <ul class="notes">{notes}</ul>
@@ -229,9 +231,10 @@ th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt
 .sum { display: flex; align-items: center; gap: 6mm; margin-top: 3mm; padding: 2.5mm 0; border-bottom: 2px solid #1d3a4f; }
 .store { font-size: 8.5pt; color: #6b7f8c; flex: 1; } .chip { margin-left: 3mm; color: #9aa8b1; } .chip.on { color: #1d3a4f; font-weight: 500; }
 .cnt { font-size: 8.5pt; color: #6b7f8c; }
-.taxbox { min-width: 62mm; } .taxbox div { display: flex; justify-content: space-between; align-items: baseline; padding: 0.6mm 0; font-size: 10pt; }
-.taxbox span { font-size: 9pt; color: #4a5f6e; } .taxbox i { font-style: normal; }
-.taxbox .grand { border-top: 1px solid #c9d2d9; margin-top: 1mm; padding-top: 1.5mm; } .taxbox .grand span { color: #1d3a4f; } .taxbox b { font-size: 13pt; font-weight: 500; color: #b5562b; }
+tfoot td { padding: 1.6mm 2mm; text-align: right; font-size: 9.5pt; border: none; }
+tfoot tr.ft:first-child td { border-top: 1.5px solid #1d3a4f; padding-top: 2.5mm; }
+tfoot td.c7 { font-variant-numeric: tabular-nums; }
+tfoot tr.grand td { font-size: 11pt; font-weight: 500; color: #b5562b; border-top: 1px solid #c9d2d9; }
 .total.sub { font-size: 9pt; color: #4a5f6e; } .total.sub span { margin-left: 3mm; }
 .total span { font-size: 8.5pt; color: #6b7f8c; margin-right: 3mm; } .total b { font-size: 13pt; font-weight: 500; color: #b5562b; }
 .bank { margin-top: 3mm; padding: 2.5mm 3mm; background: #f3f5f7; font-size: 9pt; color: #1d3a4f; } .bank span { font-size: 8.5pt; color: #6b7f8c; margin: 0 2mm 0 5mm; } .bank span:first-child { margin-left: 0; } .bank b { font-weight: 500; letter-spacing: 0.3px; }
