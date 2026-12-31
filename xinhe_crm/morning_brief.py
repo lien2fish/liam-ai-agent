@@ -8,7 +8,7 @@
   2. 生日在今天～後天（C 分群的「切入點 生日 M/D」，與炘和客戶的「生日」欄）
   3. 炘和客戶超過 60 天沒回購（最多 2 位，近 30 天聯絡過的跳過）
   4. 補滿：開發名單「未聯絡」，依 A 已下單 → B 企業團保 → D 鉅鑫舊客 → E 扶輪社友，名單順序
-另附：Notion「炘和待辦」還沒完成的事項（2026-12-31 Lien 要求每天提醒）；奇數月 14、15 日在最上面提醒營業稅申報截止（2026-12-31 Lien 要求前一天＋當天）；個人銷售超過 7 天未收款、本月個人銷售對 8 萬門檻的進度（達 70% 才顯示）。
+另附：Notion「炘和待辦」還沒完成的事項（2026-12-31 Lien 要求每天提醒）；報稅截止的前一天與當天在最上面提醒：營業稅每奇數月 15 日、扣繳 1/31、營所稅結算 5/31、暫繳 9/30（2026-12-31 Lien 要求）；個人銷售超過 7 天未收款、本月個人銷售對 8 萬門檻的進度（達 70% 才顯示）。
 
 一次推播 = 1 則總覽 ＋ 最多 4 則開場白（各自一個對話框，長按就能複製），LINE 額度只算 1 則。
 ⛔ 只推給 Lien 自己，不會傳給任何客戶。內容含客戶姓名與電話：只走 LINE，不 commit、不印進 Actions log。
@@ -39,6 +39,23 @@ def vat_alert(day):
     first = (day.month - 3) % 12 + 1
     when = "今天" if day.day == 15 else "明天"
     return f"🧾 營業稅{when}（{day.month}/15）截止：申報 {first}–{first + 1} 月（沒有銷售也要報）"
+
+
+ANNUAL_TAX = {
+    (1, 31): "扣繳憑單申報：申報去年付出的薪資、租金、執行業務報酬等（沒付過就不用報）；2/10 前把憑單給所得人",
+    (5, 31): "營所稅結算申報：申報去年全年所得（從 2028 年起同時辦未分配盈餘）",
+    (9, 30): "營所稅暫繳申報：去年應納稅額的一半，2,000 元以下免辦",
+}
+
+
+def annual_alert(day):
+    """年度報稅截止日的前一天與當天提醒；截止日遇假日會順延，提早提醒不會錯過。"""
+    for (m, dd), what in ANNUAL_TAX.items():
+        due = date(day.year, m, dd)
+        if 0 <= (due - day).days <= 1:
+            when = "今天" if due == day else "明天"
+            return f"🧾 {when}（{m}/{dd}）截止｜{what}"
+    return ""
 CLOSED = {"婉拒", "請勿再聯絡", "成交"}
 COLD_ORDER = ["A 已下單", "B 企業團保", "D 鉅鑫舊客", "E 扶輪社友"]
 
@@ -214,8 +231,9 @@ def main():
         f"☀️ 炘和業務晨報 {TODAY:%m/%d}（{WEEK[TODAY.weekday()]}）",
         "",
     ]
-    if vat_alert(TODAY):
-        lines += [vat_alert(TODAY), ""]
+    alerts = [a for a in (vat_alert(TODAY), annual_alert(TODAY)) if a]
+    if alerts:
+        lines += alerts + [""]
     lines += [
         f"今天找這 {len(picks)} 位：",
     ]
