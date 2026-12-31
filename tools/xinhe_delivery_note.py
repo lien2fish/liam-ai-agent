@@ -147,6 +147,14 @@ def copy_html(d, items, copy, show_price, blank):
         + ([d["note_internal"]] if d.get("note_internal") and copy != "客戶聯" else [])
     )
 
+    bk = co.get("bank")
+    bank = (
+        f"<div class='bank'><span>匯款帳戶</span>{e(bk['name'])}（代碼 {e(bk['code'])}）"
+        f"<span>帳號</span><b>{e(bk['account'])}</b><span>戶名</span>{e(bk['holder'])}</div>"
+        if bk and show_price
+        else ""
+    )
+
     def kv(k, v):
         return f"<div class='kv'><span>{k}</span><b>{e(v)}</b></div>"
 
@@ -181,6 +189,7 @@ def copy_html(d, items, copy, show_price, blank):
   <div class="info"><div>{left}</div><div>{right}</div></div>
   <table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
   <div class="sum"><div class="store">保存方式　{chips}</div><div class="cnt">{qty_total}</div>{total}</div>
+  {bank}
   <ul class="notes">{notes}</ul>
 </section>"""
 
@@ -218,6 +227,7 @@ th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt
 .cnt { font-size: 8.5pt; color: #6b7f8c; }
 .total.sub { font-size: 9pt; color: #4a5f6e; } .total.sub span { margin-left: 3mm; }
 .total span { font-size: 8.5pt; color: #6b7f8c; margin-right: 3mm; } .total b { font-size: 13pt; font-weight: 500; color: #b5562b; }
+.bank { margin-top: 3mm; padding: 2.5mm 3mm; background: #f3f5f7; font-size: 9pt; color: #1d3a4f; } .bank span { font-size: 8.5pt; color: #6b7f8c; margin: 0 2mm 0 5mm; } .bank span:first-child { margin-left: 0; } .bank b { font-weight: 500; letter-spacing: 0.3px; }
 .notes { margin: 4mm 0 0; padding-left: 4.5mm; font-size: 8.5pt; color: #4a5f6e; line-height: 1.7; }
 """
 
