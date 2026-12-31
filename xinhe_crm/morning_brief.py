@@ -8,7 +8,7 @@
   2. 生日在今天～後天（C 分群的「切入點 生日 M/D」，與炘和客戶的「生日」欄）
   3. 炘和客戶超過 60 天沒回購（最多 2 位，近 30 天聯絡過的跳過）
   4. 補滿：開發名單「未聯絡」，依 A 已下單 → B 企業團保 → D 鉅鑫舊客 → E 扶輪社友，名單順序
-另附：個人銷售超過 7 天未收款、本月個人銷售對 8 萬門檻的進度（達 70% 才顯示）。
+另附：奇數月 14、15 日在最上面提醒營業稅申報截止（2026-12-31 Lien 要求前一天＋當天）；個人銷售超過 7 天未收款、本月個人銷售對 8 萬門檻的進度（達 70% 才顯示）。
 
 一次推播 = 1 則總覽 ＋ 最多 4 則開場白（各自一個對話框，長按就能複製），LINE 額度只算 1 則。
 ⛔ 只推給 Lien 自己，不會傳給任何客戶。內容含客戶姓名與電話：只走 LINE，不 commit、不印進 Actions log。
@@ -30,6 +30,15 @@ REPURCHASE_DAYS = 60
 THRESHOLD = 80000
 TODAY = datetime.now(timezone(timedelta(hours=8))).date()
 WEEK = "一二三四五六日"
+
+
+def vat_alert(day):
+    """營業稅每奇數月 15 日截止，申報前兩個月；14 日提醒明天、15 日提醒今天。"""
+    if day.month % 2 == 0 or day.day not in (14, 15):
+        return ""
+    first = (day.month - 3) % 12 + 1
+    when = "今天" if day.day == 15 else "明天"
+    return f"🧾 營業稅{when}（{day.month}/15）截止：申報 {first}–{first + 1} 月（沒有銷售也要報）"
 CLOSED = {"婉拒", "請勿再聯絡", "成交"}
 COLD_ORDER = ["A 已下單", "B 企業團保", "D 鉅鑫舊客", "E 扶輪社友"]
 
@@ -199,6 +208,10 @@ def main():
     lines = [
         f"☀️ 炘和業務晨報 {TODAY:%m/%d}（{WEEK[TODAY.weekday()]}）",
         "",
+    ]
+    if vat_alert(TODAY):
+        lines += [vat_alert(TODAY), ""]
+    lines += [
         f"今天找這 {len(picks)} 位：",
     ]
     bubbles = []
