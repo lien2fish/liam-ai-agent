@@ -1,6 +1,6 @@
 {
   "_note": "新公司法定申報時程。日期依現行稅法，若法規修正需同步更新。公司設立後把 active 改成 true 才會真的寄提醒。",
-  "active": false,
+  "active": true,
   "company": "（待定名）",
   "items": [
     {
