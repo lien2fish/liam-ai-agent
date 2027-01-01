@@ -111,7 +111,8 @@ def main():
         "尚未填「上次拜訪日」的客戶，拜訪後在 Notion 填日期，系統即自動接手排程。",
     ]
     report = "\n".join(lines)
-    print(report, flush=True)
+    if not os.environ.get("GITHUB_ACTIONS"):  # 公開 repo 的執行紀錄誰都看得到，雲端不印名單
+        print(report, flush=True)
 
     if due and GMAIL_PW:
         msg = MIMEText(report.replace("\n", "<br>"), "html", "utf-8")

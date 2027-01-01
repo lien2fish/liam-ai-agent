@@ -79,7 +79,8 @@ def main():
     else:
         lines.append(f"\n（未來 {TRIGGER_DAYS} 天內無社友生日）")
     report = "\n".join(lines)
-    print(report, flush=True)
+    if not os.environ.get("GITHUB_ACTIONS"):  # 公開 repo 的執行紀錄誰都看得到，雲端不印名單
+        print(report, flush=True)
 
     if triggers and GMAIL_PW:
         msg = MIMEText(report.replace("\n", "<br>"), "html", "utf-8")

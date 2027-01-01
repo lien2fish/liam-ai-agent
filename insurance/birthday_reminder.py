@@ -91,7 +91,8 @@ def main():
     ]
     lines += table(hits) if hits else ["", f"（未來 {WINDOW} 天內無客戶生日）"]
     report = "\n".join(lines)
-    print(report, flush=True)
+    if not os.environ.get("GITHUB_ACTIONS"):  # 公開 repo 的執行紀錄誰都看得到，雲端不印名單
+        print(report, flush=True)
 
     if hits and GMAIL_PW:
         msg = MIMEText(report.replace("\n", "<br>"), "html", "utf-8")
