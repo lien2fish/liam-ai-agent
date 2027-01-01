@@ -7,6 +7,7 @@
 公司資料讀 config/xinhe_company.json（不進版控）。品項填 code 時，從商品主檔補品名、規格、單位、營業線。
 JSON 格式見 ~/Desktop/01_炘和管理顧問/00_共用與開業準備/出貨單/README.md。
 """
+from decimal import Decimal, ROUND_HALF_UP
 import html
 import json
 import os
@@ -61,27 +62,32 @@ def load_master():
     }
 
 
+def rounded_product(a, b):
+    return int((Decimal(str(a)) * Decimal(str(b))).to_integral_value(rounding=ROUND_HALF_UP))
+
+
 def fill(item, master):
     m = master.get(item.get("code"), {})
     i = {k: item.get(k) or m.get(k) or "" for k in ("name", "line", "spec", "unit")}
     i.update({k: item.get(k, "") for k in ("code", "batch", "expiry", "note")})
     i["qty"], i["price"] = item.get("qty"), item.get("price")
+    i["line"] = i["line"].strip()
+    for key in ("qty", "price"):
+        v = i[key]
+        if type(v) not in (int, float) or not Decimal(str(v)).is_finite() or v < 0 or (key == "qty" and v == 0):
+            sys.exit(f"❌ {i['name'] or '品項'} 的 {key} 缺漏或不合法（贈品單價請填 0）")
     i["storage"] = item.get("storage") or STORAGE_BY_LINE.get(i["line"], "常溫")
     if i["storage"] not in STORAGES:
         sys.exit(f"❌ {i['name']} 的 storage 只能是 {'／'.join(STORAGES)}，收到「{i['storage']}」")
-    i["amount"] = (
-        round(i["qty"] * i["price"])
-        if i["qty"] is not None and i["price"] is not None
-        else None
-    )
+    i["amount"] = rounded_product(i["qty"], i["price"])
     return i
 
 
-num = lambda v: (
-    ""
-    if v is None
-    else (f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}".rstrip("0"))
-)
+def num(v):
+    if v is None:
+        return ""
+    text = format(Decimal(str(v)), ",f")
+    return text.rstrip("0").rstrip(".") if "." in text else text
 
 
 def copy_html(d, items, copy, show_price, blank):
@@ -120,7 +126,7 @@ def copy_html(d, items, copy, show_price, blank):
         amt = sum(i["amount"] or 0 for i in items)
         tag = {"含稅": "（含稅）", "未稅": "（未稅）"}.get(d.get("price_note", ""), "")
         if d.get("tax_rate"):
-            tax = round(amt * d["tax_rate"])
+            tax = rounded_product(amt, d["tax_rate"])
             rate = f"{d['tax_rate'] * 100:g}%"
             lead = len(cols) - 2
             foot = "<tfoot>" + "".join(
@@ -134,7 +140,7 @@ def copy_html(d, items, copy, show_price, blank):
         else:
             total = f"<div class='total'><span>合計{tag}</span><b>NT$ {amt:,}</b></div>"
     qty_total = "" if blank else f"共 {len(items)} 項" + (
-        f"・{d['packages']} 件" if d.get("packages") else ""
+        f"・{e(d['packages'])} 件" if d.get("packages") else ""
     )
 
     storages = sorted(
@@ -231,6 +237,7 @@ th.c4, th.c6, th.c7 { text-align: right; } th.c3 { color: #fff; font-size: 8.5pt
 .sum { display: flex; align-items: center; gap: 6mm; margin-top: 3mm; padding: 2.5mm 0; border-bottom: 2px solid #1d3a4f; }
 .store { font-size: 8.5pt; color: #6b7f8c; flex: 1; } .chip { margin-left: 3mm; color: #9aa8b1; } .chip.on { color: #1d3a4f; font-weight: 500; }
 .cnt { font-size: 8.5pt; color: #6b7f8c; }
+tfoot { display: table-row-group; }
 tfoot td { padding: 1.6mm 2mm; text-align: right; font-size: 9.5pt; border: none; }
 tfoot tr.ft:first-child td { border-top: 1.5px solid #1d3a4f; padding-top: 2.5mm; }
 tfoot td.c7 { font-variant-numeric: tabular-nums; }
@@ -243,11 +250,15 @@ tfoot tr.grand td { font-size: 11pt; font-weight: 500; color: #b5562b; border-to
 
 
 def render(d, out, blank=False):
+    if not blank and not d.get("items"):
+        sys.exit("❌ 出貨單至少要有一個品項")
     master = load_master()
     items = [fill(i, master) for i in d.get("items", [])]
     if any(i["line"] == "世界名酒" for i in items) and "宅配" in d.get("delivery", ""):
         sys.exit("❌ 酒類只能面交或專人送達，不能宅配（11-01 定）。酒請另開一張面交的出貨單。")
     copies = d.get("copies") or ["客戶聯", "存根聯"]
+    if not isinstance(copies, list) or any(c not in ("客戶聯", "存根聯") for c in copies):
+        sys.exit("❌ copies 只能是 客戶聯／存根聯")
     pages = "".join(
         copy_html(
             d, items, c, blank or c != "客戶聯" or d.get("show_price", True), blank
