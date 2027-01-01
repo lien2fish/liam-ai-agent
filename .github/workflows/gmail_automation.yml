@@ -23,6 +23,8 @@ jobs:
     # ⚠️ 清理報告（reports/gmail_cleanup_*.md）刻意不 commit，改寄 Email。
     #    表格裡「某銀行清了 N 封」只要 N>0，就等於對外證實這信箱是該行客戶，而 repo 是 public。
     #    與 repurchase_reminder／life_visit_reminder／birthday_reminder 一致。（2026-09-03 改）
+    env:
+      DIGEST_MODE: "1"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -54,6 +56,11 @@ jobs:
           # ⚠️ 刻意不把 reports/gmail_cleanup_*.md 併進 PDF——那份會 commit 進公開 repo。
           #    清理報告改由 gmail_monthly_cleanup.py 直接寄 Email。
           python3 scripts/md_to_pdf.py "day/新聞日報_$(date +%Y-%m-%d).pdf" 今日新聞摘要.md
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}
 
       - name: Commit 報告到 repo
         if: inputs.mode != 'dry_run' && inputs.mode != 'cleanup_only'

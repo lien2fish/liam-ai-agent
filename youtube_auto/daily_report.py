@@ -3,9 +3,8 @@
 
 用 YT_API_KEY 讀公開資料（不需 OAuth）。頻道以 handle 或 channel id 指定。
 """
-import json, os, smtplib, urllib.request, urllib.parse, urllib.error
+import json, os, urllib.request, urllib.parse, urllib.error
 from datetime import datetime
-from email.mime.text import MIMEText
 
 API_KEY = os.environ["YT_API_KEY"]
 HANDLE = os.environ.get("YT_REPORT_HANDLE", "UnknownHourCosmos")
@@ -122,13 +121,12 @@ def send_email(subject, body):
     if not GMAIL_APP_PASSWORD:
         print("⚠️ 無 GMAIL_APP_PASSWORD，略過寄信", flush=True)
         return
-    msg = MIMEText(body, "plain", "utf-8")
-    msg["Subject"] = subject
-    msg["From"] = GMAIL_USER
-    msg["To"] = GMAIL_USER
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
-        s.login(GMAIL_USER, GMAIL_APP_PASSWORD)
-        s.send_message(msg)
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from scripts.digest_mail import deliver
+    deliver(f"yt_channel_report-{PROFILE or 'main'}", subject, None, text=body,
+            section="頻道", sender=GMAIL_USER)
 
 
 def main():

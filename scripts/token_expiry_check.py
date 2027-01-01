@@ -6,9 +6,8 @@
 順便涵蓋 2026-08-25 那次的死法：session 被作廢（190/460），跟到期日無關。
 """
 
-import base64, json, os, smtplib, ssl, sys, urllib.error, urllib.parse, urllib.request
+import base64, json, os, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -283,16 +282,13 @@ def send_mail(broken, warn):
         hints.append(HINT_NOTION)
     lines += ["─" * 30, "", "<br>".join(hints)]
 
-    msg = MIMEText("<br>".join(lines), "html", "utf-8")
-    msg["Subject"] = subject
-    msg["From"] = formataddr(("Token 到期提醒", ADDR))
-    msg["To"] = ADDR
-    with smtplib.SMTP_SSL(
-        "smtp.gmail.com", 465, context=ssl.create_default_context()
-    ) as s:
-        s.login(ADDR, GMAIL_PW)
-        s.send_message(msg)
-    print(f"📧 已寄出（壞 {len(broken)} 項、快到期 {len(warn)} 項）")
+    if __package__:
+        from .digest_mail import deliver
+    else:
+        from digest_mail import deliver
+    deliver("token_expiry_check", subject, "<br>".join(lines),
+            section="系統", sender=formataddr(("Token 到期提醒", ADDR)), urgent=bool(broken))
+    print(f"📧 已交付（壞 {len(broken)} 項、快到期 {len(warn)} 項）")
 
 
 def main():

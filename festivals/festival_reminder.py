@@ -17,9 +17,8 @@ workflow_dispatch 即可（只寄信給自己，補跑安全）。
     python3 festivals/festival_reminder.py --list 2027  # 印出該年所有檔期日期
     FESTIVAL_TODAY=2026-07-27 python3 ...               # 模擬某一天
 """
-import json, os, smtplib, ssl, sys
+import json, os, sys
 from datetime import date, timedelta
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 from lunardate import LunarDate
@@ -179,15 +178,11 @@ def build_html(today, hits, upcoming, taboos):
 
 
 def send(subject, html):
-    msg = MIMEText(html, "html", "utf-8")
-    msg["Subject"] = subject
-    msg["From"] = formataddr(("鉅鑫 節慶備料提醒", ADDR))
-    msg["To"] = ADDR
-    with smtplib.SMTP_SSL(
-        "smtp.gmail.com", 465, context=ssl.create_default_context()
-    ) as s:
-        s.login(ADDR, GMAIL_PW)
-        s.send_message(msg)
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from scripts.digest_mail import deliver
+    deliver("festival_reminder", subject, html,
+            section="炘和", sender=formataddr(("鉅鑫 節慶備料提醒", ADDR)), urgent=subject.startswith("🔴"))
 
 
 def main():
@@ -248,7 +243,7 @@ def main():
         f"🧧 節慶備料提醒：{names}還有 {days} 天（{today}）",
         build_html(today, hits, upcoming, data["taboos"]),
     )
-    print(f"\n✅ Email 已寄出（{len(hits)} 個檔期命中）", flush=True)
+    print(f"\n✅ Email 已交付（{len(hits)} 個檔期命中）", flush=True)
 
 
 if __name__ == "__main__":

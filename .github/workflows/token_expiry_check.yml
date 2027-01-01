@@ -11,6 +11,8 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      DIGEST_MODE: "1"
     steps:
       - uses: actions/checkout@v4
 
@@ -28,3 +30,8 @@ jobs:
           LINE_NOTIFY_URL:    ${{ secrets.LINE_NOTIFY_URL }}
           LINE_NOTIFY_TOKEN:  ${{ secrets.LINE_NOTIFY_TOKEN }}
         run: python3 scripts/token_expiry_check.py
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}

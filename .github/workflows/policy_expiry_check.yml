@@ -12,6 +12,8 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      DIGEST_MODE: "1"
     steps:
       - uses: actions/checkout@v4
 
@@ -28,3 +30,8 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           POLICIES_PATH: ${{ github.workspace }}/workspace/insurance/active_policies.json
         run: python3 insurance/policy_expiry_check.py
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}

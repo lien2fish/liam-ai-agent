@@ -7,11 +7,8 @@
 ⚠️ repo 為 public，客戶資料只寄 Email、不寫入 repo。
 """
 import os
-import smtplib
-import ssl
 import sys
 from datetime import date, datetime
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -95,16 +92,10 @@ def main():
         print(report, flush=True)
 
     if hits and GMAIL_PW:
-        msg = MIMEText(report.replace("\n", "<br>"), "html", "utf-8")
-        msg["Subject"] = f"🎂 炘和客戶生日提醒：{len(hits)} 位即將生日（{today}）"
-        msg["From"] = formataddr(("炘和 CRM 生日提醒", ADDR))
-        msg["To"] = ADDR
-        with smtplib.SMTP_SSL(
-            "smtp.gmail.com", 465, context=ssl.create_default_context()
-        ) as s:
-            s.login(ADDR, GMAIL_PW)
-            s.send_message(msg)
-        print(f"✅ 已寄生日提醒 Email（{len(hits)} 位）", flush=True)
+        from scripts.digest_mail import deliver
+        deliver("birthday_reminder", f"🎂 炘和客戶生日提醒：{len(hits)} 位即將生日（{today}）", report.replace("\n", "<br>"),
+                section="炘和", sender=formataddr(("炘和 CRM 生日提醒", ADDR)))
+        print(f"✅ 已交付生日提醒 Email（{len(hits)} 位）", flush=True)
     elif not hits:
         print("窗口內無生日，不寄信", flush=True)
     else:

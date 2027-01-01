@@ -15,6 +15,8 @@ jobs:
     permissions:
       contents: write
 
+    env:
+      DIGEST_MODE: "1"
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -38,3 +40,8 @@ jobs:
       # ⚠️ 刻意不 commit 報告。報告含客戶姓名與手機，repo 為 public。
       # 與 life_visit_reminder／birthday_reminder／weekly_revenue_sprint 一致：客戶個資只走 Email。
       # （2026-08-21 修：原本每天自動 commit，已累積 56 份含個資的報告在公開 repo。）
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}

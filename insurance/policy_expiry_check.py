@@ -9,9 +9,7 @@
 """
 import json
 import os
-import smtplib
 from datetime import date, datetime
-from email.mime.text import MIMEText
 from pathlib import Path
 
 GMAIL_USER = os.environ.get("GMAIL_USER", "lien2fish@gmail.com")
@@ -50,13 +48,12 @@ def send_email(subject, body):
     if not GMAIL_APP_PASSWORD:
         print("⚠️ 未設定 GMAIL_APP_PASSWORD，略過寄信")
         return
-    msg = MIMEText(body, "plain", "utf-8")
-    msg["Subject"] = subject
-    msg["From"] = GMAIL_USER
-    msg["To"] = GMAIL_USER
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
-        server.login(GMAIL_USER, GMAIL_APP_PASSWORD)
-        server.send_message(msg)
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from scripts.digest_mail import deliver
+    deliver("policy_expiry_check", subject, None, text=body,
+            section="保險", sender=GMAIL_USER)
 
 
 def main():

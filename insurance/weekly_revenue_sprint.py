@@ -7,9 +7,8 @@ B組＝壽產/壽產團待拜訪客戶，依週次輪替每週 6 位（保單健
 勾了「拒絕行銷」的人不列入（個資法第 20 條）。
 ⚠️ repo 為 public，含客戶姓名/電話，只寄 Email、不寫入 repo。
 """
-import os, smtplib, ssl, sys
+import os, sys
 from datetime import date
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -97,16 +96,10 @@ def main():
     print(f"A組生日切入 {len(a_list)} 位、B組保單健檢 {len(b_list)} 位", flush=True)
 
     if GMAIL_PW and (a_list or b_list):
-        msg = MIMEText(html, "html", "utf-8")
-        msg["Subject"] = f"📋 營收衝刺週報 · 本週壽險名單（{today}）"
-        msg["From"] = formataddr(("炘和 營收衝刺", ADDR))
-        msg["To"] = ADDR
-        with smtplib.SMTP_SSL(
-            "smtp.gmail.com", 465, context=ssl.create_default_context()
-        ) as s:
-            s.login(ADDR, GMAIL_PW)
-            s.send_message(msg)
-        print("✅ 已寄營收衝刺週報 Email", flush=True)
+        from scripts.digest_mail import deliver
+        deliver("weekly_revenue_sprint", f"📋 營收衝刺週報 · 本週壽險名單（{today}）", html,
+                section="保險", sender=formataddr(("炘和 營收衝刺", ADDR)))
+        print("✅ 已交付營收衝刺週報 Email", flush=True)
     elif not GMAIL_PW:
         print("⚠️ 未設 GMAIL_APP_PASSWORD，跳過寄信（以下為預覽）\n", flush=True)
         print(html, flush=True)

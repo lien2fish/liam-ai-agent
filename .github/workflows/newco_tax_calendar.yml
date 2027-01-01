@@ -24,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
+    env:
+      DIGEST_MODE: "1"
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -39,3 +41,8 @@ jobs:
           TAX_TODAY: ${{ inputs.tax_today }}
           TAX_DRYRUN: ${{ inputs.dryrun }}
         run: python newco/tax_calendar.py
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}

@@ -6,13 +6,10 @@ IG 留言自動回覆 - 輪詢版
 
 import json
 import os, sys
-import smtplib
-import ssl
 import sys
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone, timedelta
-from email.mime.text import MIMEText
 from email.utils import formataddr
 from pathlib import Path
 
@@ -114,16 +111,12 @@ def send_pending_mail(pending):
             "─" * 30,
         ]
 
-    msg = MIMEText("<br>".join(lines), "html", "utf-8")
-    msg["Subject"] = f"🔔 有 {len(pending)} 則 IG 留言要你親自回（問價格／到貨）"
-    msg["From"] = formataddr(("IG 留言助理", ADDR))
-    msg["To"] = ADDR
-    with smtplib.SMTP_SSL(
-        "smtp.gmail.com", 465, context=ssl.create_default_context()
-    ) as s:
-        s.login(ADDR, GMAIL_PW)
-        s.send_message(msg)
-    log(f"  📧 已寄出人工回覆提醒（{len(pending)} 則）")
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from scripts.digest_mail import deliver
+    deliver("ig_comment_reply", f"🔔 有 {len(pending)} 則 IG 留言要你親自回（問價格／到貨）", "<br>".join(lines),
+            section="頻道", sender=formataddr(("IG 留言助理", ADDR)))
+    log(f"  📧 已交付人工回覆提醒（{len(pending)} 則）")
 
 
 def api_get(path, params=None):

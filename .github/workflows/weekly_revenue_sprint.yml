@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
+    env:
+      DIGEST_MODE: "1"
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -26,3 +28,8 @@ jobs:
           XINHE_NOTION_TOKEN:       ${{ secrets.XINHE_NOTION_TOKEN }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python insurance/weekly_revenue_sprint.py
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}

@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
+    env:
+      DIGEST_MODE: "1"
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -45,3 +47,8 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           GITHUB_TOKEN:       ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/weekly_review.py ${{ inputs.week && format('--week {0}', inputs.week) || '' }}
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}

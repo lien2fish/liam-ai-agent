@@ -6,9 +6,8 @@
 上次拜訪日空 = 待首次安排。到期窗口 REMINDER_DAYS（預設7）。
 ⚠️ repo 為 public，報告只寄 Email、不寫入 repo。
 """
-import os, smtplib, ssl, sys
+import os, sys
 from datetime import date, datetime
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -115,16 +114,10 @@ def main():
         print(report, flush=True)
 
     if due and GMAIL_PW:
-        msg = MIMEText(report.replace("\n", "<br>"), "html", "utf-8")
-        msg["Subject"] = f"🛡️ 壽險客戶拜訪提醒：{len(due)} 位本週待拜訪（{today}）"
-        msg["From"] = formataddr(("炘和 CRM 拜訪提醒", ADDR))
-        msg["To"] = ADDR
-        with smtplib.SMTP_SSL(
-            "smtp.gmail.com", 465, context=ssl.create_default_context()
-        ) as s:
-            s.login(ADDR, GMAIL_PW)
-            s.send_message(msg)
-        print(f"✅ 已寄拜訪提醒 Email（{len(due)} 位）", flush=True)
+        from scripts.digest_mail import deliver
+        deliver("life_visit_reminder", f"🛡️ 壽險客戶拜訪提醒：{len(due)} 位本週待拜訪（{today}）", report.replace("\n", "<br>"),
+                section="保險", sender=formataddr(("炘和 CRM 拜訪提醒", ADDR)))
+        print(f"✅ 已交付拜訪提醒 Email（{len(due)} 位）", flush=True)
     elif not due:
         print("本週無到期拜訪，不寄信", flush=True)
     else:

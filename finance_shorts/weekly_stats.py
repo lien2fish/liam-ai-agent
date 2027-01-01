@@ -118,6 +118,19 @@ def main(dry_run=False):
     subject = f"📊 金錢怪物週報 {w0:%m/%d}～{end:%m/%d}"
     print(subject + "\n\n" + body)
     if not dry_run:
+        workspace = Path.home() / "liam-workspace"
+        if workspace.is_dir():
+            import os
+            sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+            from scripts.digest_mail import deliver
+            os.environ.update(DIGEST_MODE="1", DIGEST_DIR=str(workspace / "digest"))
+            subprocess.run(["bash", str(Path(__file__).resolve().parents[1] / "scripts/push_digest.sh"),
+                            str(workspace), "check"], check=True)
+            deliver("finance_shorts", subject, None, text=body, section="頻道")
+            subprocess.run(["bash", str(Path(__file__).resolve().parents[1] / "scripts/push_digest.sh"),
+                            str(workspace), "local"], check=True)
+            print("✉️ 已加入每日彙整")
+            return
         subprocess.run([GH, "workflow", "run", "mail_notify.yml", "-f", f"subject={subject}", "-f", f"body={body}"],
                        check=True, capture_output=True)
         print("✉️ 已交給 GitHub 寄出")

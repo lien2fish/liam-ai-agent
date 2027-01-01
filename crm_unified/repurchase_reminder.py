@@ -18,9 +18,8 @@
 ⚠️ 內容含客戶姓名，**只走 LINE 推播、Email 與本機報告，不 commit**
 （workflow 刻意不 commit 報告，見 .github/workflows/repurchase_reminder.yml）。
 """
-import os, smtplib, ssl, sys
+import os, sys
 from datetime import datetime, date
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -143,15 +142,10 @@ def main():
 
     if due and GMAIL_PW:
         html = report.replace("\n", "<br>")
-        msg = MIMEText(html, "html", "utf-8")
-        msg["Subject"] = f"🔔 炘和回購提醒：{len(due)} 位客戶待跟進（{today}）"
-        msg["From"] = formataddr(("炘和 CRM", ADDR))
-        msg["To"] = ADDR
-        ctx = ssl.create_default_context()
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ctx) as s:
-            s.login(ADDR, GMAIL_PW)
-            s.send_message(msg)
-        print(f"✅ 已寄出回購提醒 Email 給 {ADDR}")
+        from scripts.digest_mail import deliver
+        deliver("repurchase_reminder", f"🔔 炘和回購提醒：{len(due)} 位客戶待跟進（{today}）", html,
+                section="炘和", sender=formataddr(("炘和 CRM", ADDR)))
+        print(f"✅ 已交付回購提醒 Email 給 {ADDR}")
     elif not due:
         print("無待回購客戶，不寄信")
     else:

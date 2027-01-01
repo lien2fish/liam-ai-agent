@@ -12,15 +12,10 @@
 import argparse
 import json
 import os
-import smtplib
-import ssl
 import subprocess
 import sys
 import time
 from datetime import date
-from email.mime.application import MIMEApplication
-from email.mime.multipart import MIMEMultipart
-from email.mime.text import MIMEText
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -419,19 +414,9 @@ def send_email(subject, body_html, pdf_path):
     if not pw:
         print("⚠️ 未設 GMAIL_APP_PASSWORD，略過寄信")
         return False
-    msg = MIMEMultipart()
-    msg["Subject"], msg["From"], msg["To"] = subject, MAIL, MAIL
-    msg.attach(MIMEText(body_html, "html", "utf-8"))
-    part = MIMEApplication(Path(pdf_path).read_bytes(), _subtype="pdf")
-    part.add_header(
-        "Content-Disposition", "attachment", filename=("utf-8", "", Path(pdf_path).name)
-    )
-    msg.attach(part)
-    with smtplib.SMTP_SSL(
-        "smtp.gmail.com", 465, context=ssl.create_default_context()
-    ) as s:
-        s.login(MAIL, pw)
-        s.send_message(msg)
+    from scripts.digest_mail import deliver
+    deliver("market_evening", subject, body_html,
+            section="股市", sender=MAIL, attachments=[pdf_path])
     return True
 
 

@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
+    env:
+      DIGEST_MODE: "1"
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -28,3 +30,8 @@ jobs:
           GMAIL_APP_PASSWORD:  ${{ secrets.GMAIL_APP_PASSWORD }}
           VISIT_REMINDER_DAYS: '7'
         run: python insurance/visit_reminder.py
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}

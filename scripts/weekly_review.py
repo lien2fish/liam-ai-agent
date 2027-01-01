@@ -14,15 +14,10 @@ import argparse
 import json
 import os
 import re
-import smtplib
-import ssl
 import subprocess
 import sys
 import urllib.request
 from datetime import date, datetime, timedelta
-from email.mime.application import MIMEApplication
-from email.mime.multipart import MIMEMultipart
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 CLAUDE_MODEL = (
@@ -591,23 +586,13 @@ def send_mail(subject, html, pdf_path):
     if not pw:
         print("⚠️ 缺 GMAIL_APP_PASSWORD，略過寄信")
         return
-    msg = MIMEMultipart()
-    msg["Subject"] = subject
-    msg["From"] = formataddr(("Liam AI Agent", ADDR))
-    msg["To"] = ADDR
-    msg.attach(MIMEText(html, "html", "utf-8"))
-    with open(pdf_path, "rb") as f:
-        part = MIMEApplication(f.read(), _subtype="pdf")
-    part.add_header(
-        "Content-Disposition", "attachment", filename=os.path.basename(pdf_path)
-    )
-    msg.attach(part)
-    with smtplib.SMTP_SSL(
-        "smtp.gmail.com", 465, context=ssl.create_default_context()
-    ) as s:
-        s.login(ADDR, pw)
-        s.send_message(msg)
-    print("✅ 已寄出：%s" % subject)
+    if __package__:
+        from .digest_mail import deliver
+    else:
+        from digest_mail import deliver
+    deliver("weekly_review", subject, html,
+            section="週報", sender=formataddr(("Liam AI Agent", ADDR)), attachments=[pdf_path])
+    print("✅ 已交付：%s" % subject)
 
 
 def commit_workspace(ws, iso):

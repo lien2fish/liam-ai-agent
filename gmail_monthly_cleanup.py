@@ -17,9 +17,6 @@ import urllib.request
 import urllib.parse
 import urllib.error
 import time
-import smtplib
-import ssl
-from email.mime.text import MIMEText
 from email.utils import formataddr, parseaddr
 from collections import Counter
 from datetime import datetime, timedelta
@@ -322,18 +319,15 @@ def send_report_email(report, total, subject=None):
         print("⚠️ 未設 GMAIL_APP_PASSWORD，跳過寄信（本機測試正常）")
         return
     try:
-        msg = MIMEText(report.replace("\n", "<br>"), "html", "utf-8")
-        msg["Subject"] = (
+        from scripts.digest_mail import deliver
+        deliver("gmail_automation", (
             subject or f"📧 Gmail 清理報告：{total} 封（{now.strftime('%Y-%m-%d')}）"
-        )
-        msg["From"] = formataddr(("鉅鑫 Gmail 自動化", MAIL_ADDR))
-        msg["To"] = MAIL_ADDR
-        ctx = ssl.create_default_context()
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ctx) as srv:
-            srv.login(MAIL_ADDR, GMAIL_PW)
-            srv.send_message(msg)
-        print(f"✅ 已寄出清理報告給 {MAIL_ADDR}")
+        ), report.replace("\n", "<br>"),
+                section="系統", sender=formataddr(("鉅鑫 Gmail 自動化", MAIL_ADDR)))
+        print(f"✅ 已交付清理報告給 {MAIL_ADDR}")
     except Exception as e:
+        if os.getenv("DIGEST_MODE") == "1":
+            raise
         print(f"⚠️ 寄信失敗（清理已完成，不影響）：{e}")
 
 

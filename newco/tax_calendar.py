@@ -13,11 +13,8 @@
 import calendar
 import json
 import os
-import smtplib
-import ssl
 import sys
 from datetime import date, timedelta
-from email.mime.text import MIMEText
 from email.utils import formataddr
 
 JSON_PATH = os.environ.get(
@@ -120,13 +117,11 @@ def build_html(today, hits, upcoming, company):
 
 
 def send(subject, html):
-    msg = MIMEText(html, "html", "utf-8")
-    msg["Subject"] = subject
-    msg["From"] = formataddr(("新公司 稅務行事曆", ADDR))
-    msg["To"] = ADDR
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
-        s.login(ADDR, GMAIL_PW)
-        s.send_message(msg)
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from scripts.digest_mail import deliver
+    deliver("newco_tax_calendar", subject, html,
+            section="炘和", sender=formataddr(("新公司 稅務行事曆", ADDR)))
 
 
 def main():
@@ -178,7 +173,7 @@ def main():
 
     send(f"【稅務行事曆】今天要處理 {len(hits)} 件 - {today:%m/%d}",
          build_html(today, hits, upcoming, company))
-    print("\n✅ 已寄出", flush=True)
+    print("\n✅ 已交付", flush=True)
 
 
 if __name__ == "__main__":

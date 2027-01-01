@@ -14,6 +14,8 @@ jobs:
     permissions:
       contents: write
 
+    env:
+      DIGEST_MODE: "1"
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -53,6 +55,11 @@ jobs:
           YT_REPORT_PROFILE:     'dessert'
           GMAIL_APP_PASSWORD:    ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python youtube_auto/daily_report.py
+
+      - uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}
 
       - name: Commit report and state
         run: |

@@ -1,0 +1,50 @@
+name: 私人郵件彙整
+description: 僅同步私人庫 digest 目錄
+inputs:
+  token:
+    description: 私人庫存取權杖
+    required: true
+  send:
+    description: 執行每日寄送
+    default: "0"
+runs:
+  using: composite
+  steps:
+    - id: queue
+      shell: bash
+      env:
+        SEND: ${{ inputs.send }}
+      run: |
+        if [[ "$SEND" == 1 ]] || compgen -G "$RUNNER_TEMP/digest/pending/*/*.json" >/dev/null; then
+          echo "active=1" >> "$GITHUB_OUTPUT"
+        fi
+    - if: steps.queue.outputs.active == '1'
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+      run: test "$(gh api repos/lien2fish/liam-workspace --jq .visibility)" = private
+    - if: steps.queue.outputs.active == '1'
+      uses: actions/checkout@v4
+      with:
+        repository: lien2fish/liam-workspace
+        token: ${{ inputs.token }}
+        path: .digest-private
+        ref: main
+        sparse-checkout: /digest/
+        sparse-checkout-cone-mode: false
+    - if: steps.queue.outputs.active == '1'
+      shell: bash
+      env:
+        SEND: ${{ inputs.send }}
+        DIGEST_DIR: ${{ github.workspace }}/.digest-private/digest
+      run: |
+        if [[ "$SEND" == 1 ]]; then
+          python3 scripts/daily_digest.py
+        else
+          mkdir -p "$DIGEST_DIR"
+          cp -r --no-clobber "$RUNNER_TEMP/digest/pending" "$DIGEST_DIR/"
+          for f in "$RUNNER_TEMP"/digest/pending/*/*; do
+            cmp -s "$f" "$DIGEST_DIR/${f#"$RUNNER_TEMP/digest/"}" || exit 1
+          done
+        fi
+        bash scripts/push_digest.sh .digest-private

@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 90   # 融資約 21:00 公布，程式最多再等 60 分鐘
     permissions:
       contents: write
+    env:
+      DIGEST_MODE: "1"
     steps:
       - uses: actions/checkout@v4
 
@@ -39,6 +41,27 @@ jobs:
           python3 market/evening_report.py \
             ${{ inputs.date && format('--date {0}', inputs.date) || '' }} \
             ${{ inputs.no_send && '--no-send' || '' }}
+
+      - id: queue
+        uses: ./.github/actions/digest
+        if: ${{ !cancelled() }}
+        with:
+          token: ${{ secrets.WORKSPACE_PAT }}
+
+      - name: 私人庫同步失敗時保留補寄機會
+        if: failure() && steps.queue.outcome == 'failure'
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          path = Path("market/forecast_log.json")
+          old = json.loads(subprocess.check_output(["git", "show", f"HEAD:{path}"]))
+          log = json.loads(path.read_text())
+          for day, flags in log.get("delivered", {}).items():
+              if not old.get("delivered", {}).get(day, {}).get("email"):
+                  flags.pop("email", None)
+          path.write_text(json.dumps(log, ensure_ascii=False, indent=1))
+          PY
 
       - name: Commit 公開版報告與預測紀錄
         if: success() || failure()   # 寄送中途失敗也要把「已寄過」記下來，重跑才不會重複寄
