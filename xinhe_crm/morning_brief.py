@@ -8,7 +8,7 @@
   2. 生日在今天～後天（C 分群的「切入點 生日 M/D」，與炘和客戶的「生日」欄）
   3. 炘和客戶超過 60 天沒回購（最多 2 位，近 30 天聯絡過的跳過）
   4. 補滿：開發名單「未聯絡」，依 A 已下單 → B 企業團保 → D 鉅鑫舊客 → E 扶輪社友，名單順序
-另附：Notion「炘和待辦」還沒完成的事項（2026-12-31 Lien 要求每天提醒）；報稅截止的前一天與當天在最上面提醒：營業稅每奇數月 15 日、扣繳 1/31、營所稅結算 5/31、暫繳 9/30（2026-12-31 Lien 要求）；個人銷售超過 7 天未收款、本月個人銷售對 8 萬門檻的進度（達 70% 才顯示）。
+另附：昨日營運報告摘要（本機 daily_ops_report.py 寫進 Notion）；Notion「炘和待辦」還沒完成的事項（2026-12-31 Lien 要求每天提醒）；報稅截止的前一天與當天在最上面提醒：營業稅每奇數月 15 日、扣繳 1/31、營所稅結算 5/31、暫繳 9/30（2026-12-31 Lien 要求）；個人銷售超過 7 天未收款、本月個人銷售對 8 萬門檻的進度（達 70% 才顯示）。
 
 一次推播 = 1 則總覽 ＋ 最多 4 則開場白（各自一個對話框，長按就能複製），LINE 額度只算 1 則。
 ⛔ 只推給 Lien 自己，不會傳給任何客戶。內容含客戶姓名與電話：只走 LINE，不 commit、不印進 Actions log。
@@ -226,6 +226,16 @@ def main():
         key=lambda t: (not t("到期日"), t("到期日")),
     )
 
+    yday = str(TODAY - timedelta(days=1))
+    report = next(
+        (
+            r("LINE摘要")
+            for r in map(getter, query_all("daily_report_db"))
+            if r("日期") == yday
+        ),
+        "",
+    )
+
     # 組訊息
     lines = [
         f"☀️ 炘和業務晨報 {TODAY:%m/%d}（{WEEK[TODAY.weekday()]}）",
@@ -259,6 +269,8 @@ def main():
             "",
             f"📊 本月個人銷售 {month_total:,.0f}／{THRESHOLD:,}（{month_total / THRESHOLD:.0%}），接近稅籍門檻",
         ]
+    if report:
+        lines += ["", "📝 昨日工作（完整 PDF 在 09:15 彙整信）："] + report.splitlines()
     if todos:
         lines += ["", f"📋 炘和待辦（{len(todos)} 項）："]
         for t in todos[:10]:

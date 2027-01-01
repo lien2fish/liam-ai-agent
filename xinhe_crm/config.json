@@ -4,5 +4,6 @@
   "personal_sales_db": "c9c62280ec644107a804ceedbaab5681",
   "orders_db": "7a048786067b4d30bf6822f1d0d98501",
   "leads_db": "431f4149a6aa8173a7f0d88145c17d12",
-  "todo_db": "447f4149a6aa8106bff3d97638646d02"
+  "todo_db": "447f4149a6aa8106bff3d97638646d02",
+  "daily_report_db": "448f4149a6aa81bd8fe5fdfc5f03f414"
 }
